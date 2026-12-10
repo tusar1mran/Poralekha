@@ -1,0 +1,3023 @@
+{
+  "week": 9,
+  "month": 3,
+  "theme": "বীজগণিত, সাহিত্য ও আন্তর্জাতিক",
+  "title": "সপ্তাহ ৯: বীজগণিত, সাহিত্য ও আন্তর্জাতিক",
+  "status": "complete",
+  "sections": [
+    {
+      "key": "bangla",
+      "title": "বাংলা",
+      "topic": "বাগধারা ও এক কথায় প্রকাশ",
+      "summary": "বাগধারা ও এক কথায় প্রকাশের মুখস্থ অংশের গুরুত্বপূর্ণ ছক, অর্থের সূক্ষ্ম পার্থক্য, শর্টকাট ও বিগত সালের প্রশ্নোত্তর।",
+      "notes": [
+        {
+          "id": "w9-bn-n1",
+          "type": "heading",
+          "content": "১. বাগধারা"
+        },
+        {
+          "id": "w9-bn-x01",
+          "type": "paragraph",
+          "title": "বাগধারার সংজ্ঞা",
+          "content": "যে শব্দগুচ্ছ বা বাক্যাংশ নিজস্ব আভিধানিক অর্থ ছেড়ে বিশেষ অর্থ প্রকাশ করে, তাকে বাগধারা (বাক্যরীতি, বাগ্বিধি) বলে। বাগধারা বাক্যের মধ্যে ব্যবহৃত হয়; সাধারণত এর শব্দ বদলানো যায় না। যেমন: 'অকাল কুষ্মাণ্ড' (অপদার্থ)।"
+        },
+        {
+          "id": "w9-bn-n2",
+          "type": "table",
+          "title": "অতি গুরুত্বপূর্ণ বাগধারা ছক (অর্থসহ)",
+          "headers": [
+            "বাগধারা",
+            "প্রকৃত অর্থ",
+            "ব্যবহারের ধরন"
+          ],
+          "rows": [
+            [
+              "অগস্ত্য যাত্রা",
+              "চিরদিনের জন্য প্রস্থান / শেষ বিদায়",
+              "বিয়োগাত্মক বা বিদায় অর্থে"
+            ],
+            [
+              "অমাবস্যার চাঁদ / ডুমুরের ফুল",
+              "অদৃশ্য বস্তু / দুর্লভ দর্শন",
+              "বহুদিন পর দেখা অর্থে"
+            ],
+            [
+              "আকাশ কুসুম",
+              "অসম্ভব কল্পনা / অলীক ভাবনা",
+              "অবাস্তব কল্পনা অর্থে"
+            ],
+            [
+              "আমড়া কাঠের ঢেঁকি",
+              "অপদার্থ / অকেজো লোক",
+              "ব্যর্থ ব্যক্তি অর্থে"
+            ],
+            [
+              "একাদশে বৃহস্পতি",
+              "সৌভাগ্যের বিষয়",
+              "শুভ সময় বা সৌভাগ্য অর্থে"
+            ],
+            [
+              "কূপমণ্ডূক",
+              "সীমাবদ্ধ জ্ঞানের মানুষ / ঘরকুনো",
+              "সংকীর্ণ মানসিকতা অর্থে"
+            ],
+            [
+              "গড্ডলিকা প্রবাহ",
+              "অন্ধ অনুকরণ",
+              "বিচারহীন অনুসরণ অর্থে"
+            ],
+            [
+              "তামার বিষ",
+              "অর্থের কুপ্রভাব",
+              "টাকার লোভে নৈতিক অবক্ষয়"
+            ],
+            [
+              "ব্যাঙের আধুলি",
+              "অতি সামান্য সম্পদ",
+              "সামান্য ধন নিয়ে অহংকার"
+            ],
+            [
+              "শাঁখের করাত",
+              "উভয় সংকট",
+              "যেদিকেই যাও বিপদ"
+            ],
+            [
+              "অকাল কুষ্মাণ্ড",
+              "অপদার্থ / অকর্মণ্য",
+              "অযোগ্য ব্যক্তি অর্থে"
+            ],
+            [
+              "ভস্মে ঘি ঢালা",
+              "নিষ্ফল কাজ / অপব্যয়",
+              "বৃথা চেষ্টা অর্থে"
+            ]
+          ]
+        },
+        {
+          "id": "w9-bn-x02",
+          "type": "table",
+          "title": "অ-আ-ক-খ বর্ণক্রমে আরও বাগধারা",
+          "headers": [
+            "বাগধারা",
+            "অর্থ"
+          ],
+          "rows": [
+            [
+              "অন্ধের যষ্ঠি",
+              "একমাত্র অবলম্বন"
+            ],
+            [
+              "অরণ্যে রোদন",
+              "নিষ্ফল আবেদন"
+            ],
+            [
+              "আঠারো মাসে বছর",
+              "দীর্ঘসূত্রতা"
+            ],
+            [
+              "ইঁদুর কপালে",
+              "হতভাগ্য"
+            ],
+            [
+              "এক ক্ষুরে মাথা মুড়ানো",
+              "একই রকম দোষে দোষী"
+            ],
+            [
+              "ঘর শত্রু বিভীষণ",
+              "স্বজন-বিদ্রোহী"
+            ],
+            [
+              "চোখের বালি",
+              "অপ্রিয় ব্যক্তি"
+            ],
+            [
+              "তাসের ঘর",
+              "ক্ষণস্থায়ী/ভঙ্গুর"
+            ],
+            [
+              "দুধের মাছি",
+              "স্বার্থপর বন্ধু"
+            ],
+            [
+              "নয়ছয়",
+              "অপব্যবহার/অপচয়"
+            ],
+            [
+              "পুকুর চুরি",
+              "বড় ধরনের আত্মসাৎ"
+            ],
+            [
+              "সোনায় সোহাগা",
+              "উত্তম যোগাযোগ"
+            ]
+          ]
+        },
+        {
+          "id": "w9-bn-x03",
+          "type": "example",
+          "title": "উদাহরণ: বাক্যে প্রয়োগ",
+          "content": "'পুকুর চুরি' বাগধারাটির অর্থসহ বাক্য রচনা করুন।",
+          "items": [
+            "অর্থ: বড় ধরনের আত্মসাৎ",
+            "বাক্য: সরকারি প্রকল্পের অর্থ আত্মসাৎ করা ছিল এক ধরনের পুকুর চুরি।"
+          ],
+          "answer": "পুকুর চুরি = বড় ধরনের আত্মসাৎ"
+        },
+        {
+          "id": "w9-bn-n3",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "বিভ্রান্তিকর বাগধারার সূক্ষ্ম পার্থক্য",
+          "content": "'গোবর গণেশ' = মূর্খ, কিন্তু 'আমড়া কাঠের ঢেঁকি' = অপদার্থ। 'বিড়াল তপস্বী' = ভণ্ড সাধু, কিন্তু 'বর্ণচোরা আম' = কপট ব্যক্তি। 'গোকুলের ষাঁড়' = স্বেচ্ছাচারী, আর 'ননীর পুতুল' = শ্রমবিমুখ। 'আকাশ পাতাল' = প্রচুর ব্যবধান, আর 'অহি-নকুল' = ভীষণ শত্রুতা।"
+        },
+        {
+          "id": "w9-bn-x04",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "বাগধারা ও প্রবাদ গুলিয়ে ফেলা: বাগধারা বাক্যাংশ (অকাল কুষ্মাণ্ড), প্রবাদ পূর্ণ বাক্য (অতি লোভে তাঁতি নষ্ট)। প্রশ্নে অপশনে এমন অর্থ থাকে যা শব্দের আভিধানিক অর্থ — ওটি ফাঁদ। বাগধারার সঠিক অর্থ মুখস্থ করুন।"
+        },
+        {
+          "id": "w9-bn-x05",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল",
+          "content": "'গড্ডলিকা = ভেড়ার পাল' — একজন যায়, সবাই পিছে যায়: অন্ধ অনুকরণ। 'কূপমণ্ডূক = কুয়ার ব্যাঙ' — সীমিত জ্ঞান। 'শাঁখের করাত' — দু'দিকে কাটে: উভয় সংকট।"
+        },
+        {
+          "id": "w9-bn-n4",
+          "type": "heading",
+          "content": "২. এক কথায় প্রকাশ (বাক্য সংকোচন)"
+        },
+        {
+          "id": "w9-bn-x06",
+          "type": "paragraph",
+          "title": "সংজ্ঞা",
+          "content": "একাধিক শব্দ বা বাক্যাংশের পরিবর্তে একটি শব্দে অর্থ প্রকাশ করাকে এক কথায় প্রকাশ বা বাক্য সংকোচন বলে। যেমন: 'যা বলা যায় না' = অকথিত/অনির্বচনীয়।"
+        },
+        {
+          "id": "w9-bn-n5",
+          "type": "table",
+          "title": "'ইচ্ছা' ও বিশেষ পদবাচক এক কথায় প্রকাশ",
+          "headers": [
+            "বাক্য / শব্দগুচ্ছ",
+            "এক কথায় প্রকাশ",
+            "মনে রাখার নোট"
+          ],
+          "rows": [
+            [
+              "জানার ইচ্ছা",
+              "জিজ্ঞাসা",
+              "বানান: জ-ই-জ্ঞা-সা"
+            ],
+            [
+              "জয় করার ইচ্ছা",
+              "জিগীষা",
+              "বানানে দীর্ঘ-ঈ (গী)"
+            ],
+            [
+              "বেঁচে থাকার ইচ্ছা",
+              "জিজীবিষা",
+              "জ-ই, জ-ঈ, ব-ই, ষা"
+            ],
+            [
+              "যুদ্ধ করার ইচ্ছা",
+              "যুযুৎসা",
+              "উভয় ক্ষেত্রে হ্রস্ব-উ"
+            ],
+            [
+              "লাভ করার ইচ্ছা",
+              "লিপ্সা",
+              "প-স যুক্তবর্ণ"
+            ],
+            [
+              "মুক্তি পাওয়ার ইচ্ছা",
+              "মুমুক্ষা",
+              "বানানটি গুরুত্বপূর্ণ"
+            ]
+          ]
+        },
+        {
+          "id": "w9-bn-n6",
+          "type": "bullets",
+          "title": "পরীক্ষায় বারবার আসা এক কথায় প্রকাশ",
+          "items": [
+            "আকাশ ও পৃথিবী = ক্রন্দসী (বা রোদসী — দুটি রূপই অভিধানে আছে, পরীক্ষায় যেটি অপশনে থাকে); সমুদ্র থেকে হিমালয় পর্যন্ত = আসমুদ্রহিমাচল।",
+            "উপকারীর উপকার স্বীকার করে যে = কৃতজ্ঞ; স্বীকার করে না যে = অকৃতজ্ঞ; উপকারীর অপকার করে যে = কৃতঘ্ন।",
+            "যে গাছে ফল ধরে কিন্তু ফুল ধরে না = বনস্পতি; একবার ফল দিয়ে মরে যায় যে গাছ = ওষধি।",
+            "যে নারীর স্বামী ও পুত্র নেই = অবীরা; যে নারী জীবনে একবার মাত্র সন্তান প্রসব করেছে = কাকবন্ধ্যা।",
+            "যার উপস্থিত বুদ্ধি আছে = প্রত্যুৎপন্নমতি; কথায় বর্ণনা করা যায় না যা = অনির্বচনীয়।",
+            "সাপের খোলস = নির্মোক; হাতির ডাক = বৃংহতি; হরিণের চামড়া = অজিন।"
+          ]
+        },
+        {
+          "id": "w9-bn-x07",
+          "type": "table",
+          "title": "আরও গুরুত্বপূর্ণ এক কথায় প্রকাশ",
+          "headers": [
+            "বাক্যাংশ",
+            "এক কথা"
+          ],
+          "rows": [
+            [
+              "যা আগে ছিল না এখন হয়েছে",
+              "অভূতপূর্ব"
+            ],
+            [
+              "যা পূর্বে কখনও দেখা যায়নি",
+              "অদৃষ্টপূর্ব"
+            ],
+            [
+              "যার কোনো উপমা নেই",
+              "অনুপম"
+            ],
+            [
+              "যা বলা যায় না",
+              "অকথ্য/অনির্বচনীয়"
+            ],
+            [
+              "যে নারীর স্বামী মারা গেছে",
+              "বিধবা"
+            ],
+            [
+              "যার স্ত্রী মারা গেছে",
+              "বিপত্নীক"
+            ],
+            [
+              "যে ভবিষ্যৎ ভাবে না",
+              "অদূরদর্শী"
+            ],
+            [
+              "চোখের সামনে",
+              "প্রত্যক্ষ"
+            ],
+            [
+              "যা দমন করা যায় না",
+              "অদম্য"
+            ]
+          ]
+        },
+        {
+          "id": "w9-bn-n7",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট টেকনিক: কৃতজ্ঞ বনাম কৃতঘ্ন",
+          "content": "উপকারীর উপকার মনে রাখলে 'কৃতজ্ঞ' (জ্ঞ = জানা), উপকার অস্বীকার করলে 'অকৃতজ্ঞ', আর উপকারীর উল্টো ক্ষতি (হনন/অপকার) করলে 'কৃতঘ্ন' (ঘ্ন = হন্তা)।"
+        },
+        {
+          "id": "w9-bn-x08",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "(১) ইচ্ছাবাচক এক কথায় (জিজ্ঞাসা, জিগীষা, জিজীবিষা, যুযুৎসা, মুমুক্ষা); (২) কৃতজ্ঞ-অকৃতজ্ঞ-কৃতঘ্ন; (৩) বনস্পতি-ওষধি; (৪) নির্মোক; (৫) অগস্ত্য যাত্রা, শাঁখের করাত, গড্ডলিকা প্রবাহ।"
+        },
+        {
+          "id": "w9-bn-x09",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "'অগস্ত্য যাত্রা' অর্থ?",
+              "a": "চিরদিনের জন্য প্রস্থান"
+            },
+            {
+              "q": "'শাঁখের করাত' অর্থ?",
+              "a": "উভয় সংকট"
+            },
+            {
+              "q": "'আকাশ কুসুম' অর্থ?",
+              "a": "অসম্ভব কল্পনা"
+            },
+            {
+              "q": "'গড্ডলিকা প্রবাহ' অর্থ?",
+              "a": "অন্ধ অনুকরণ"
+            },
+            {
+              "q": "'কূপমণ্ডূক' অর্থ?",
+              "a": "সংকীর্ণ জ্ঞানের মানুষ"
+            },
+            {
+              "q": "জানার ইচ্ছা?",
+              "a": "জিজ্ঞাসা"
+            },
+            {
+              "q": "জয় করার ইচ্ছা?",
+              "a": "জিগীষা"
+            },
+            {
+              "q": "বাঁচার ইচ্ছা?",
+              "a": "জিজীবিষা"
+            },
+            {
+              "q": "যুদ্ধ করার ইচ্ছা?",
+              "a": "যুযুৎসা"
+            },
+            {
+              "q": "মুক্তির ইচ্ছা?",
+              "a": "মুমুক্ষা"
+            },
+            {
+              "q": "উপকারীর অপকারী?",
+              "a": "কৃতঘ্ন"
+            },
+            {
+              "q": "ফল আছে ফুল নেই?",
+              "a": "বনস্পতি"
+            },
+            {
+              "q": "সাপের খোলস?",
+              "a": "নির্মোক"
+            },
+            {
+              "q": "হাতির ডাক?",
+              "a": "বৃংহতি"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w9-bn-10",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'গড্ডলিকা প্রবাহ' বাগধারাটির অর্থ কী?",
+          "options": {
+            "ক": "অসম্ভব ঘটনা",
+            "খ": "অন্ধ অনুকরণ",
+            "গ": "সীমাবদ্ধ জ্ঞান",
+            "ঘ": "আকস্মিক বিপদ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "একটি ভেড়া (গড্ডল) যেদিকে যায় সব ভেড়া অন্ধভাবে সেদিকেই চলে; তাই 'গড্ডলিকা প্রবাহ' অর্থ বিচার-বিবেচনাহীন অন্ধ অনুকরণ।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2024,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-01",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'অগস্ত্য যাত্রা' বাগধারাটির সঠিক অর্থ কী?",
+          "options": {
+            "ক": "অসম্ভব কল্পনা",
+            "খ": "চিরদিনের জন্য প্রস্থান",
+            "গ": "অন্ধ অনুকরণ",
+            "ঘ": "বৃথা চেষ্টা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "পৌরাণিক ঋষি অগস্ত্য বিন্ধ্য পর্বত অতিক্রম করে দক্ষিণে গিয়ে আর ফিরে আসেননি; তাই 'অগস্ত্য যাত্রা' অর্থ চিরদিনের জন্য প্রস্থান বা শেষ বিদায়।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-03",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'তামার বিষ' বাগধারাটির সঠিক অর্থ কোনটি?",
+          "options": {
+            "ক": "অর্থের কুপ্রভাব",
+            "খ": "তীব্র রাগ",
+            "গ": "সামান্য সম্পদ",
+            "ঘ": "অযথা অপচয়"
+          },
+          "correctAnswer": "ক",
+          "explanation": "তামার তৈরি পয়সা বা অর্থের কুপ্রভাবে মানুষের চরিত্র নষ্ট হওয়াকে 'তামার বিষ' বলা হয়।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-04",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'ব্যাঙের আধুলি' বাগধারাটি কোন অর্থে ব্যবহৃত হয়?",
+          "options": {
+            "ক": "দুর্লভ বস্তু",
+            "খ": "অতি সামান্য সম্পদ",
+            "গ": "সৌভাগ্যের বিষয়",
+            "ঘ": "বিপদের বন্ধু"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'ব্যাঙের আধুলি' বলতে অতি সামান্য বা তুচ্ছ সম্পদ বোঝায়।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2021,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-02",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'শাঁখের করাত' বাগধারাটির অর্থ কী?",
+          "options": {
+            "ক": "তীক্ষ্ণ বুদ্ধি",
+            "খ": "ভীষণ শত্রুতা",
+            "গ": "উভয় সংকট",
+            "ঘ": "ক্ষণস্থায়ী বস্তু"
+          },
+          "correctAnswer": "গ",
+          "explanation": "শাঁখের করাত যাওয়ার সময়ও কাটে, আসার সময়ও কাটে। তাই 'শাঁখের করাত' বলতে উভয় সংকট বোঝায়।",
+          "examOrg": "৪০তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2019,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-new01",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'অরণ্যে রোদন' বাগধারার অর্থ কী?",
+          "options": {
+            "ক": "নিষ্ফল আবেদন",
+            "খ": "গভীর দুঃখ",
+            "গ": "অসম্ভব কল্পনা",
+            "ঘ": "উভয় সংকট"
+          },
+          "correctAnswer": "ক",
+          "explanation": "অরণ্যে কেউ শোনে না — তাই নিষ্ফল আবেদন।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-new02",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'কূপমণ্ডূক' বাগধারার অর্থ কী?",
+          "options": {
+            "ক": "স্বার্থপর",
+            "খ": "সংকীর্ণ জ্ঞানের মানুষ",
+            "গ": "ভণ্ড",
+            "ঘ": "শ্রমবিমুখ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "কুয়ার ব্যাঙ কুয়াকেই বিশ্ব মনে করে — সীমিত জ্ঞান।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-new03",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'সোনায় সোহাগা' বাগধারার অর্থ কী?",
+          "options": {
+            "ক": "বৃথা চেষ্টা",
+            "খ": "অপচয়",
+            "গ": "উত্তম যোগাযোগ",
+            "ঘ": "ক্ষণস্থায়ী"
+          },
+          "correctAnswer": "গ",
+          "explanation": "দুটি ভালো বিষয়ের মিলন।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাগধারা"
+        },
+        {
+          "id": "w9-bn-05",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'আকাশ ও পৃথিবী'— এর এক কথায় প্রকাশ কী?",
+          "options": {
+            "ক": "দিগন্ত",
+            "খ": "ক্রন্দসী",
+            "গ": "নভোমণ্ডল",
+            "ঘ": "অন্তরীক্ষ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "আকাশ ও পৃথিবী = ক্রন্দসী (অভিধানে রোদসী-ও আছে; তাই মূল অপশনের 'রোদসী' সরিয়ে বিভ্রান্তি এড়ানো হয়েছে)।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "এক কথায় প্রকাশ"
+        },
+        {
+          "id": "w9-bn-07",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'জয় করার ইচ্ছা'— এক কথায় কী হবে?",
+          "options": {
+            "ক": "জিজ্ঞাসা",
+            "খ": "জিগীষা",
+            "গ": "জিজীবিষা",
+            "ঘ": "যুযুৎসা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "জয় করার ইচ্ছা = জিগীষা; জানার ইচ্ছা = জিজ্ঞাসা; বেঁচে থাকার ইচ্ছা = জিজীবিষা; যুদ্ধ করার ইচ্ছা = যুযুৎসা।",
+          "examOrg": "জনপ্রশাসন মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "এক কথায় প্রকাশ"
+        },
+        {
+          "id": "w9-bn-08",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'যে গাছে ফল ধরে কিন্তু ফুল ধরে না'— তাকে এক কথায় কী বলে?",
+          "options": {
+            "ক": "ওষধি",
+            "খ": "বনস্পতি",
+            "গ": "পরগাছা",
+            "ঘ": "লতা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ফুল ছাড়া সরাসরি ফল ধরে যে বৃক্ষে তাকে 'বনস্পতি' বলে। আর ফল পাকলে মরে যায় যে গাছ তাকে 'ওষধি' বলে।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "এক কথায় প্রকাশ"
+        },
+        {
+          "id": "w9-bn-06",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'উপকারীর অপকার করে যে'— তাকে এক কথায় কী বলে?",
+          "options": {
+            "ক": "অকৃতজ্ঞ",
+            "খ": "কৃতজ্ঞ",
+            "গ": "কৃতঘ্ন",
+            "ঘ": "উপকারী"
+          },
+          "correctAnswer": "গ",
+          "explanation": "উপকারীর উপকার স্বীকার করে না যে সে 'অকৃতজ্ঞ', আর উপকারীর অপকার করে যে সে 'কৃতঘ্ন'।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "এক কথায় প্রকাশ"
+        },
+        {
+          "id": "w9-bn-09",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'সাপের খোলস'— এক কথায় কী বলে?",
+          "options": {
+            "ক": "নির্মোক",
+            "খ": "অজিন",
+            "গ": "কঞ্চুক",
+            "ঘ": "বল্কল"
+          },
+          "correctAnswer": "ক",
+          "explanation": "সাপের খোলসকে এক কথায় 'নির্মোক' বলে। হরিণের চামড়াকে বলে 'অজিন'।",
+          "examOrg": "৪৩তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "এক কথায় প্রকাশ"
+        },
+        {
+          "id": "w9-bn-new04",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'বাঁচার ইচ্ছা'-এর এক কথায় প্রকাশ কোনটি?",
+          "options": {
+            "ক": "জিগীষা",
+            "খ": "মুমুক্ষা",
+            "গ": "যুযুৎসা",
+            "ঘ": "জিজীবিষা"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "জিজীবিষা = বাঁচার ইচ্ছা; জিগীষা = জয়ের ইচ্ছা।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "এক কথায় প্রকাশ"
+        },
+        {
+          "id": "w9-bn-new05",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'যা পূর্বে কখনও দেখা যায়নি' — এক কথায় প্রকাশ কী?",
+          "options": {
+            "ক": "অদৃষ্টপূর্ব",
+            "খ": "অভূতপূর্ব",
+            "গ": "অনুপম",
+            "ঘ": "অদৃশ্য"
+          },
+          "correctAnswer": "ক",
+          "explanation": "অদৃষ্টপূর্ব = আগে দেখা যায়নি; অভূতপূর্ব = আগে ছিল না।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "এক কথায় প্রকাশ"
+        },
+        {
+          "id": "w9-bn-new06",
+          "week": 9,
+          "subject": "bangla",
+          "topic": "বাগধারা ও এক কথায় প্রকাশ",
+          "question": "'মুক্তির ইচ্ছা'-এর এক কথায় প্রকাশ কোনটি?",
+          "options": {
+            "ক": "লিপ্সা",
+            "খ": "মুমুক্ষা",
+            "গ": "জিজ্ঞাসা",
+            "ঘ": "যুযুৎসা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "মুমুক্ষা = মুক্তি পাওয়ার ইচ্ছা।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "এক কথায় প্রকাশ"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় বাংলা সাহিত্য-ব্যাকরণ অংশ থেকে বাগধারা ও এক কথায় প্রকাশে প্রতি পরীক্ষায় সাধারণত ২–৪টি প্রশ্ন আসে। প্রসিদ্ধ বাগধারার অর্থ, ইচ্ছাবাচক এক কথা ও কৃতজ্ঞ-কৃতঘ্ন সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "অগস্ত্য যাত্রা = চিরদিনের জন্য প্রস্থান।",
+        "শাঁখের করাত = উভয় সংকট।",
+        "আকাশ কুসুম = অসম্ভব কল্পনা।",
+        "গড্ডলিকা প্রবাহ = অন্ধ অনুকরণ।",
+        "কূপমণ্ডূক = সংকীর্ণ জ্ঞানের মানুষ।",
+        "জিজ্ঞাসা, জিগীষা, জিজীবিষা, যুযুৎসা, মুমুক্ষা — ইচ্ছাবাচক।",
+        "কৃতজ্ঞ = উপকার মানে; অকৃতজ্ঞ = মানে না; কৃতঘ্ন = ক্ষতি করে।",
+        "বনস্পতি = ফল আছে ফুল নেই; ওষধি = ফল দিয়ে মরে।",
+        "নির্মোক = সাপের খোলস; অজিন = হরিণের চামড়া।",
+        "বাগধারা বাক্যাংশ, প্রবাদ পূর্ণ বাক্য।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: বাংলা ব্যাকরণ ও নির্মিতি (NCTB) — বাগধারা, বাক্য সংকোচন",
+        "একাদশ-দ্বাদশ শ্রেণি: বাংলা ২য় পত্র (NCTB)",
+        "বাংলা একাডেমি: ব্যবহারিক বাংলা অভিধান"
+      ]
+    },
+    {
+      "key": "english",
+      "title": "ইংরেজি",
+      "topic": "Transformation of Sentences",
+      "summary": "Simple-Complex-Compound, Affirmative-Negative, Assertive-Interrogative/Exclamatory এবং Degree পরিবর্তনের পূর্ণাঙ্গ রুলস ও শর্টকাট।",
+      "notes": [
+        {
+          "id": "w9-en-n1",
+          "type": "heading",
+          "content": "১. Simple, Complex ও Compound Sentence রূপান্তর"
+        },
+        {
+          "id": "w9-en-x01",
+          "type": "paragraph",
+          "title": "Sentence-এর গঠন অনুযায়ী ৩ প্রকার",
+          "content": "Simple: ১টি Subject ও ১টি Finite Verb (He is poor but honest — এটি Compound নয়, কারণ but দুটি Adjective জুড়েছে)। Complex: ১টি Principal Clause + ১ বা একাধিক Subordinate Clause (Because he is poor, he is sad)। Compound: দুই বা ততোধিক Independent Clause Coordinating Conjunction (and, but, or, so) দ্বারা যুক্ত।"
+        },
+        {
+          "id": "w9-en-n2",
+          "type": "table",
+          "title": "Sentence Structure পরিবর্তনের প্রধান কনজাংশন ও মার্কার",
+          "headers": [
+            "Simple",
+            "Complex",
+            "Compound"
+          ],
+          "rows": [
+            [
+              "In spite of / Despite + Noun/V-ing",
+              "Though / Although + Sub + Verb",
+              "But / Yet"
+            ],
+            [
+              "Because of + Noun/V-ing",
+              "Since / As / Because + Sub + Verb",
+              "And / So / Therefore"
+            ],
+            [
+              "Too + Adj + to + V1",
+              "So + Adj + that + Sub + cannot/could not + V1",
+              "Very + Adj + and + Sub + cannot/could not + V1"
+            ],
+            [
+              "By + V-ing (শর্ত/উপায়)",
+              "If + Sub + V (Affirmative)",
+              "Verb (Imperative) + and"
+            ],
+            [
+              "Without + V-ing (নেতিবাচক শর্ত)",
+              "If + Sub + do/did not + V / Unless",
+              "Verb (Imperative) + or / otherwise"
+            ],
+            [
+              "To / In order to + V1 (উদ্দেশ্য)",
+              "So that / In order that + Sub + can/could/may/might + V1",
+              "He wanted to succeed and so he worked hard. (উদ্দেশ্য বোঝাতে 'and so')"
+            ]
+          ]
+        },
+        {
+          "id": "w9-en-x02",
+          "type": "example",
+          "title": "উদাহরণ: তিন রূপে রূপান্তর",
+          "content": "'In spite of his poverty, he is honest.' — Complex ও Compound করুন।",
+          "items": [
+            "Simple: In spite of his poverty, he is honest.",
+            "Complex: Though he is poor, he is honest.",
+            "Compound: He is poor but he is honest."
+          ],
+          "answer": "Complex: Though he is poor, he is honest. Compound: He is poor but he is honest."
+        },
+        {
+          "id": "w9-en-x03",
+          "type": "example",
+          "title": "উদাহরণ: Too ... to",
+          "content": "'He is too weak to walk.' — Complex ও Compound করুন।",
+          "items": [
+            "Complex: He is so weak that he cannot walk.",
+            "Compound: He is very weak and cannot walk."
+          ],
+          "answer": "Complex: He is so weak that he cannot walk."
+        },
+        {
+          "id": "w9-en-x04",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "Too ... to-এর Complex-এ 'cannot' বসে (Present Tense হলে); Past হলে 'could not'। 'Though'-এর সাথে 'but' বসানো ভুল (Though he is poor, but he is honest ✗)। 'Because'-এর সাথে 'so' একসাথে ব্যবহার করা ভুল।"
+        },
+        {
+          "id": "w9-en-n3",
+          "type": "heading",
+          "content": "২. Affirmative ↔ Negative ও অন্যান্য রূপ"
+        },
+        {
+          "id": "w9-en-n4",
+          "type": "bullets",
+          "title": "Affirmative থেকে Negative করার অপরিহার্য নিয়ম",
+          "items": [
+            "Only / Alone: ব্যক্তিকে বোঝালে None but; বস্তুকে বোঝালে Nothing but; সংখ্যা/বয়স বোঝালে Not more than বা Not less than বসে। যেমন: Only Allah can help us → None but Allah can help us.",
+            "Must / Have to / Has to: এর পরিবর্তে Cannot but + V1 অথবা Cannot help + (V1+ing) বসে।",
+            "As soon as: এর পরিবর্তে No sooner had + Sub + V3 ... than + Past Indefinite বসে।",
+            "Always: এর পরিবর্তে Never + বিপরীত শব্দ বসে। যেমন: He is always punctual → He is never late.",
+            "Every + Noun: এর পরিবর্তে There is no + Noun + but + বাকি অংশ বসে। যেমন: Every mother loves her child → There is no mother but loves her child."
+          ]
+        },
+        {
+          "id": "w9-en-x05",
+          "type": "table",
+          "title": "Affirmative ↔ Negative জোড়া শব্দ",
+          "headers": [
+            "Affirmative",
+            "Negative"
+          ],
+          "rows": [
+            [
+              "always",
+              "never"
+            ],
+            [
+              "wise",
+              "not foolish"
+            ],
+            [
+              "many",
+              "not a few"
+            ],
+            [
+              "early",
+              "not late"
+            ],
+            [
+              "too",
+              "not enough"
+            ],
+            [
+              "I doubt that",
+              "I do not believe"
+            ]
+          ]
+        },
+        {
+          "id": "w9-en-x06",
+          "type": "example",
+          "title": "উদাহরণ: Affirmative → Negative",
+          "content": "Change into Negative: 'Every mother loves her child.'",
+          "items": [
+            "Every + Noun → There is no + Noun + but",
+            "There is no mother but loves her child."
+          ],
+          "answer": "There is no mother but loves her child."
+        },
+        {
+          "id": "w9-en-n5",
+          "type": "callout",
+          "variant": "rule",
+          "title": "গুরুত্বপূর্ণ রুল: No sooner had ... than বনাম Hardly/Scarcely",
+          "content": "No sooner had-এর সাথে সর্বদা 'than' বসে (when নয়)। অন্যদিকে Hardly had বা Scarcely had-এর সাথে 'when' অথবা 'before' বসে। পরীক্ষায় Conjunction-টি সবচেয়ে বেশি যাচাই করা হয়।"
+        },
+        {
+          "id": "w9-en-x07",
+          "type": "callout",
+          "variant": "rule",
+          "title": "নিয়ম: Interrogative ↔ Assertive",
+          "content": "Interrogative বাক্য Negative হলে Assertive Affirmative হয়, Affirmative হলে Assertive Negative। যেমন: Who does not wish to be happy? → Everybody wishes to be happy. Is not honesty the best policy? → Honesty is the best policy।"
+        },
+        {
+          "id": "w9-en-x08",
+          "type": "heading",
+          "content": "৩. Degree of Comparison"
+        },
+        {
+          "id": "w9-en-n6",
+          "type": "table",
+          "title": "Degree of Comparison পরিবর্তনের ছক",
+          "headers": [
+            "Positive",
+            "Comparative",
+            "Superlative"
+          ],
+          "rows": [
+            [
+              "No other + singular noun + ... + as/so + Adj + as",
+              "Adj(comp) + than any other + singular noun",
+              "the + Adj(sup) + singular noun"
+            ],
+            [
+              "Very few + plural noun + ... + as + Adj + as",
+              "Adj(comp) + than most other + plural noun",
+              "one of the + Adj(sup) + plural noun"
+            ]
+          ]
+        },
+        {
+          "id": "w9-en-x09",
+          "type": "example",
+          "title": "উদাহরণ: Degree পরিবর্তন",
+          "content": "Positive: 'No other boy in the class is as tall as Rahim.' — Comparative ও Superlative করুন।",
+          "items": [
+            "Comparative: Rahim is taller than any other boy in the class.",
+            "Superlative: Rahim is the tallest boy in the class."
+          ],
+          "answer": "Rahim is the tallest boy in the class."
+        },
+        {
+          "id": "w9-en-x10",
+          "type": "heading",
+          "content": "৪. Assertive ↔ Exclamatory"
+        },
+        {
+          "id": "w9-en-n7",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট: Assertive ↔ Exclamatory",
+          "content": "Exclamatory বাক্যে a/an থাকলে 'What a/an + Adj + Noun + Sub + Verb!' হয়। a/an না থাকলে 'How + Adj/Adv + Sub + Verb!' হয়। যেমন: What a nice bird it is! → It is a very nice bird."
+        },
+        {
+          "id": "w9-en-x11",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "(১) Only → None but; (২) Every → There is no ... but; (৩) Too ... to → So ... that; (৪) No sooner had ... than; (৫) In spite of → Though; (৬) Degree পরিবর্তন; (৭) Exclamatory ↔ Assertive।"
+        },
+        {
+          "id": "w9-en-x12",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল",
+          "content": "Simple = একটি ক্রিয়া; Complex = বাক্যের ভেতরে বাক্য (Though/Because/If/That); Compound = জোড়া লাগানো (and/but/or/so)।"
+        },
+        {
+          "id": "w9-en-x13",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "Only he can do it → Negative?",
+              "a": "None but he can do it."
+            },
+            {
+              "q": "Every mother loves → Negative?",
+              "a": "There is no mother but loves."
+            },
+            {
+              "q": "Must → Negative?",
+              "a": "Cannot but + V1"
+            },
+            {
+              "q": "As soon as → ?",
+              "a": "No sooner had ... than"
+            },
+            {
+              "q": "Hardly had ... ?",
+              "a": "when/before"
+            },
+            {
+              "q": "In spite of → Complex?",
+              "a": "Though/Although"
+            },
+            {
+              "q": "Because of → Complex?",
+              "a": "Because/Since/As"
+            },
+            {
+              "q": "Too ... to → ?",
+              "a": "so ... that ... cannot"
+            },
+            {
+              "q": "Positive 'No other ... as' → Comparative?",
+              "a": "... than any other ..."
+            },
+            {
+              "q": "'One of the biggest' → Positive?",
+              "a": "Very few ... as ... as"
+            },
+            {
+              "q": "What a fool you are! → Assertive?",
+              "a": "You are a great fool."
+            },
+            {
+              "q": "How nice the bird is! → Assertive?",
+              "a": "The bird is very nice."
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w9-en-03",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Which one is the correct Complex form of 'He is too weak to walk'?",
+          "options": {
+            "ক": "He is so weak that he cannot walk.",
+            "খ": "He is so weak that he could not walk.",
+            "গ": "He is very weak and cannot walk.",
+            "ঘ": "He is too weak so he cannot walk."
+          },
+          "correctAnswer": "ক",
+          "explanation": "বাক্যটি Present Tense ('is') হওয়ায় 'too...to'-এর Complex রূপ হবে 'so + adj + that + sub + cannot + V1'।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Simple-Complex-Compound"
+        },
+        {
+          "id": "w9-en-08",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Make it Compound: 'By working hard, you can shine in life.'",
+          "options": {
+            "ক": "If you work hard, you can shine in life.",
+            "খ": "Work hard and you can shine in life.",
+            "গ": "Work hard or you cannot shine in life.",
+            "ঘ": "Working hard, you can shine in life."
+          },
+          "correctAnswer": "খ",
+          "explanation": "'By + V-ing' যুক্ত Simple sentence-কে Compound করতে হলে 'Imperative verb + and + বাকি clause' বসাতে হয়।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Simple-Complex-Compound"
+        },
+        {
+          "id": "w9-en-02",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Make it Complex: 'In spite of his poverty, he is honest.'",
+          "options": {
+            "ক": "Because he is poor, he is honest.",
+            "খ": "Though he is poor, he is honest.",
+            "গ": "He is poor and he is honest.",
+            "ঘ": "Since he is poor, he is honest."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Simple বাক্যে 'In spite of' থাকলে Complex করতে 'Though' বা 'Although' + Clause ব্যবহার করতে হয়।",
+          "examOrg": "১৬তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2020,
+          "subtopic": "Simple-Complex-Compound"
+        },
+        {
+          "id": "w9-en-new01",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Make it Complex: 'Because of his illness, he could not attend.'",
+          "options": {
+            "ক": "Since he was ill, he could not attend.",
+            "খ": "He was ill and he could not attend.",
+            "গ": "Though he was ill, he could not attend.",
+            "ঘ": "He was too ill to attend, so."
+          },
+          "correctAnswer": "ক",
+          "explanation": "Because of + Noun → Because/Since/As + Sub + Verb।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Simple-Complex-Compound"
+        },
+        {
+          "id": "w9-en-new02",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Compound form of 'Being poor, he is happy.':",
+          "options": {
+            "ক": "Though he is poor, he is happy.",
+            "খ": "He is poor but he is happy.",
+            "গ": "He is poor so he is happy.",
+            "ঘ": "If he is poor, he is happy."
+          },
+          "correctAnswer": "খ",
+          "explanation": "বিপরীত ভাব বোঝাতে 'but' ব্যবহৃত Compound।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Simple-Complex-Compound"
+        },
+        {
+          "id": "w9-en-10",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Change into Negative: 'You must obey your parents.'",
+          "options": {
+            "ক": "You cannot but obeying your parents.",
+            "খ": "You cannot help obey your parents.",
+            "গ": "You cannot but obey your parents.",
+            "ঘ": "You must not disobey your parents."
+          },
+          "correctAnswer": "গ",
+          "explanation": "'must'-এর পরিবর্তে 'cannot but + V1' অথবা 'cannot help + V-ing' বসে। এখানে 'cannot but obey' সঠিক।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "Affirmative-Negative"
+        },
+        {
+          "id": "w9-en-01",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Change into Negative: 'Only he can do this work.'",
+          "options": {
+            "ক": "Nothing but he can do this work.",
+            "খ": "None but he can do this work.",
+            "গ": "No one except he cannot do this work.",
+            "ঘ": "Not more than he can do this work."
+          },
+          "correctAnswer": "খ",
+          "explanation": "ব্যক্তিকে নির্দেশ করায় 'Only'-এর পরিবর্তে Negative করতে 'None but' বসে। বস্তু হলে 'Nothing but' হতো।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "Affirmative-Negative"
+        },
+        {
+          "id": "w9-en-05",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "No sooner had we reached the station ___ the train left.",
+          "options": {
+            "ক": "when",
+            "খ": "then",
+            "গ": "than",
+            "ঘ": "before"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'No sooner had'-এর সাথে Correlative Conjunction হিসেবে সর্বদা 'than' বসে ('then' বা 'when' নয়)।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2022,
+          "subtopic": "Affirmative-Negative"
+        },
+        {
+          "id": "w9-en-09",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Change into Interrogative: 'Everybody wishes to be happy.'",
+          "options": {
+            "ক": "Who wishes to be happy?",
+            "খ": "Who does not wish to be happy?",
+            "গ": "Does everybody wish to be happy?",
+            "ঘ": "Who is not wishing to be happy?"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Assertive বাক্যে 'Everybody/Everyone/All' থাকলে Interrogative করতে 'Who does not + V1' ব্যবহার করা হয়।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "Affirmative-Negative"
+        },
+        {
+          "id": "w9-en-04",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Transform into Negative: 'Every mother loves her child.'",
+          "options": {
+            "ক": "There is no mother who loves her child.",
+            "খ": "There is no mother but loves her child.",
+            "গ": "No mother loves her child.",
+            "ঘ": "Every mother does not hate her child."
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Every + Noun' যুক্ত বাক্যকে Negative করতে 'There is no + Noun + but + বাকি অংশ' গঠনে রূপান্তর করতে হয়।",
+          "examOrg": "৩৮তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2018,
+          "subtopic": "Affirmative-Negative"
+        },
+        {
+          "id": "w9-en-new03",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Negative of 'Only God can help us.':",
+          "options": {
+            "ক": "Nothing but God can help us.",
+            "খ": "None but God can help us.",
+            "গ": "Not only God can help us.",
+            "ঘ": "No God can help us."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Only (ব্যক্তি) → None but।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Affirmative-Negative"
+        },
+        {
+          "id": "w9-en-new04",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Negative of 'He is always late.':",
+          "options": {
+            "ক": "He is never late.",
+            "খ": "He is not early.",
+            "গ": "He is never early.",
+            "ঘ": "He is not never late."
+          },
+          "correctAnswer": "গ",
+          "explanation": "Always → Never + বিপরীতার্থক শব্দ (late → early)।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Affirmative-Negative"
+        },
+        {
+          "id": "w9-en-06",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Change into Positive degree: 'Dhaka is one of the biggest cities in Bangladesh.'",
+          "options": {
+            "ক": "No other city in Bangladesh is as big as Dhaka.",
+            "খ": "Very few cities in Bangladesh are as big as Dhaka.",
+            "গ": "Very few city in Bangladesh is as big as Dhaka.",
+            "ঘ": "Dhaka is bigger than most other cities in Bangladesh."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Superlative-এ 'one of the' থাকলে Positive করতে 'Very few + plural noun + plural verb (are) + as + positive degree + as' হয়।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2023,
+          "subtopic": "Degree ও Exclamatory"
+        },
+        {
+          "id": "w9-en-07",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Change into Assertive: 'What a fool you are!'",
+          "options": {
+            "ক": "You are very fool.",
+            "খ": "You are a great fool.",
+            "গ": "You are a very fool.",
+            "ঘ": "You are great fool."
+          },
+          "correctAnswer": "খ",
+          "explanation": "'fool' একটি Noun, তাই Noun-এর পূর্বে 'very' না বসে 'great' বসে ('You are a great fool.')।",
+          "examOrg": "অর্থ মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2022,
+          "subtopic": "Degree ও Exclamatory"
+        },
+        {
+          "id": "w9-en-new05",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Superlative of 'Very few boys are as tall as Rahim.':",
+          "options": {
+            "ক": "Rahim is taller than most other boys.",
+            "খ": "Rahim is one of the tallest boys.",
+            "গ": "Rahim is the tallest boy.",
+            "ঘ": "Rahim is as tall as most boys."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Very few → one of the + Superlative + plural noun।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Degree ও Exclamatory"
+        },
+        {
+          "id": "w9-en-new06",
+          "week": 9,
+          "subject": "english",
+          "topic": "Transformation of Sentences",
+          "question": "Change into Assertive: 'How beautiful the scenery is!'",
+          "options": {
+            "ক": "The scenery is very beautiful.",
+            "খ": "The scenery is so beauty.",
+            "গ": "It is beautiful scenery very.",
+            "ঘ": "The scenery is a very beautiful."
+          },
+          "correctAnswer": "ক",
+          "explanation": "How + Adj → Sub + Verb + very + Adj।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Degree ও Exclamatory"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ইংরেজি ব্যাকরণ অংশে Transformation of Sentences থেকে সাধারণত ১–৩টি প্রশ্ন আসে। Affirmative-Negative (Only, Every, Must), Degree পরিবর্তন, Too...to ও No sooner had...than সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "Only → None but (ব্যক্তি) / Nothing but (বস্তু)।",
+        "Every → There is no ... but।",
+        "Must → Cannot but + V1।",
+        "As soon as → No sooner had ... than।",
+        "Hardly had ... when/before।",
+        "In spite of → Though/Although।",
+        "Because of → Because/Since/As।",
+        "Too ... to → so ... that ... cannot।",
+        "Superlative ↔ 'No other ... as ... as' ↔ 'than any other'।",
+        "Exclamatory: What a/an + Adj + Noun; How + Adj/Adv।"
+      ],
+      "references": [
+        "Higher Secondary English Grammar and Composition (NCTB, একাদশ-দ্বাদশ)",
+        "English for Today (NCTB, নবম-দশম)",
+        "High School English Grammar and Composition — Wren & Martin"
+      ]
+    },
+    {
+      "key": "math",
+      "title": "গণিত",
+      "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+      "summary": "বর্গ ও ঘনের সব বীজগাণিতিক সূত্র, অনুসিদ্ধান্ত এবং মান নির্ণয়ের দ্রুত শর্টকাট ও বিগত সালের প্রশ্ন সমাধান।",
+      "notes": [
+        {
+          "id": "w9-ma-n1",
+          "type": "heading",
+          "content": "১. বর্গ ও ঘনের মূল সূত্র এবং অনুসিদ্ধান্ত"
+        },
+        {
+          "id": "w9-ma-x01",
+          "type": "table",
+          "title": "মূল সূত্রাবলি",
+          "headers": [
+            "সূত্র",
+            "রূপ"
+          ],
+          "rows": [
+            [
+              "(a+b)²",
+              "a² + 2ab + b²"
+            ],
+            [
+              "(a−b)²",
+              "a² − 2ab + b²"
+            ],
+            [
+              "a² − b²",
+              "(a+b)(a−b)"
+            ],
+            [
+              "(a+b)³",
+              "a³ + 3a²b + 3ab² + b³ = a³ + b³ + 3ab(a+b)"
+            ],
+            [
+              "(a−b)³",
+              "a³ − 3a²b + 3ab² − b³ = a³ − b³ − 3ab(a−b)"
+            ],
+            [
+              "a³ + b³",
+              "(a+b)(a² − ab + b²)"
+            ],
+            [
+              "a³ − b³",
+              "(a−b)(a² + ab + b²)"
+            ],
+            [
+              "(a+b+c)²",
+              "a² + b² + c² + 2(ab + bc + ca)"
+            ],
+            [
+              "a³+b³+c³−3abc",
+              "(a+b+c)(a²+b²+c²−ab−bc−ca)"
+            ]
+          ]
+        },
+        {
+          "id": "w9-ma-n2",
+          "type": "table",
+          "title": "সবচেয়ে প্রয়োজনীয় বীজগাণিতিক সূত্র ও অনুসিদ্ধান্ত",
+          "headers": [
+            "প্রয়োজনীয় রাশি",
+            "মান নির্ণয়ের সূত্র / অনুসিদ্ধান্ত",
+            "উদাহরণ"
+          ],
+          "rows": [
+            [
+              "a² + b²",
+              "(a + b)² - 2ab অথবা (a - b)² + 2ab",
+              "a+b=5, ab=6 → 25-12=13"
+            ],
+            [
+              "(a + b)²",
+              "(a - b)² + 4ab",
+              "a-b=3, ab=4 → 9+16=25"
+            ],
+            [
+              "(a - b)²",
+              "(a + b)² - 4ab",
+              "a+b=7, ab=12 → 49-48=1"
+            ],
+            [
+              "4ab",
+              "(a + b)² - (a - b)²",
+              "a+b=6, a-b=2 → 36-4=32"
+            ],
+            [
+              "a³ + b³",
+              "(a + b)³ - 3ab(a + b)",
+              "a+b=4, ab=3 → 64-36=28"
+            ],
+            [
+              "a³ - b³",
+              "(a - b)³ + 3ab(a - b)",
+              "a-b=3, ab=2 → 27+18=45"
+            ],
+            [
+              "a² + b² + c²",
+              "(a + b + c)² - 2(ab + bc + ca)",
+              "যোগফল=9, গুণফল সমষ্টি=31 → 81-62=19"
+            ]
+          ]
+        },
+        {
+          "id": "w9-ma-x02",
+          "type": "example",
+          "title": "উদাহরণ: a+b ও ab থেকে মান নির্ণয়",
+          "content": "a + b = 7 ও ab = 10 হলে a² + b² ও (a − b)² নির্ণয় করুন।",
+          "items": [
+            "a² + b² = (a+b)² − 2ab = ৪৯ − ২০ = ২৯",
+            "(a−b)² = (a+b)² − 4ab = ৪৯ − ৪০ = ৯"
+          ],
+          "answer": "a² + b² = ২৯; (a−b)² = ৯"
+        },
+        {
+          "id": "w9-ma-x03",
+          "type": "example",
+          "title": "উদাহরণ: তিন চলকে",
+          "content": "a + b + c = ৯ ও ab + bc + ca = ৩১ হলে a² + b² + c² কত?",
+          "items": [
+            "a² + b² + c² = (a+b+c)² − 2(ab+bc+ca)",
+            "= ৮১ − ৬২ = ১৯"
+          ],
+          "answer": "১৯"
+        },
+        {
+          "id": "w9-ma-x04",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "(১) (a+b)² = a² + b² লেখা (২ab বাদ)। (২) (a−b)³ সূত্রে চিহ্ন গুলিয়ে ফেলা। (৩) a³+b³ ও (a+b)³ গুলানো। (৪) a² − b² এর ফ্যাক্টর ভুলে a² + b² বানানো।"
+        },
+        {
+          "id": "w9-ma-n3",
+          "type": "heading",
+          "content": "২. x ± 1/x সংক্রান্ত মান নির্ণয়"
+        },
+        {
+          "id": "w9-ma-n4",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "সুপার শর্টকাট (যদি x ± 1/x = k হয়)",
+          "content": "১) x + 1/x = k হলে: x² + 1/x² = k² - 2 এবং x³ + 1/x³ = k³ - 3k।\n২) x - 1/x = k হলে: x² + 1/x² = k² + 2 এবং x³ - 1/x³ = k³ + 3k।\n৩) মনে রাখার কৌশল: বর্গ বা ঘনের ক্ষেত্রে '+' থেকে '+' এ গেলে বিয়োগ (-) হয়, আর '-' থেকে গেলে যোগ (+) হয়!"
+        },
+        {
+          "id": "w9-ma-x05",
+          "type": "table",
+          "title": "সূত্র ছক (k = প্রদত্ত মান)",
+          "headers": [
+            "প্রদত্ত",
+            "নির্ণেয়",
+            "মান"
+          ],
+          "rows": [
+            [
+              "x + 1/x = k",
+              "x² + 1/x²",
+              "k² − 2"
+            ],
+            [
+              "x + 1/x = k",
+              "x³ + 1/x³",
+              "k³ − 3k"
+            ],
+            [
+              "x − 1/x = k",
+              "x² + 1/x²",
+              "k² + 2"
+            ],
+            [
+              "x − 1/x = k",
+              "x³ − 1/x³",
+              "k³ + 3k"
+            ],
+            [
+              "x + 1/x = k",
+              "x⁴ + 1/x⁴",
+              "(k²−2)² − 2"
+            ]
+          ]
+        },
+        {
+          "id": "w9-ma-x06",
+          "type": "example",
+          "title": "উদাহরণ: x + 1/x = 3",
+          "content": "x + 1/x = 3 হলে x³ + 1/x³ ও x⁴ + 1/x⁴ কত?",
+          "items": [
+            "x³ + 1/x³ = ৩³ − ৩×৩ = ২৭ − ৯ = ১৮",
+            "x² + 1/x² = ৯ − ২ = ৭",
+            "x⁴ + 1/x⁴ = ৭² − ২ = ৪৭"
+          ],
+          "answer": "১৮ এবং ৪৭"
+        },
+        {
+          "id": "w9-ma-n5",
+          "type": "bullets",
+          "title": "বিশেষ ট্রিকস যা পরীক্ষায় সময় বাঁচাবে",
+          "items": [
+            "যদি x + 1/x = 2 হয়, তবে নিঃসন্দেহে x = 1। ফলে xⁿ + 1/xⁿ = 1 + 1 = 2 (যেকোনো ঘাত n-এর জন্য)।",
+            "যদি x² - kx + 1 = 0 হয়, তবে পুরো সমীকরণকে x দিয়ে ভাগ করলে পাবেন x + 1/x = k।",
+            "যদি x = √3 + √2 হয়, তবে 1/x = √3 - √2 (যেহেতু (√3)² - (√2)² = 3 - 2 = 1)। তখন x + 1/x = 2√3 এবং x - 1/x = 2√2।",
+            "x⁴ + 1/x⁴ বের করতে হলে দুবার বর্গের শর্টকাট প্রয়োগ করুন: প্রথমে x² + 1/x² = A বের করে, তারপর A² - 2 বের করুন।"
+          ]
+        },
+        {
+          "id": "w9-ma-x07",
+          "type": "example",
+          "title": "উদাহরণ: সমীকরণ থেকে",
+          "content": "x² − 5x + 1 = 0 হলে x + 1/x ও x² + 1/x² কত?",
+          "items": [
+            "x দিয়ে ভাগ: x − ৫ + 1/x = 0 → x + 1/x = ৫",
+            "x² + 1/x² = ২৫ − ২ = ২৩"
+          ],
+          "answer": "x + 1/x = ৫; x² + 1/x² = ২৩"
+        },
+        {
+          "id": "w9-ma-n6",
+          "type": "callout",
+          "variant": "rule",
+          "title": "চিহ্ন ও ± সতর্কতা",
+          "content": "কোনো রাশির বর্গ দেওয়া থাকলে (যেমন (a-b)² = 25), বর্গমূল করার সময় শর্তে ধনাত্মক মান চাওয়া না হলে উত্তর ±5 হয়। অপশন দেখে সতর্কতার সাথে উত্তর বাছাই করবেন।"
+        },
+        {
+          "id": "w9-ma-x08",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "(১) x + 1/x = k থেকে x² + 1/x², x³ + 1/x³; (২) a + b ও ab থেকে a² + b², (a−b)²; (৩) x = √a + √b ধরনের 1/x; (৪) x + 1/x = 2 → x = 1; (৫) a + b + c ও ab + bc + ca থেকে a² + b² + c²।"
+        },
+        {
+          "id": "w9-ma-x09",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল",
+          "content": "'+ এ বর্গ −২, ঘনে −৩k; − এ বর্গ +২, ঘনে +৩k' — চিহ্ন উল্টো মনে রাখুন: যোগ থেকে বিয়োগ, বিয়োগ থেকে যোগ।"
+        },
+        {
+          "id": "w9-ma-x10",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "x + 1/x = 4 হলে x² + 1/x²?",
+              "a": "১৪"
+            },
+            {
+              "q": "x + 1/x = 3 হলে x² + 1/x²?",
+              "a": "৭"
+            },
+            {
+              "q": "x − 1/x = 3 হলে x² + 1/x²?",
+              "a": "১১"
+            },
+            {
+              "q": "x + 1/x = 2 হলে x?",
+              "a": "১"
+            },
+            {
+              "q": "a − 1/a = 3 হলে a³ − 1/a³?",
+              "a": "৩৬"
+            },
+            {
+              "q": "x = √3 + √2 হলে 1/x?",
+              "a": "√3 − √2"
+            },
+            {
+              "q": "(a+b)² − (a−b)² = ?",
+              "a": "4ab"
+            },
+            {
+              "q": "a² + b² = ?",
+              "a": "(a+b)² − 2ab"
+            },
+            {
+              "q": "(a−b)² = ?",
+              "a": "(a+b)² − 4ab"
+            },
+            {
+              "q": "a³ + b³ = ?",
+              "a": "(a+b)³ − 3ab(a+b)"
+            },
+            {
+              "q": "x⁴ + 1/x⁴ (x+1/x=3)?",
+              "a": "৪৭"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w9-ma-03",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "a + b = 7 এবং ab = 10 হলে, (a - b)² এর মান কত?",
+          "options": {
+            "ক": "৩",
+            "খ": "৯",
+            "গ": "১৯",
+            "ঘ": "২৯"
+          },
+          "correctAnswer": "খ",
+          "explanation": "(a - b)² = (a + b)² - 4ab = 7² - 4×10 = 49 - 40 = 9।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "a, b-এর সূত্র"
+        },
+        {
+          "id": "w9-ma-10",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "a + b = 5 এবং a² + b² = 13 হলে, ab এর মান কত?",
+          "options": {
+            "ক": "৪",
+            "খ": "৬",
+            "গ": "৮",
+            "ঘ": "১২"
+          },
+          "correctAnswer": "খ",
+          "explanation": "2ab = (a + b)² - (a² + b²) = 5² - 13 = 25 - 13 = 12। সুতরাং ab = 12 ÷ 2 = 6।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "a, b-এর সূত্র"
+        },
+        {
+          "id": "w9-ma-07",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x + y = 8 এবং x - y = 6 হলে, xy এর মান কত?",
+          "options": {
+            "ক": "৭",
+            "খ": "১৪",
+            "গ": "২১",
+            "ঘ": "২৮"
+          },
+          "correctAnswer": "ক",
+          "explanation": "xy = {(x + y)/2}² - {(x - y)/2}² = (8/2)² - (6/2)² = 4² - 3² = 16 - 9 = 7।",
+          "examOrg": "স্বরাষ্ট্র মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2022,
+          "subtopic": "a, b-এর সূত্র"
+        },
+        {
+          "id": "w9-ma-05",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "a + b + c = 9 এবং ab + bc + ca = 31 হলে, a² + b² + c² এর মান কত?",
+          "options": {
+            "ক": "১৯",
+            "খ": "২১",
+            "গ": "২৯",
+            "ঘ": "৫০"
+          },
+          "correctAnswer": "ক",
+          "explanation": "a² + b² + c² = (a + b + c)² - 2(ab + bc + ca) = 9² - 2×31 = 81 - 62 = 19।",
+          "examOrg": "৪১তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "a, b-এর সূত্র"
+        },
+        {
+          "id": "w9-ma-new01",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "a + b = 6 এবং ab = 8 হলে a² + b² এর মান কত?",
+          "options": {
+            "ক": "২০",
+            "খ": "১৬",
+            "গ": "২৮",
+            "ঘ": "২২"
+          },
+          "correctAnswer": "ক",
+          "explanation": "৩৬ − ১৬ = ২০।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "a, b-এর সূত্র"
+        },
+        {
+          "id": "w9-ma-new02",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "(a + b)² − (a − b)² = ?",
+          "options": {
+            "ক": "2(a² + b²)",
+            "খ": "a² − b²",
+            "গ": "2ab",
+            "ঘ": "4ab"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "(a²+2ab+b²) − (a²−2ab+b²) = 4ab।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "a, b-এর সূত্র"
+        },
+        {
+          "id": "w9-ma-new03",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "a + b = 4 এবং ab = 3 হলে a³ + b³ এর মান কত?",
+          "options": {
+            "ক": "২৮",
+            "খ": "৩৬",
+            "গ": "১৬",
+            "ঘ": "৬৪"
+          },
+          "correctAnswer": "ক",
+          "explanation": "৬৪ − ৩×৩×৪ = ৬৪ − ৩৬ = ২৮।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "a, b-এর সূত্র"
+        },
+        {
+          "id": "w9-ma-04",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x² - 5x + 1 = 0 হলে, x + 1/x এর মান কত?",
+          "options": {
+            "ক": "৩",
+            "খ": "৪",
+            "গ": "৫",
+            "ঘ": "৬"
+          },
+          "correctAnswer": "গ",
+          "explanation": "x² + 1 = 5x। উভয় পক্ষকে x দিয়ে ভাগ করলে পাই, x + 1/x = 5।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-08",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x = √3 + √2 হলে, x + 1/x এর মান কত?",
+          "options": {
+            "ক": "2√2",
+            "খ": "2√3",
+            "গ": "√3",
+            "ঘ": "4"
+          },
+          "correctAnswer": "খ",
+          "explanation": "x = √3 + √2 হলে 1/x = 1/(√3 + √2) = √3 - √2। অতএব x + 1/x = (√3 + √2) + (√3 - √2) = 2√3।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-01",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x + 1/x = 4 হলে, x² + 1/x² এর মান কত?",
+          "options": {
+            "ক": "১২",
+            "খ": "১৪",
+            "গ": "১৬",
+            "ঘ": "১৮"
+          },
+          "correctAnswer": "খ",
+          "explanation": "শর্টকাট: k² - 2 = 4² - 2 = 16 - 2 = 14।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-02",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "a - 1/a = 3 হলে, a³ - 1/a³ এর মান কত?",
+          "options": {
+            "ক": "১৮",
+            "খ": "২৭",
+            "গ": "৩৬",
+            "ঘ": "৪৫"
+          },
+          "correctAnswer": "গ",
+          "explanation": "শর্টকাট: k³ + 3k = 3³ + 3×3 = 27 + 9 = 36।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-06",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x + 1/x = 2 হলে, x⁵⁰ + 1/x⁵⁰ এর মান কত?",
+          "options": {
+            "ক": "০",
+            "খ": "১",
+            "গ": "২",
+            "ঘ": "৫০"
+          },
+          "correctAnswer": "গ",
+          "explanation": "x + 1/x = 2 হলে x = 1 হয় (কারণ 1 + 1/1 = 2)। সুতরাং 1⁵⁰ + 1/1⁵⁰ = 1 + 1 = 2।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-09",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x + 1/x = 3 হলে, x⁴ + 1/x⁴ এর মান কত?",
+          "options": {
+            "ক": "৪৭",
+            "খ": "৪৯",
+            "গ": "৭৯",
+            "ঘ": "৮১"
+          },
+          "correctAnswer": "ক",
+          "explanation": "x² + 1/x² = 3² - 2 = 7। আবার x⁴ + 1/x⁴ = 7² - 2 = 49 - 2 = 47।",
+          "examOrg": "৩৯তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2018,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-new04",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x − 1/x = 3 হলে x² + 1/x² এর মান কত?",
+          "options": {
+            "ক": "৭",
+            "খ": "৯",
+            "গ": "১১",
+            "ঘ": "১৩"
+          },
+          "correctAnswer": "গ",
+          "explanation": "k² + 2 = ৯ + ২ = ১১।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-new05",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x + 1/x = 5 হলে x² + 1/x² এর মান কত?",
+          "options": {
+            "ক": "২৫",
+            "খ": "২৩",
+            "গ": "২১",
+            "ঘ": "২৭"
+          },
+          "correctAnswer": "খ",
+          "explanation": "k² − 2 = ২৫ − ২ = ২৩।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "x ± 1/x"
+        },
+        {
+          "id": "w9-ma-new06",
+          "week": 9,
+          "subject": "math",
+          "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+          "question": "x = 2 + √3 হলে x + 1/x এর মান কত?",
+          "options": {
+            "ক": "২",
+            "খ": "৩",
+            "গ": "৫",
+            "ঘ": "৪"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "1/x = 2 − √3 (কারণ ৪−৩=১); যোগফল = ৪।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "x ± 1/x"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় গণিতে বীজগণিতের সূত্র ও মান নির্ণয় থেকে সাধারণত ১–৩টি প্রশ্ন আসে। x ± 1/x ধরনের বর্গ-ঘনের মান, a+b ও ab থেকে a²+b² সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "(a+b)² = a² + 2ab + b²।",
+        "a² + b² = (a+b)² − 2ab।",
+        "(a−b)² = (a+b)² − 4ab।",
+        "4ab = (a+b)² − (a−b)²।",
+        "a³ + b³ = (a+b)³ − 3ab(a+b)।",
+        "x + 1/x = k → x² + 1/x² = k² − 2।",
+        "x + 1/x = k → x³ + 1/x³ = k³ − 3k।",
+        "x − 1/x = k → x² + 1/x² = k² + 2।",
+        "x + 1/x = 2 → x = 1।",
+        "x² − kx + 1 = 0 → x + 1/x = k।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: গণিত (NCTB) — বীজগাণিতিক রাশি ও উৎপাদকে বিশ্লেষণ",
+        "ষষ্ঠ-অষ্টম শ্রেণি: গণিত (NCTB) — বীজগণিত",
+        "চাকরি-প্রস্তুতির গণিত গাইড (প্রচলিত বই; সংস্করণ মিলিয়ে নিন)"
+      ]
+    },
+    {
+      "key": "gk_and_ict",
+      "title": "সাধারণ জ্ঞান ও আইসিটি",
+      "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+      "summary": "এশিয়া ও ইউরোপ মহাদেশের গুরুত্বপূর্ণ দেশের রাজধানী, মুদ্রা, ইউরো-বহির্ভূত দেশ এবং ভৌগোলিক তথ্য ছক আকারে উপস্থাপন।",
+      "notes": [
+        {
+          "id": "w9-gk-n1",
+          "type": "heading",
+          "content": "১. এশিয়া মহাদেশ: দেশ, রাজধানী ও মুদ্রা"
+        },
+        {
+          "id": "w9-gk-x01",
+          "type": "paragraph",
+          "title": "এশিয়া এক নজরে",
+          "content": "এশিয়া ক্ষেত্রফল ও জনসংখ্যায় বৃহত্তম মহাদেশ। সর্বোচ্চ শৃঙ্গ মাউন্ট এভারেস্ট (নেপাল-চীন সীমান্ত)। এশিয়ার দীর্ঘতম নদী ইয়াংসি (চীন)। সর্বনিম্ন স্থল মৃত সাগর উপকূল।"
+        },
+        {
+          "id": "w9-gk-n2",
+          "type": "table",
+          "title": "এশিয়ার পরীক্ষায় বারবার আসা দেশ-রাজধানী-মুদ্রা",
+          "headers": [
+            "দেশ",
+            "রাজধানী",
+            "মুদ্রা",
+            "বিশেষ তথ্য"
+          ],
+          "rows": [
+            [
+              "জাপান",
+              "টোকিও",
+              "ইয়েন",
+              "সূর্যোদয়ের দেশ"
+            ],
+            [
+              "দক্ষিণ কোরিয়া",
+              "সিউল",
+              "ওন (Won)",
+              "উত্তর কোরিয়ার রাজধানী পিয়ংইয়ং"
+            ],
+            [
+              "ভিয়েতনাম",
+              "হ্যানয়",
+              "ডং (Dong)",
+              "দক্ষিণ-পূর্ব এশিয়ার দেশ"
+            ],
+            [
+              "থাইল্যান্ড",
+              "ব্যাংকক",
+              "বাত (Baht)",
+              "শ্বেতহস্তীর দেশ"
+            ],
+            [
+              "মালয়েশিয়া",
+              "কুয়ালালামপুর",
+              "রিঙ্গিত",
+              "প্রশাসনিক রাজধানী পুত্রজায়া"
+            ],
+            [
+              "ভুটান",
+              "থিম্পু",
+              "গুলট্রাম (Ngultrum)",
+              "বজ্রপাতের দেশ"
+            ],
+            [
+              "মালদ্বীপ",
+              "মালে",
+              "রুফিয়া (Rufiyaa)",
+              "এশিয়ার ক্ষুদ্রতম দেশ"
+            ],
+            [
+              "কাজাখস্তান",
+              "আস্তানা",
+              "টেঙ্গে (Tenge)",
+              "বৃহত্তম স্থলবেষ্টিত দেশ"
+            ],
+            [
+              "তুরস্ক",
+              "আঙ্কারা",
+              "লিরা",
+              "এশিয়া ও ইউরোপ দুই মহাদেশে বিস্তৃত"
+            ],
+            [
+              "মিয়ানমার",
+              "নেপিদো",
+              "কিয়াত (Kyat)",
+              "সাবেক রাজধানী ইয়াঙ্গুন"
+            ]
+          ]
+        },
+        {
+          "id": "w9-gk-x02",
+          "type": "table",
+          "title": "দক্ষিণ এশিয়ার দেশ, রাজধানী ও মুদ্রা",
+          "headers": [
+            "দেশ",
+            "রাজধানী",
+            "মুদ্রা"
+          ],
+          "rows": [
+            [
+              "বাংলাদেশ",
+              "ঢাকা",
+              "টাকা"
+            ],
+            [
+              "ভারত",
+              "নয়াদিল্লি",
+              "রুপি"
+            ],
+            [
+              "পাকিস্তান",
+              "ইসলামাবাদ",
+              "রুপি"
+            ],
+            [
+              "নেপাল",
+              "কাঠমান্ডু",
+              "রুপি"
+            ],
+            [
+              "শ্রীলঙ্কা",
+              "শ্রী জয়বর্ধনেপুরা কোট্টে (প্রশাসনিক); কলম্বো (বাণিজ্যিক)",
+              "রুপি"
+            ],
+            [
+              "আফগানিস্তান",
+              "কাবুল",
+              "আফগানি"
+            ],
+            [
+              "ভুটান",
+              "থিম্পু",
+              "গুলট্রাম"
+            ],
+            [
+              "মালদ্বীপ",
+              "মালে",
+              "রুফিয়া"
+            ]
+          ]
+        },
+        {
+          "id": "w9-gk-x03",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল",
+          "content": "থিম্পু (ভুটান) — গুলট্রাম; মালে (মালদ্বীপ) — রুফিয়া; আস্তানা (কাজাখস্তান) — টেঙ্গে; হ্যানয় (ভিয়েতনাম) — ডং; ব্যাংকক (থাইল্যান্ড) — বাত। দেশ-রাজধানী-মুদ্রা তিনটি একসঙ্গে মুখস্থ করুন।"
+        },
+        {
+          "id": "w9-gk-n3",
+          "type": "heading",
+          "content": "২. ইউরোপ মহাদেশ: রাজধানী, মুদ্রা ও ব্যতিক্রম"
+        },
+        {
+          "id": "w9-gk-n4",
+          "type": "table",
+          "title": "ইউরোপের গুরুত্বপূর্ণ দেশ, রাজধানী ও মুদ্রা",
+          "headers": [
+            "দেশ",
+            "রাজধানী",
+            "মুদ্রা",
+            "ইউরোজোন?"
+          ],
+          "rows": [
+            [
+              "বুলগেরিয়া",
+              "সোফিয়া",
+              "ইউরো (১ জানুয়ারি ২০২৬ থেকে; লেভ-এর বদলে)",
+              "হ্যাঁ (২১তম ইউরোজোন সদস্য, ডিসেম্বর ২০২৬ পর্যন্ত সর্বশেষ)"
+            ],
+            [
+              "যুক্তরাজ্য",
+              "লন্ডন",
+              "পাউন্ড স্টার্লিং",
+              "না"
+            ],
+            [
+              "সুইজারল্যান্ড",
+              "বার্ন",
+              "সুইস ফ্রাঁ",
+              "না (জেনেভা নয়!)"
+            ],
+            [
+              "সুইডেন",
+              "স্টকহোম",
+              "ক্রোনা",
+              "না"
+            ],
+            [
+              "নরওয়ে",
+              "অসলো",
+              "ক্রোন",
+              "না (EU সদস্যও নয়)"
+            ],
+            [
+              "ডেনমার্ক",
+              "কোপেনহেগেন",
+              "ক্রোন",
+              "না"
+            ],
+            [
+              "পোল্যান্ড",
+              "ওয়ারশ",
+              "জ্লোতি (Zloty)",
+              "না"
+            ],
+            [
+              "রাশিয়া",
+              "মস্কো",
+              "রুবল",
+              "না (এশিয়া-ইউরোপ)"
+            ],
+            [
+              "ক্রোয়েশিয়া",
+              "জাগরেব",
+              "ইউরো (২০২৩ থেকে)",
+              "হ্যাঁ (২০তম ইউরোজোন)"
+            ],
+            [
+              "বেলজিয়াম",
+              "ব্রাসেলস",
+              "ইউরো",
+              "হ্যাঁ (EU/NATO সদর দপ্তর)"
+            ],
+            [
+              "জার্মানি / ফ্রান্স / ইতালি",
+              "বার্লিন / প্যারিস / রোম",
+              "ইউরো",
+              "হ্যাঁ"
+            ]
+          ]
+        },
+        {
+          "id": "w9-gk-x04",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "ইউরোজোন হালনাগাদ (ডিসেম্বর ২০২৬ পর্যন্ত)",
+          "content": "ক্রোয়েশিয়া ১ জানুয়ারি ২০২৩ থেকে ২০তম এবং বুলগেরিয়া ১ জানুয়ারি ২০২৬ থেকে ২১তম ইউরোজোন সদস্য (সূত্র: ECB/EU সংবাদ)। বইয়ে 'সর্বশেষ সদস্য ক্রোয়েশিয়া' লেখা থাকলে সেটি পুরোনো; পরীক্ষার প্রশ্নের প্রেক্ষাপট দেখে উত্তর দিন।"
+        },
+        {
+          "id": "w9-gk-n5",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষার ফাঁদ: রাজধানী বনাম বড় শহর",
+          "content": "সুইজারল্যান্ডের রাজধানী জেনেভা বা জুরিখ নয়, বরং 'বার্ন'। তুরস্কের রাজধানী ইস্তাম্বুল নয়, 'আঙ্কারা'। শ্রীলঙ্কার প্রশাসনিক রাজধানী 'শ্রী জয়বর্ধনেপুরা কোট্টে' (বাণিজ্যিক কলম্বো)। স্কটল্যান্ডের রাজধানী এডিনবরা।"
+        },
+        {
+          "id": "w9-gk-x05",
+          "type": "table",
+          "title": "আরও ইউরোপীয় রাজধানী",
+          "headers": [
+            "দেশ",
+            "রাজধানী"
+          ],
+          "rows": [
+            [
+              "স্পেন",
+              "মাদ্রিদ"
+            ],
+            [
+              "পর্তুগাল",
+              "লিসবন"
+            ],
+            [
+              "গ্রিস",
+              "এথেন্স"
+            ],
+            [
+              "অস্ট্রিয়া",
+              "ভিয়েনা"
+            ],
+            [
+              "হাঙ্গেরি",
+              "বুদাপেস্ট"
+            ],
+            [
+              "চেক প্রজাতন্ত্র",
+              "প্রাগ"
+            ],
+            [
+              "রোমানিয়া",
+              "বুখারেস্ট"
+            ],
+            [
+              "ইউক্রেন",
+              "কিয়েভ"
+            ],
+            [
+              "নেদারল্যান্ডস",
+              "আমস্টারডাম (সংবিধান অনুযায়ী); সরকারি কেন্দ্র হেগ"
+            ],
+            [
+              "আয়ারল্যান্ড",
+              "ডাবলিন"
+            ]
+          ]
+        },
+        {
+          "id": "w9-gk-n6",
+          "type": "bullets",
+          "title": "মহাদেশভিত্তিক গুরুত্বপূর্ণ মৌলিক তথ্য",
+          "items": [
+            "এশিয়া বিশ্বের বৃহত্তম ও সর্বাধিক জনবহুল মহাদেশ। স্বাধীন দেশের সংখ্যা বইভেদে ৪৮–৫০ ধরা হয় (গণনা পদ্ধতির পার্থক্যে); পরীক্ষায় সংখ্যা চাইলে প্রচলিত বইয়ের সংখ্যা মিলিয়ে নিন।",
+            "ইউরোপের ক্ষুদ্রতম দেশ ও বিশ্বের ক্ষুদ্রতম স্বাধীন রাষ্ট্র ভ্যাটিকান সিটি।",
+            "স্ক্যান্ডিনেভীয় দেশ হলো: নরওয়ে, সুইডেন, ডেনমার্ক (বৃহত্তর অর্থে ফিনল্যান্ড ও আইসল্যান্ডসহ নর্ডিক দেশ)।",
+            "বাল্টিক রাষ্ট্র ৩টি: এস্তোনিয়া, লাটভিয়া, লিথুয়ানিয়া (তিনটিরই মুদ্রা ইউরো)।"
+          ]
+        },
+        {
+          "id": "w9-gk-x06",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "(১) সুইজারল্যান্ড = বার্ন (জুরিখ/জেনেভা নয়); (২) তুরস্ক = আঙ্কারা; (৩) নেদারল্যান্ডসের সরকারি কেন্দ্র হেগ হলেও রাজধানী আমস্টারডাম; (৪) সুইডেন/ডেনমার্ক/পোল্যান্ডে ইউরো চালু নয়; (৫) ব্রিটেন ২০২০ সালে EU ছেড়েছে (ব্রেক্সিট)।"
+        },
+        {
+          "id": "w9-gk-x07",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "জাপানের রাজধানী ও মুদ্রা?",
+              "a": "টোকিও; ইয়েন"
+            },
+            {
+              "q": "দক্ষিণ কোরিয়ার রাজধানী ও মুদ্রা?",
+              "a": "সিউল; ওন"
+            },
+            {
+              "q": "থাইল্যান্ডের মুদ্রা?",
+              "a": "বাত"
+            },
+            {
+              "q": "ভুটানের মুদ্রা?",
+              "a": "গুলট্রাম"
+            },
+            {
+              "q": "মালদ্বীপের মুদ্রা?",
+              "a": "রুফিয়া"
+            },
+            {
+              "q": "মিয়ানমারের রাজধানী?",
+              "a": "নেপিদো"
+            },
+            {
+              "q": "কাজাখস্তানের রাজধানী?",
+              "a": "আস্তানা"
+            },
+            {
+              "q": "তুরস্কের রাজধানী?",
+              "a": "আঙ্কারা"
+            },
+            {
+              "q": "সুইজারল্যান্ডের রাজধানী?",
+              "a": "বার্ন"
+            },
+            {
+              "q": "পোল্যান্ডের রাজধানী?",
+              "a": "ওয়ারশ"
+            },
+            {
+              "q": "ইউরোজোনের ২০তম সদস্য?",
+              "a": "ক্রোয়েশিয়া (২০২৩)"
+            },
+            {
+              "q": "ইউরোজোনের ২১তম সদস্য?",
+              "a": "বুলগেরিয়া (২০২৬)"
+            },
+            {
+              "q": "বিশ্বের ক্ষুদ্রতম স্বাধীন রাষ্ট্র?",
+              "a": "ভ্যাটিকান সিটি"
+            },
+            {
+              "q": "বাল্টিক রাষ্ট্র কয়টি?",
+              "a": "৩টি (এস্তোনিয়া, লাটভিয়া, লিথুয়ানিয়া)"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w9-gk-10",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "দক্ষিণ কোরিয়ার মুদ্রার নাম কী?",
+          "options": {
+            "ক": "ইয়েন",
+            "খ": "ইউয়ান",
+            "গ": "ওন",
+            "ঘ": "রিঙ্গিত"
+          },
+          "correctAnswer": "গ",
+          "explanation": "দক্ষিণ কোরিয়ার রাজধানী সিউল এবং মুদ্রার নাম ওন (Won)। জাপানের মুদ্রা ইয়েন ও চীনের মুদ্রা ইউয়ান।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2024,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-05",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "তুরস্কের রাজধানী কোনটি?",
+          "options": {
+            "ক": "ইস্তাম্বুল",
+            "খ": "আঙ্কারা",
+            "গ": "ইজমির",
+            "ঘ": "আন্তালিয়া"
+          },
+          "correctAnswer": "খ",
+          "explanation": "তুরস্কের বৃহত্তম শহর ইস্তাম্বুল হলেও ১৯২৩ সাল থেকে এর রাজধানী হলো 'আঙ্কারা'।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-06",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "বিশ্বের বৃহত্তম স্থলবেষ্টিত দেশ কোনটি?",
+          "options": {
+            "ক": "মঙ্গোলিয়া",
+            "খ": "আফগানিস্তান",
+            "গ": "কাজাখস্তান",
+            "ঘ": "উজবেকিস্তান"
+          },
+          "correctAnswer": "গ",
+          "explanation": "এশিয়ার মধ্যভাগে অবস্থিত কাজাখস্তান বিশ্বের বৃহত্তম স্থলবেষ্টিত দেশ; এর রাজধানী আস্তানা এবং মুদ্রা টেঙ্গে।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2023,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-02",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "মালদ্বীপের মুদ্রার নাম কী?",
+          "options": {
+            "ক": "রুপি",
+            "খ": "রুফিয়া",
+            "গ": "গুলট্রাম",
+            "ঘ": "রিঙ্গিত"
+          },
+          "correctAnswer": "খ",
+          "explanation": "মালদ্বীপের রাজধানী মালে এবং মুদ্রার নাম রুফিয়া (Rufiyaa)। ভুটানের মুদ্রা গুলট্রাম।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-03",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "থাইল্যান্ডের মুদ্রার নাম কী?",
+          "options": {
+            "ক": "ইয়েন",
+            "খ": "ওন",
+            "গ": "বাত",
+            "ঘ": "ডং"
+          },
+          "correctAnswer": "গ",
+          "explanation": "থাইল্যান্ডের রাজধানী ব্যাংকক এবং মুদ্রার নাম বাত (Baht)। ভিয়েতনামের মুদ্রা ডং।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2021,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-new01",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "ভুটানের রাজধানী কোনটি?",
+          "options": {
+            "ক": "পারো",
+            "খ": "থিম্পু",
+            "গ": "পুনাখা",
+            "ঘ": "মালে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ভুটানের রাজধানী থিম্পু; মুদ্রা গুলট্রাম।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-new02",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "কাজাখস্তানের রাজধানী কোনটি?",
+          "options": {
+            "ক": "আলমাটি",
+            "খ": "বিশকেক",
+            "গ": "আস্তানা",
+            "ঘ": "তাশখন্দ"
+          },
+          "correctAnswer": "গ",
+          "explanation": "আস্তানা; ২০১৯–২০২২ সময়ে নাম নুর-সুলতান ছিল, পরে আবার আস্তানা।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-new03",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "ভিয়েতনামের মুদ্রার নাম কী?",
+          "options": {
+            "ক": "ডং",
+            "খ": "বাত",
+            "গ": "কিয়াত",
+            "ঘ": "রিঙ্গিত"
+          },
+          "correctAnswer": "ক",
+          "explanation": "ভিয়েতনামের মুদ্রা ডং; রাজধানী হ্যানয়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "এশিয়া"
+        },
+        {
+          "id": "w9-gk-07",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "ক্রোয়েশিয়া কোন সাল থেকে ইউরো মুদ্রা গ্রহণ করে ২০তম ইউরোজোন সদস্য হয়?",
+          "options": {
+            "ক": "১ জানুয়ারি ২০২১",
+            "খ": "১ জানুয়ারি ২০২২",
+            "গ": "১ জানুয়ারি ২০২৩",
+            "ঘ": "১ জানুয়ারি ২০২৪"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১ জানুয়ারি ২০২৩ থেকে ক্রোয়েশিয়া কুনা ত্যাগ করে ২০তম সদস্য হিসেবে ইউরো ও শেঞ্জেন অঞ্চলে যুক্ত হয়। হালনাগাদ: বুলগেরিয়া ১ জানুয়ারি ২০২৬ থেকে ২১তম সদস্য। (মূল প্রশ্নে 'সর্বশেষ' শব্দটি পুরোনো হয়ে যাওয়ায় প্রশ্নটি হালনাগাদ করা হয়েছে।)",
+          "examOrg": "পররাষ্ট্র মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "ইউরোপ"
+        },
+        {
+          "id": "w9-gk-01",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "সুইজারল্যান্ডের রাজধানীর নাম কী?",
+          "options": {
+            "ক": "জেনেভা",
+            "খ": "জুরিখ",
+            "গ": "বার্ন",
+            "ঘ": "বাসেল"
+          },
+          "correctAnswer": "গ",
+          "explanation": "জেনেভা ও জুরিখ সুইজারল্যান্ডের বড় শহর হলেও দেশটির রাজধানী হলো 'বার্ন' এবং মুদ্রা সুইস ফ্রাঁ।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "ইউরোপ"
+        },
+        {
+          "id": "w9-gk-04",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "নিচের কোন ইউরোপীয় দেশটির মুদ্রা 'ইউরো' নয়?",
+          "options": {
+            "ক": "ফিনল্যান্ড",
+            "খ": "আয়ারল্যান্ড",
+            "গ": "সুইডেন",
+            "ঘ": "পর্তুগাল"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সুইডেন ইউরোপীয় ইউনিয়নের সদস্য হলেও এখনো ইউরো গ্রহণ করেনি; এর মুদ্রা 'ক্রোনা'। ফিনল্যান্ড, আয়ারল্যান্ড ও পর্তুগালে ইউরো প্রচলিত।",
+          "examOrg": "৪৪তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2022,
+          "subtopic": "ইউরোপ"
+        },
+        {
+          "id": "w9-gk-08",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "পোল্যান্ডের রাজধানীর নাম কী?",
+          "options": {
+            "ক": "প্রাগ",
+            "খ": "বুদাপেস্ট",
+            "গ": "ওয়ারশ",
+            "ঘ": "বুখারেস্ট"
+          },
+          "correctAnswer": "গ",
+          "explanation": "পোল্যান্ডের রাজধানী ওয়ারশ এবং মুদ্রা জ্লোতি। প্রাগ চেক প্রজাতন্ত্রের, বুদাপেস্ট হাঙ্গেরির এবং বুখারেস্ট রোমানিয়ার রাজধানী।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2022,
+          "subtopic": "ইউরোপ"
+        },
+        {
+          "id": "w9-gk-09",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "নিচের কোন দেশটি এশিয়া ও ইউরোপ উভয় মহাদেশে অবস্থিত?",
+          "options": {
+            "ক": "জার্মানি",
+            "খ": "তুরস্ক",
+            "গ": "ইরান",
+            "ঘ": "গ্রিস"
+          },
+          "correctAnswer": "খ",
+          "explanation": "রাশিয়া, তুরস্ক, কাজাখস্তান, আজারবাইজান ও জর্জিয়া—এই দেশগুলোর ভূখণ্ড এশিয়া ও ইউরোপ উভয় মহাদেশে বিস্তৃত।",
+          "examOrg": "৪০তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2019,
+          "subtopic": "ইউরোপ"
+        },
+        {
+          "id": "w9-gk-new04",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "২০২৬ সালের ১ জানুয়ারি ইউরো মুদ্রা গ্রহণ করা ইউরোপীয় দেশ কোনটি? (ডিসেম্বর ২০২৬ পর্যন্ত তথ্য)",
+          "options": {
+            "ক": "ক্রোয়েশিয়া",
+            "খ": "বুলগেরিয়া",
+            "গ": "রোমানিয়া",
+            "ঘ": "হাঙ্গেরি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ECB/EU সূত্র অনুযায়ী বুলগেরিয়া ১ জানুয়ারি ২০২৬ থেকে ২১তম ইউরোজোন সদস্য। এটি অনুশীলনী প্রশ্ন।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ইউরোপ"
+        },
+        {
+          "id": "w9-gk-new05",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "স্পেনের রাজধানী কোনটি?",
+          "options": {
+            "ক": "বার্সেলোনা",
+            "খ": "সেভিয়া",
+            "গ": "লিসবন",
+            "ঘ": "মাদ্রিদ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "স্পেনের রাজধানী মাদ্রিদ; লিসবন পর্তুগালের।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ইউরোপ"
+        },
+        {
+          "id": "w9-gk-new06",
+          "week": 9,
+          "subject": "gk_and_ict",
+          "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+          "question": "নিচের কোন দেশে ইউরো চালু নেই?",
+          "options": {
+            "ক": "সুইডেন",
+            "খ": "অস্ট্রিয়া",
+            "গ": "গ্রিস",
+            "ঘ": "স্পেন"
+          },
+          "correctAnswer": "ক",
+          "explanation": "সুইডেন EU সদস্য হলেও মুদ্রা ক্রোনা।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ইউরোপ"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় আন্তর্জাতিক বিষয়াবলিতে দেশ-রাজধানী-মুদ্রা থেকে সাধারণত ১–৩টি প্রশ্ন আসে। তুরস্ক, সুইজারল্যান্ড, ভুটান, মালদ্বীপ, থাইল্যান্ড, ইউরোজোনের সদস্য ও এশিয়া-ইউরোপ-বিস্তৃত দেশ সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "সুইজারল্যান্ডের রাজধানী বার্ন; মুদ্রা সুইস ফ্রাঁ।",
+        "তুরস্কের রাজধানী আঙ্কারা।",
+        "ভুটান — থিম্পু — গুলট্রাম।",
+        "মালদ্বীপ — মালে — রুফিয়া।",
+        "থাইল্যান্ড — ব্যাংকক — বাত।",
+        "দক্ষিণ কোরিয়া — সিউল — ওন।",
+        "কাজাখস্তান — আস্তানা — টেঙ্গে; বৃহত্তম স্থলবেষ্টিত দেশ।",
+        "ইউরোজোন: ক্রোয়েশিয়া ২০তম (২০২৩); বুলগেরিয়া ২১তম (২০২৬)।",
+        "সুইডেন, ডেনমার্ক, পোল্যান্ডে ইউরো নেই।",
+        "ভ্যাটিকান সিটি = বিশ্বের ক্ষুদ্রতম স্বাধীন রাষ্ট্র।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: বাংলাদেশ ও বিশ্বপরিচয় (NCTB) — বিশ্ব পরিচয় অংশ",
+        "ষষ্ঠ-অষ্টম শ্রেণি: বাংলাদেশ ও বিশ্বপরিচয় (NCTB)",
+        "The World Factbook (CIA) — দেশের তথ্য যাচাইয়ের জন্য"
+      ]
+    }
+  ],
+  "modelTest": {
+    "title": "সপ্তাহ ৯-এর সাপ্তাহিক মডেল টেস্ট (২০ নম্বর)",
+    "totalMarks": 20,
+    "durationMinutes": 20,
+    "questions": [
+      {
+        "id": "w9-mt-01",
+        "week": 9,
+        "subject": "bangla",
+        "topic": "বাগধারা ও এক কথায় প্রকাশ",
+        "question": "'আকাশ কুসুম' বাগধারাটির অর্থ কী?",
+        "options": {
+          "ক": "অসম্ভব কল্পনা",
+          "খ": "চিরবিদায়",
+          "গ": "ভীষণ শত্রুতা",
+          "ঘ": "সৌভাগ্যের সূচনা"
+        },
+        "correctAnswer": "ক",
+        "explanation": "আকাশে যেমন ফুল ফোটা অসম্ভব, তেমনি 'আকাশ কুসুম' অর্থ অবাস্তব বা অসম্ভব কল্পনা।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-02",
+        "week": 9,
+        "subject": "bangla",
+        "topic": "বাগধারা ও এক কথায় প্রকাশ",
+        "question": "'বিড়াল তপস্বী' বাগধারাটি দিয়ে কী বোঝায়?",
+        "options": {
+          "ক": "মহা পণ্ডিত",
+          "খ": "ভণ্ড সাধু",
+          "গ": "অলস ব্যক্তি",
+          "ঘ": "মন্দভাগ্য"
+        },
+        "correctAnswer": "খ",
+        "explanation": "'বিড়াল তপস্বী' বলতে বাইরে ধার্মিকতার ভান করা কিন্তু ভেতরে কপট বা ভণ্ড সাধু বোঝায়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-03",
+        "week": 9,
+        "subject": "bangla",
+        "topic": "বাগধারা ও এক কথায় প্রকাশ",
+        "question": "'বেঁচে থাকার ইচ্ছা'— এক কথায় কী হবে?",
+        "options": {
+          "ক": "জিগীষা",
+          "খ": "জিজ্ঞাসা",
+          "গ": "জিজীবিষা",
+          "ঘ": "বুভুক্ষা"
+        },
+        "correctAnswer": "গ",
+        "explanation": "বেঁচে থাকার ইচ্ছা = জিজীবিষা; খাওয়ার ইচ্ছা = বুভুক্ষা।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-04",
+        "week": 9,
+        "subject": "bangla",
+        "topic": "বাগধারা ও এক কথায় প্রকাশ",
+        "question": "'যার উপস্থিত বুদ্ধি আছে'— তাকে এক কথায় কী বলে?",
+        "options": {
+          "ক": "বুদ্ধিজীবী",
+          "খ": "প্রত্যুৎপন্নমতি",
+          "গ": "দূরদর্শী",
+          "ঘ": "অবিমৃষ্যকারী"
+        },
+        "correctAnswer": "খ",
+        "explanation": "যেকোনো পরিস্থিতিতে তাৎক্ষণিক বুদ্ধি প্রয়োগ করতে পারে যে, তাকে 'প্রত্যুৎপন্নমতি' বলে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-05",
+        "week": 9,
+        "subject": "bangla",
+        "topic": "বাগধারা ও এক কথায় প্রকাশ",
+        "question": "'কাকতালীয়' বাগধারাটির অর্থ কী?",
+        "options": {
+          "ক": "কপট আচরণ",
+          "খ": "আকস্মিক ও অপ্রত্যাশিত যোগাযোগ",
+          "গ": "দৃঢ় সংকল্প",
+          "ঘ": "মিথ্যা আশ্বাস"
+        },
+        "correctAnswer": "খ",
+        "explanation": "কাকের বসার সাথে সাথে তাল পড়ার মতো আকস্মিক ও কাকতালীয় ঘটনাকেই 'কাকতালীয়' বলা হয়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-06",
+        "week": 9,
+        "subject": "english",
+        "topic": "Transformation of Sentences",
+        "question": "Change into Negative: 'He is always punctual.'",
+        "options": {
+          "ক": "He is not always late.",
+          "খ": "He is never late.",
+          "গ": "He is never punctual.",
+          "ঘ": "He cannot be punctual."
+        },
+        "correctAnswer": "খ",
+        "explanation": "Affirmative-এ 'always' থাকলে Negative করতে 'never' + বিপরীত শব্দ ('punctual'-এর বিপরীত 'late') বসে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-07",
+        "week": 9,
+        "subject": "english",
+        "topic": "Transformation of Sentences",
+        "question": "Make it Simple: 'Though he worked hard, he failed.'",
+        "options": {
+          "ক": "Because of working hard, he failed.",
+          "খ": "In spite of his working hard, he failed.",
+          "গ": "He worked hard but failed.",
+          "ঘ": "Without working hard, he failed."
+        },
+        "correctAnswer": "খ",
+        "explanation": "'Though/Although' যুক্ত Complex sentence-কে Simple করতে 'In spite of / Despite + possessive/noun phrase' ব্যবহৃত হয়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-08",
+        "week": 9,
+        "subject": "english",
+        "topic": "Transformation of Sentences",
+        "question": "Change into Exclamatory: 'It is a very beautiful garden.'",
+        "options": {
+          "ক": "How beautiful garden it is!",
+          "খ": "What a beautiful garden it is!",
+          "গ": "What beautiful garden it is!",
+          "ঘ": "How a beautiful garden it is!"
+        },
+        "correctAnswer": "খ",
+        "explanation": "বাক্যে 'a + very + adj + noun' থাকায় Exclamatory করতে 'What a + adj + noun + sub + verb!' গঠিত হবে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-09",
+        "week": 9,
+        "subject": "english",
+        "topic": "Transformation of Sentences",
+        "question": "Change into Superlative: 'No other metal is as useful as iron.'",
+        "options": {
+          "ক": "Iron is one of the most useful metals.",
+          "খ": "Iron is the most useful metal.",
+          "গ": "Iron is more useful than any other metals.",
+          "ঘ": "Iron is useful than all other metals."
+        },
+        "correctAnswer": "খ",
+        "explanation": "'No other ... as + positive + as' যুক্ত Positive degree-কে Superlative করতে 'the + superlative + singular noun' বসে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-10",
+        "week": 9,
+        "subject": "english",
+        "topic": "Transformation of Sentences",
+        "question": "Make it Complex: 'Read attentively or you will fail.'",
+        "options": {
+          "ক": "If you read attentively, you will fail.",
+          "খ": "Unless you read attentively, you will fail.",
+          "গ": "Without reading attentively, you will fail.",
+          "ঘ": "You should read attentively to pass."
+        },
+        "correctAnswer": "খ",
+        "explanation": "'Imperative + or' যুক্ত Compound sentence-কে Complex করতে 'Unless / If ... not' ব্যবহার করা হয়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-11",
+        "week": 9,
+        "subject": "math",
+        "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+        "question": "x - 1/x = 4 হলে, x² + 1/x² এর মান কত?",
+        "options": {
+          "ক": "১৪",
+          "খ": "১৬",
+          "গ": "১৮",
+          "ঘ": "২০"
+        },
+        "correctAnswer": "গ",
+        "explanation": "x² + 1/x² = (x - 1/x)² + 2 = 4² + 2 = 16 + 2 = 18।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-12",
+        "week": 9,
+        "subject": "math",
+        "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+        "question": "x + 1/x = 5 হলে, x³ + 1/x³ এর মান কত?",
+        "options": {
+          "ক": "১১০",
+          "খ": "১১৫",
+          "গ": "১২৫",
+          "ঘ": "১৪০"
+        },
+        "correctAnswer": "ক",
+        "explanation": "x³ + 1/x³ = 5³ - 3×5 = 125 - 15 = 110।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-13",
+        "week": 9,
+        "subject": "math",
+        "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+        "question": "a + b = 6 এবং a - b = 4 হলে, 4ab এর মান কত?",
+        "options": {
+          "ক": "১০",
+          "খ": "২০",
+          "গ": "২৪",
+          "ঘ": "৫২"
+        },
+        "correctAnswer": "খ",
+        "explanation": "4ab = (a + b)² - (a - b)² = 6² - 4² = 36 - 16 = 20।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-14",
+        "week": 9,
+        "subject": "math",
+        "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+        "question": "x + y = 7 এবং xy = 12 হলে, x³ + y³ এর মান কত?",
+        "options": {
+          "ক": "৯১",
+          "খ": "১৪১",
+          "গ": "২১৫",
+          "ঘ": "৩৪৩"
+        },
+        "correctAnswer": "ক",
+        "explanation": "x³ + y³ = (x + y)³ - 3xy(x + y) = 7³ - 3×12×7 = 343 - 252 = 91।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-15",
+        "week": 9,
+        "subject": "math",
+        "topic": "বীজগণিতের সূত্র ও মান নির্ণয়",
+        "question": "a - b = 5 এবং ab = 36 হলে, a² + b² এর মান কত?",
+        "options": {
+          "ক": "৬১",
+          "খ": "৯৭",
+          "গ": "৪৭",
+          "ঘ": "১১১"
+        },
+        "correctAnswer": "খ",
+        "explanation": "a² + b² = (a - b)² + 2ab = 5² + 2×36 = 25 + 72 = 97।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-16",
+        "week": 9,
+        "subject": "gk_and_ict",
+        "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+        "question": "নরওয়ের রাজধানীর নাম কী?",
+        "options": {
+          "ক": "স্টকহোম",
+          "খ": "অসলো",
+          "গ": "কোপেনহেগেন",
+          "ঘ": "হেলসিঙ্কি"
+        },
+        "correctAnswer": "খ",
+        "explanation": "নরওয়ের রাজধানী অসলো এবং মুদ্রা ক্রোন। স্টকহোম সুইডেনের, কোপেনহেগেন ডেনমার্কের ও হেলসিঙ্কি ফিনল্যান্ডের রাজধানী।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-17",
+        "week": 9,
+        "subject": "gk_and_ict",
+        "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+        "question": "মালয়েশিয়ার মুদ্রার নাম কী?",
+        "options": {
+          "ক": "রূপিয়া",
+          "খ": "রিঙ্গিত",
+          "গ": "বাত",
+          "ঘ": "দিনার"
+        },
+        "correctAnswer": "খ",
+        "explanation": "মালয়েশিয়ার মুদ্রা রিঙ্গিত। ইন্দোনেশিয়ার মুদ্রা রূপিয়া।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-18",
+        "week": 9,
+        "subject": "gk_and_ict",
+        "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+        "question": "ভিয়েতনামের রাজধানীর নাম কী?",
+        "options": {
+          "ক": "হ্যানয়",
+          "খ": "হো চি মিন সিটি",
+          "গ": "নমপেন",
+          "ঘ": "ভিয়েনতিয়েন"
+        },
+        "correctAnswer": "ক",
+        "explanation": "ভিয়েতনামের রাজধানী হ্যানয় এবং মুদ্রা ডং। নমপেন কম্বোডিয়ার ও ভিয়েনতিয়েন লাওসের রাজধানী।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-19",
+        "week": 9,
+        "subject": "gk_and_ict",
+        "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+        "question": "নিচের কোন দেশটি বাল্টিক রাষ্ট্র নয়?",
+        "options": {
+          "ক": "এস্তোনিয়া",
+          "খ": "লাটভিয়া",
+          "গ": "লিথুয়ানিয়া",
+          "ঘ": "বেলারুশ"
+        },
+        "correctAnswer": "ঘ",
+        "explanation": "বাল্টিক সাগরের তীরবর্তী ৩টি বাল্টিক রাষ্ট্র হলো এস্তোনিয়া, লাটভিয়া ও লিথুয়ানিয়া। বেলারুশ বাল্টিক রাষ্ট্র নয়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w9-mt-20",
+        "week": 9,
+        "subject": "gk_and_ict",
+        "topic": "এশিয়া ও ইউরোপ মহাদেশ (দেশ, রাজধানী, মুদ্রা)",
+        "question": "শ্রীলঙ্কার প্রশাসনিক রাজধানীর নাম কী?",
+        "options": {
+          "ক": "কলম্বো",
+          "খ": "ক্যান্ডি",
+          "গ": "শ্রী জয়বর্ধনেপুরা কোট্টে",
+          "ঘ": "গল"
+        },
+        "correctAnswer": "গ",
+        "explanation": "শ্রীলঙ্কার বাণিজ্যিক রাজধানী কলম্বো হলেও প্রশাসনিক ও আইনসভার রাজধানী হলো শ্রী জয়বর্ধনেপুরা কোট্টে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৯)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      }
+    ]
+  }
+}

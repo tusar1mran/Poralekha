@@ -1,0 +1,488 @@
+{
+  "slug": "bank-ict",
+  "order": 6,
+  "title": "মডিউল ৬: ব্যাংকিং আইসিটি (Networking, DBMS, Cyber Security & Digital Banking)",
+  "shortTitle": "ব্যাংকিং আইসিটি",
+  "subtitle": "OSI 7-Layer, TCP/IP, Database Keys & Normalization, Number Systems, Cyber Threats ও Core Banking Systems",
+  "examWeight": "১০ – ২০ নম্বর (প্রিলি)",
+  "iconName": "cpu",
+  "summary": "ব্যাংক প্রিলিমিনারি পরীক্ষার ICT প্রশ্ন সাধারণ চাকরির চেয়ে কিছুটা টেকনিক্যাল হয়—বিশেষ করে OSI 7-Layer, Router/Switch, IP/Port, SQL ও Database Keys, Binary-Hexadecimal রূপান্তর এবং Cyber Security/Phishing/SSL-TLS ও ডিজিটাল পেমেন্ট।",
+  "examTrend": "সমন্বিত ব্যাংক পরীক্ষায় ICT অংশে ১০–২০ নম্বর থাকে। এর প্রায় ৭০% প্রশ্ন আসে Networking, DBMS, Number System, Memory Hierarchy ও Cyber Security থেকে।",
+  "notes": [
+    {
+      "id": "bm6-h1",
+      "type": "heading",
+      "content": "১. OSI ৭ লেয়ার ও নেটওয়ার্কিং ডিভাইস"
+    },
+    {
+      "id": "bm6-t1",
+      "type": "table",
+      "title": "OSI Model-এর ৭টি লেয়ার (নিচ থেকে ওপরে)",
+      "headers": [
+        "লেয়ার",
+        "নাম",
+        "PDU / ডেটা ইউনিট",
+        "উদাহরণ / ডিভাইস / প্রোটোকল"
+      ],
+      "rows": [
+        ["7", "Application Layer", "Data", "HTTP, HTTPS, SMTP, FTP, DNS"],
+        ["6", "Presentation Layer", "Data", "Encryption (SSL/TLS), Compression, JPEG"],
+        ["5", "Session Layer", "Data", "Session establishment & termination"],
+        ["4", "Transport Layer", "Segment", "TCP (reliable), UDP (fast), Port numbers"],
+        ["3", "Network Layer", "Packet", "IP, ICMP, Router (Logical addressing)"],
+        ["2", "Data Link Layer", "Frame", "MAC Address, Switch, Bridge"],
+        ["1", "Physical Layer", "Bit", "Cables, Hub, Repeater, RJ-45"]
+      ]
+    },
+    {
+      "id": "bm6-c1",
+      "type": "callout",
+      "variant": "mnemonic",
+      "title": "৭ লেয়ার মনে রাখার সহজ ছন্দ (নিচ থেকে ওপরে)",
+      "content": "'Please Do Not Throw Sausage Pizza Away' → Physical, Data Link, Network, Transport, Session, Presentation, Application।"
+    },
+    {
+      "id": "bm6-h2",
+      "type": "heading",
+      "content": "২. DBMS, SQL ও Database Keys"
+    },
+    {
+      "id": "bm6-b1",
+      "type": "bullets",
+      "title": "ডেটাবেস ম্যানেজমেন্টের মূল ধারণা",
+      "items": [
+        "Primary Key: টেবিলের প্রতিটি রেকর্ড (Row) ইউনিকভাবে শনাক্ত করে; এতে NULL বা ডুপ্লিকেট থাকতে পারে না।",
+        "Foreign Key: একটি টেবিলের কলাম যা অন্য টেবিলের Primary Key-কে রেফার করে (Referential Integrity বজায় রাখে)।",
+        "ACID Properties (ব্যাংক লেনদেনের জন্য অপরিহার্য): Atomicity (সব হবে অথবা কিছুই না), Consistency, Isolation, Durability।",
+        "SQL Commands: DDL (CREATE, ALTER, DROP), DML (SELECT, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE)।"
+      ]
+    },
+    {
+      "id": "bm6-h3",
+      "type": "heading",
+      "content": "৩. Number System Conversions (সংখ্যা পদ্ধতি রূপান্তর)"
+    },
+    {
+      "id": "bm6-ex1",
+      "type": "example",
+      "title": "Worked Example: Decimal থেকে Binary এবং Hexadecimal",
+      "content": "Convert Decimal 45 into Binary and Hexadecimal.",
+      "items": [
+        "Powers of 2: 32 + 8 + 4 + 1 = 45 → (101101)₂",
+        "Group 4 bits from right for Hex: 0010 (2) and 1101 (13 = D)",
+        "So Hexadecimal = (2D)₁₆"
+      ],
+      "answer": "Binary = (101101)₂, Hexadecimal = (2D)₁₆"
+    },
+    {
+      "id": "bm6-h4",
+      "type": "heading",
+      "content": "৪. Cyber Security ও Core Banking Technology"
+    },
+    {
+      "id": "bm6-qa1",
+      "type": "qa",
+      "title": "সাইবার নিরাপত্তা ও ডিজিটাল ব্যাংকিং — তথ্যকণিকা",
+      "pairs": [
+        { "q": "ভুয়া ইমেইল বা লিংকের মাধ্যমে পাসওয়ার্ড/OTP চুরি কী?", "a": "Phishing" },
+        { "q": "ফাইল এনক্রিপ্ট করে মুক্তিপণ দাবি করা ম্যালওয়্যার কী?", "a": "Ransomware" },
+        { "q": "HTTPS-এ নিরাপদ এনক্রিপশন প্রোটোকল কোনটি?", "a": "TLS / SSL (Port 443)" },
+        { "q": "কেন্দ্রীয় সার্ভারে ব্যাংকের সব শাখা যুক্ত সফটওয়্যার কী?", "a": "Core Banking Solution (CBS)" },
+        { "q": "২-স্তরের নিরাপত্তা যাচাই প্রক্রিয়া কী?", "a": "Two-Factor Authentication (2FA)" },
+        { "q": "মেমোরির গতির সঠিক ক্রম (দ্রুত থেকে ধীর)?", "a": "Register > Cache > RAM > SSD/HDD" }
+      ]
+    }
+  ],
+  "revision": [
+    "OSI Layer 2 = Switch/MAC/Frame; Layer 3 = Router/IP/Packet; Layer 4 = TCP/UDP/Segment।",
+    "DBMS ACID = Atomicity, Consistency, Isolation, Durability।",
+    "Primary Key কখনো NULL হয় না এবং ডুপ্লিকেট নেয় না; Foreign Key রিলেশন তৈরি করে।",
+    "HTTP = Port 80, HTTPS = Port 443, FTP = 20/21, SMTP = 25 (ইমেইল পাঠানো)।"
+  ],
+  "references": [
+    "Easy Computer & ICT Bank Guide",
+    "Forouzan — Data Communications and Networking (Basics)"
+  ],
+  "mcqs": [
+    {
+      "id": "bank-m6-q1",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "OSI Model",
+      "subtopic": "Networking",
+      "question": "In the OSI model, which layer is responsible for logical addressing (IP) and routing packets across networks?",
+      "options": {
+        "ক": "Data Link Layer",
+        "খ": "Network Layer",
+        "গ": "Transport Layer",
+        "ঘ": "Session Layer"
+      },
+      "correctAnswer": "খ",
+      "explanation": "The Network Layer (Layer 3) handles IP addressing and packet routing via routers.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q2",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Network Devices",
+      "subtopic": "Networking",
+      "question": "Which networking device operates at the Data Link Layer (Layer 2) using MAC addresses to forward frames?",
+      "options": {
+        "ক": "Repeater",
+        "খ": "Hub",
+        "গ": "Switch",
+        "ঘ": "Router"
+      },
+      "correctAnswer": "গ",
+      "explanation": "A Switch operates at Layer 2 (Data Link Layer) and forwards frames based on MAC addresses.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q3",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Protocols",
+      "subtopic": "Networking",
+      "question": "Which protocol is primarily used to send emails from a client to a mail server?",
+      "options": {
+        "ক": "POP3",
+        "খ": "SMTP",
+        "গ": "SNMP",
+        "ঘ": "FTP"
+      },
+      "correctAnswer": "খ",
+      "explanation": "SMTP (Simple Mail Transfer Protocol) sends outgoing emails; POP3 and IMAP retrieve incoming emails.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q4",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "DBMS",
+      "subtopic": "SQL & Keys",
+      "question": "In a relational database, which key uniquely identifies each row in a table and cannot contain NULL values?",
+      "options": {
+        "ক": "Foreign Key",
+        "খ": "Primary Key",
+        "গ": "Composite Attribute",
+        "ঘ": "Alternate Key"
+      },
+      "correctAnswer": "খ",
+      "explanation": "A Primary Key enforces entity integrity: every value must be unique and NOT NULL.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q5",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "DBMS",
+      "subtopic": "Transactions",
+      "question": "In banking database transactions, what does 'A' in ACID properties stand for?",
+      "options": {
+        "ক": "Availability",
+        "খ": "Atomicity",
+        "গ": "Authentication",
+        "ঘ": "Authorization"
+      },
+      "correctAnswer": "খ",
+      "explanation": "ACID stands for Atomicity, Consistency, Isolation, Durability. Atomicity ensures a transaction completes entirely or rolls back completely.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q6",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "SQL",
+      "subtopic": "SQL Commands",
+      "question": "Which SQL command is a DDL (Data Definition Language) statement?",
+      "options": {
+        "ক": "SELECT",
+        "খ": "UPDATE",
+        "গ": "CREATE",
+        "ঘ": "INSERT"
+      },
+      "correctAnswer": "গ",
+      "explanation": "CREATE, ALTER, DROP, and TRUNCATE are DDL commands; SELECT, INSERT, UPDATE, DELETE are DML commands.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q7",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Number System",
+      "subtopic": "Binary Conversion",
+      "question": "What is the binary equivalent of the decimal number 25?",
+      "options": {
+        "ক": "11001",
+        "খ": "10101",
+        "গ": "11011",
+        "ঘ": "10011"
+      },
+      "correctAnswer": "ক",
+      "explanation": "25 = 16 + 8 + 1 = 1×2⁴ + 1×2³ + 0×2² + 0×2¹ + 1×2⁰ = (11001)₂.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q8",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Number System",
+      "subtopic": "Hexadecimal",
+      "question": "In the hexadecimal number system, what decimal value does the symbol 'F' represent?",
+      "options": {
+        "ক": "14",
+        "খ": "15",
+        "গ": "16",
+        "ঘ": "10"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Hexadecimal (base 16) uses 0–9 and A=10, B=11, C=12, D=13, E=14, F=15.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q9",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Cyber Security",
+      "subtopic": "Threats",
+      "question": "A deceptive email pretending to be from a legitimate bank in order to steal a customer's OTP or password is called:",
+      "options": {
+        "ক": "Phishing",
+        "খ": "Defragmentation",
+        "গ": "Virtualization",
+        "ঘ": "Indexing"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Phishing uses fraudulent communications (emails, SMS, fake websites) disguised as trusted institutions to steal sensitive credentials.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q10",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Cyber Security",
+      "subtopic": "Malware",
+      "question": "Which type of malicious software locks or encrypts a victim's data and demands payment to restore access?",
+      "options": {
+        "ক": "Adware",
+        "খ": "Ransomware",
+        "গ": "Spyware",
+        "ঘ": "Cookie"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Ransomware encrypts files or systems and demands a ransom for the decryption key.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q11",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Web Security",
+      "subtopic": "Protocols",
+      "question": "Which TCP port is used by default for secure HTTPS web banking connections?",
+      "options": {
+        "ক": "21",
+        "খ": "25",
+        "গ": "80",
+        "ঘ": "443"
+      },
+      "correctAnswer": "ঘ",
+      "explanation": "HTTP uses port 80, whereas HTTPS (HTTP over TLS/SSL) uses port 443.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q12",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Memory",
+      "subtopic": "Hierarchy",
+      "question": "Which computer memory is the fastest and located directly inside the CPU?",
+      "options": {
+        "ক": "RAM",
+        "খ": "Registers",
+        "গ": "SSD",
+        "ঘ": "Virtual Memory"
+      },
+      "correctAnswer": "খ",
+      "explanation": "CPU Registers are the fastest memory locations, followed by Cache (L1/L2/L3), RAM, and secondary storage (SSD/HDD).",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q13",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Networking",
+      "subtopic": "IP Address",
+      "question": "How many bits are in an IPv4 address?",
+      "options": {
+        "ক": "16 bits",
+        "খ": "32 bits",
+        "গ": "64 bits",
+        "ঘ": "128 bits"
+      },
+      "correctAnswer": "খ",
+      "explanation": "IPv4 uses 32-bit addresses (4 octets), whereas IPv6 uses 128-bit addresses.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q14",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Core Banking",
+      "subtopic": "CBS",
+      "question": "What does CBS stand for in modern banking IT infrastructure?",
+      "options": {
+        "ক": "Centralized Branch Security",
+        "খ": "Core Banking Solution",
+        "গ": "Cyber Backup System",
+        "ঘ": "Customer Biometric Server"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Core Banking Solution (CBS) connects all bank branches to a central server, enabling anytime-anywhere banking.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q15",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Operating System",
+      "subtopic": "OS Basics",
+      "question": "Which part of an operating system always resides in main memory and manages CPU, memory, and hardware?",
+      "options": {
+        "ক": "Compiler",
+        "খ": "Kernel",
+        "গ": "Browser",
+        "ঘ": "Assembler"
+      },
+      "correctAnswer": "খ",
+      "explanation": "The Kernel is the core component of an operating system that manages system resources and hardware communication.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q16",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Networking",
+      "subtopic": "DNS",
+      "question": "What is the primary function of DNS (Domain Name System)?",
+      "options": {
+        "ক": "Encrypting ATM PINs",
+        "খ": "Translating human-readable domain names into IP addresses",
+        "গ": "Scanning emails for viruses",
+        "ঘ": "Compressing database backups"
+      },
+      "correctAnswer": "খ",
+      "explanation": "DNS translates domain names (like bb.org.bd) into numerical IP addresses so browsers and servers can connect.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q17",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Data Units",
+      "subtopic": "Storage",
+      "question": "How many bits make 1 Nibble?",
+      "options": {
+        "ক": "2 bits",
+        "খ": "4 bits",
+        "গ": "8 bits",
+        "ঘ": "16 bits"
+      },
+      "correctAnswer": "খ",
+      "explanation": "1 Nibble = 4 bits (half a byte); 1 Byte = 8 bits.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q18",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Security",
+      "subtopic": "Firewall",
+      "question": "Which security mechanism monitors and controls incoming and outgoing network traffic based on predetermined rules?",
+      "options": {
+        "ক": "Router Cache",
+        "খ": "Firewall",
+        "গ": "Defragmenter",
+        "ঘ": "Modem"
+      },
+      "correctAnswer": "খ",
+      "explanation": "A Firewall acts as a barrier between trusted internal networks and untrusted external networks, filtering traffic by security rules.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q19",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "Card Tech",
+      "subtopic": "EMV",
+      "question": "Smart chip technology embedded in modern debit and credit cards to prevent cloning is known as:",
+      "options": {
+        "ক": "EMV Chip",
+        "খ": "CRT Chip",
+        "গ": "BIOS Chip",
+        "ঘ": "AGP Slot"
+      },
+      "correctAnswer": "ক",
+      "explanation": "EMV (Europay, Mastercard, Visa) chips generate dynamic transaction codes, making card cloning far harder than magnetic stripes.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m6-q20",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "MS Excel",
+      "subtopic": "Spreadsheet",
+      "question": "In MS Excel, which function calculates the total of values in cells A1 through A10 only if they are greater than 500?",
+      "options": {
+        "ক": "=SUM(A1:A10)",
+        "খ": "=SUMIF(A1:A10, \">500\")",
+        "গ": "=COUNT(A1:A10)",
+        "ঘ": "=AVERAGE(A1:A10)"
+      },
+      "correctAnswer": "খ",
+      "explanation": "SUMIF(range, criteria) sums only the cells within the range that meet the specified condition.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    }
+  ]
+}

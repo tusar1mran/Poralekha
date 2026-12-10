@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+@theme {
+  --text-xs--line-height: 1.75;
+  --text-sm--line-height: 1.8;
+  --text-base--line-height: 1.9;
+  --text-lg--line-height: 1.7;
+  --text-xl--line-height: 1.65;
+  --text-2xl--line-height: 1.55;
+  --text-3xl--line-height: 1.48;
+}
+
+/* Book / Lecture Sheet Font Scale */
+html[data-font-size="sm"] {
+  font-size: 16px;
+}
+html[data-font-size="md"] {
+  font-size: 18px;
+}
+html[data-font-size="lg"] {
+  font-size: 20px;
+}
+html[data-font-size="xl"] {
+  font-size: 22px;
+}
+
+/* Selectable Bangla Font Families */
+:root,
+html[data-font="noto-serif"] {
+  --active-bangla-font: var(--font-noto-serif), "SolaimanLipi", "Kalpurush", var(--font-inter), serif;
+}
+html[data-font="tiro-bangla"] {
+  --active-bangla-font: var(--font-tiro-bangla), "SolaimanLipi", "Kalpurush", var(--font-inter), serif;
+}
+html[data-font="noto-sans"] {
+  --active-bangla-font: var(--font-noto-sans), "Siyam Rupali", var(--font-inter), sans-serif;
+}
+html[data-font="anek-bangla"] {
+  --active-bangla-font: var(--font-anek-bangla), var(--font-inter), sans-serif;
+}
+html[data-font="system-book"] {
+  --active-bangla-font: "SolaimanLipi", "Kalpurush", "Siyam Rupali", "Nikosh", var(--font-noto-serif), serif;
+}
+
+/* Selectable Layout Widths */
+:root,
+html[data-layout="comfortable"] {
+  --reading-max-width: 58rem;
+  --shell-max-width: 72rem;
+}
+html[data-layout="book"] {
+  --reading-max-width: 48rem;
+  --shell-max-width: 64rem;
+}
+html[data-layout="wide"] {
+  --reading-max-width: 80rem;
+  --shell-max-width: 84rem;
+}
+
+:root,
+[data-theme="light"] {
+  --bg-page: #f3efe6;
+  --bg-surface: #fffefb;
+  --bg-surface-alt: #f6f2e9;
+  --bg-elevated: #fffefb;
+  --text-primary: #1a1816;
+  --text-secondary: #3b3732;
+  --text-muted: #666057;
+  --border-subtle: #dcd5c6;
+  --border-strong: #b8af9d;
+  --accent: #1d3557;
+  --accent-hover: #14263f;
+  --accent-soft: #edf1f6;
+  --accent-text: #1d3557;
+  --rule-bg: #f6f8fb;
+  --rule-border: #1d3557;
+  --rule-text: #1b2a44;
+  --shortcut-bg: #f4f8f5;
+  --shortcut-border: #2b593c;
+  --shortcut-text: #1c3d28;
+  --highlight-bg: #fbf6f5;
+  --highlight-border: #8b2635;
+  --highlight-text: #5e1924;
+  --tip-bg: #f7f4ec;
+  --tip-border: #6b5b45;
+  --tip-text: #3d3224;
+  --answer-bg: #f3f7f3;
+  --answer-border: #2b593c;
+  --answer-text: #193b25;
+  --mnemonic-bg: #f6f3fa;
+  --mnemonic-border: #5b3f86;
+  --mnemonic-text: #3a2659;
+  --trap-bg: #fdf7ec;
+  --trap-border: #b26a00;
+  --trap-text: #6b4000;
+  --zebra-row: #faf8f3;
+}
+
+[data-theme="sepia"] {
+  --bg-page: #e9dec7;
+  --bg-surface: #f7f0df;
+  --bg-surface-alt: #eee4cc;
+  --bg-elevated: #faf4e6;
+  --text-primary: #2a2118;
+  --text-secondary: #473a2c;
+  --text-muted: #6d5c4a;
+  --border-subtle: #d3c4a6;
+  --border-strong: #b5a280;
+  --accent: #5c3718;
+  --accent-hover: #452810;
+  --accent-soft: #eadcc2;
+  --accent-text: #5c3718;
+  --rule-bg: #efe8d6;
+  --rule-border: #5c3718;
+  --rule-text: #382716;
+  --shortcut-bg: #eaf0df;
+  --shortcut-border: #3d5a2a;
+  --shortcut-text: #243918;
+  --highlight-bg: #f3e4d8;
+  --highlight-border: #7d2d2d;
+  --highlight-text: #4d1a1a;
+  --tip-bg: #ede3ce;
+  --tip-border: #6c573c;
+  --tip-text: #3f311f;
+  --answer-bg: #eaf0e1;
+  --answer-border: #3d5a2a;
+  --answer-text: #223b16;
+  --mnemonic-bg: #ece3e9;
+  --mnemonic-border: #5e3f6e;
+  --mnemonic-text: #3b2546;
+  --trap-bg: #f3e6c8;
+  --trap-border: #8f5a12;
+  --trap-text: #5a3608;
+  --zebra-row: #f2ead7;
+}
+
+[data-theme="dark"] {
+  --bg-page: #141412;
+  --bg-surface: #1d1c19;
+  --bg-surface-alt: #262521;
+  --bg-elevated: #22211d;
+  --text-primary: #eae4d6;
+  --text-secondary: #c8c1b2;
+  --text-muted: #968f80;
+  --border-subtle: #33312b;
+  --border-strong: #4d4a41;
+  --accent: #8fb3d9;
+  --accent-hover: #aac8e6;
+  --accent-soft: rgba(143, 179, 217, 0.14);
+  --accent-text: #a7c5e4;
+  --rule-bg: rgba(143, 179, 217, 0.08);
+  --rule-border: #7ea3cc;
+  --rule-text: #c9ddf2;
+  --shortcut-bg: rgba(120, 173, 134, 0.09);
+  --shortcut-border: #72a680;
+  --shortcut-text: #b7dec1;
+  --highlight-bg: rgba(209, 125, 125, 0.09);
+  --highlight-border: #c97f7f;
+  --highlight-text: #f0c2c2;
+  --tip-bg: rgba(186, 165, 128, 0.09);
+  --tip-border: #a6926f;
+  --tip-text: #dfd2bc;
+  --answer-bg: rgba(120, 173, 134, 0.1);
+  --answer-border: #72a680;
+  --answer-text: #bce0c5;
+  --mnemonic-bg: rgba(170, 146, 214, 0.09);
+  --mnemonic-border: #a58fd0;
+  --mnemonic-text: #d9cdf0;
+  --trap-bg: rgba(222, 170, 90, 0.09);
+  --trap-border: #d4a053;
+  --trap-text: #f0d6ab;
+  --zebra-row: #201f1c;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--active-bangla-font);
+  text-rendering: optimizeLegibility;
+  letter-spacing: 0;
+  line-height: 1.9;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  line-height: 1.75;
+}
+
+select {
+  min-height: 2.65rem;
+}
+
+.study-prose {
+  font-size: 1rem;
+  line-height: 1.95;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-surface-alt);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+/* Print coaching sheet layout */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+    font-size: 11pt !important;
+    line-height: 1.75 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-break-before {
+    page-break-before: always;
+    break-before: page;
+  }
+  .print-avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}

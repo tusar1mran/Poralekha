@@ -1,0 +1,25 @@
+{
+  "topics": {},
+  "weeks": {},
+  "bookmarks": [],
+  "modelTestAttempts": [],
+  "typingLogs": [
+    {
+      "date": "2026-12-10",
+      "completed": true
+    }
+  ],
+  "settings": {
+    "theme": "light",
+    "fontSize": "md",
+    "fontFamily": "tiro-bangla",
+    "layoutWidth": "comfortable",
+    "dashboardLayout": "list",
+    "optionColumns": 1,
+    "showAnswersByDefault": false,
+    "autoMarkAsRead": false
+  },
+  "bankModules": {},
+  "bankChecklist": {},
+  "bankTestAttempts": []
+}

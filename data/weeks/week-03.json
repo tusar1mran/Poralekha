@@ -1,0 +1,3067 @@
+{
+  "week": 3,
+  "month": 1,
+  "theme": "বেসিক তৈরি ও প্রশ্ন বিশ্লেষণ",
+  "title": "সপ্তাহ ৩: বেসিক তৈরি ও প্রশ্ন বিশ্লেষণ",
+  "status": "complete",
+  "sections": [
+    {
+      "key": "bangla",
+      "title": "বাংলা",
+      "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+      "summary": "স্বরসন্ধি ও ব্যঞ্জনসন্ধির সকল মৌলিক সূত্র, য-ফলা ও ব-ফলার নিয়ম, এবং পরীক্ষায় বারবার আসা নিপাতনে সিদ্ধ সন্ধির পূর্ণাঙ্গ তালিকা ও শর্টকাট।",
+      "notes": [
+        {
+          "id": "w3-bn-n1",
+          "type": "heading",
+          "content": "১. সন্ধির ধারণা ও স্বরসন্ধির মূল সূত্রাবলি"
+        },
+        {
+          "id": "w3-bn-x01",
+          "type": "paragraph",
+          "title": "সন্ধির সংজ্ঞা",
+          "content": "সন্ধি শব্দের অর্থ মিলন। পাশাপাশি দুটি ধ্বনির মিলনে যে ধ্বনিগত পরিবর্তন হয়, তাকে সন্ধি বলে। যেমন: বিদ্যা + আলয় = বিদ্যালয়। সন্ধি ভেঙে মূল শব্দগুলো আলাদা করাকে সন্ধি-বিচ্ছেদ বলে।"
+        },
+        {
+          "id": "w3-bn-x02",
+          "type": "table",
+          "title": "সন্ধির প্রকারভেদ",
+          "headers": [
+            "প্রকার",
+            "মিলনের ধরন",
+            "উদাহরণ"
+          ],
+          "rows": [
+            [
+              "স্বরসন্ধি",
+              "স্বর + স্বর",
+              "নর + অধম = নরাধম"
+            ],
+            [
+              "ব্যঞ্জনসন্ধি",
+              "ব্যঞ্জন + স্বর / ব্যঞ্জন + ব্যঞ্জন / স্বর + ব্যঞ্জন",
+              "উৎ + চারণ = উচ্চারণ"
+            ],
+            [
+              "বিসর্গসন্ধি",
+              "বিসর্গ (ঃ) + স্বর বা ব্যঞ্জন",
+              "মনঃ + কষ্ট = মনঃকষ্ট"
+            ]
+          ]
+        },
+        {
+          "id": "w3-bn-x03",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল: সন্ধি = সম্ + ধি",
+          "content": "সন্ধি শব্দটি নিজেই ব্যঞ্জনসন্ধির উদাহরণ: সম্ + ধি = সন্ধি। বিচ্ছেদ করতে গেলে ম্ → ন্ বদলের নিয়ম মনে রাখুন।"
+        },
+        {
+          "id": "w3-bn-n2",
+          "type": "table",
+          "title": "স্বরসন্ধির প্রধান সূত্র ও উদাহরণ ছক",
+          "headers": [
+            "সন্ধির সূত্র",
+            "গঠন রূপ",
+            "গুরুত্বপূর্ণ উদাহরণ"
+          ],
+          "rows": [
+            [
+              "অ/আ + অ/আ",
+              "আ (া)",
+              "বিদ্যা + আলয় = বিদ্যালয়, নরাধম = নর + অধম"
+            ],
+            [
+              "ই/ঈ + ই/ঈ",
+              "ঈ (ী)",
+              "রবি + ইন্দ্র = রবীন্দ্র, পরি + ঈক্ষা = পরীক্ষা"
+            ],
+            [
+              "অ/আ + ই/ঈ",
+              "এ (ে)",
+              "শুভ + ইচ্ছা = শুভেচ্ছা, যথা + ইষ্ট = যথেষ্ট"
+            ],
+            [
+              "অ/আ + উ/ঊ",
+              "ও (ো)",
+              "সূর্য + উদয় = সূর্যোদয়, নীল + উৎপল = নীলোৎপল"
+            ],
+            [
+              "অ/আ + ঋ",
+              "অর্ (রেফ)",
+              "দেব + ঋষি = দেবর্ষি, মহা + ঋষি = মহর্ষি"
+            ],
+            [
+              "ই/ঈ + অন্য স্বর",
+              "য-ফলা (্য)",
+              "অতি + অন্ত = অত্যন্ত, ইতি + আদি = ইত্যাদি"
+            ],
+            [
+              "উ/ঊ + অন্য স্বর",
+              "ব-ফলা (্ব)",
+              "সু + আগত = স্বাগত, অনু + এষণ = অন্বেষণ"
+            ],
+            [
+              "এ/ঐ/ও/ঔ + স্বর",
+              "অয়্/আয়্/অব্/আব্",
+              "নে+অন = নয়ন, নৈ+অক = নায়ক, পো+অন = পবন, নৌ+ইক = নাবিক"
+            ]
+          ]
+        },
+        {
+          "id": "w3-bn-x04",
+          "type": "table",
+          "title": "স্বরসন্ধির অতিরিক্ত উদাহরণ",
+          "headers": [
+            "সূত্র",
+            "উদাহরণ",
+            "বিচ্ছেদ"
+          ],
+          "rows": [
+            [
+              "ই/ঈ + অন্য স্বর = য-ফলা",
+              "ব্যর্থ, প্রত্যেক, অত্যাচার",
+              "বি + অর্থ, প্রতি + এক, অতি + আচার"
+            ],
+            [
+              "ই + ঈ = ঈ",
+              "সতীশ, গিরীশ",
+              "সতী + ঈশ, গিরি + ঈশ"
+            ],
+            [
+              "উ + অন্য স্বর = ব-ফলা",
+              "স্বল্প, অন্বয়",
+              "সু + অল্প, অনু + অয়"
+            ],
+            [
+              "ঋ + স্বর = র-ফলা",
+              "পিত্রালয়, পিত্রাদেশ",
+              "পিতৃ + আলয়, পিতৃ + আদেশ"
+            ],
+            [
+              "আ/অ + ঔ = ঔ",
+              "মহৌষধ, বনৌষধি",
+              "মহা + ঔষধ, বন + ঔষধি"
+            ],
+            [
+              "অ/আ + এ/ঐ = ঐ",
+              "সদৈব, মতৈক্য",
+              "সদা + এব, মত + ঐক্য"
+            ]
+          ]
+        },
+        {
+          "id": "w3-bn-x05",
+          "type": "callout",
+          "variant": "trap",
+          "title": "সাবধান: ও/ঔ + স্বর",
+          "content": "ও + স্বর = অব্ (পো + অন = পবন, গো + এষণা = গবেষণা); ঔ + স্বর = আব্ (নৌ + ইক = নাবিক); এ + স্বর = অয়্ (নে + অন = নয়ন); ঐ + স্বর = আয়্ (নৈ + অক = নায়ক)। চারটি ফল গুলিয়ে ফেলা সবচেয়ে সাধারণ ভুল।"
+        },
+        {
+          "id": "w3-bn-x06",
+          "type": "example",
+          "title": "উদাহরণ: স্বরসন্ধি বিচ্ছেদ",
+          "content": "\"ব্যর্থ\" শব্দের সন্ধি-বিচ্ছেদ করুন।",
+          "items": [
+            "শব্দে য-ফলা (্য) আছে, তাই আগে ই/ঈ-কার ধরুন।",
+            "য-ফলার পরের স্বর অ: ব্য + অর্থ → বি + অর্থ (ই + অ = য + অ)।"
+          ],
+          "answer": "বি + অর্থ"
+        },
+        {
+          "id": "w3-bn-x07",
+          "type": "example",
+          "title": "উদাহরণ: স্বরসন্ধি বিচ্ছেদ",
+          "content": "\"মহর্ষি\" শব্দের সন্ধি-বিচ্ছেদ করুন।",
+          "items": [
+            "শব্দে র-ফলা নেই, কিন্তু রেফ (র্) আছে: মহ + র্ষি",
+            "অ/আ + ঋ = অর্ সূত্রে: মহা + ঋষি"
+          ],
+          "answer": "মহা + ঋষি"
+        },
+        {
+          "id": "w3-bn-n3",
+          "type": "heading",
+          "content": "২. ব্যঞ্জনসন্ধির প্রধান নিয়মাবলি"
+        },
+        {
+          "id": "w3-bn-n4",
+          "type": "table",
+          "title": "ব্যঞ্জনসন্ধির পরীক্ষায় কমন আসা সূত্র",
+          "headers": [
+            "নিয়ম",
+            "উদাহরণ",
+            "বিচ্ছেদ"
+          ],
+          "rows": [
+            [
+              "বর্গের ১ম বর্ণ + স্বর/ঘোষ বর্ণ = ৩য় বর্ণ",
+              "দিগন্ত, বাগীশ, ষড়ানন, সদানন্দ",
+              "দিক্+অন্ত, বাক্+ঈশ, ষট্+আনন, সৎ+আনন্দ"
+            ],
+            [
+              "ত্/দ্ + চ/ছ = চ্চ/চ্ছ",
+              "উচ্চারণ, চলচ্চিত্র, বিপচ্ছায়া",
+              "উৎ+চারণ, চলৎ+চিত্র, বিপদ্+ছায়া"
+            ],
+            [
+              "ত্/দ্ + জ/ঝ = জ্জ/জ্ঝ",
+              "সজ্জন, উজ্জ্বল, যাবজ্জীবন",
+              "সৎ+জন, উৎ+জ্বল, যাবৎ+জীবন"
+            ],
+            [
+              "ত্/দ্ + ল = ল্ল",
+              "উল্লেখ, উল্লাস, তল্লীন",
+              "উৎ+লেখ, উৎ+লাস, তৎ+লীন"
+            ],
+            [
+              "ত্/দ্ + হ = দ্ধ",
+              "উদ্ধার, তদ্ধিত, পদ্ধতি",
+              "উৎ+হার, তৎ+হিত, পদ্+হতি"
+            ],
+            [
+              "স্বর + ছ = চ্ছ",
+              "পরিচ্ছেদ, একচ্ছত্র, বিচ্ছেদ",
+              "পরি+ছেদ, এক+ছত্র, বি+ছেদ"
+            ],
+            [
+              "ম্ + স্পর্শ/অন্তঃস্থ/উষ্ম = ং",
+              "সংবিধান, সংহার, সংবাদ, সঞ্চয়",
+              "সম্+বিধান, সম্+হার, সম্+বাদ, সম্+চয়"
+            ]
+          ]
+        },
+        {
+          "id": "w3-bn-x08",
+          "type": "table",
+          "title": "ব্যঞ্জনসন্ধির আরও উদাহরণ",
+          "headers": [
+            "নিয়ম",
+            "উদাহরণ",
+            "বিচ্ছেদ"
+          ],
+          "rows": [
+            [
+              "ত্/দ্ + গ/ঘ/ব = দ্গ/দ্ঘ/দ্ব",
+              "উদ্গম, উদ্ঘাটন, সদ্বংশ",
+              "উৎ + গম, উৎ + ঘাটন, সৎ + বংশ"
+            ],
+            [
+              "ক্ + গ = গ্গ",
+              "দিগ্গজ",
+              "দিক্ + গজ"
+            ],
+            [
+              "ট্ + র = ড়র",
+              "ষড়রিপু",
+              "ষট্ + রিপু"
+            ],
+            [
+              "ম্ + ক/গ/চ = ং / ঞ্চ",
+              "সংগীত, সঞ্চয়, অহংকার",
+              "সম্ + গীত, সম্ + চয়, অহম্ + কার"
+            ],
+            [
+              "ম্ + ন = ন্ন",
+              "কিন্নর",
+              "কিম্ + নর"
+            ],
+            [
+              "ত্ + শ = চ্ছ",
+              "উচ্ছ্বাস",
+              "উৎ + শ্বাস"
+            ]
+          ]
+        },
+        {
+          "id": "w3-bn-n5",
+          "type": "bullets",
+          "title": "নিপাতনে সিদ্ধ সন্ধি (সরাসরি মুখস্থ রাখুন)",
+          "items": [
+            "নিপাতনে সিদ্ধ স্বরসন্ধি: কুলটা (কুল+অটা), গবাক্ষ (গো+অক্ষ), প্রৌঢ় (প্র+ঊঢ়), অন্যান্য (অন্য+অন্য), মার্তণ্ড (মার্ত+অণ্ড), শুদ্ধোদন (শুদ্ধ+ওদন), স্বৈর (স্ব+ঈর)।",
+            "নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি: আশ্চর্য (আ+চর্য), গোষ্পদ (গো+পদ), তস্কর (তৎ+কর), পরস্পর (পর+পর), বনস্পতি (বন+পতি), বৃহস্পতি (বৃহৎ+পতি), মনীষা (মনস্+ঈষা), ষোড়শ (ষট্+দশ), একাদশ (এক+দশ)।",
+            "ব্যতিক্রমী ঋ-কারান্ত সন্ধি (আর হয়): শীতার্ত (শীত+ঋত), ভয়ার্ত (ভয়+ঋত), তৃষ্ণার্ত (তৃষ্ণা+ঋত), ক্ষুধার্ত (ক্ষুধা+ঋত)।"
+          ]
+        },
+        {
+          "id": "w3-bn-x09",
+          "type": "callout",
+          "variant": "tip",
+          "title": "নিপাতনে সিদ্ধ সন্ধি: মূল ধারণা",
+          "content": "যেসব সন্ধি কোনো সাধারণ নিয়ম মানে না, সেগুলো নিপাতনে সিদ্ধ। এগুলো বিচ্ছেদসহ মুখস্থ রাখাই একমাত্র উপায়। স্বরসন্ধি ও ব্যঞ্জনসন্ধি উভয় ক্ষেত্রেই নিপাতনে সিদ্ধ শব্দ আছে।"
+        },
+        {
+          "id": "w3-bn-n6",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট: য-ফলা, ব-ফলা ও অনুস্বার (ং) চেনার টেকনিক",
+          "content": "শব্দে য-ফলা (্য) থাকলে বিচ্ছেদে সাধারণত ই/ঈ-কার হয় (যেমন: অত্যন্ত = অতি+অন্ত); ব-ফলা (্ব) থাকলে উ/ঊ-কার হয় (স্বাগত = সু+আগত); আর অনুস্বার (ং) থাকলে বিচ্ছেদে 'সম্' হয় (সংবাদ = সম্+বাদ)।"
+        },
+        {
+          "id": "w3-bn-x10",
+          "type": "example",
+          "title": "উদাহরণ: ব্যঞ্জনসন্ধি বিচ্ছেদ",
+          "content": "\"উজ্জ্বল\" শব্দের সন্ধি-বিচ্ছেদ করুন।",
+          "items": [
+            "শব্দে জ্জ (জ্ + জ) এবং ব-ফলা আছে।",
+            "ত্/দ্ + জ = জ্জ সূত্রে: উৎ + জ্বল"
+          ],
+          "answer": "উৎ + জ্বল"
+        },
+        {
+          "id": "w3-bn-x11",
+          "type": "example",
+          "title": "উদাহরণ: সন্ধি-বিচ্ছেদে অনুস্বার",
+          "content": "\"সংবাদ\" শব্দের সন্ধি-বিচ্ছেদ করুন।",
+          "items": [
+            "অনুস্বার (ং) দেখলেই সম্ উপসর্গ ভাবুন।",
+            "ম্ + ব → ং: সম্ + বাদ"
+          ],
+          "answer": "সম্ + বাদ"
+        },
+        {
+          "id": "w3-bn-x12",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "গবেষণা, শীতার্ত, উচ্ছ্বাস, সংস্কৃত, নায়ক, অন্বেষণ, পদ্ধতি, মনীষা, ষড়ানন, ব্যর্থ, সতীশ, কিন্নর, ষষ্ঠ, বৃহস্পতি, আশ্চর্য — এগুলোর বিচ্ছেদ বারবার প্রশ্নে আসে।"
+        },
+        {
+          "id": "w3-bn-x13",
+          "type": "qa",
+          "title": "এক নজরে: সন্ধি-বিচ্ছেদ",
+          "pairs": [
+            {
+              "q": "গবেষণা",
+              "a": "গো + এষণা"
+            },
+            {
+              "q": "শীতার্ত",
+              "a": "শীত + ঋত"
+            },
+            {
+              "q": "উচ্ছ্বাস",
+              "a": "উৎ + শ্বাস"
+            },
+            {
+              "q": "সংস্কৃত",
+              "a": "সম্ + কৃত"
+            },
+            {
+              "q": "নায়ক",
+              "a": "নৈ + অক"
+            },
+            {
+              "q": "নাবিক",
+              "a": "নৌ + ইক"
+            },
+            {
+              "q": "পবন",
+              "a": "পো + অন"
+            },
+            {
+              "q": "অন্বেষণ",
+              "a": "অনু + এষণ"
+            },
+            {
+              "q": "পদ্ধতি",
+              "a": "পদ্ + হতি"
+            },
+            {
+              "q": "মনীষা",
+              "a": "মনস্ + ঈষা (নিপাতন)"
+            },
+            {
+              "q": "ষড়ানন",
+              "a": "ষট্ + আনন"
+            },
+            {
+              "q": "ব্যর্থ",
+              "a": "বি + অর্থ"
+            },
+            {
+              "q": "সতীশ",
+              "a": "সতী + ঈশ"
+            },
+            {
+              "q": "কিন্নর",
+              "a": "কিম্ + নর"
+            },
+            {
+              "q": "ষষ্ঠ",
+              "a": "ষষ্ + থ"
+            },
+            {
+              "q": "বৃহস্পতি",
+              "a": "বৃহৎ + পতি (নিপাতন)"
+            },
+            {
+              "q": "আশ্চর্য",
+              "a": "আ + চর্য (নিপাতন)"
+            },
+            {
+              "q": "সন্ধি",
+              "a": "সম্ + ধি"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w3-bn-new01",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "\"ষড়ানন\" শব্দটির সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "ষড়া + নন",
+            "খ": "ষটা + নন",
+            "গ": "ষট্ + আনন",
+            "ঘ": "ষড়া + আনন"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ষট্ + আনন = ষড়ানন (ট্ + আ → ড়া)। জেনে রাখুন: ষড়ানন মানে কার্তিক, যার ছয় মুখ।",
+          "examOrg": "Railway Pointsman",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "স্বরসন্ধি",
+          "source": "https://sattacademy.com/all-mcq/তৎসম-স্বরসন্ধি-68247"
+        },
+        {
+          "id": "w3-bn-new02",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "\"ব্যর্থ\" শব্দের সন্ধিবিচ্ছেদ হলো —",
+          "options": {
+            "ক": "ব্যা + অর্থ",
+            "খ": "বি + আর্থ",
+            "গ": "ব্য + অথ",
+            "ঘ": "বি + অর্থ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বি + অর্থ: ই + অ মিলে য-ফলা হয়ে ব্যর্থ। জেনে রাখুন: অতি + অন্ত = অত্যন্ত একই সূত্র।",
+          "examOrg": "PGCB Junior Accounts Assistant",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "স্বরসন্ধি",
+          "source": "https://sattacademy.com/all-mcq/তৎসম-স্বরসন্ধি-68247"
+        },
+        {
+          "id": "w3-bn-new03",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "\"সতীশ\" শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "সতি + ইশ",
+            "খ": "সতি + ঈশ",
+            "গ": "সতী + ইশ",
+            "ঘ": "সতী + ঈশ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "সতী + ঈশ: ঈ + ঈ = ঈ। জেনে রাখুন: গিরি + ঈশ = গিরীশ, রবি + ইন্দ্র = রবীন্দ্র।",
+          "examOrg": "18th NTRCA",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2024,
+          "subtopic": "স্বরসন্ধি",
+          "source": "https://sattacademy.com/all-mcq/তৎসম-স্বরসন্ধি-68247"
+        },
+        {
+          "id": "w3-bn-06",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'নায়ক'-এর সঠিক সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "নে + অক",
+            "খ": "নৈ + অক",
+            "গ": "নৌ + অক",
+            "ঘ": "না + অক"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'ঐ'-কারের পর স্বরধ্বনি থাকলে 'ঐ' স্থানে 'আয়্' হয়। তাই নৈ + অক = ন্ + আয়্ + অক = নায়ক।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2023,
+          "subtopic": "স্বরসন্ধি"
+        },
+        {
+          "id": "w3-bn-08",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'অন্বেষণ'-এর সন্ধি-বিচ্ছেদ কী?",
+          "options": {
+            "ক": "অনু + এষণ",
+            "খ": "অন্ + এষণ",
+            "গ": "অনু + ষন",
+            "ঘ": "অন্ন + এষণ"
+          },
+          "correctAnswer": "ক",
+          "explanation": "উ-কারের পর ভিন্ন স্বর থাকলে উ স্থানে ব-ফলা (্ব) হয়। তাই অনু + এষণ = অন্বেষণ।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "স্বরসন্ধি"
+        },
+        {
+          "id": "w3-bn-01",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'গবেষণা' শব্দের সঠিক সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "গব + এষণা",
+            "খ": "গো + এষণা",
+            "গ": "গৌ + এষণা",
+            "ঘ": "গবে + এষণা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'ও'-কারের পর স্বরধ্বনি থাকলে 'ও' স্থানে 'অব্' হয়। তাই গো + এষণা = গ্ + ও + এষণা = গ্ + অব্ + এষণা = গবেষণা।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "স্বরসন্ধি"
+        },
+        {
+          "id": "w3-bn-02",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'শীতার্ত' শব্দের সঠিক সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "শীত + আর্ত",
+            "খ": "শীত + ঋত",
+            "গ": "শীত + র্ত",
+            "ঘ": "শীতল + ঋত"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'ঋত' শব্দ পরে থাকলে অ/আ + ঋ মিলে 'আর্' হয়। তাই শীত + ঋত = শীতার্ত (অনুরূপ: তৃষ্ণা+ঋত = তৃষ্ণার্ত, ভয়+ঋত = ভয়ার্ত)।",
+          "examOrg": "৩৮তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2018,
+          "subtopic": "স্বরসন্ধি"
+        },
+        {
+          "id": "w3-bn-new06",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "\"ভানূদয়\" শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "ভানু + উদয়",
+            "খ": "ভানু + অদয়",
+            "গ": "ভানূ + উদয়",
+            "ঘ": "ভান + উদয়"
+          },
+          "correctAnswer": "ক",
+          "explanation": "উ + উ = ঊ: ভানু + উদয় = ভানূদয়। জেনে রাখুন: ই + ই = ঈ (রবি + ইন্দ্র = রবীন্দ্র) নিয়মের মতো উ + উ = ঊ।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "স্বরসন্ধি"
+        },
+        {
+          "id": "w3-bn-new04",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "\"কিন্নর\" এর সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "কিম্ + নর",
+            "খ": "কিম + নর",
+            "গ": "কিম + ণর",
+            "ঘ": "কিম্ + ণর"
+          },
+          "correctAnswer": "ক",
+          "explanation": "কিম্ + নর = কিন্নর (ম্ + ন → ন্ন)। জেনে রাখুন: কিম্ + বা = কিংবা।",
+          "examOrg": "BAEC Medical Officer",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "ব্যঞ্জনসন্ধি",
+          "source": "https://sattacademy.com/all-mcq/ব্যঞ্জনেব্যঞ্জনে-সন্ধি-41244"
+        },
+        {
+          "id": "w3-bn-new05",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "\"ষষ্ঠ\" শব্দটির সন্ধিবিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "ষষ্ + ট",
+            "খ": "ষ + স্থ",
+            "গ": "ষষ্ + থ",
+            "ঘ": "ষ + ষ্ট"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ষষ্ + থ = ষষ্ঠ। জেনে রাখুন: ষষ্ঠ মানে ছয় সংখ্যার ক্রমবাচক রূপ।",
+          "examOrg": "DOT Office Sohayok",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "ব্যঞ্জনসন্ধি",
+          "source": "https://sattacademy.com/all-mcq/ব্যঞ্জনেব্যঞ্জনে-সন্ধি-41244"
+        },
+        {
+          "id": "w3-bn-04",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'উচ্ছ্বাস' শব্দের সঠিক সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "উৎ + শ্বাস",
+            "খ": "উচ + শ্বাস",
+            "গ": "উৎ + ছ্বাস",
+            "ঘ": "উদ + শ্বাস"
+          },
+          "correctAnswer": "ক",
+          "explanation": "ত্ বা দ্-এর পর 'শ' থাকলে ত্/দ্ স্থানে 'চ্' এবং 'শ' স্থানে 'ছ' হয়। তাই উৎ + শ্বাস = উচ্ছ্বাস।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ব্যঞ্জনসন্ধি"
+        },
+        {
+          "id": "w3-bn-09",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'পদ্ধতি' শব্দের সঠিক সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "পদ + হতি",
+            "খ": "পদ্ + হতি",
+            "গ": "পত্ + ধতি",
+            "ঘ": "পধ + তি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ত্ বা দ্-এর পর 'হ' থাকলে ত্/দ্ স্থানে 'দ' এবং 'হ' স্থানে 'ধ' হয়। তাই পদ্ + হতি = পদ্ধতি।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ব্যঞ্জনসন্ধি"
+        },
+        {
+          "id": "w3-bn-05",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'সংস্কৃত' শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "সং + কৃত",
+            "খ": "সম্ + কৃত",
+            "গ": "সম + স্কৃত",
+            "ঘ": "সৎ + কৃত"
+          },
+          "correctAnswer": "খ",
+          "explanation": "সম্ উপসর্গের পর কৃ ধাতু নিষ্পন্ন শব্দ থাকলে 'স্' আগম হয় এবং ম্ স্থানে অনুস্বার (ং) বসে। তাই সম্ + কৃত = সংস্কৃত।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2022,
+          "subtopic": "ব্যঞ্জনসন্ধি"
+        },
+        {
+          "id": "w3-bn-07",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "নিচের কোনটি নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি?",
+          "options": {
+            "ক": "কুলটা",
+            "খ": "দিগন্ত",
+            "গ": "বৃহস্পতি",
+            "ঘ": "প্রৌঢ়"
+          },
+          "correctAnswer": "গ",
+          "explanation": "বৃহৎ + পতি = বৃহস্পতি, যা ব্যঞ্জনসন্ধির কোনো সাধারণ নিয়মে পড়ে না; এটি নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি।",
+          "examOrg": "জনপ্রশাসন মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "নিপাতনে সিদ্ধ"
+        },
+        {
+          "id": "w3-bn-03",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "নিচের কোনটি নিপাতনে সিদ্ধ স্বরসন্ধির উদাহরণ?",
+          "options": {
+            "ক": "পবন",
+            "খ": "গবাক্ষ",
+            "গ": "তদ্ধিত",
+            "ঘ": "সজ্জন"
+          },
+          "correctAnswer": "খ",
+          "explanation": "গবাক্ষ (গো + অক্ষ) স্বরসন্ধির সাধারণ নিয়ম না মেনে গঠিত হওয়ায় এটি নিপাতনে সিদ্ধ স্বরসন্ধি।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "নিপাতনে সিদ্ধ"
+        },
+        {
+          "id": "w3-bn-10",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'মনীষা' শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "মন + ঈষা",
+            "খ": "মনস্ + ঈষা",
+            "গ": "মনঃ + ঈষা",
+            "ঘ": "মনী + ঈষা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'মনীষা' একটি নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি, যার বিচ্ছেদ মনস্ + ঈষা।",
+          "examOrg": "৪০তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2019,
+          "subtopic": "নিপাতনে সিদ্ধ"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় সন্ধি থেকে সাধারণত ১–২টি প্রশ্ন আসে এবং প্রায় সবই সন্ধি-বিচ্ছেদ। স্বরসন্ধির সূত্র, নিপাতনে সিদ্ধ শব্দ এবং ব্যঞ্জনসন্ধির উচ্চারণ-ভিত্তিক সূত্র সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "সন্ধি = সম্ + ধি; দুই ধ্বনির মিলন; তিন প্রকার: স্বর, ব্যঞ্জন, বিসর্গ।",
+        "অ/আ + অ/আ = আ; ই/ঈ + ই/ঈ = ঈ; অ/আ + ই/ঈ = এ; অ/আ + উ/ঊ = ও।",
+        "ই-কার + ভিন্ন স্বর = য-ফলা (ব্যর্থ = বি + অর্থ)।",
+        "উ-কার + ভিন্ন স্বর = ব-ফলা (স্বাগত = সু + আগত)।",
+        "এ/ঐ/ও/ঔ + স্বর = অয়্/আয়্/অব্/আব্ (নয়ন, নায়ক, পবন, নাবিক)।",
+        "অনুস্বার (ং) = সম্ (সংবাদ = সম্ + বাদ)।",
+        "ত্/দ্ + চ/ছ = চ্চ/চ্ছ; জ/ঝ = জ্জ/জ্ঝ; হ = দ্ধ (পদ্ধতি = পদ্ + হতি)।",
+        "উচ্ছ্বাস = উৎ + শ্বাস; উজ্জ্বল = উৎ + জ্বল।",
+        "নিপাতনে সিদ্ধ স্বর: গবাক্ষ, কুলটা, প্রৌঢ়, অন্যান্য, মার্তণ্ড।",
+        "নিপাতনে সিদ্ধ ব্যঞ্জন: আশ্চর্য, বৃহস্পতি, বনস্পতি, মনীষা, পরস্পর, ষোড়শ।",
+        "শীতার্ত = শীত + ঋত (আর্ হয়)।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: বাংলা ব্যাকরণ ও নির্মিতি (NCTB) — সন্ধি অধ্যায়",
+        "বাংলা একাডেমি: প্রমিত বাংলা ভাষার ব্যাকরণ",
+        "একাদশ-দ্বাদশ শ্রেণি: বাংলা (NCTB) — ব্যাকরণ অংশ"
+      ]
+    },
+    {
+      "key": "english",
+      "title": "ইংরেজি",
+      "topic": "Tense ও Sequence of Tense",
+      "summary": "১২টি Tense-এর গঠন ও সময়সূচক শব্দ (Time Markers) এবং Sequence of Tense-এর যাবতীয় নিয়মাবলি ও ব্যতিক্রম।",
+      "notes": [
+        {
+          "id": "w3-en-n1",
+          "type": "heading",
+          "content": "১. Tense চেনার Time Markers ও গঠন"
+        },
+        {
+          "id": "w3-en-x01",
+          "type": "table",
+          "title": "১২টি Tense-এর গঠন (Affirmative)",
+          "headers": [
+            "Tense",
+            "Present",
+            "Past",
+            "Future"
+          ],
+          "rows": [
+            [
+              "Indefinite",
+              "V1 (s/es)",
+              "V2",
+              "shall/will + V1"
+            ],
+            [
+              "Continuous",
+              "am/is/are + V-ing",
+              "was/were + V-ing",
+              "shall/will be + V-ing"
+            ],
+            [
+              "Perfect",
+              "have/has + V3",
+              "had + V3",
+              "shall/will have + V3"
+            ],
+            [
+              "Perfect Continuous",
+              "have/has been + V-ing",
+              "had been + V-ing",
+              "shall/will have been + V-ing"
+            ]
+          ]
+        },
+        {
+          "id": "w3-en-n2",
+          "type": "table",
+          "title": "গুরুত্বপূর্ণ Tense ও Time Markers ছক",
+          "headers": [
+            "Tense",
+            "মূল গঠন",
+            "চেনার শব্দ (Markers)"
+          ],
+          "rows": [
+            [
+              "Present Indefinite",
+              "Subject + V1 (s/es)",
+              "always, often, usually, daily, every day, universal truth"
+            ],
+            [
+              "Present Continuous",
+              "am/is/are + V-ing",
+              "now, at this moment, at present, currently"
+            ],
+            [
+              "Present Perfect",
+              "have/has + V3",
+              "just, just now, already, yet, ever, lately, recently"
+            ],
+            [
+              "Present Perfect Cont.",
+              "have/has been + V-ing",
+              "since + নির্দিষ্ট সময়, for + সময়ের ব্যাপ্তি"
+            ],
+            [
+              "Past Indefinite",
+              "Subject + V2",
+              "yesterday, ago, long since, last night/week/year"
+            ],
+            [
+              "Past Perfect",
+              "had + V3",
+              "before-এর পূর্বে ও after-এর পরে বসে"
+            ],
+            [
+              "Future Perfect",
+              "will/shall have + V3",
+              "by this time, by next month/year"
+            ]
+          ]
+        },
+        {
+          "id": "w3-en-x02",
+          "type": "callout",
+          "variant": "rule",
+          "title": "নিয়ম: Since ও For",
+          "content": "Since + নির্দিষ্ট সময়ের শুরু (Friday, morning, 2010)। For + সময়ের ব্যাপ্তি (three months, two years)। দুটোর সাথেই Present Perfect বা Present Perfect Continuous বসে। যেমন: He has been ill since Friday; Julia has been ill for three months."
+        },
+        {
+          "id": "w3-en-x03",
+          "type": "example",
+          "title": "উদাহরণ: Since → Ago রূপান্তর",
+          "content": "\"It is two years since he died.\" বাক্যটি Past Indefinite-এ লিখুন।",
+          "items": [
+            "Since-এর পরে Past Indefinite (died) থাকলে মূল ঘটনা Past।",
+            "সময়ের পরিমাণ + ago ব্যবহার করে লিখুন।"
+          ],
+          "answer": "He died two years ago."
+        },
+        {
+          "id": "w3-en-x04",
+          "type": "example",
+          "title": "উদাহরণ: Tense চেনা",
+          "content": "নিচের বাক্যের Tense কী? \"My uncle arrived while I was cooking the dinner.\"",
+          "items": [
+            "while-এর পরের অংশ was cooking: Past Continuous (চলমান কাজ)।",
+            "arrived: Past Indefinite (হঠাৎ ঘটা কাজ)।"
+          ],
+          "answer": "Past Continuous + Past Indefinite (একই সময়ে দুটি কাজ)"
+        },
+        {
+          "id": "w3-en-n3",
+          "type": "heading",
+          "content": "২. Sequence of Tense-এর সোনালি নিয়মাবলি"
+        },
+        {
+          "id": "w3-en-n4",
+          "type": "bullets",
+          "title": "পরীক্ষায় সবচেয়ে বেশি আসা ৬টি Sequence of Tense রুলস",
+          "items": [
+            "Principal Clause Past Tense হলে Subordinate Clause-ও Past Tense হয়। ব্যতিক্রম: চিরন্তন সত্য (Universal Truth) বা অভ্যাসগত কর্ম হলে Subordinate Clause Present Indefinite হয়।",
+            "Since-এর পূর্বের অংশ Present Indefinite বা Present Perfect হলে পরের অংশ Past Indefinite (V2) হয়; আর পূর্বের অংশ Past Indefinite হলে পরের অংশ Past Perfect (had + V3) হয়।",
+            "As if / As though-এর পূর্বে Present থাকলে পরে Past Indefinite (be verb হলে সর্বদা were); পূর্বে Past থাকলে পরে Past Perfect (had + V3) হয়।",
+            "No sooner had ... than, Scarcely had ... when, Hardly had ... when/before — প্রথম অংশে V3 এবং দ্বিতীয় অংশে Past Indefinite (V2) বসে।",
+            "It is high time / It is time + Subject + V2 (যেমন: It is high time we changed our habits)।",
+            "Lest-এর পর সর্বদা Subject + should/might + V1 বসে (যেমন: Walk fast lest you should miss the train)।"
+          ]
+        },
+        {
+          "id": "w3-en-x05",
+          "type": "bullets",
+          "title": "আরও গুরুত্বপূর্ণ Sequence ও Conditional নিয়ম",
+          "items": [
+            "While / When + Past Continuous, মূল কাজ Past Indefinite: My uncle arrived while I was cooking.",
+            "As soon as / As + Past Indefinite: I opened the door as soon as I heard the bell.",
+            "After-এর পরে Past Perfect বা Past Indefinite; Before-এর আগে Past Perfect: She told me his name after he had left.",
+            "Conditional Type 1: If + Present Indefinite, shall/will + V1 (সম্ভাব্য)।",
+            "Conditional Type 2: If + Past Indefinite (were), would + V1 (অসম্ভাব্য বর্তমান)।",
+            "Conditional Type 3: If + had + V3, would have + V3 (অতীতের অবাস্তব)।",
+            "Wish (বর্তমান): I wish I were a king। Wish (অতীত): I wish I had known।",
+            "Would rather / It is time + Subject + V2।"
+          ]
+        },
+        {
+          "id": "w3-en-n5",
+          "type": "callout",
+          "variant": "rule",
+          "title": "গুরুত্বপূর্ণ নিয়ম: Before ও After",
+          "content": "Past Perfect Tense-এ 'before'-এর পূর্বে Past Perfect (had + V3) এবং পরে Past Indefinite (V2) বসে। অপরদিকে 'after'-এর পূর্বে Past Indefinite (V2) এবং পরে Past Perfect (had + V3) বসে। যেমন: The patient had died before the doctor came."
+        },
+        {
+          "id": "w3-en-n6",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষার ফাঁদ: Yesterday ও Just এর ব্যবহার",
+          "content": "বাক্যে 'yesterday, ago, last night' থাকলে কখনোই Present Perfect (have/has + V3) হবে না, অবশ্যই Past Indefinite (V2) হবে। আবার 'just, already, recently, yet' থাকলে Present Perfect (have/has + V3) হবে।"
+        },
+        {
+          "id": "w3-en-x06",
+          "type": "callout",
+          "variant": "trap",
+          "title": "সাবধান: Since-এর পরের Tense",
+          "content": "Since-এর আগে Present Perfect থাকলে পরে Past Indefinite: Many years have passed since I met him। কিন্তু Since-এর পর সময় (since Friday) থাকলে কোনো Verb নেই। অপশনে \"have met\" ও \"had met\" ফাঁদ হিসেবে আসে।"
+        },
+        {
+          "id": "w3-en-x07",
+          "type": "example",
+          "title": "উদাহরণ: As if বাক্য",
+          "content": "He talks as if he ___ everything. (know)",
+          "items": [
+            "As if-এর পূর্বে Present (talks) থাকলে পরে Past Indefinite।",
+            "Be verb হলে সব Person-এ were।"
+          ],
+          "answer": "He talks as if he knew everything."
+        },
+        {
+          "id": "w3-en-x08",
+          "type": "example",
+          "title": "উদাহরণ: Future Perfect",
+          "content": "By next December, we ___ here for five years. (live)",
+          "items": [
+            "By + ভবিষ্যৎ সময় = Future Perfect।",
+            "সময়ের ব্যাপ্তি (for five years) থাকলে Future Perfect বা Future Perfect Continuous।"
+          ],
+          "answer": "will have lived (বা will have been living)"
+        },
+        {
+          "id": "w3-en-x09",
+          "type": "qa",
+          "title": "এক নজরে: Tense",
+          "pairs": [
+            {
+              "q": "Since + Point of time",
+              "a": "Since morning, since 2010"
+            },
+            {
+              "q": "For + Period of time",
+              "a": "For three months"
+            },
+            {
+              "q": "Yesterday/ago/last night-এ Tense",
+              "a": "Past Indefinite (Present Perfect নয়)"
+            },
+            {
+              "q": "Just, already, yet-এ Tense",
+              "a": "Present Perfect"
+            },
+            {
+              "q": "No sooner had ... ",
+              "a": "than"
+            },
+            {
+              "q": "Hardly/Scarcely had ... ",
+              "a": "when / before"
+            },
+            {
+              "q": "Lest-এর পর",
+              "a": "should / might + V1"
+            },
+            {
+              "q": "It is high time",
+              "a": "Subject + V2"
+            },
+            {
+              "q": "I wish I ___ a king",
+              "a": "were"
+            },
+            {
+              "q": "If I were you ...",
+              "a": "would + V1"
+            },
+            {
+              "q": "Universal truth-এর Tense",
+              "a": "Present Indefinite (Principal Past হলেও)"
+            },
+            {
+              "q": "By next year ...",
+              "a": "Future Perfect"
+            },
+            {
+              "q": "As if (Present-এর পরে)",
+              "a": "Past Indefinite"
+            },
+            {
+              "q": "After he ___",
+              "a": "had left"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w3-en-new05",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "She told me his name after he ___.",
+          "options": {
+            "ক": "left",
+            "খ": "has left",
+            "গ": "has been leaving",
+            "ঘ": "had left"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "After-এর আগে Past Indefinite (told) থাকলে পরে Past Perfect (had left)। জেনে রাখুন: Before-এর ক্ষেত্রে উল্টো।",
+          "examOrg": "DNC Senior Staff Nurse",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Sequence of Tense",
+          "source": "https://sattacademy.com/all-mcq/tense"
+        },
+        {
+          "id": "w3-en-new06",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "As the sun ___, I decided to go out.",
+          "options": {
+            "ক": "shines",
+            "খ": "shine",
+            "গ": "was shining",
+            "ঘ": "has shone"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Decided অতীতের ঘটনা, তাই Subordinate clause Past Continuous (was shining) চলমান অবস্থা বোঝায়।",
+          "examOrg": "EED SAE (Civil)",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Sequence of Tense",
+          "source": "https://sattacademy.com/all-mcq/tense"
+        },
+        {
+          "id": "w3-en-new03",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "My uncle arrived while I ___ the dinner.",
+          "options": {
+            "ক": "would cook",
+            "খ": "had cooked",
+            "গ": "cook",
+            "ঘ": "was cooking"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "While-এর সাথে চলমান কাজ বোঝাতে Past Continuous (was cooking), আর হঠাৎ কাজ Past Indefinite (arrived)। জেনে রাখুন: while দুটি কাজের সমান্তরালতা বোঝায়।",
+          "examOrg": "BR Booking Assistant",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Sequence of Tense",
+          "source": "https://sattacademy.com/all-mcq/tense"
+        },
+        {
+          "id": "w3-en-new04",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "I opened the door as soon as I ___ the bell.",
+          "options": {
+            "ক": "have heard",
+            "খ": "heard",
+            "গ": "was hearing",
+            "ঘ": "am heard"
+          },
+          "correctAnswer": "খ",
+          "explanation": "As soon as-এর সাথে Principal clause Past হলে Subordinate clause Past Indefinite (heard)। জেনে রাখুন: as soon as = No sooner ... than-এর সমার্থক।",
+          "examOrg": "BR Booking Assistant",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Sequence of Tense",
+          "source": "https://sattacademy.com/all-mcq/tense"
+        },
+        {
+          "id": "w3-en-03",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "Many years have passed since I ___ him last.",
+          "options": {
+            "ক": "meet",
+            "খ": "met",
+            "গ": "had met",
+            "ঘ": "have met"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Since'-এর পূর্বের clause Present Perfect (have passed) হলে পরের clause Past Indefinite (met) হয়।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Sequence of Tense"
+        },
+        {
+          "id": "w3-en-05",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "He talks as if he ___ everything.",
+          "options": {
+            "ক": "knows",
+            "খ": "knew",
+            "গ": "had known",
+            "ঘ": "has known"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'As if'-এর পূর্বের অংশ Present Indefinite (talks) হলে পরের অংশ Past Indefinite (knew) হয়।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Sequence of Tense"
+        },
+        {
+          "id": "w3-en-01",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "He said that the earth ___ round the sun.",
+          "options": {
+            "ক": "moved",
+            "খ": "moves",
+            "গ": "had moved",
+            "ঘ": "was moving"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Principal Clause Past Tense হলেও Subordinate Clause চিরন্তন সত্য (Universal Truth) হলে তা Present Indefinite Tense হয়।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "Sequence of Tense"
+        },
+        {
+          "id": "w3-en-02",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "It is high time we ___ our eating habits.",
+          "options": {
+            "ক": "change",
+            "খ": "changed",
+            "গ": "have changed",
+            "ঘ": "will change"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'It is high time' এবং 'It is time'-এর পর Subject থাকলে পরবর্তী Verb-টি Past Indefinite (V2) হয়।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "Sequence of Tense"
+        },
+        {
+          "id": "w3-en-06",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "The patient had died before the doctor ___.",
+          "options": {
+            "ক": "comes",
+            "খ": "had come",
+            "গ": "came",
+            "ঘ": "was coming"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'Before'-এর পূর্বে Past Perfect (had died) থাকলে পরে Past Indefinite (came) বসে।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "Sequence of Tense"
+        },
+        {
+          "id": "w3-en-04",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "No sooner had we reached the station ___ the train left.",
+          "options": {
+            "ক": "when",
+            "খ": "then",
+            "গ": "than",
+            "ঘ": "before"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'No sooner had'-এর সাথে Correlative Conjunction হিসেবে সর্বদা 'than' বসে (when বা then নয়)।",
+          "examOrg": "৪৩তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "Sequence of Tense"
+        },
+        {
+          "id": "w3-en-10",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "Walk fast lest you ___ miss the bus.",
+          "options": {
+            "ক": "will",
+            "খ": "can",
+            "গ": "should",
+            "ঘ": "shall"
+          },
+          "correctAnswer": "গ",
+          "explanation": "বাক্যে 'lest' (পাছে ভয় হয়) থাকলে এর পরবর্তী clause-এ Subject-এর পর 'should' অথবা 'might' + V1 বসে।",
+          "examOrg": "১৬তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2020,
+          "subtopic": "Sequence of Tense"
+        },
+        {
+          "id": "w3-en-new01",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "He has been ill ____ Friday last.",
+          "options": {
+            "ক": "In",
+            "খ": "From",
+            "গ": "On",
+            "ঘ": "Since"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Friday last একটি নির্দিষ্ট সময়ের বিন্দু; তাই Present Perfect Continuous-এর সাথে Since বসে। জেনে রাখুন: ব্যাপ্তি হলে for।",
+          "examOrg": "Petrobangla Sub-Assistant Engineer",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Since ও For",
+          "source": "https://sattacademy.com/all-mcq/tense"
+        },
+        {
+          "id": "w3-en-new02",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "Julia has been ill ___ three months.",
+          "options": {
+            "ক": "since",
+            "খ": "for",
+            "গ": "about",
+            "ঘ": "in"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Three months সময়ের ব্যাপ্তি, তাই for। জেনে রাখুন: since + শুরুর সময় (since March)।",
+          "examOrg": "BNCC Office Assistant",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Since ও For",
+          "source": "https://sattacademy.com/all-mcq/tense"
+        },
+        {
+          "id": "w3-en-07",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "It has been raining ___ morning.",
+          "options": {
+            "ক": "for",
+            "খ": "from",
+            "গ": "since",
+            "ঘ": "by"
+          },
+          "correctAnswer": "গ",
+          "explanation": "নির্দিষ্ট সময় বা শুরুর সময় (Point of time, যেমন morning, Monday, 2010) বোঝালে Present Perfect Continuous Tense-এ 'since' বসে।",
+          "examOrg": "অর্থ মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "Since ও For"
+        },
+        {
+          "id": "w3-en-08",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "I wish I ___ a king.",
+          "options": {
+            "ক": "am",
+            "খ": "was",
+            "গ": "were",
+            "ঘ": "had been"
+          },
+          "correctAnswer": "গ",
+          "explanation": "অবাস্তব কল্পনা বা ইচ্ছা প্রকাশে 'wish'-এর পর Subject যাই হোক না কেন, be verb হিসেবে সর্বদা 'were' বসে।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "Conditional ও Wish"
+        },
+        {
+          "id": "w3-en-new07",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "If I ___ you, I would accept the offer.",
+          "options": {
+            "ক": "am",
+            "খ": "was",
+            "গ": "were",
+            "ঘ": "had been"
+          },
+          "correctAnswer": "গ",
+          "explanation": "অবাস্তব বর্তমান শর্তে (Type 2) সব Subject-এর সাথে were বসে। জেনে রাখুন: Type 3-এ If + had + V3।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Conditional ও Wish"
+        },
+        {
+          "id": "w3-en-09",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "By next December, we ___ here for five years.",
+          "options": {
+            "ক": "will live",
+            "খ": "have lived",
+            "গ": "will have lived",
+            "ঘ": "lived"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ভবিষ্যতের কোনো নির্দিষ্ট সময়ের মধ্যে কোনো কাজ সম্পন্ন হয়ে থাকবে বোঝালে (by next December) Future Perfect Tense (will have + V3) হয়।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2022,
+          "subtopic": "Tense চেনা ও ব্যবহার"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষার ইংরেজি অংশে Tense ও Sequence of Tense থেকে সাধারণত ২–৪টি প্রশ্ন আসে। Since/For, As if/Wish, No sooner/Hardly, Universal Truth এবং Before/After সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "Tense ১২টি: ৩ কাল × ৪ রূপ (Indefinite, Continuous, Perfect, Perfect Continuous)।",
+        "Yesterday, ago, last night → Past Indefinite।",
+        "Just, already, yet, ever, recently → Present Perfect।",
+        "Since + point of time; For + period of time।",
+        "Principal Past হলে Subordinate Past; ব্যতিক্রম: Universal Truth।",
+        "Before-এর আগে Past Perfect, পরে Past Indefinite; After উল্টো।",
+        "No sooner had ... than; Hardly/Scarcely had ... when।",
+        "As if/As though + Past Indefinite (be হলে were)।",
+        "It is (high) time + Subject + V2।",
+        "Lest + Subject + should/might + V1।",
+        "Wish + were; অতীতের wish-এ had + V3।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: English for Today (NCTB) — Tense অংশ",
+        "Wren & Martin: High School English Grammar and Composition — Verb, Tense",
+        "একাদশ-দ্বাদশ শ্রেণি: English for Today (NCTB)"
+      ]
+    },
+    {
+      "key": "math",
+      "title": "গণিত",
+      "topic": "ঐকিক নিয়ম ও গড়",
+      "summary": "জন-দিন-ঘণ্টা সংক্রান্ত ঐকিক নিয়ম, ক ও খ-এর কাজ, ছাত্রাবাসের খাদ্য মজুদ এবং গড় ও ক্রমিক সংখ্যার গড় নির্ণয়ের শর্টকাট সূত্র।",
+      "notes": [
+        {
+          "id": "w3-ma-n1",
+          "type": "heading",
+          "content": "১. ঐকিক নিয়মের শর্টকাট সূত্রাবলি"
+        },
+        {
+          "id": "w3-ma-x01",
+          "type": "table",
+          "title": "ঐকিক নিয়মের দুই ধরন",
+          "headers": [
+            "ধরন",
+            "পরিচয়",
+            "পদ্ধতি"
+          ],
+          "rows": [
+            [
+              "সরল (সমানুপাত)",
+              "একটি রাশি বাড়লে অপরটিও বাড়ে",
+              "এক এককের মান বের করে গুণ (যেমন: ৮টি কলম ৯৬ টাকা → ১টি = ১২ টাকা)"
+            ],
+            [
+              "ব্যস্ত (ব্যস্তানুপাত)",
+              "একটি বাড়লে অপরটি কমে",
+              "গুণফল স্থির: জন × দিন = ধ্রুবক"
+            ]
+          ]
+        },
+        {
+          "id": "w3-ma-n2",
+          "type": "table",
+          "title": "ঐকিক নিয়মের দ্রুত সমাধানের সূত্র",
+          "headers": [
+            "অঙ্কের ধরন",
+            "শর্টকাট সূত্র",
+            "উদাহরণ প্রয়োগ"
+          ],
+          "rows": [
+            [
+              "জন ও দিন (কাজের পরিমাণ সমান)",
+              "M1 × D1 = M2 × D2",
+              "১৫ জন × ২০ দিন = ২৫ জন × D2 => D2 = ১২"
+            ],
+            [
+              "জন, দিন ও ঘণ্টা",
+              "M1 × D1 × H1 = M2 × D2 × H2",
+              "উভয় পাশ সমান করে অজানা মান নির্ণয়"
+            ],
+            [
+              "ছাত্রাবাস/দুর্গের খাদ্য মজুদ",
+              "D = (M1 × অবশিষ্ট দিন) ÷ নতুন লোকসংখ্যা",
+              "অবশিষ্ট দিন = মোট দিন - অতিবাহিত দিন"
+            ],
+            [
+              "দুজন একত্রে কাজ করা",
+              "একত্রে দিন = (ক × খ) ÷ (ক + খ)",
+              "ক=১০, খ=১৫ হলে, (১০×১৫)÷২৫ = ৬ দিন"
+            ],
+            [
+              "একজন একা কাজ করা",
+              "একা দিন = (একত্রে × অপরজন) ÷ (অপরজন - একত্রে)",
+              "একত্রে=১২, ক=২০ হলে, (১২×২০)÷৮ = ৩০ দিন"
+            ]
+          ]
+        },
+        {
+          "id": "w3-ma-x02",
+          "type": "example",
+          "title": "উদাহরণ: সরল ঐকিক",
+          "content": "৮টি কলমের দাম ৯৬ টাকা হলে ১৫টি কলমের দাম কত?",
+          "items": [
+            "১টি কলমের দাম = ৯৬ ÷ ৮ = ১২ টাকা",
+            "১৫টি = ১২ × ১৫"
+          ],
+          "answer": "১৮০ টাকা"
+        },
+        {
+          "id": "w3-ma-x03",
+          "type": "example",
+          "title": "উদাহরণ: ব্যস্ত ঐকিক",
+          "content": "১২ জন লোক একটি কাজ ১৫ দিনে করলে ১৮ জন লোক কত দিনে করবে?",
+          "items": [
+            "সূত্র: M1 × D1 = M2 × D2",
+            "১২ × ১৫ = ১৮ × D2 ⇒ D2 = ১৮০ ÷ ১৮"
+          ],
+          "answer": "১০ দিন"
+        },
+        {
+          "id": "w3-ma-x04",
+          "type": "example",
+          "title": "উদাহরণ: আয় ও দিন",
+          "content": "১২ জন শ্রমিক ৩ দিনে ৭২০ টাকা আয় করে। ৯ জন শ্রমিক একই টাকা আয় করতে কত দিন লাগবে?",
+          "items": [
+            "মোট শ্রম-দিন = ১২ × ৩ = ৩৬",
+            "৯ জনের দিন = ৩৬ ÷ ৯"
+          ],
+          "answer": "৪ দিন"
+        },
+        {
+          "id": "w3-ma-x05",
+          "type": "example",
+          "title": "উদাহরণ: তিনজন একত্রে কাজ",
+          "content": "ক একা ১০ দিনে, খ ১৫ দিনে এবং গ ৩০ দিনে একটি কাজ করতে পারে। তিনজন একত্রে কত দিনে করবে?",
+          "items": [
+            "১ দিনে মোট কাজ = ১/১০ + ১/১৫ + ১/৩০",
+            "= (৩ + ২ + ১)/৩০ = ৬/৩০ = ১/৫",
+            "অতএব লাগবে ৫ দিন"
+          ],
+          "answer": "৫ দিন"
+        },
+        {
+          "id": "w3-ma-x06",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট: কাজের অঙ্কে ল.সা.গু ধরুন",
+          "content": "মোট কাজকে প্রতিজনের দিনের ল.সা.গু ধরুন। উপরের উদাহরণে ল.সা.গু(১০, ১৫, ৩০) = ৩০ একক কাজ। ক ৩, খ ২, গ ১ একক প্রতিদিন; একত্রে ৬ একক; ৩০ ÷ ৬ = ৫ দিন।"
+        },
+        {
+          "id": "w3-ma-x07",
+          "type": "callout",
+          "variant": "trap",
+          "title": "সাবধান: সরল না ব্যস্ত",
+          "content": "\"বেশি লোক, কম সময়\" ব্যস্ত ঐকিক (গুণ করে সমান)। \"বেশি জিনিস, বেশি দাম\" সরল (ভাগ করে এক একক)। ভুল পদ্ধতি বেছে নিলে উত্তর উল্টো হয়।"
+        },
+        {
+          "id": "w3-ma-n5",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট: ছাত্রাবাসে লোক আসা বা চলে যাওয়ার অঙ্ক",
+          "content": "যে কয়দিন খাওয়া শেষ হয়েছে, প্রথমেই মোট দিন থেকে তা বিয়োগ করে 'অবশিষ্ট দিন' বের করুন। এরপর (আগের লোক × অবশিষ্ট দিন) ÷ (নতুন মোট লোক) করলেই উত্তর ৫ সেকেন্ডে বের হয়ে যাবে!"
+        },
+        {
+          "id": "w3-ma-x08",
+          "type": "qa",
+          "title": "এক নজরে: ঐকিক নিয়ম ও কাজ",
+          "pairs": [
+            {
+              "q": "দুজনে একত্রে কাজ (ক, খ দিন)",
+              "a": "ক × খ ÷ (ক + খ)"
+            },
+            {
+              "q": "একত্রে ১২ দিন, ক একা ২০ দিন হলে খ একা",
+              "a": "৩০ দিন"
+            },
+            {
+              "q": "১৫ জন ২০ দিনে করলে ২৫ জন",
+              "a": "১২ দিন"
+            },
+            {
+              "q": "জন × দিন × ঘণ্টা",
+              "a": "ধ্রুবক (একই কাজে)"
+            },
+            {
+              "q": "খাদ্য মজুদের অঙ্কে প্রথম ধাপ",
+              "a": "অবশিষ্ট দিন বের করা"
+            },
+            {
+              "q": "৪০ জনের ৩০ দিনের খাদ্য; ১০ দিন পর ১০ জন যোগ",
+              "a": "১৬ দিন"
+            }
+          ]
+        },
+        {
+          "id": "w3-ma-n3",
+          "type": "heading",
+          "content": "২. গড় (Average) নির্ণয়ের প্রয়োজনীয় সূত্র"
+        },
+        {
+          "id": "w3-ma-n4",
+          "type": "bullets",
+          "title": "গড় সংক্রান্ত মৌলিক সূত্র ও টেকনিক",
+          "items": [
+            "গড় = রাশিগুলোর সমষ্টি ÷ রাশির সংখ্যা; সুতরাং সমষ্টি = গড় × রাশির সংখ্যা।",
+            "ধারাবাহিক বা সমান্তর ধারার (যেমন: ১, ২, ৩... বা ২, ৪, ৬...) গড় = (১ম পদ + শেষ পদ) ÷ ২।",
+            "ক্রমিক বিজোড় সংখ্যার ক্ষেত্রে মধ্যম সংখ্যাটিই গড় হয় (যেমন: ৫টি ক্রমিক সংখ্যার গড় ২০ হলে মধ্যম বা ৩য় সংখ্যাটি ২০)।",
+            "কেউ চলে গিয়ে নতুন একজন আসায় গড় বাড়লে: নতুনের বয়স/ওজন = প্রস্থানের ওজন + (মোট সংখ্যা × গড় বৃদ্ধি)।"
+          ]
+        },
+        {
+          "id": "w3-ma-x09",
+          "type": "table",
+          "title": "গড় সংক্রান্ত সূত্র ছক",
+          "headers": [
+            "পরিস্থিতি",
+            "সূত্র",
+            "উদাহরণ"
+          ],
+          "rows": [
+            [
+              "ভারযুক্ত গড়",
+              "(n₁a₁ + n₂a₂) ÷ (n₁ + n₂)",
+              "২০ জনের গড় ৫০, ৩০ জনের গড় ৬০ → ৫৬"
+            ],
+            [
+              "সমান দূরত্বে গড় গতি",
+              "২ab ÷ (a + b)",
+              "৩০ ও ২০ কিমি/ঘণ্টা → ২৪"
+            ],
+            [
+              "প্রথম n স্বাভাবিক সংখ্যার যোগফল",
+              "n(n + ১) ÷ ২",
+              "১ থেকে ১০০ → ৫০৫০"
+            ],
+            [
+              "প্রথম n স্বাভাবিক সংখ্যার গড়",
+              "(n + ১) ÷ ২",
+              "১ থেকে ৪৯ → ২৫"
+            ],
+            [
+              "প্রথম n বিজোড় সংখ্যার যোগফল",
+              "n²",
+              "প্রথম ১০টি → ১০০"
+            ]
+          ]
+        },
+        {
+          "id": "w3-ma-x10",
+          "type": "example",
+          "title": "উদাহরণ: ভারযুক্ত গড়",
+          "content": "একটি শ্রেণিতে ২০ জন ছাত্রের গড় নম্বর ৫০ এবং ৩০ জন ছাত্রের গড় নম্বর ৬০। ৫০ জনের গড় নম্বর কত?",
+          "items": [
+            "মোট নম্বর = ২০ × ৫০ + ৩০ × ৬০ = ১০০০ + ১৮০০ = ২৮০০",
+            "গড় = ২৮০০ ÷ ৫০"
+          ],
+          "answer": "৫৬"
+        },
+        {
+          "id": "w3-ma-x11",
+          "type": "example",
+          "title": "উদাহরণ: গড় গতি",
+          "content": "যাওয়ার সময় গতি ৩০ কিমি/ঘণ্টা এবং ফেরার সময় ২০ কিমি/ঘণ্টা (একই পথ)। সম্পূর্ণ যাত্রায় গড় গতি কত?",
+          "items": [
+            "গড় গতি = ২ × ৩০ × ২০ ÷ (৩০ + ২০) = ১২০০ ÷ ৫০"
+          ],
+          "answer": "২৪ কিমি/ঘণ্টা (পাটিগণিতের গড় ২৫ নয়)"
+        },
+        {
+          "id": "w3-ma-x12",
+          "type": "example",
+          "title": "উদাহরণ: ক্রমিক সংখ্যার গড়",
+          "content": "৫টি ক্রমিক জোড় সংখ্যার গড় ২৪ হলে ক্ষুদ্রতম সংখ্যা কত?",
+          "items": [
+            "ক্রমিক সংখ্যা বিজোড় সংখ্যক হলে গড় = মধ্যম সংখ্যা = ২৪",
+            "মধ্যম ২৪ হলে সংখ্যাগুলো: ২০, ২২, ২৪, ২৬, ২৮"
+          ],
+          "answer": "২০"
+        },
+        {
+          "id": "w3-ma-x13",
+          "type": "example",
+          "title": "উদাহরণ: বাদ দিয়ে যোগ করে গড়",
+          "content": "১০টি সংখ্যার যোগফল ৪৬২। প্রথম ৪টির গড় ৫২ এবং শেষ ৫টির গড় ৩৮ হলে ৫ম সংখ্যা কত?",
+          "items": [
+            "প্রথম ৪টির যোগফল = ৪ × ৫২ = ২০৮",
+            "শেষ ৫টির যোগফল = ৫ × ৩৮ = ১৯০",
+            "৫ম সংখ্যা = ৪৬২ − ২০৮ − ১৯০"
+          ],
+          "answer": "৬৪"
+        },
+        {
+          "id": "w3-ma-x14",
+          "type": "callout",
+          "variant": "rule",
+          "title": "নিয়ম: গড়ের সমস্যায় প্রথম কাজ",
+          "content": "সবসময় আগে গড় থেকে সমষ্টি বের করুন (গড় × সংখ্যা)। এরপর সমষ্টির যোগ-বিয়োগ করুন। শেষে প্রয়োজন হলে আবার ভাগ দিন।"
+        },
+        {
+          "id": "w3-ma-x15",
+          "type": "callout",
+          "variant": "trap",
+          "title": "সাবধান: লিপ ইয়ার ও দিনসংখ্যা",
+          "content": "দৈনিক গড় থেকে মাসের মোট বের করতে মাসের দিনসংখ্যা লাগে। ২০০০ সালের ফেব্রুয়ারি ২৯ দিনের (লিপ ইয়ার), তাই ০.৫৫ × ২৯ = ১৫.৯৫। ১৯০০ লিপ ইয়ার নয়। লিপ ইয়ার = ৪ দ্বারা বিভাজ্য, কিন্তু শতাব্দীর বছর হলে ৪০০ দ্বারা বিভাজ্য।"
+        },
+        {
+          "id": "w3-ma-x16",
+          "type": "qa",
+          "title": "এক নজরে: গড়",
+          "pairs": [
+            {
+              "q": "১ থেকে ৪৯ পর্যন্ত গড়",
+              "a": "২৫"
+            },
+            {
+              "q": "প্রথম ১০টি স্বাভাবিক সংখ্যার গড়",
+              "a": "৫.৫"
+            },
+            {
+              "q": "তিনটি ক্রমিক সংখ্যার গুণফল যোগফলের ৫ গুণ হলে গড়",
+              "a": "৪ (৩, ৪, ৫)"
+            },
+            {
+              "q": "পিতা-মাতার গড় ৪০, তিনজনের গড় ৩২ হলে পুত্রের বয়স",
+              "a": "১৬ বছর"
+            },
+            {
+              "q": "পিতা-মাতা-পুত্রের গড় ৩৭, পিতা-পুত্রের গড় ৩৫ হলে মাতার বয়স",
+              "a": "৪১ বছর"
+            },
+            {
+              "q": "যে সংখ্যা ৩০১ থেকে যত বড়, ৩৮১ থেকে তত ছোট",
+              "a": "৩৪১ (মধ্যবিন্দু)"
+            },
+            {
+              "q": "৫টি সংখ্যার গড় ৪০, ৬ষ্ঠ যোগে ৪৫ হলে ৬ষ্ঠ",
+              "a": "৭০"
+            },
+            {
+              "q": "সমান দূরত্বে গড় গতি",
+              "a": "২ab ÷ (a + b)"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w3-ma-new01",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "১২ জন শ্রমিক ৩ দিনে ৭২০ টাকা আয় করে। তবে ৯ জন শ্রমিক সমপরিমাণ টাকা আয় করবে —",
+          "options": {
+            "ক": "৫ দিনে",
+            "খ": "৩ দিনে",
+            "গ": "৬ দিনে",
+            "ঘ": "৪ দিনে"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "১২ × ৩ = ৩৬ শ্রম-দিন; ৯ জনের জন্য ৩৬ ÷ ৯ = ৪ দিন। জেনে রাখুন: একই আয়ের জন্য জন × দিন স্থির।",
+          "examOrg": "8th NTRCA Institution Head",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2026,
+          "subtopic": "ঐকিক নিয়ম",
+          "source": "https://sattacademy.com/all-mcq/ঐকিক-নিয়ম-unitary-method"
+        },
+        {
+          "id": "w3-ma-04",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "একটি দুর্গে ৫০০ জন সৈন্যের ২০ দিনের খাদ্য ছিল। ৫ দিন পর ২০০ জন সৈন্য চলে গেলে বাকি খাদ্যে অবশিষ্ট সৈন্যদের আর কত দিন চলবে?",
+          "options": {
+            "ক": "২০ দিন",
+            "খ": "২২ দিন",
+            "গ": "২৫ দিন",
+            "ঘ": "৩০ দিন"
+          },
+          "correctAnswer": "গ",
+          "explanation": "৫ দিন পর ৫০০ জনের খাদ্য বাকি ছিল (২০ - ৫) = ১৫ দিনের। ২০০ জন চলে যাওয়ায় অবশিষ্ট সৈন্য = ৫০০ - ২০০ = ৩০০ জন। নির্ণেয় দিন = (৫০০ × ১৫) ÷ ৩০০ = ২৫ দিন।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ঐকিক নিয়ম"
+        },
+        {
+          "id": "w3-ma-03",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "একটি ছাত্রাবাসে ৪০ জন ছাত্রের ৩০ দিনের খাদ্য মজুদ আছে। ১০ দিন পর আরও ১০ জন ছাত্র আসলে অবশিষ্ট খাদ্যে তাদের কত দিন চলবে?",
+          "options": {
+            "ক": "১২ দিন",
+            "খ": "১৫ দিন",
+            "গ": "১৬ দিন",
+            "ঘ": "২০ দিন"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১০ দিন পর ৪০ জনের খাদ্য বাকি থাকে (৩০ - ১০) = ২০ দিনের। নতুন ছাত্র আসায় মোট ছাত্র = ৪০ + ১০ = ৫০ জন। নির্ণেয় দিন = (৪০ × ২০) ÷ ৫০ = ১৬ দিন।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "ঐকিক নিয়ম"
+        },
+        {
+          "id": "w3-ma-02",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "১২ জন শ্রমিক দৈনিক ৮ ঘণ্টা কাজ করে একটি কাজ ১০ দিনে শেষ করে। ১৬ জন শ্রমিক দৈনিক ৬ ঘণ্টা কাজ করলে কাজটি কত দিনে শেষ হবে?",
+          "options": {
+            "ক": "৮ দিনে",
+            "খ": "১০ দিনে",
+            "গ": "১২ দিনে",
+            "ঘ": "১৪ দিনে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "M1 × H1 × D1 = M2 × H2 × D2 => ১২ × ৮ × ১০ = ১৬ × ৬ × D2 => ৯৬০ = ৯৬ × D2 => D2 = ১০ দিন।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "সময় ও কাজ"
+        },
+        {
+          "id": "w3-ma-01",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "১৫ জন লোক একটি কাজ ২০ দিনে করতে পারে। ঐ কাজটি ২৫ জন লোক কত দিনে করতে পারবে?",
+          "options": {
+            "ক": "১০ দিনে",
+            "খ": "১২ দিনে",
+            "গ": "১৫ দিনে",
+            "ঘ": "১৬ দিনে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "সূত্র: M1 × D1 = M2 × D2 => ১৫ × ২০ = ২৫ × D2 => D2 = ৩০০ ÷ ২৫ = ১২ দিন।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "সময় ও কাজ"
+        },
+        {
+          "id": "w3-ma-05",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "ক ও খ একত্রে একটি কাজ ১২ দিনে করতে পারে। ক একা ঐ কাজ ২০ দিনে করতে পারে। খ একা কাজটি কত দিনে করতে পারবে?",
+          "options": {
+            "ক": "২৪ দিনে",
+            "খ": "৩০ দিনে",
+            "গ": "৩২ দিনে",
+            "ঘ": "৩৬ দিনে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "খ একা কাজটি করবে = (১২ × ২০) ÷ (২০ - ১২) = ২৪০ ÷ ৮ = ৩০ দিনে।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "সময় ও কাজ"
+        },
+        {
+          "id": "w3-ma-new07",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "ক ও খ একত্রে একটি কাজ ১০ দিনে এবং খ একা ১৫ দিনে করতে পারে। ক একা কাজটি কত দিনে করবে?",
+          "options": {
+            "ক": "২০ দিনে",
+            "খ": "৩০ দিনে",
+            "গ": "২৫ দিনে",
+            "ঘ": "২৪ দিনে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ক একা = (১০ × ১৫) ÷ (১৫ − ১০) = ১৫০ ÷ ৫ = ৩০ দিন। জেনে রাখুন: সূত্র = একত্রে × অপরজন ÷ (অপরজন − একত্রে)।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সময় ও কাজ"
+        },
+        {
+          "id": "w3-ma-new05",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "পিতা, মাতা ও পুত্রের বয়সের গড় ৩৭ বছর। আবার পিতা ও পুত্রের বয়সের গড় ৩৫ বছর। মাতার বয়স কত?",
+          "options": {
+            "ক": "৩৮ বছর",
+            "খ": "৪৫ বছর",
+            "গ": "৪৮ বছর",
+            "ঘ": "৪১ বছর"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "তিনজনের মোট ৩ × ৩৭ = ১১১; পিতা ও পুত্রের মোট ২ × ৩৫ = ৭০; মাতার বয়স ১১১ − ৭০ = ৪১।",
+          "examOrg": "Grameen Officer",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/all-mcq/গড়-average"
+        },
+        {
+          "id": "w3-ma-new02",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "২০০০ সালের ফেব্রুয়ারি মাসের দৈনিক বৃষ্টিপাতের গড় ০.৫৫ সে.মি। ঐ মাসের মোট বৃষ্টিপাতের পরিমাণ কত?",
+          "options": {
+            "ক": "১৫.৫ সে.মি",
+            "খ": "১৫.৪ সে.মি",
+            "গ": "১৫.৫৫ সে.মি",
+            "ঘ": "১৫.৯৫ সে.মি"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "২০০০ লিপ ইয়ার (৪০০ দ্বারা বিভাজ্য), ফেব্রুয়ারি ২৯ দিন: ০.৫৫ × ২৯ = ১৫.৯৫। জেনে রাখুন: ১৯০০ ও ২১০০ লিপ ইয়ার নয়।",
+          "examOrg": "CAAB Inspector / Senior Officer / Security Officer",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/all-mcq/গড়-average"
+        },
+        {
+          "id": "w3-ma-new03",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "১ থেকে ৪৯ পর্যন্ত সংখ্যার গড় কত?",
+          "options": {
+            "ক": "২৩",
+            "খ": "২৪.৫",
+            "গ": "২৫",
+            "ঘ": "২৬.৫"
+          },
+          "correctAnswer": "গ",
+          "explanation": "গড় = (১ + ৪৯) ÷ ২ = ২৫। জেনে রাখুন: ১ থেকে n-এর গড় = (n + ১) ÷ ২।",
+          "examOrg": "PGCB Technical/Office Assistant",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/all-mcq/গড়-average"
+        },
+        {
+          "id": "w3-ma-new04",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "একটি সংখ্যা ৩০১ হতে যত বড়, ৩৮১ হতে তত ছোট। সংখ্যাটি কত?",
+          "options": {
+            "ক": "৩৪০",
+            "খ": "৩৪১",
+            "গ": "৩৪২",
+            "ঘ": "৩৪৪"
+          },
+          "correctAnswer": "খ",
+          "explanation": "সংখ্যাটি ৩০১ ও ৩৮১-এর মধ্যবিন্দু: (৩০১ + ৩৮১) ÷ ২ = ৩৪১। জেনে রাখুন: x − ৩০১ = ৩৮১ − x থেকেও একই ফল।",
+          "examOrg": "Mymensingh PBS Meter Reader/Messenger",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/all-mcq/গড়-average"
+        },
+        {
+          "id": "w3-ma-new06",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "১০টি সংখ্যার যোগফল ৪৬২। এদের প্রথম ৪টির গড় ৫২ এবং শেষের ৫টির গড় ৩৮। পঞ্চম সংখ্যাটি কত?",
+          "options": {
+            "ক": "৬০",
+            "খ": "৬৪",
+            "গ": "৬২",
+            "ঘ": "৫০"
+          },
+          "correctAnswer": "খ",
+          "explanation": "প্রথম ৪টির যোগফল ২০৮ ও শেষ ৫টির ১৯০; পঞ্চম সংখ্যা = ৪৬২ − ২০৮ − ১৯০ = ৬৪। জেনে রাখুন: ভাগ ছাড়া সমষ্টি দিয়ে হিসাব করা নিরাপদ।",
+          "examOrg": "BR Booking Assistant",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/all-mcq/গড়-average"
+        },
+        {
+          "id": "w3-ma-06",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "৫টি সংখ্যার গড় ৪০। তাদের সাথে ৬ষ্ঠ একটি সংখ্যা যোগ করলে গড় ৪৫ হয়। ৬ষ্ঠ সংখ্যাটি কত?",
+          "options": {
+            "ক": "৬০",
+            "খ": "৬৫",
+            "গ": "৭০",
+            "ঘ": "৭৫"
+          },
+          "correctAnswer": "গ",
+          "explanation": "৫টি সংখ্যার সমষ্টি = ৫ × ৪০ = ২০০। ৬টি সংখ্যার সমষ্টি = ৬ × ৪৫ = ২৭০। সুতরাং ৬ষ্ঠ সংখ্যাটি = ২৭০ - ২০০ = ৭০।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "গড়"
+        },
+        {
+          "id": "w3-ma-08",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "১১টি সংখ্যার গড় ৩০। প্রথম ৫টি সংখ্যার গড় ২৫ এবং শেষ ৫টি সংখ্যার গড় ২৮ হলে, ৬ষ্ঠ সংখ্যাটি কত?",
+          "options": {
+            "ক": "৫৫",
+            "খ": "৬০",
+            "গ": "৬৫",
+            "ঘ": "৭০"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১১টির সমষ্টি = ১১ × ৩০ = ৩৩০। প্রথম ৫টির সমষ্টি = ৫ × ২৫ = ১২৫ এবং শেষ ৫টির সমষ্টি = ৫ × ২৮ = ১৪০। ৬ষ্ঠ সংখ্যা = ৩৩০ - (১২৫ + ১৪০) = ৩৩০ - ২৬৫ = ৬৫।",
+          "examOrg": "অর্থ মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "গড়"
+        },
+        {
+          "id": "w3-ma-09",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "পিতা ও মাতার বয়সের গড় ৪০ বছর। পিতা, মাতা ও এক পুত্রের বয়সের গড় ৩২ বছর হলে, পুত্রের বয়স কত?",
+          "options": {
+            "ক": "১২ বছর",
+            "খ": "১৪ বছর",
+            "গ": "১৬ বছর",
+            "ঘ": "১৮ বছর"
+          },
+          "correctAnswer": "গ",
+          "explanation": "পিতা ও মাতার মোট বয়স = ২ × ৪০ = ৮০ বছর। তিনজনের মোট বয়স = ৩ × ৩২ = ৯৬ বছর। পুত্রের বয়স = ৯৬ - ৮০ = ১৬ বছর।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "গড়"
+        },
+        {
+          "id": "w3-ma-07",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "প্রথম ১০টি স্বাভাবিক সংখ্যার গড় কত?",
+          "options": {
+            "ক": "৫",
+            "খ": "৫.৫",
+            "গ": "৬",
+            "ঘ": "৬.৫"
+          },
+          "correctAnswer": "খ",
+          "explanation": "প্রথম ১০টি স্বাভাবিক সংখ্যা (১ থেকে ১০) সমান্তর ধারায় আছে। গড় = (১ + ১০) ÷ ২ = ১১ ÷ ২ = ৫.৫।",
+          "examOrg": "৪১তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "গড়"
+        },
+        {
+          "id": "w3-ma-10",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "৭ জন লোকের গড় ওজন ২ কেজি বেড়ে যায় যখন ৫০ কেজি ওজনের একজন লোকের পরিবর্তে নতুন একজন লোক যোগ দেয়। নতুন লোকটির ওজন কত কেজি?",
+          "options": {
+            "ক": "৫৮ কেজি",
+            "খ": "৬২ কেজি",
+            "গ": "৬৪ কেজি",
+            "ঘ": "৬৬ কেজি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মোট ওজন বৃদ্ধি = ৭ × ২ = ১৪ কেজি। তাই নতুন লোকের ওজন = ৫০ + ১৪ = ৬৪ কেজি।",
+          "examOrg": "১৬তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2020,
+          "subtopic": "গড়"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ঐকিক নিয়ম, সময় ও কাজ এবং গড় থেকে সাধারণত ২–৪টি প্রশ্ন আসে। গড়ের (বয়স, ক্রমিক সংখ্যা, সংখ্যা বাদ/যোগ) প্রশ্ন সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "জন × দিন = ধ্রুবক (একই কাজ)।",
+        "জন × দিন × ঘণ্টা = ধ্রুবক।",
+        "দুজনে একত্রে = ক × খ ÷ (ক + খ)।",
+        "কাজের অঙ্কে দিনের ল.সা.গু ধরে একক কাজ হিসাব করুন।",
+        "খাদ্য মজুদে প্রথমে অবশিষ্ট দিন বের করুন।",
+        "সমষ্টি = গড় × সংখ্যা।",
+        "১ থেকে n পর্যন্ত গড় = (n + ১) ÷ ২।",
+        "ক্রমিক বিজোড়সংখ্যক সংখ্যার গড় = মধ্যম সংখ্যা।",
+        "সমান দূরত্বে গড় গতি = ২ab ÷ (a + b)।",
+        "কেউ বদলে গড় বাড়লে: নতুন = পুরাতন + (সংখ্যা × গড় বৃদ্ধি)।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: গণিত (NCTB) — অনুপাত ও সমানুপাত",
+        "ষষ্ঠ-অষ্টম শ্রেণি: গণিত (NCTB) — ঐকিক নিয়ম",
+        "এস. এন. দে: পাটিগণিত"
+      ]
+    },
+    {
+      "key": "gk_and_ict",
+      "title": "সাধারণ জ্ঞান ও আইসিটি",
+      "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+      "summary": "১৯৪৭ সালের দেশভাগ ও ভাষা আন্দোলন থেকে শুরু করে ১৯৫৪-এর যুক্তফ্রন্ট, ১৯৬৬-এর ছয় দফা, ১৯৬৯-এর গণঅভ্যুত্থান এবং ১৯৭০-এর নির্বাচন পর্যন্ত ঐতিহাসিক ঘটনাপ্রবাহ।",
+      "notes": [
+        {
+          "id": "w3-gk-n1",
+          "type": "heading",
+          "content": "১. ১৯৪৭–১৯৭০: ঐতিহাসিক কালপঞ্জি"
+        },
+        {
+          "id": "w3-gk-x01",
+          "type": "callout",
+          "variant": "tip",
+          "title": "হালনাগাদ সতর্কতা (ডিসেম্বর ২০২৬ পর্যন্ত)",
+          "content": "সংবাদ প্রতিবেদন অনুযায়ী এনসিটিবি ২০২৫ ও ২০২৬ শিক্ষাবর্ষে বহু পাঠ্যবই পরিমার্জন করেছে এবং ২০২৭–২০২৮ শিক্ষাবর্ষের জন্য ইতিহাসের আরও সংশোধনের কথা জানিয়েছে। তাই নতুন বইয়ে ভাষা ও শব্দচয়ন ভিন্ন হতে পারে। নিচের তারিখ ও তথ্য প্রচলিত গাইড এবং বিগত পরীক্ষার ভিত্তিতে; চাকরির পরীক্ষায় বিতর্কিত অংশে প্রশ্নকর্তার নির্দেশনা ও সর্বশেষ প্রামাণিক সূত্র মিলিয়ে নিন।"
+        },
+        {
+          "id": "w3-gk-n2",
+          "type": "table",
+          "title": "১৯৪৭–১৯৭০ সালের গুরুত্বপূর্ণ ঐতিহাসিক ঘটনাবলি",
+          "headers": [
+            "সাল ও তারিখ",
+            "ঐতিহাসিক ঘটনা",
+            "মূল তথ্য / নেতৃত্ব"
+          ],
+          "rows": [
+            [
+              "২ সেপ্টেম্বর ১৯৪৭",
+              "তমদ্দুন মজলিশ প্রতিষ্ঠা",
+              "প্রতিষ্ঠাতা: ঢাকা বিশ্ববিদ্যালয়ের অধ্যাপক আবুল কাসেম"
+            ],
+            [
+              "২৩ ফেব্রুয়ারি ১৯৪৮",
+              "গণপরিষদে বাংলা ভাষার দাবি",
+              "দাবি তোলেন: ধীরেন্দ্রনাথ দত্ত"
+            ],
+            [
+              "২১ ফেব্রুয়ারি ১৯৫২",
+              "মহান ভাষা আন্দোলন",
+              "বাংলা তারিখ: ৮ ফাল্গুন ১৩৫৮, বৃহস্পতিবার; শহীদ: রফিক, সালাম, বরকত, জব্বার, শফিউর (২২ ফেব্রুয়ারি)"
+            ],
+            [
+              "৪ ডিসেম্বর ১৯৫৩ / ১৯৫৪",
+              "যুক্তফ্রন্ট গঠন ও নির্বাচন",
+              "৪টি দলের জোট; ২১ দফা কর্মসূচি; প্রতীক: নৌকা; ২২৩টি আসনে জয় (২৩৭ মুসলিম আসনের মধ্যে)"
+            ],
+            [
+              "২৩ মার্চ ১৯৫৬",
+              "বাংলাকে রাষ্ট্রভাষার সাংবিধানিক স্বীকৃতি",
+              "১৯৫৬ সালের পাকিস্তানের প্রথম সংবিধানের ২১৪ নং অনুচ্ছেদে"
+            ],
+            [
+              "১৭ সেপ্টেম্বর ১৯৬২",
+              "শিক্ষা আন্দোলন (শিক্ষা দিবস)",
+              "আইয়ুব খানের শরীফ শিক্ষা কমিশনের বিরুদ্ধে ছাত্র আন্দোলন"
+            ],
+            [
+              "৫–৬ ফেব্রুয়ারি ১৯৬৬",
+              "ঐতিহাসিক ছয় দফা দাবি",
+              "লাহোরে প্রস্তাব উত্থাপন ও ২৩ মার্চ ১৯৬৬ আনুষ্ঠানিক ঘোষণা — শেখ মুজিবুর রহমান"
+            ],
+            [
+              "জানুয়ারি ১৯৬৮",
+              "আগরতলা ষড়যন্ত্র মামলা",
+              "মোট আসামি ৩৫ জন; ১নং আসামি শেখ মুজিবুর রহমান; প্রত্যাহার: ২২ ফেব্রুয়ারি ১৯৬৯"
+            ],
+            [
+              "জানুয়ারি–ফেব্রুয়ারি ১৯৬৯",
+              "গণঅভ্যুত্থান ও বঙ্গবন্ধু উপাধি",
+              "আসাদ (২০ জানু), সার্জেন্ট জহুরুল (১৫ ফেব্রু), ড. শামসুজ্জোহা (১৮ ফেব্রু) শহীদ; ২৩ ফেব্রুয়ারি ১৯৬৯ 'বঙ্গবন্ধু' উপাধি প্রদান"
+            ],
+            [
+              "৭ ও ১৭ ডিসেম্বর ১৯৭০",
+              "সাধারণ ও প্রাদেশিক নির্বাচন",
+              "জাতীয় পরিষদে পূর্ব পাকিস্তানের ১৬৯ আসনের মধ্যে আওয়ামী লীগ পায় ১৬৭টি (মোট ৩১৩-তে ১৬৭); প্রাদেশিক পরিষদে ৩১০-এ ২৯৮টি"
+            ]
+          ]
+        },
+        {
+          "id": "w3-gk-x02",
+          "type": "table",
+          "title": "১৯৪৭–১৯৫৬: ভাষা ও রাজনীতির অতিরিক্ত তারিখ",
+          "headers": [
+            "তারিখ",
+            "ঘটনা"
+          ],
+          "rows": [
+            [
+              "১৪ আগস্ট ১৯৪৭",
+              "পাকিস্তান রাষ্ট্রের জন্ম"
+            ],
+            [
+              "২১ মার্চ ১৯৪৮",
+              "রেসকোর্সে জিন্নাহর \"উর্দুই একমাত্র রাষ্ট্রভাষা\" ঘোষণা"
+            ],
+            [
+              "২৪ মার্চ ১৯৪৮",
+              "কার্জন হলে জিন্নাহর একই ঘোষণা ও প্রতিবাদ"
+            ],
+            [
+              "২৩ জুন ১৯৪৯",
+              "আওয়ামী মুসলিম লীগ প্রতিষ্ঠা (সভাপতি মওলানা ভাসানী)"
+            ],
+            [
+              "২৭ জানুয়ারি ১৯৫২",
+              "খাজা নাজিমুদ্দিনের পল্টন ময়দানে উর্দু ঘোষণা"
+            ],
+            [
+              "৩১ জানুয়ারি ১৯৫২",
+              "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ গঠন"
+            ],
+            [
+              "২১ ফেব্রুয়ারি ১৯৫২",
+              "১৪৪ ধারা ভঙ্গ; পুলিশের গুলিতে শহীদ রফিক, সালাম, বরকত, জব্বার"
+            ],
+            [
+              "৮–১২ মার্চ ১৯৫৪",
+              "প্রাদেশিক নির্বাচন; মুসলিম লীগ মাত্র ৯টি আসনে জয়ী"
+            ],
+            [
+              "৩০ মে ১৯৫৪",
+              "যুক্তফ্রন্ট সরকার বাতিল (৯২-ক ধারা)"
+            ]
+          ]
+        },
+        {
+          "id": "w3-gk-n3",
+          "type": "bullets",
+          "title": "ভাষা আন্দোলন সংক্রান্ত অতি গুরুত্বপূর্ণ তথ্য",
+          "items": [
+            "ভাষা আন্দোলনের শহীদ স্মরণে প্রথম শহীদ মিনার নির্মিত হয় ২৩ ফেব্রুয়ারি ১৯৫২ (ছাত্রদের উদ্যোগে, নকশা বদরুল আলম ও সাঈদ হায়দার) এবং উদ্বোধন করেন শহীদ শফিউরের পিতা। বর্তমান কেন্দ্রীয় শহীদ মিনারের নকশাকার হামিদুর রহমান ও নভেরা আহমেদ।",
+            "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির রচয়িতা আবদুল গাফফার চৌধুরী, প্রথম সুরকার আব্দুল লতিফ এবং বর্তমান সুরকার শহীদ আলতাফ মাহমুদ।",
+            "১৭ নভেম্বর ১৯৯৯ ইউনেস্কো ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করে এবং ২০০০ সালের ২১ ফেব্রুয়ারি প্রথম আন্তর্জাতিকভাবে পালিত হয়।",
+            "ভাষা আন্দোলনের প্রথম সংকলন 'একুশে ফেব্রুয়ারি' (১৯৫৩) সম্পাদনা করেন হাসান হাফিজুর রহমান; 'কবর' নাটকের রচয়িতা মুনীর চৌধুরী।"
+          ]
+        },
+        {
+          "id": "w3-gk-x03",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে: ভাষা আন্দোলন",
+          "content": "ধীরেন্দ্রনাথ দত্ত (গণপরিষদে প্রথম বাংলার দাবি), তমদ্দুন মজলিশ (আবুল কাসেম), ১৯৫২-র বাংলা তারিখ (৮ ফাল্গুন ১৩৫৮), সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ (৩১ জানুয়ারি ১৯৫২), ইউনেস্কো স্বীকৃতি (১৭ নভেম্বর ১৯৯৯), প্রথম সংকলন \"একুশে ফেব্রুয়ারি\" (সম্পাদক হাসান হাফিজুর রহমান)।"
+        },
+        {
+          "id": "w3-gk-x04",
+          "type": "heading",
+          "content": "২. যুক্তফ্রন্ট, সংবিধান ও সামরিক শাসন (১৯৫৪–১৯৬৮)"
+        },
+        {
+          "id": "w3-gk-x05",
+          "type": "bullets",
+          "title": "গুরুত্বপূর্ণ তথ্য",
+          "items": [
+            "যুক্তফ্রন্টের ৪টি দল: আওয়ামী মুসলিম লীগ (ভাসানী), কৃষক শ্রমিক পার্টি (এ কে ফজলুল হক), নেজামে ইসলাম, গণতন্ত্রী দল। কর্মসূচি ২১ দফা; প্রতীক নৌকা।",
+            "১৯৫৬ সালের সংবিধান কার্যকর: ২৩ মার্চ ১৯৫৬; বাংলা অন্যতম রাষ্ট্রভাষা (২১৪ অনুচ্ছেদ)।",
+            "সামরিক শাসন জারি: ৭ অক্টোবর ১৯৫৮; ২৭ অক্টোবর আইয়ুব খান ক্ষমতা নেন।",
+            "১৯৬২ সালের সংবিধানে মৌলিক গণতন্ত্র; ১৭ সেপ্টেম্বর ১৯৬২ শিক্ষা আন্দোলন।"
+          ]
+        },
+        {
+          "id": "w3-gk-x06",
+          "type": "heading",
+          "content": "৩. ছয় দফা ও আগরতলা মামলা"
+        },
+        {
+          "id": "w3-gk-x07",
+          "type": "table",
+          "title": "ছয় দফার সংক্ষিপ্ত রূপ",
+          "headers": [
+            "দফা",
+            "মূল দাবি"
+          ],
+          "rows": [
+            [
+              "১",
+              "লাহোর প্রস্তাবভিত্তিক সংসদীয় ফেডারেল সরকার ও সার্বজনীন ভোটাধিকার"
+            ],
+            [
+              "২",
+              "কেন্দ্রের হাতে শুধু প্রতিরক্ষা ও পররাষ্ট্র"
+            ],
+            [
+              "৩",
+              "দুই অংশের জন্য পৃথক মুদ্রা (বা দুটি রিজার্ভ ব্যাংক)"
+            ],
+            [
+              "৪",
+              "কর ধার্য ও আদায়ের ক্ষমতা প্রদেশের হাতে"
+            ],
+            [
+              "৫",
+              "বৈদেশিক বাণিজ্যের পৃথক হিসাব ও অর্থ প্রদেশের নিয়ন্ত্রণে"
+            ],
+            [
+              "৬",
+              "পূর্ব পাকিস্তানের জন্য আধাসামরিক বাহিনী (মিলিশিয়া)"
+            ]
+          ]
+        },
+        {
+          "id": "w3-gk-n4",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "মনে রাখার পয়েন্ট: ছয় দফা (বাঙালির মুক্তির সনদ)",
+          "content": "১৯৬৬ সালের ৫-৬ ফেব্রুয়ারি লাহোরে বিরোধী দলীয় সম্মেলনে শেখ মুজিবুর রহমান ছয় দফা পেশ করেন এবং ২৩ মার্চ ১৯৬৬ আনুষ্ঠানিকভাবে ঘোষণা করেন। এটি 'বাঙালির মুক্তির সনদ' (Magna Carta) নামে পরিচিত। এর মূল বিষয় ছিল শাসনতান্ত্রিক কাঠামো, প্রতিরক্ষা ও পররাষ্ট্র ছাড়া বাকি ক্ষমতা প্রদেশের হাতে রাখা এবং পৃথক মুদ্রা বা অর্থনৈতিক স্বায়ত্তশাসন।"
+        },
+        {
+          "id": "w3-gk-x08",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল: ছয় দফার তারিখ",
+          "content": "৫ ফেব্রুয়ারি ১৯৬৬ লাহোরে পেশ (সালটি ১৯৬৬); ২৩ মার্চ ১৯৬৬ আনুষ্ঠানিক ঘোষণা; ৭ জুন ১৯৬৬ ছয় দফা দিবস হরতাল। \"পাঁচ-ছয়-তেইশ-সাত\" ক্রমে মনে রাখুন।"
+        },
+        {
+          "id": "w3-gk-x09",
+          "type": "heading",
+          "content": "৪. গণঅভ্যুত্থান ও ১৯৭০-এর নির্বাচন"
+        },
+        {
+          "id": "w3-gk-x10",
+          "type": "bullets",
+          "title": "১৯৬৯–১৯৭০ কালপঞ্জি",
+          "items": [
+            "৪ জানুয়ারি ১৯৬৯: ছাত্র সংগ্রাম পরিষদের ১১ দফা।",
+            "২০ জানুয়ারি ১৯৬৯: আসাদ শহীদ; ২৪ জানুয়ারি: মতিউর শহীদ (গণঅভ্যুত্থান দিবস)।",
+            "১৫ ফেব্রুয়ারি ১৯৬৯: সার্জেন্ট জহুরুল হক নিহত; ১৮ ফেব্রুয়ারি: ড. শামসুজ্জোহা শহীদ।",
+            "২২ ফেব্রুয়ারি ১৯৬৯: আগরতলা মামলা প্রত্যাহার; ২৩ ফেব্রুয়ারি: শেখ মুজিবকে \"বঙ্গবন্ধু\" উপাধি।",
+            "২৫ মার্চ ১৯৬৯: আইয়ুব খানের পদত্যাগ; ইয়াহিয়া খান ক্ষমতায়।",
+            "১২ নভেম্বর ১৯৭০: ভোলা ঘূর্ণিঝড়; প্রাণহানি অনুমানে কয়েক লক্ষ।",
+            "৭ ও ১৭ ডিসেম্বর ১৯৭০: জাতীয় ও প্রাদেশিক নির্বাচন; আওয়ামী লীগের বিপুল জয়।"
+          ]
+        },
+        {
+          "id": "w3-gk-x11",
+          "type": "callout",
+          "variant": "trap",
+          "title": "সাবধান: তারিখের ফাঁদ",
+          "content": "বঙ্গবন্ধু উপাধি ২৩ ফেব্রুয়ারি ১৯৬৯ (২২ নয়, ৭ মার্চ ১৯৭১ নয়)। ছয় দফা পেশ ৫ ফেব্রুয়ারি, কিন্তু আনুষ্ঠানিক ঘোষণা ২৩ মার্চ ১৯৬৬। ইউনেস্কো ঘোষণা ১৯৯৯ (১৭ নভেম্বর), প্রথম পালন ২০০০।"
+        },
+        {
+          "id": "w3-gk-x12",
+          "type": "qa",
+          "title": "এক নজরে: ১৯৪৭–১৯৭০",
+          "pairs": [
+            {
+              "q": "ধীরেন্দ্রনাথ দত্ত বাংলার দাবি তোলেন",
+              "a": "২৩ ফেব্রুয়ারি ১৯৪৮, গণপরিষদে"
+            },
+            {
+              "q": "তমদ্দুন মজলিশের প্রতিষ্ঠাতা",
+              "a": "অধ্যাপক আবুল কাসেম (২ সেপ্টেম্বর ১৯৪৭)"
+            },
+            {
+              "q": "সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ",
+              "a": "৩১ জানুয়ারি ১৯৫২"
+            },
+            {
+              "q": "২১ ফেব্রুয়ারি ১৯৫২-র বাংলা তারিখ",
+              "a": "৮ ফাল্গুন ১৩৫৮"
+            },
+            {
+              "q": "একুশে ফেব্রুয়ারি সংকলনের সম্পাদক",
+              "a": "হাসান হাফিজুর রহমান"
+            },
+            {
+              "q": "যুক্তফ্রন্টের প্রতীক",
+              "a": "নৌকা; ২১ দফা"
+            },
+            {
+              "q": "যুক্তফ্রন্ট নির্বাচনে মুসলিম লীগের আসন",
+              "a": "৯টি"
+            },
+            {
+              "q": "বাংলা রাষ্ট্রভাষার সাংবিধানিক স্বীকৃতি",
+              "a": "২৩ মার্চ ১৯৫৬"
+            },
+            {
+              "q": "ছয় দফা পেশ",
+              "a": "১৯৬৬, লাহোর"
+            },
+            {
+              "q": "ছয় দফার তুলনা",
+              "a": "ম্যাগনা কার্টা"
+            },
+            {
+              "q": "আগরতলা মামলার আসামি",
+              "a": "৩৫ জন"
+            },
+            {
+              "q": "আসাদ গেট নির্মিত",
+              "a": "১৯৬৯-এর গণঅভ্যুত্থান স্মরণে"
+            },
+            {
+              "q": "বঙ্গবন্ধু উপাধি",
+              "a": "২৩ ফেব্রুয়ারি ১৯৬৯"
+            },
+            {
+              "q": "১৯৭০-এ আওয়ামী লীগের জাতীয় পরিষদ আসন",
+              "a": "১৬৭ (পূর্ব পাকিস্তানের ১৬৯-এর মধ্যে)"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w3-gk-new01",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ গঠিত হয় —",
+          "options": {
+            "ক": "২ ফেব্রুয়ারি ১৯৫২",
+            "খ": "১৮ ফেব্রুয়ারি ১৯৫২",
+            "গ": "২০ জানুয়ারি ১৯৫২",
+            "ঘ": "৩১ জানুয়ারি ১৯৫২"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "৩১ জানুয়ারি ১৯৫২ ঢাকায় বার লাইব্রেরি হলে এই পরিষদ গঠিত হয়। জেনে রাখুন: ২১ ফেব্রুয়ারির কর্মসূচি এই পরিষদের নেতৃত্বেই নির্ধারিত হয়।",
+          "examOrg": "DGFI Security Inspector (SI)",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "ভাষা আন্দোলন",
+          "source": "https://sattacademy.com/all-mcq/ভাষা-আন্দোলন"
+        },
+        {
+          "id": "w3-gk-new02",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "ভাষা আন্দোলনের প্রথম সংকলন \"একুশে ফেব্রুয়ারি\" গ্রন্থের সম্পাদক কে ছিলেন?",
+          "options": {
+            "ক": "শামসুর রাহমান",
+            "খ": "সৈয়দ শামসুল হক",
+            "গ": "হাসান হাফিজুর রহমান",
+            "ঘ": "আবু জাফর ওবায়দুল্লাহ"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সংকলনটি ১৯৫৩ সালে হাসান হাফিজুর রহমান সম্পাদনা করেন। জেনে রাখুন: এটি ভাষা আন্দোলনের প্রথম সংকলনগ্রন্থ হিসেবে পরিচিত।",
+          "examOrg": "BPSC Assistant Protocol Officer (President's Office)",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2024,
+          "subtopic": "ভাষা আন্দোলন",
+          "source": "https://sattacademy.com/all-mcq/ভাষা-আন্দোলন"
+        },
+        {
+          "id": "w3-gk-01",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "পাকিস্তান গণপরিষদে কে সর্বপ্রথম বাংলাকে রাষ্ট্রভাষা করার দাবি জানান?",
+          "options": {
+            "ক": "শেরে বাংলা এ কে ফজলুল হক",
+            "খ": "ধীরেন্দ্রনাথ দত্ত",
+            "গ": "মওলানা ভাসানী",
+            "ঘ": "হোসেন শহীদ সোহরাওয়ার্দী"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৯৪৮ সালের ২৩ ফেব্রুয়ারি পাকিস্তান গণপরিষদের অধিবেশনে কুমিল্লার প্রতিনিধি ধীরেন্দ্রনাথ দত্ত সর্বপ্রথম বাংলাকে রাষ্ট্রভাষা করার দাবি উত্থাপন করেন।",
+          "examOrg": "৪৪তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2022,
+          "subtopic": "ভাষা আন্দোলন"
+        },
+        {
+          "id": "w3-gk-02",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি বাংলা কত তারিখ ছিল?",
+          "options": {
+            "ক": "৭ ফাল্গুন ১৩৫৮",
+            "খ": "৮ ফাল্গুন ১৩৫৮",
+            "গ": "৯ ফাল্গুন ১৩৫৮",
+            "ঘ": "৮ ফাল্গুন ১৩৫৯"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৯৫২ সালের ২১ ফেব্রুয়ারি ছিল বাংলা ১৩৫৮ বঙ্গাব্দের ৮ ফাল্গুন, বৃহস্পতিবার।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "ভাষা আন্দোলন"
+        },
+        {
+          "id": "w3-gk-03",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "ইউনেস্কো কত তারিখে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয়?",
+          "options": {
+            "ক": "১৭ নভেম্বর ১৯৯৮",
+            "খ": "১৭ নভেম্বর ১৯৯৯",
+            "গ": "২১ ফেব্রুয়ারি ২০০০",
+            "ঘ": "১৭ ডিসেম্বর ১৯৯৯"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৯৯৯ সালের ১৭ নভেম্বর প্যারিসে ইউনেস্কোর ৩০তম সাধারণ অধিবেশনে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করা হয়।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "ভাষা আন্দোলন"
+        },
+        {
+          "id": "w3-gk-10",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "'তমদ্দুন মজলিশ' কে প্রতিষ্ঠা করেন?",
+          "options": {
+            "ক": "ড. মুহম্মদ শহীদুল্লাহ",
+            "খ": "অধ্যাপক আবুল কাসেম",
+            "গ": "কাজী মোতাহার হোসেন",
+            "ঘ": "আবুল মনসুর আহমদ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৯৪৭ সালের ২ সেপ্টেম্বর ঢাকা বিশ্ববিদ্যালয়ের পদার্থবিজ্ঞানের অধ্যাপক আবুল কাসেমের নেতৃত্বে সাংস্কৃতিক সংগঠন 'তমদ্দুন মজলিশ' প্রতিষ্ঠিত হয়।",
+          "examOrg": "৪২তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "ভাষা আন্দোলন"
+        },
+        {
+          "id": "w3-gk-04",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "১৯৫৪ সালের যুক্তফ্রন্টের নির্বাচনী প্রতীক কী ছিল?",
+          "options": {
+            "ক": "ধানের শীষ",
+            "খ": "লাঙ্গল",
+            "গ": "নৌকা",
+            "ঘ": "মশাল"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১৯৫৩ সালের ৪ ডিসেম্বর গঠিত যুক্তফ্রন্টের নির্বাচনী প্রতীক ছিল 'নৌকা' এবং কর্মসূচি ছিল '২১ দফা'।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "যুক্তফ্রন্ট ও সংবিধান"
+        },
+        {
+          "id": "w3-gk-new07",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "১৯৫৪ সালের প্রাদেশিক নির্বাচনে মুসলিম লীগ কয়টি আসন পায়?",
+          "options": {
+            "ক": "৯টি",
+            "খ": "১৯টি",
+            "গ": "২৯টি",
+            "ঘ": "৩৯টি"
+          },
+          "correctAnswer": "ক",
+          "explanation": "যুক্তফ্রন্টের জয়ের মুখে মুসলিম লীগ মাত্র ৯টি আসন পায়; যুক্তফ্রন্ট ২২৩টি। জেনে রাখুন: মোট মুসলিম আসন ২৩৭।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "যুক্তফ্রন্ট ও সংবিধান"
+        },
+        {
+          "id": "w3-gk-new04",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "আওয়ামী লীগের ছয়-দফা কোন সালে পেশ করা হয়েছিল?",
+          "options": {
+            "ক": "১৯৬৫ সালে",
+            "খ": "১৯৬৬ সালে",
+            "গ": "১৯৬৭ সালে",
+            "ঘ": "১৯৬৮ সালে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ছয় দফা ১৯৬৬ সালের ৫ ফেব্রুয়ারি লাহোরে পেশ করা হয়। জেনে রাখুন: আনুষ্ঠানিক ঘোষণা ২৩ মার্চ ১৯৬৬।",
+          "examOrg": "MoIB Assistant Information Officer",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2026,
+          "subtopic": "ছয় দফা",
+          "source": "https://sattacademy.com/all-mcq/১৯৬৬-সালের-৬-দফা"
+        },
+        {
+          "id": "w3-gk-new03",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "ঐতিহাসিক ৬-দফাকে কিসের সাথে তুলনা করা হয়?",
+          "options": {
+            "ক": "বিল অব রাইটস",
+            "খ": "পিটিশন অব রাইটস",
+            "গ": "ম্যাগনা কার্টা",
+            "ঘ": "মুখ্য আইন"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ছয় দফা \"বাঙালির মুক্তির সনদ\" তথা ম্যাগনা কার্টা নামে পরিচিত। জেনে রাখুন: ম্যাগনা কার্টা ১২১৫ সালের ইংল্যান্ডের সনদ।",
+          "examOrg": "BPSC Senior Staff Nurse",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2024,
+          "subtopic": "ছয় দফা",
+          "source": "https://sattacademy.com/all-mcq/১৯৬৬-সালের-৬-দফা"
+        },
+        {
+          "id": "w3-gk-new05",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "৬ দফা আনুষ্ঠানিকভাবে কত তারিখে ঘোষণা করা হয়?",
+          "options": {
+            "ক": "২৩ মার্চ ১৯৬৬",
+            "খ": "২১ মে ১৯৬৬",
+            "গ": "২৩ সেপ্টেম্বর ১৯৬৬",
+            "ঘ": "২৩ অক্টোবর ১৯৬৬"
+          },
+          "correctAnswer": "ক",
+          "explanation": "৬ দফা আনুষ্ঠানিকভাবে ২৩ মার্চ ১৯৬৬ ঘোষিত হয়। জেনে রাখুন: ৫ ফেব্রুয়ারি লাহোরে প্রথম পেশ।",
+          "examOrg": "DGDA Office Assistant cum Computer Typist",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "ছয় দফা",
+          "source": "https://sattacademy.com/all-mcq/১৯৬৬-সালের-৬-দফা"
+        },
+        {
+          "id": "w3-gk-05",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "ঐতিহাসিক ছয় দফা কোথায় উত্থাপিত হয়?",
+          "options": {
+            "ক": "ঢাকায়",
+            "খ": "করাচিতে",
+            "গ": "লাহোরে",
+            "ঘ": "ইসলামাবাদে"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১৯৬৬ সালের ৫-৬ ফেব্রুয়ারি পাকিস্তানের লাহোরে বিরোধী দলীয় সম্মেলনে শেখ মুজিবুর রহমান ছয় দফা দাবি পেশ করেন।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ছয় দফা"
+        },
+        {
+          "id": "w3-gk-new06",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "আসাদ গেট কোন স্মৃতি রক্ষার্থে নির্মিত?",
+          "options": {
+            "ক": "৬৬'র ছয়-দফা",
+            "খ": "৫২'র ভাষা আন্দোলন",
+            "গ": "৬৯'র গণঅভ্যুত্থান",
+            "ঘ": "৬২'র শিক্ষা আন্দোলন"
+          },
+          "correctAnswer": "গ",
+          "explanation": "আসাদ গেট ১৯৬৯-এর গণঅভ্যুত্থানের শহীদ আসাদুজ্জামানের স্মৃতিতে। জেনে রাখুন: আসাদ ২০ জানুয়ারি ১৯৬৯ শহীদ হন।",
+          "examOrg": "8th NTRCA Institution Head",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2026,
+          "subtopic": "আগরতলা মামলা ও গণঅভ্যুত্থান",
+          "source": "https://sattacademy.com/all-mcq/১৯৬৯-সালের-গণঅভ্যুত্থান-43059"
+        },
+        {
+          "id": "w3-gk-07",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "১৯৬৯ সালের গণঅভ্যুত্থানে প্রথম শহীদ বুদ্ধিজীবী ড. শামসুজ্জোহা কোন বিশ্ববিদ্যালয়ের শিক্ষক ছিলেন?",
+          "options": {
+            "ক": "ঢাকা বিশ্ববিদ্যালয়",
+            "খ": "রাজশাহী বিশ্ববিদ্যালয়",
+            "গ": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+            "ঘ": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়"
+          },
+          "correctAnswer": "খ",
+          "explanation": "রাজশাহী বিশ্ববিদ্যালয়ের রসায়ন বিভাগের শিক্ষক ও প্রক্টর ড. মুহম্মদ শামসুজ্জোহা ১৯৬৯ সালের ১৮ ফেব্রুয়ারি পাকিস্তানি সেনাদের গুলিতে শহীদ হন।",
+          "examOrg": "স্বরাষ্ট্র মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "আগরতলা মামলা ও গণঅভ্যুত্থান"
+        },
+        {
+          "id": "w3-gk-08",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "শেখ মুজিবুর রহমানকে কবে 'বঙ্গবন্ধু' উপাধিতে ভূষিত করা হয়?",
+          "options": {
+            "ক": "২২ ফেব্রুয়ারি ১৯৬৯",
+            "খ": "২৩ ফেব্রুয়ারি ১৯৬৯",
+            "গ": "৭ মার্চ ১৯৭১",
+            "ঘ": "২৬ মার্চ ১৯৭১"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৯৬৯ সালের ২৩ ফেব্রুয়ারি ঢাকার রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান) ছাত্র সংগ্রাম পরিষদের পক্ষ থেকে তোফায়েল আহমেদ তাঁকে 'বঙ্গবন্ধু' উপাধি প্রদান করেন।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "আগরতলা মামলা ও গণঅভ্যুত্থান"
+        },
+        {
+          "id": "w3-gk-06",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "আগরতলা ষড়যন্ত্র মামলায় মোট কতজনকে আসামি করা হয়েছিল?",
+          "options": {
+            "ক": "৩০ জন",
+            "খ": "৩৫ জন",
+            "গ": "৩৮ জন",
+            "ঘ": "৪০ জন"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৯৬৮ সালের জানুয়ারিতে দায়ের করা আগরতলা ষড়যন্ত্র মামলার (রাষ্ট্র বনাম শেখ মুজিবুর রহমান ও অন্যান্য) মোট আসামি ছিলেন ৩৫ জন।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "আগরতলা মামলা ও গণঅভ্যুত্থান"
+        },
+        {
+          "id": "w3-gk-09",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "১৯৭০ সালের সাধারণ নির্বাচনে জাতীয় পরিষদে পূর্ব পাকিস্তানের ১৬৯টি আসনের মধ্যে আওয়ামী লীগ কতটি আসন লাভ করে?",
+          "options": {
+            "ক": "১৬০টি",
+            "খ": "১৬৫টি",
+            "গ": "১৬৭টি",
+            "ঘ": "১৬৯টি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১৯৭০ সালের ৭ ডিসেম্বরের জাতীয় পরিষদ নির্বাচনে পূর্ব পাকিস্তানের ১৬৯টি (১৬২ সাধারণ + ৭ সংরক্ষিত মহিলা) আসনের মধ্যে আওয়ামী লীগ ১৬৭টি আসন লাভ করে।",
+          "examOrg": "এলজিইডি (LGED)",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "১৯৭০-এর নির্বাচন"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ১৯৪৭–১৯৭০ সালের ইতিহাস থেকে সাধারণত ১–৩টি প্রশ্ন আসে। ভাষা আন্দোলনের তারিখ ও ব্যক্তি, যুক্তফ্রন্ট, ছয় দফা এবং ১৯৬৯-এর গণঅভ্যুত্থান সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "পাকিস্তান সৃষ্টি ১৪ আগস্ট ১৯৪৭; তমদ্দুন মজলিশ ২ সেপ্টেম্বর ১৯৪৭।",
+        "ধীরেন্দ্রনাথ দত্ত ২৩ ফেব্রুয়ারি ১৯৪৮ গণপরিষদে বাংলার দাবি তোলেন।",
+        "সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ ৩১ জানুয়ারি ১৯৫২।",
+        "২১ ফেব্রুয়ারি ১৯৫২ = ৮ ফাল্গুন ১৩৫৮ (বৃহস্পতিবার)।",
+        "ইউনেস্কো আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা ১৭ নভেম্বর ১৯৯৯; প্রথম পালন ২০০০।",
+        "যুক্তফ্রন্ট: ২১ দফা, প্রতীক নৌকা, জয় ২২৩ আসন, মুসলিম লীগ ৯ আসন।",
+        "১৯৫৬ সংবিধানে (২৩ মার্চ) বাংলার স্বীকৃতি।",
+        "ছয় দফা ১৯৬৬: পেশ ৫ ফেব্রুয়ারি (লাহোর), ঘোষণা ২৩ মার্চ; তুলনা ম্যাগনা কার্টা।",
+        "আগরতলা মামলা ১৯৬৮; ৩৫ আসামি; প্রত্যাহার ২২ ফেব্রুয়ারি ১৯৬৯।",
+        "২৩ ফেব্রুয়ারি ১৯৬৯: বঙ্গবন্ধু উপাধি; আসাদ গেট ১৯৬৯-এর স্মৃতিতে।",
+        "৭ ডিসেম্বর ১৯৭০: আওয়ামী লীগ ১৬৭ আসন (জাতীয় পরিষদ)।"
+      ],
+      "references": [
+        "বাংলাদেশ ও বিশ্বপরিচয়: নবম-দশম শ্রেণি (NCTB) — ভাষা আন্দোলন ও স্বাধীনতার পটভূমি অধ্যায়",
+        "ইতিহাস ও ঐতিহ্য: একাদশ-দ্বাদশ শ্রেণি (NCTB), যেখানে প্রযোজ্য",
+        "বাংলা একাডেমি ও সরকারি স্মারক প্রকাশনা: ভাষা আন্দোলন ও ১৯৬৬-র ছয় দফা প্রসঙ্গ"
+      ]
+    }
+  ],
+  "modelTest": {
+    "title": "সপ্তাহ ৩-এর সাপ্তাহিক মডেল টেস্ট (২০ নম্বর)",
+    "totalMarks": 20,
+    "durationMinutes": 20,
+    "questions": [
+      {
+        "id": "w3-mt-01",
+        "week": 3,
+        "subject": "bangla",
+        "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+        "question": "'অত্যন্ত' শব্দের সঠিক সন্ধি-বিচ্ছেদ কোনটি?",
+        "options": {
+          "ক": "অতি + অন্ত",
+          "খ": "অত্য + অন্ত",
+          "গ": "অৎ + অন্ত",
+          "ঘ": "অতি + অন্থ"
+        },
+        "correctAnswer": "ক",
+        "explanation": "ই-কারের পর অ-কার থাকায় ই স্থানে য-ফলা (্য) হয়েছে। তাই অতি + অন্ত = অত্যন্ত।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-02",
+        "week": 3,
+        "subject": "bangla",
+        "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+        "question": "'ষড়ানন' শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+        "options": {
+          "ক": "ষড় + আনন",
+          "খ": "ষট্ + আনন",
+          "গ": "ষষ্ঠ + আনন",
+          "ঘ": "ষট + অনন"
+        },
+        "correctAnswer": "খ",
+        "explanation": "ট্-এর পর স্বরধ্বনি থাকায় ট্ স্থানে বর্গের ৩য় বর্ণ 'ড/ড়' হয়েছে। তাই ষট্ + আনন = ষড়ানন।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-03",
+        "week": 3,
+        "subject": "bangla",
+        "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+        "question": "'নাবিক'-এর সঠিক সন্ধি-বিচ্ছেদ কোনটি?",
+        "options": {
+          "ক": "নো + ইক",
+          "খ": "নৌ + ইক",
+          "গ": "না + বিক",
+          "ঘ": "নৈ + ইক"
+        },
+        "correctAnswer": "খ",
+        "explanation": "'ঔ'-কারের পর স্বরধ্বনি থাকলে 'ঔ' স্থানে 'আব্' হয়। তাই নৌ + ইক = ন্ + আব্ + ইক = নাবিক।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-04",
+        "week": 3,
+        "subject": "bangla",
+        "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+        "question": "'তদ্ধিত' শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+        "options": {
+          "ক": "তৎ + ধিত",
+          "খ": "তৎ + হিত",
+          "গ": "তদ + ধিত",
+          "ঘ": "তত + হিত"
+        },
+        "correctAnswer": "খ",
+        "explanation": "ত্-এর পর 'হ' থাকলে ত্ স্থানে 'দ' এবং 'হ' স্থানে 'ধ' হয়। তাই তৎ + হিত = তদ্ধিত।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-05",
+        "week": 3,
+        "subject": "bangla",
+        "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+        "question": "'আশ্চর্য' কোন ধরনের সন্ধি?",
+        "options": {
+          "ক": "স্বরসন্ধি",
+          "খ": "ব্যঞ্জনসন্ধি",
+          "গ": "নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি",
+          "ঘ": "নিপাতনে সিদ্ধ স্বরসন্ধি"
+        },
+        "correctAnswer": "গ",
+        "explanation": "আ + চর্য = আশ্চর্য; এটি সাধারণ নিয়ম না মেনে গঠিত হওয়ায় নিপাতনে সিদ্ধ ব্যঞ্জনসন্ধি।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-06",
+        "week": 3,
+        "subject": "english",
+        "topic": "Tense ও Sequence of Tense",
+        "question": "I ___ him yesterday.",
+        "options": {
+          "ক": "have met",
+          "খ": "met",
+          "গ": "had met",
+          "ঘ": "meet"
+        },
+        "correctAnswer": "খ",
+        "explanation": "'Yesterday' অতীত সময় নির্দেশক শব্দ হওয়ায় বাক্যটি Past Indefinite Tense (met) হবে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-07",
+        "week": 3,
+        "subject": "english",
+        "topic": "Tense ও Sequence of Tense",
+        "question": "He has just ___ out.",
+        "options": {
+          "ক": "go",
+          "খ": "went",
+          "গ": "gone",
+          "ঘ": "going"
+        },
+        "correctAnswer": "গ",
+        "explanation": "'Just' থাকলে Present Perfect Tense হয় এবং has-এর পর Verb-এর Past Participle (gone) বসে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-08",
+        "week": 3,
+        "subject": "english",
+        "topic": "Tense ও Sequence of Tense",
+        "question": "She reached the station after the train ___.",
+        "options": {
+          "ক": "left",
+          "খ": "has left",
+          "গ": "had left",
+          "ঘ": "was leaving"
+        },
+        "correctAnswer": "গ",
+        "explanation": "'After'-এর পূর্বে Past Indefinite (reached) থাকায় পরে Past Perfect (had left) হবে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-09",
+        "week": 3,
+        "subject": "english",
+        "topic": "Tense ও Sequence of Tense",
+        "question": "He behaved as though he ___ mad.",
+        "options": {
+          "ক": "is",
+          "খ": "was",
+          "গ": "had been",
+          "ঘ": "has been"
+        },
+        "correctAnswer": "গ",
+        "explanation": "'As though'-এর পূর্বের clause Past Indefinite (behaved) হওয়ায় পরের clause Past Perfect (had been) হবে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-10",
+        "week": 3,
+        "subject": "english",
+        "topic": "Tense ও Sequence of Tense",
+        "question": "It was five years since we ___ last.",
+        "options": {
+          "ক": "meet",
+          "খ": "met",
+          "গ": "had met",
+          "ঘ": "have met"
+        },
+        "correctAnswer": "গ",
+        "explanation": "'Since'-এর পূর্বের অংশ Past Indefinite (was) হলে পরের অংশ Past Perfect (had met) হয়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-11",
+        "week": 3,
+        "subject": "math",
+        "topic": "ঐকিক নিয়ম ও গড়",
+        "question": "৮ জন লোক একটি কাজ ১২ দিনে করতে পারে। ৬ জন লোক ঐ কাজটি কত দিনে করতে পারবে?",
+        "options": {
+          "ক": "১৪ দিনে",
+          "খ": "১৫ দিনে",
+          "গ": "১৬ দিনে",
+          "ঘ": "১৮ দিনে"
+        },
+        "correctAnswer": "গ",
+        "explanation": "M1 × D1 = M2 × D2 => ৮ × ১২ = ৬ × D2 => D2 = ৯৬ ÷ ৬ = ১৬ দিন।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-12",
+        "week": 3,
+        "subject": "math",
+        "topic": "ঐকিক নিয়ম ও গড়",
+        "question": "কোনো পরিবারের ১০ জনের ৩০ দিনের খাবার আছে। ৬ দিন পর ২ জন মেহমান আসলে বাকি খাবারে মোট কত দিন চলবে?",
+        "options": {
+          "ক": "১৮ দিন",
+          "খ": "২০ দিন",
+          "গ": "২২ দিন",
+          "ঘ": "২৪ দিন"
+        },
+        "correctAnswer": "খ",
+        "explanation": "৬ দিন পর ১০ জনের খাবার বাকি আছে (৩০ - ৬) = ২৪ দিনের। মেহমান আসায় মোট লোক = ১০ + ২ = ১২ জন। নির্ণেয় দিন = (১০ × ২৪) ÷ ১২ = ২০ দিন।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-13",
+        "week": 3,
+        "subject": "math",
+        "topic": "ঐকিক নিয়ম ও গড়",
+        "question": "১ থেকে ৪৯ পর্যন্ত ক্রমিক সংখ্যাগুলোর গড় কত?",
+        "options": {
+          "ক": "২৪",
+          "খ": "২৪.৫",
+          "গ": "২৫",
+          "ঘ": "২৫.৫"
+        },
+        "correctAnswer": "গ",
+        "explanation": "১ থেকে ৪৯ পর্যন্ত ক্রমিক সংখ্যাগুলোর গড় = (১ + ৪৯) ÷ ২ = ৫০ ÷ ২ = ২৫।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-14",
+        "week": 3,
+        "subject": "math",
+        "topic": "ঐকিক নিয়ম ও গড়",
+        "question": "৬টি সংখ্যার গড় ৮.৫। একটি সংখ্যা বাদ দিলে গড় হয় ৭.২। বাদ দেওয়া সংখ্যাটি কত?",
+        "options": {
+          "ক": "১২",
+          "খ": "১৪",
+          "গ": "১৫",
+          "ঘ": "১৬"
+        },
+        "correctAnswer": "গ",
+        "explanation": "৬টি সংখ্যার সমষ্টি = ৬ × ৮.৫ = ৫১। ৫টি সংখ্যার সমষ্টি = ৫ × ৭.২ = ৩৬। বাদ দেওয়া সংখ্যা = ৫১ - ৩৬ = ১৫।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-15",
+        "week": 3,
+        "subject": "math",
+        "topic": "ঐকিক নিয়ম ও গড়",
+        "question": "ক একটি কাজ ১০ দিনে এবং খ ঐ কাজ ১৫ দিনে করতে পারে। তারা একত্রে কাজটি কত দিনে শেষ করতে পারবে?",
+        "options": {
+          "ক": "৫ দিনে",
+          "খ": "৬ দিনে",
+          "গ": "৮ দিনে",
+          "ঘ": "১২ দিনে"
+        },
+        "correctAnswer": "খ",
+        "explanation": "একত্রে সময় লাগবে = (১০ × ১৫) ÷ (১০ + ১৫) = ১৫০ ÷ ২৫ = ৬ দিন।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-16",
+        "week": 3,
+        "subject": "gk_and_ict",
+        "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+        "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি ভাষা আন্দোলনের সময় পূর্ব বাংলার মুখ্যমন্ত্রী কে ছিলেন?",
+        "options": {
+          "ক": "খাজা নাজিমুদ্দিন",
+          "খ": "নুরুল আমিন",
+          "গ": "এ কে ফজলুল হক",
+          "ঘ": "আতাউর রহমান খান"
+        },
+        "correctAnswer": "খ",
+        "explanation": "১৯৫২ সালের ভাষা আন্দোলনের সময় পূর্ব বাংলার মুখ্যমন্ত্রী ছিলেন নুরুল আমিন এবং পাকিস্তানের প্রধানমন্ত্রী ছিলেন খাজা নাজিমুদ্দিন।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-17",
+        "week": 3,
+        "subject": "gk_and_ict",
+        "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+        "question": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির প্রথম সুরকার কে?",
+        "options": {
+          "ক": "আলতাফ মাহমুদ",
+          "খ": "আব্দুল লতিফ",
+          "গ": "আবদুল গাফফার চৌধুরী",
+          "ঘ": "সমর দাস"
+        },
+        "correctAnswer": "খ",
+        "explanation": "গানটির রচয়িতা আবদুল গাফফার চৌধুরী, প্রথম সুরকার আব্দুল লতিফ এবং বর্তমান জনপ্রিয় সুরকার শহীদ আলতাফ মাহমুদ।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-18",
+        "week": 3,
+        "subject": "gk_and_ict",
+        "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+        "question": "১৯৫৪ সালের যুক্তফ্রন্টের ২১ দফার প্রথম দফা কী ছিল?",
+        "options": {
+          "ক": "বিনা ক্ষতিপূরণে জমিদারি প্রথা উচ্ছেদ",
+          "খ": "বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করা",
+          "গ": "বর্ধমান হাউসকে বাংলা একাডেমি করা",
+          "ঘ": "২১ ফেব্রুয়ারিকে সরকারি ছুটি ঘোষণা"
+        },
+        "correctAnswer": "খ",
+        "explanation": "যুক্তফ্রন্টের ঐতিহাসিক ২১ দফার ১ম দফা ছিল বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করা।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-19",
+        "week": 3,
+        "subject": "gk_and_ict",
+        "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+        "question": "১৯৬৯ সালের গণঅভ্যুত্থানে ছাত্রনেতা আসাদ কবে শহীদ হন?",
+        "options": {
+          "ক": "১৫ জানুয়ারি ১৯৬৯",
+          "খ": "২০ জানুয়ারি ১৯৬৯",
+          "গ": "১৫ ফেব্রুয়ারি ১৯৬৯",
+          "ঘ": "১৮ ফেব্রুয়ারি ১৯৬৯"
+        },
+        "correctAnswer": "খ",
+        "explanation": "১৯৬৯ সালের ২০ জানুয়ারি ঢাকা মেডিকেল কলেজের সামনে পুলিশের গুলিতে ছাত্রনেতা আসাদুজ্জামান (আসাদ) শহীদ হন।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w3-mt-20",
+        "week": 3,
+        "subject": "gk_and_ict",
+        "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+        "question": "১৯৭০ সালের প্রাদেশিক পরিষদ নির্বাচনে পূর্ব পাকিস্তানের ৩১০টি আসনের মধ্যে আওয়ামী লীগ কতটি আসন পায়?",
+        "options": {
+          "ক": "২৮৮টি",
+          "খ": "২৯৮টি",
+          "গ": "৩০০টি",
+          "ঘ": "১৬৭টি"
+        },
+        "correctAnswer": "খ",
+        "explanation": "১৯৭০ সালের ১৭ ডিসেম্বরের প্রাদেশিক পরিষদ নির্বাচনে ৩১০টি (৩০০ সাধারণ + ১০ সংরক্ষিত) আসনের মধ্যে আওয়ামী লীগ ২৯৮টি আসন লাভ করে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৩)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      }
+    ]
+  }
+}

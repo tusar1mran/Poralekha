@@ -1,0 +1,368 @@
+export type SubjectKey = "bangla" | "english" | "math" | "gk_and_ict" | "focus";
+
+export type BankSubjectKey =
+  | "banking_economy"
+  | "bank_math"
+  | "bank_english"
+  | "analytical"
+  | "bank_ict"
+  | "bank_bangla"
+  | "written_viva";
+
+export type AnySubjectKey = SubjectKey | BankSubjectKey;
+
+export type OptionKey = "ক" | "খ" | "গ" | "ঘ";
+
+/**
+ * Lecture sheet building blocks (book-style, modelled on job-guide books):
+ * - heading:   chapter/sub-topic heading (feeds the in-page table of contents)
+ * - paragraph: concept explanation
+ * - bullets:   rule list / fact list
+ * - table:     comparison chart (ছক)
+ * - callout:   boxed note; variant decides colour and label
+ * - qa:        "এক নজরে / তথ্যকণিকা" one-line question → answer facts
+ * - example:   worked example / solved problem (content = problem, items = steps, answer)
+ */
+export interface LectureBlock {
+  id: string;
+  type: "heading" | "paragraph" | "bullets" | "table" | "callout" | "qa" | "example";
+  title?: string;
+  content?: string;
+  items?: string[];
+  headers?: string[];
+  rows?: string[][];
+  variant?: "rule" | "shortcut" | "highlight" | "tip" | "mnemonic" | "trap";
+  /** For type "qa": one-line facts */
+  pairs?: { q: string; a: string }[];
+  /** For type "example": final answer line */
+  answer?: string;
+}
+
+export type CalloutVariant = NonNullable<LectureBlock["variant"]>;
+
+export interface MCQQuestion {
+  id: string;
+  week: number;
+  subject: SubjectKey;
+  topic: string;
+  question: string;
+  options: {
+    ক: string;
+    খ: string;
+    গ: string;
+    ঘ: string;
+  };
+  correctAnswer: OptionKey;
+  explanation: string;
+  examOrg: string;
+  examCategory: string;
+  year: number;
+  isModelTest?: boolean;
+  /** Sub-topic inside the section, used to group MCQs the way guide books do */
+  subtopic?: string;
+  /** Where the question and its exam tag were checked (URL or book name) */
+  source?: string;
+}
+
+export interface SubjectSection {
+  key: SubjectKey;
+  title: string;
+  topic: string;
+  summary?: string;
+  /** How often / how many marks this topic usually gets in exams */
+  examTrend?: string;
+  notes: LectureBlock[];
+  /** Last-minute revision points shown in quick-revision mode */
+  revision?: string[];
+  /** Reference books / chapters for further reading */
+  references?: string[];
+  mcqs: MCQQuestion[];
+}
+
+export interface ModelTest {
+  title: string;
+  totalMarks: number;
+  durationMinutes: number;
+  questions: MCQQuestion[];
+}
+
+export interface WeekData {
+  week: number;
+  month: number;
+  theme: string;
+  title: string;
+  status: "complete" | "draft";
+  focus?: string;
+  sections: SubjectSection[];
+  modelTest: ModelTest;
+}
+
+export interface StudyPlanWeekItem {
+  week: number;
+  subjects?: {
+    bangla: string;
+    english: string;
+    math: string;
+    gk_and_ict: string;
+  };
+  focus?: string;
+}
+
+export interface StudyPlanMonth {
+  month: number;
+  theme: string;
+  weeks: StudyPlanWeekItem[];
+}
+
+export interface SubjectMeta {
+  key: SubjectKey;
+  label: string;
+  shortLabel: string;
+  color: string;
+}
+
+export interface StudyPlan {
+  exam_target: string;
+  duration_months: number;
+  total_weeks: number;
+  daily_mandatory_habit: {
+    typing_practice_minutes: number;
+    typing_target: {
+      bangla_bijoy_wpm: string;
+      english_wpm: string;
+    };
+    weekly_revision_and_exam_day: string;
+  };
+  subjectMeta: Record<SubjectKey, SubjectMeta>;
+  examCategories: string[];
+  study_plan: StudyPlanMonth[];
+}
+
+export interface PromptTemplateData {
+  lecturePromptTemplate: string;
+  jsonImportPromptInstruction: string;
+}
+
+export interface TopicProgressEntry {
+  completed: boolean;
+  completedAt?: string;
+  autoMarked?: boolean;
+  manuallyUnmarked?: boolean;
+}
+
+export interface WeekProgressEntry {
+  completed: boolean;
+  completedAt?: string;
+}
+
+export interface ModelTestAttempt {
+  id: string;
+  week: number;
+  score: number;
+  total: number;
+  percentage: number;
+  takenAt: string;
+  answers?: Record<string, OptionKey>;
+}
+
+export interface TypingLogEntry {
+  date: string; // YYYY-MM-DD
+  completed: boolean;
+  banglaWpm?: number;
+  englishWpm?: number;
+}
+
+export type ThemeMode = "light" | "sepia" | "dark";
+export type FontSizeOption = "sm" | "md" | "lg" | "xl";
+export type FontFamilyOption =
+  | "noto-serif"
+  | "tiro-bangla"
+  | "noto-sans"
+  | "anek-bangla"
+  | "system-book";
+export type LayoutWidthOption = "book" | "comfortable" | "wide";
+export type DashboardLayoutOption = "grid" | "list";
+export type OptionColumnsOption = 1 | 2;
+
+export interface UserSettings {
+  theme: ThemeMode;
+  fontSize: FontSizeOption;
+  fontFamily: FontFamilyOption;
+  layoutWidth: LayoutWidthOption;
+  dashboardLayout: DashboardLayoutOption;
+  optionColumns: OptionColumnsOption;
+  showAnswersByDefault: boolean;
+  autoMarkAsRead: boolean;
+}
+
+export interface ProgressData {
+  topics: Record<string, TopicProgressEntry>; // key: "{week}:{subjectKey}"
+  weeks: Record<string, WeekProgressEntry>; // key: String(week)
+  bookmarks: string[];
+  modelTestAttempts: ModelTestAttempt[];
+  typingLogs: TypingLogEntry[];
+  settings: UserSettings;
+  bankModules: Record<string, TopicProgressEntry>;
+  bankChecklist: Record<string, boolean>;
+  bankTestAttempts: BankModelTestAttempt[];
+}
+
+export interface BankMCQQuestion extends Omit<MCQQuestion, "subject"> {
+  subject: BankSubjectKey;
+  moduleSlug?: string;
+}
+
+export interface BankWrittenItem {
+  id: string;
+  category: "focus_en" | "focus_bn" | "translation" | "letter" | "viva";
+  title: string;
+  prompt: string;
+  keyPoints?: string[];
+  modelAnswer: string;
+  tips?: string;
+}
+
+export interface BankModule {
+  slug: string;
+  order: number;
+  title: string;
+  shortTitle: string;
+  subtitle: string;
+  examWeight: string;
+  iconName: "map" | "landmark" | "calculator" | "languages" | "brain" | "cpu" | "pen";
+  summary: string;
+  examTrend?: string;
+  notes: LectureBlock[];
+  revision?: string[];
+  references?: string[];
+  mcqs: BankMCQQuestion[];
+  writtenItems?: BankWrittenItem[];
+}
+
+export interface BankModuleSummary {
+  slug: string;
+  order: number;
+  title: string;
+  shortTitle: string;
+  subtitle: string;
+  examWeight: string;
+  iconName: BankModule["iconName"];
+  summary: string;
+  mcqCount: number;
+  writtenItemCount: number;
+}
+
+export interface BankExamPattern {
+  id: string;
+  name: string;
+  shortName: string;
+  exams: string[];
+  prelim: {
+    totalMarks: number;
+    durationMinutes: number;
+    negativeMark: number;
+    cutoffHint: string;
+    breakdown: { subject: string; marks: string; focus: string }[];
+  };
+  written: {
+    totalMarks: number;
+    durationMinutes: number;
+    breakdown: { part: string; marks: string; details: string }[];
+  };
+  viva: {
+    marks: string;
+    focus: string[];
+  };
+  books: { subject: string; recommendations: string }[];
+}
+
+export interface BankRoadmapPhase {
+  phase: number;
+  title: string;
+  weeks: string;
+  goal: string;
+  tasks: string[];
+}
+
+export interface BankGlossaryItem {
+  term: string;
+  fullForm: string;
+  category: string;
+  explanation: string;
+}
+
+export interface BankChecklistItem {
+  id: string;
+  group: "focus_writing" | "translation_written" | "viva";
+  label: string;
+  detail: string;
+}
+
+export interface BankOverviewData {
+  title: string;
+  subtitle: string;
+  negativeMarkInfo: string;
+  examPatterns: BankExamPattern[];
+  roadmap: BankRoadmapPhase[];
+  glossary: BankGlossaryItem[];
+  checklist: BankChecklistItem[];
+}
+
+export interface BankModelTest {
+  id: string;
+  title: string;
+  examType: string;
+  description: string;
+  totalMarks: number;
+  durationMinutes: number;
+  negativeMark: number;
+  questions: BankMCQQuestion[];
+}
+
+export interface BankModelTestAttempt {
+  id: string;
+  testId: string;
+  title: string;
+  correct: number;
+  wrong: number;
+  unanswered: number;
+  negativeMark: number;
+  finalScore: number;
+  total: number;
+  percentage: number;
+  takenAt: string;
+  answers?: Record<string, OptionKey>;
+}
+
+export interface WeekSummary {
+  week: number;
+  month: number;
+  theme: string;
+  title: string;
+  status: "complete" | "draft";
+  focus?: string;
+  sectionCount: number;
+  mcqCount: number;
+  modelTestCount: number;
+  sections: {
+    key: SubjectKey;
+    title: string;
+    topic: string;
+    mcqCount: number;
+  }[];
+}
+
+export interface FilterFacets {
+  subjects: { key: SubjectKey; label: string }[];
+  topics: { topic: string; subject: SubjectKey }[];
+  years: number[];
+  examCategories: string[];
+  examOrgs: string[];
+  weeks: number[];
+}
+
+export interface AggregatedQuestionResponse {
+  questions: MCQQuestion[];
+  total: number;
+  facets: FilterFacets;
+}

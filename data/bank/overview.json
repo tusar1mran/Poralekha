@@ -1,0 +1,719 @@
+{
+  "title": "ব্যাংক চাকরি প্রস্তুতি (বাংলাদেশ ব্যাংক, সমন্বিত ব্যাংক ও বেসরকারি ব্যাংক)",
+  "subtitle": "প্রিলিমিনারি, লিখিত (Focus Writing, Translation, Written Math) ও ভাইভা প্রস্তুতির সম্পূর্ণ বই-ধাঁচের গাইড, -০.২৫ নেগেটিভ মার্কসহ মডেল টেস্ট ও ব্যাংকিং পরিভাষা।",
+  "negativeMarkInfo": "ব্যাংক প্রিলিমিনারি পরীক্ষায় প্রতিটি সঠিক উত্তরে ১ নম্বর এবং প্রতিটি ভুল উত্তরের জন্য ০.২৫ নম্বর কাটা যায় (৪টি ভুল উত্তরে ১ নম্বর কাটা)। তাই অনুমাননির্ভর উত্তর কমানো জরুরি।",
+  "examPatterns": [
+    {
+      "id": "bb-ad",
+      "name": "বাংলাদেশ ব্যাংক (Assistant Director / Officer General)",
+      "shortName": "বাংলাদেশ ব্যাংক (AD/OG)",
+      "exams": [
+        "Bangladesh Bank Assistant Director (General)",
+        "Bangladesh Bank Officer (General)",
+        "Bangladesh Bank Officer (Cash)"
+      ],
+      "prelim": {
+        "totalMarks": 100,
+        "durationMinutes": 60,
+        "negativeMark": 0.25,
+        "cutoffHint": "সাধারণত ৬০–৬৮+ নম্বর নিরাপদ (প্রশ্ন কঠিন হলে ৫৫–৬০ এর মধ্যেও নামে)। বাংলা ও GK-এ সময় বাঁচিয়ে English ও Math-এ বেশি সময় দিন।",
+        "breakdown": [
+          {
+            "subject": "Bangla (বাংলা)",
+            "marks": "২০",
+            "focus": "সন্ধি, সমাস, বানান, বাক্যশুদ্ধি, এক কথায় প্রকাশ, বাগধারা, সাহিত্য (রবীন্দ্র-নজরুল ও মুক্তিযুদ্ধভিত্তিক)"
+          },
+          {
+            "subject": "English (ইংরেজি)",
+            "marks": "২০",
+            "focus": "Vocabulary (Synonym/Antonym), Analogy, Sentence Completion, Pinpoint Error, Preposition, Idioms"
+          },
+          {
+            "subject": "General Mathematics (গণিত)",
+            "marks": "২০ – ২৫",
+            "focus": "English-medium Word Problems: Profit-Loss, Interest, Ratio-Mixture, Time-Work, Speed-Distance, Mensuration"
+          },
+          {
+            "subject": "General Knowledge & Banking",
+            "marks": "২০ – ২৫",
+            "focus": "কেন্দ্রীয় ব্যাংক, মুদ্রানীতি, অর্থনৈতিক সমীক্ষা, বাজেট, সাম্প্রতিক বিশ্ব, ব্যাংকিং টার্মস"
+          },
+          {
+            "subject": "Computer & ICT + Analytical",
+            "marks": "১০ – ১৫",
+            "focus": "Networking, DBMS, Cyber Security, Number System, Digital Banking + Puzzle/Data Sufficiency"
+          }
+        ]
+      },
+      "written": {
+        "totalMarks": 200,
+        "durationMinutes": 120,
+        "breakdown": [
+          {
+            "part": "Focus Writing (English)",
+            "marks": "৩০ – ৩৫",
+            "details": "সমসাময়িক অর্থনীতি, ব্যাংকিং খাত, ডিজিটাল ফিন্যান্স, মুদ্রাস্ফীতি বা নীতি-বিশ্লেষণমূলক প্রবন্ধ (৩০০–৪০০ শব্দ)।"
+          },
+          {
+            "part": "Focus Writing (Bangla)",
+            "marks": "২০ – ২৫",
+            "details": "জাতীয় অর্থনীতি, আর্থিক অন্তর্ভুক্তি, কৃষি/শিল্প ঋণ বা সামাজিক বিষয়ভিত্তিক রচনা।"
+          },
+          {
+            "part": "Reading Comprehension & Precis",
+            "marks": "২০ – ৩০",
+            "details": "অর্থনৈতিক/বিশ্লেষণাত্মক ইংরেজি প্যাসেজ থেকে প্রশ্নোত্তর ও ১/৩ সারমর্ম (Precis)।"
+          },
+          {
+            "part": "Translation (Bangla ↔ English)",
+            "marks": "৩০ – ৪০",
+            "details": "বাংলা থেকে ইংরেজি (১৫–২০) ও ইংরেজি থেকে বাংলা (১৫–২০) — প্রাসঙ্গিক ও প্রাঞ্জল অনুবাদ।"
+          },
+          {
+            "part": "Written Math (Descriptive)",
+            "marks": "৬০ – ৭০",
+            "details": "৫–৭টি বিস্তারিত গাণিতিক সমস্যা (ধাপগুলো স্পষ্ট লিখে উত্তর করতে হয়; ক্যালকুলেটর সাধারণত অনুমোদিত নয়)।"
+          },
+          {
+            "part": "Business Letter / Application",
+            "marks": "১৫",
+            "details": "অফিসিয়াল বা ব্যাংকিং ফরমাল লেটার / সম্পাদকীয় চিঠি।"
+          }
+        ]
+      },
+      "viva": {
+        "marks": "২৫ নম্বর",
+        "focus": [
+          "নিজের পঠিত বিষয় (Academic Subject) এবং ব্যাংকিংয়ের সাথে তার সংযোগ",
+          "বাংলাদেশ ব্যাংকের সর্বশেষ মুদ্রানীতি (MPS), Repo/CRR/SLR/Inflation ডেটা",
+          "সাম্প্রতিক ব্যাংকিং সংস্কার, খেলাপি ঋণ (NPL), রেমিট্যান্স ও বৈদেশিক মুদ্রার রিজার্ভ",
+          "ইংরেজিতে সাবলীলভাবে নিজের পরিচয় (Introduce yourself) ও Why Banking প্রশ্নের উত্তর"
+        ]
+      },
+      "books": [
+        {
+          "subject": "English & Vocabulary",
+          "recommendations": "Word Smart (Vol 1 & 2), Saifur's / Barron's GRE High-Frequency Words, Cliffs TOEFL (Grammar), Wren & Martin"
+        },
+        {
+          "subject": "Bank Math (English Medium)",
+          "recommendations": "Khairul's Bank Math, Aggarwal Quantitative Aptitude, GMAT Official Guide (Problem Solving), Mentors' Math QBank"
+        },
+        {
+          "subject": "Analytical Ability",
+          "recommendations": "IBA MBA Admission Guide (Analytical section), Barron's GRE Analytical/Puzzle drills"
+        },
+        {
+          "subject": "Banking, GK & ICT",
+          "recommendations": "Recent Bank Job Solution, Current Affairs, Bangladesh Economic Review, Easy Computer / ICT Bank Guide"
+        },
+        {
+          "subject": "Written & Translation",
+          "recommendations": "The Daily Star / Financial Express Editorial reading, Bangladesh Bank MPS Summary, Bank Written Guide"
+        }
+      ]
+    },
+    {
+      "id": "combined-bank",
+      "name": "সমন্বিত ব্যাংক — BRC (সিনিয়র অফিসার, অফিসার ও অফিসার ক্যাশ)",
+      "shortName": "সমন্বিত ব্যাংক (BRC)",
+      "exams": [
+        "Senior Officer (Combined 8/9/10 Banks)",
+        "Officer (General)",
+        "Officer (Cash)"
+      ],
+      "prelim": {
+        "totalMarks": 100,
+        "durationMinutes": 60,
+        "negativeMark": 0.25,
+        "cutoffHint": "পদের সংখ্যা ও প্রশ্নের মানের ওপর নির্ভর করে সাধারণত ৫৮–৬৭ নম্বর কাট-অফ হয়। Officer (Cash)-এ শূন্যপদ বেশি থাকলে কাট-অফ কিছুটা কম হতে পারে।",
+        "breakdown": [
+          {
+            "subject": "বাংলা",
+            "marks": "২০",
+            "focus": "ব্যাকরণ (ধ্বনি, সন্ধি, সমাস, উপসর্গ, কারক, শুদ্ধি) + সাহিত্য + মুখস্থ অংশ"
+          },
+          {
+            "subject": "ইংরেজি",
+            "marks": "২০",
+            "focus": "Synonym/Antonym, Analogy, Error Detection, Preposition, Spelling, Idioms & Phrases"
+          },
+          {
+            "subject": "গণিত",
+            "marks": "২০ – ৩০",
+            "focus": "Arithmetic (Percentage, Profit-Loss, Interest, Ratio, Boat/Train) + Algebra & Geometry"
+          },
+          {
+            "subject": "সাধারণ জ্ঞান (বাংলাদেশ ও আন্তর্জাতিক)",
+            "marks": "২০",
+            "focus": "ব্যাংকিং পরিভাষা, অর্থনীতি, বাজেট, আন্তর্জাতিক সংস্থা, সাম্প্রতিক বিশ্ব"
+          },
+          {
+            "subject": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+            "marks": "১০ – ২০",
+            "focus": "Hardware, Memory, OS, Networking, MS Office Shortcuts, Database, Cyber Security"
+          }
+        ]
+      },
+      "written": {
+        "totalMarks": 200,
+        "durationMinutes": 120,
+        "breakdown": [
+          {
+            "part": "Focus Writing (English + Bangla)",
+            "marks": "৫০ – ৬০",
+            "details": "ইংরেজি ৩০–৩৫ + বাংলা ২০–২৫ নম্বর। ফ্যাক্ট, ডেটা ও যুক্তিসম্মত কাঠামো গুরুত্বপূর্ণ।"
+          },
+          {
+            "part": "Written Math",
+            "marks": "৫০ – ৭০",
+            "details": "প্রিলির চেয়ে দীর্ঘ ধাপের English-medium word problems; শর্টকাট নয়, পূর্ণ সমাধান দেখাতে হয়।"
+          },
+          {
+            "part": "Translation (E2B & B2E)",
+            "marks": "৩০ – ৪০",
+            "details": "দৈনিক পত্রিকার সম্পাদকীয় ধাঁচের প্যাসেজ অনুবাদ।"
+          },
+          {
+            "part": "Comprehension / Letter / Short Notes",
+            "marks": "৩০ – ৪০",
+            "details": "Comprehension প্রশ্নোত্তর, Business Letter বা ব্যাংকিং শর্ট নোটস।"
+          }
+        ]
+      },
+      "viva": {
+        "marks": "২৫ নম্বর",
+        "focus": [
+          "রাষ্ট্রায়ত্ত ব্যাংকগুলোর (সোনালী, জনতা, অগ্রণী, রূপালী, বিডিবিএল, কৃষি ব্যাংক) কার্যক্রম ও সেবা",
+          "গ্রাহক সেবা, চেক ক্লিয়ারিং (BACH/BACPS), BEFTN, RTGS ও NPSB সম্পর্কে ধারণা",
+          "আঞ্চলিক তথ্য (নিজ জেলা, ইতিহাস, অর্থনৈতিক অবদান) এবং সাধারণ শিষ্টাচার",
+          "লিখিত পরীক্ষার বিষয়ে মৌলিক ধারণা ও ব্যাংকিং নৈতিকতা"
+        ]
+      },
+      "books": [
+        {
+          "subject": "Question Bank (Must)",
+          "recommendations": "Recent Combined Bank Job Solution (ব্যাংক রিক্রুটমেন্ট কমিটির বিগত প্রশ্ন)"
+        },
+        {
+          "subject": "Math & English",
+          "recommendations": "Khairul's Bank Math, Aggarwal, English for Competitive Exams / Saifur's Vocabulary"
+        },
+        {
+          "subject": "Bangla & ICT",
+          "recommendations": "নবম-দশম শ্রেণির বাংলা ব্যাকরণ বোর্ড বই, অগ্রদূত/MP3 বাংলা, Easy Computer & ICT"
+        }
+      ]
+    },
+    {
+      "id": "private-bank",
+      "name": "বেসরকারি ব্যাংক (MTO / Probationary Officer / TAO)",
+      "shortName": "বেসরকারি ব্যাংক (MTO/PO)",
+      "exams": [
+        "BRAC Bank / City Bank / EBL MTO",
+        "DBBL / Prime Bank / Pubali Bank PO/MTO",
+        "Islami Bank Bangladesh PLC (PO / Field Officer)"
+      ],
+      "prelim": {
+        "totalMarks": 100,
+        "durationMinutes": 60,
+        "negativeMark": 0.25,
+        "cutoffHint": "IBA বা BIBM প্রশ্নের মান অনুসরণ করে। সময় ব্যবস্থাপনা ও Analytical + Math অংশে দ্রুতগতি সবচেয়ে বড় পার্থক্য গড়ে দেয়।",
+        "breakdown": [
+          {
+            "subject": "English Proficiency",
+            "marks": "২৫ – ৩০",
+            "focus": "Reading Comprehension, Sentence Correction, Vocabulary in Context, Critical Reasoning"
+          },
+          {
+            "subject": "Quantitative Aptitude (Math)",
+            "marks": "২৫ – ৩০",
+            "focus": "IBA-style Word Problems, Data Sufficiency, Percentage, Probability, Geometry"
+          },
+          {
+            "subject": "Analytical & IQ / Puzzles",
+            "marks": "১৫ – ২৫",
+            "focus": "Seating Arrangement, Logical Deduction, Blood Relation, Number Series, Pattern"
+          },
+          {
+            "subject": "General Knowledge / Banking / ICT",
+            "marks": "১৫ – ২৫",
+            "focus": "Private Banking Products, Digital Banking, Islamic Banking (প্রাসঙ্গিক ব্যাংকে), Business GK"
+          }
+        ]
+      },
+      "written": {
+        "totalMarks": 100,
+        "durationMinutes": 90,
+        "breakdown": [
+          {
+            "part": "Essay / Case Analysis",
+            "marks": "৩০ – ৪০",
+            "details": "ফিনটেক, স্মার্ট ব্যাংকিং, কর্পোরেট গভর্ন্যান্স বা ব্যাংকিং কেস স্টাডি।"
+          },
+          {
+            "part": "Descriptive Math / Data Interpretation",
+            "marks": "৩০ – ৪০",
+            "details": "চার্ট/টেবিল বিশ্লেষণ ও ওয়ার্ড প্রবলেম।"
+          },
+          {
+            "part": "Communication / Translation",
+            "marks": "২০ – ৩০",
+            "details": "ক্লায়েন্ট/ম্যানেজমেন্ট ইমেইল ড্রাফটিং ও অনুবাদ।"
+          }
+        ]
+      },
+      "viva": {
+        "marks": "বিভিন্ন ধাপ (Assessment Centre / Panel Viva)",
+        "focus": [
+          "English Communication Skill, Confidence ও Body Language",
+          "Group Discussion / Case Presentation (MTO পদে প্রায়ই থাকে)",
+          "Retail, SME ও Corporate Banking প্রোডাক্ট সম্পর্কে ধারণা",
+          "ব্যাংকের সর্বশেষ বার্ষিক প্রতিবেদন, লভ্যাংশ, ব্রাঞ্চ ও ডিজিটাল অ্যাপ (যেমন Astha, Skybanking, NexusPay)"
+        ]
+      },
+      "books": [
+        {
+          "subject": "IBA-Style Prep",
+          "recommendations": "Mentors' IBA MBA Question Bank, Barron's GRE / GMAT Official Guide"
+        },
+        {
+          "subject": "Business & Banking Awareness",
+          "recommendations": "The Financial Express, সংশ্লিষ্ট ব্যাংকের ওয়েবসাইট ও Annual Report"
+        }
+      ]
+    }
+  ],
+  "roadmap": [
+    {
+      "phase": 1,
+      "title": "মাস ১ (সপ্তাহ ১–৪): ফাউন্ডেশন ও English-Medium Math-এ অভ্যস্ততা",
+      "weeks": "সপ্তাহ ১ – ৪",
+      "goal": "ইংরেজিতে গণিত বোঝার গতি তৈরি, ব্যাংক ভোকাবুলারি শুরু ও কেন্দ্রীয় ব্যাংকের মৌলিক ধারণা আয়ত্ত করা।",
+      "tasks": [
+        "প্রতিদিন ৩০টি High-Frequency Bank Vocabulary (Synonym, Antonym, Root word) পড়া।",
+        "English-medium পাটিগণিত (Percentage, Profit-Loss, Interest, Ratio) বেসিক সূত্রসহ অনুশীলন।",
+        "বাংলাদেশ ব্যাংক, CRR, SLR, Repo, Reverse Repo ও ব্যাংকিং পরিভাষার মূল শিট শেষ করা।",
+        "প্রতিদিন ১টি করে ইংরেজি সম্পাদকীয় (Editorial) পড়ে ৫টি নতুন শব্দ নোট করা।"
+      ]
+    },
+    {
+      "phase": 2,
+      "title": "মাস ২ (সপ্তাহ ৫–৮): স্পিড, অ্যানালিটিক্যাল ও লিখিত প্রস্তুতি শুরু",
+      "weeks": "সপ্তাহ ৫ – ৮",
+      "goal": "৬০ মিনিটে ১০০ প্রশ্নের চাপ সামলানোর গতি তৈরি এবং পাশাপাশি Focus Writing ও Translation চর্চা।",
+      "tasks": [
+        "Time-Work, Speed-Distance-Boat, Permutation-Probability এবং ICT (Networking, DBMS, Cyber Security) শেষ করা।",
+        "Analytical Ability (Puzzle, Syllogism, Data Sufficiency) প্রতিদিন ৫–৮টি সমাধান।",
+        "সপ্তাহে অন্তত ২টি Focus Writing (১টি English, ১টি Bangla) এবং ২টি Translation হাতে লিখে অনুশীলন।",
+        "বিগত Combined Bank ও Bangladesh Bank প্রশ্নব্যাংক থেকে টপিকভিত্তিক প্র্যাকটিস।"
+      ]
+    },
+    {
+      "phase": 3,
+      "title": "মাস ৩ (সপ্তাহ ৯–১২): পূর্ণাঙ্গ মডেল টেস্ট, নেগেটিভ মার্ক নিয়ন্ত্রণ ও ভাইভা প্রস্তুতি",
+      "weeks": "সপ্তাহ ৯ – ১২",
+      "goal": "-০.২৫ নেগেটিভ মার্কিং নিয়ন্ত্রণে রেখে কাট-অফ অতিক্রম এবং লিখিত + ভাইভা রেডিনেস নিশ্চিত করা।",
+      "tasks": [
+        "সপ্তাহে ৩–৪টি টাইমড প্রিলিমিনারি মডেল টেস্ট (-০.২৫ হিসাব করে) ও ভুলের Error Log তৈরি।",
+        "Written Math হাতে ক্যালকুলেশন করে দ্রুত নির্ভুল করার অভ্যাস (ক্যালকুলেটর ছাড়া)।",
+        "সর্বশেষ মুদ্রানীতি (MPS), বাজেট, অর্থনৈতিক সমীক্ষা ও সাম্প্রতিক ব্যাংকিং তথ্য রিভিশন।",
+        "ভাইভা ফ্ল্যাশকার্ড ও চেকলিস্ট অনুযায়ী নিজস্ব উত্তর প্রস্তুত করা।"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "CRR",
+      "fullForm": "Cash Reserve Ratio",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "বাণিজ্যিক ব্যাংকগুলোকে তাদের মোট চাহিদা ও মেয়াদি আমানতের (NDTL) একটি নির্দিষ্ট শতাংশ নগদ আকারে কেন্দ্রীয় ব্যাংকে জমা রাখতে হয়; এটাই CRR। তারল্য নিয়ন্ত্রণে ব্যবহৃত হয়।"
+    },
+    {
+      "term": "SLR",
+      "fullForm": "Statutory Liquidity Ratio",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "আমানতের একটি নির্দিষ্ট অংশ ব্যাংকগুলোকে নিজস্ব ভল্টে নগদ, স্বর্ণ বা অনুমোদিত সরকারি সিকিউরিটিজ (যেমন ট্রেজারি বিল/বন্ড) আকারে সংরক্ষণ করতে হয়।"
+    },
+    {
+      "term": "Repo Rate",
+      "fullForm": "Repurchase Agreement Rate (Policy Rate)",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "বাণিজ্যিক ব্যাংকগুলো স্বল্পমেয়াদি তারল্য সংকটে সরকারি সিকিউরিটিজ জামানত রেখে যে সুদের হারে বাংলাদেশ ব্যাংক থেকে ঋণ নেয়।"
+    },
+    {
+      "term": "Reverse Repo / SDF",
+      "fullForm": "Reverse Repurchase Agreement / Standing Deposit Facility",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "বাজারে অতিরিক্ত তারল্য থাকলে কেন্দ্রীয় ব্যাংক যে সুদের হারে বাণিজ্যিক ব্যাংকের কাছ থেকে টাকা তুলে নেয়।"
+    },
+    {
+      "term": "Bank Rate",
+      "fullForm": "Bank Rate (Discount Rate)",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "কোনো জামানত ছাড়া কেন্দ্রীয় ব্যাংক বাণিজ্যিক ব্যাংকগুলোকে দীর্ঘমেয়াদি যে হারে ঋণ দেয় বা বিল রি-ডিসকাউন্ট করে।"
+    },
+    {
+      "term": "OMO",
+      "fullForm": "Open Market Operations",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "অর্থ সরবরাহ ও মুদ্রাস্ফীতি নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংক কর্তৃক খোলাবাজারে সরকারি বন্ড ও বিল ক্রয়-বিক্রয়ের প্রক্রিয়া।"
+    },
+    {
+      "term": "Call Money Rate",
+      "fullForm": "Inter-bank Overnight Call Money Rate",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "এক ব্যাংক অন্য ব্যাংকের কাছ থেকে এক রাতের (overnight) বা স্বল্প সময়ের জন্য ধার নিলে যে সুদ দিতে হয়।"
+    },
+    {
+      "term": "MPS",
+      "fullForm": "Monetary Policy Statement",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "বাংলাদেশ ব্যাংক কর্তৃক প্রতি ছয় মাস অন্তর (ষাণ্মাসিক) ঘোষিত মুদ্রানীতি বিবৃতি, যেখানে মূল্যস্ফীতি ও ঋণ প্রবৃদ্ধির লক্ষ্যমাত্রা থাকে।"
+    },
+    {
+      "term": "CPI",
+      "fullForm": "Consumer Price Index",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "ভোক্তাদের ব্যবহৃত নির্দিষ্ট পণ্য ও সেবার ঝুড়ির দামের গড় পরিবর্তন পরিমাপক সূচক; এটি দিয়ে মুদ্রাস্ফীতি মাপা হয়।"
+    },
+    {
+      "term": "GDP",
+      "fullForm": "Gross Domestic Product",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "একটি নির্দিষ্ট সময়ে (সাধারণত ১ বছরে) একটি দেশের ভৌগোলিক সীমানার ভেতরে উৎপাদিত সব চূড়ান্ত পণ্য ও সেবার মোট বাজারমূল্য।"
+    },
+    {
+      "term": "GNI",
+      "fullForm": "Gross National Income",
+      "category": "মুদ্রানীতি ও অর্থনীতি",
+      "explanation": "GDP + দেশের নাগরিকদের বিদেশ থেকে অর্জিত আয় (যেমন রেমিট্যান্স) − বিদেশিদের দেশে অর্জিত আয়।"
+    },
+    {
+      "term": "BoP",
+      "fullForm": "Balance of Payments",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "একটি দেশের সাথে বিশ্বের বাকি দেশগুলোর নির্দিষ্ট সময়ের সব অর্থনৈতিক লেনদেনের (Current Account + Capital & Financial Account) হিসাব বিবরণী।"
+    },
+    {
+      "term": "FDI",
+      "fullForm": "Foreign Direct Investment",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "বিদেশি কোনো প্রতিষ্ঠান বা ব্যক্তির দ্বারা দেশের ভেতরে সরাসরি দীর্ঘমেয়াদি বিনিয়োগ (কারখানা, ব্যবসা বা মালিকানা অংশীদারিত্ব)।"
+    },
+    {
+      "term": "SDR",
+      "fullForm": "Special Drawing Rights",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "আন্তর্জাতিক মুদ্রা তহবিল (IMF) কর্তৃক সৃষ্ট আন্তর্জাতিক রিজার্ভ সম্পদ (যাকে Paper Gold বলা হয়); এর ঝুড়িতে USD, EUR, CNY, JPY ও GBP রয়েছে।"
+    },
+    {
+      "term": "BACH",
+      "fullForm": "Bangladesh Automated Clearing House",
+      "category": "পেমেন্ট ও ক্লিয়ারিং",
+      "explanation": "বাংলাদেশ ব্যাংকের পরিচালিত স্বয়ংক্রিয় ক্লিয়ারিং হাউস, যার দুটি অংশ: BACPS (চেক ক্লিয়ারিং) এবং BEFTN (ইলেকট্রনিক ফান্ড ট্রান্সফার)।"
+    },
+    {
+      "term": "BACPS",
+      "fullForm": "Bangladesh Automated Cheque Processing System",
+      "category": "পেমেন্ট ও ক্লিয়ারিং",
+      "explanation": "MICR চেকের ইমেজ ব্যবহার করে দ্রুত আন্তঃব্যাংক চেক নিষ্পত্তি করার আধুনিক ব্যবস্থা।"
+    },
+    {
+      "term": "BEFTN",
+      "fullForm": "Bangladesh Electronic Funds Transfer Network",
+      "category": "পেমেন্ট ও ক্লিয়ারিং",
+      "explanation": "কাগজবিহীন এক ব্যাংক থেকে অন্য ব্যাংকে বেতন, লভ্যাংশ ও সাধারণ অর্থ স্থানান্তরের ইলেকট্রনিক নেটওয়ার্ক (সাধারণত ব্যাচভিত্তিক নিষ্পত্তি)।"
+    },
+    {
+      "term": "RTGS",
+      "fullForm": "Real Time Gross Settlement",
+      "category": "পেমেন্ট ও ক্লিয়ারিং",
+      "explanation": "উচ্চ মূল্যের (সাধারণত ১ লাখ টাকা বা তদূর্ধ্ব) আন্তঃব্যাংক লেনদেন তাৎক্ষণিকভাবে ও আলাদাভাবে (Real-time & Gross) নিষ্পত্তির ব্যবস্থা।"
+    },
+    {
+      "term": "NPSB",
+      "fullForm": "National Payment Switch Bangladesh",
+      "category": "পেমেন্ট ও ক্লিয়ারিং",
+      "explanation": "এক ব্যাংকের কার্ড/অ্যাপ দিয়ে অন্য ব্যাংকের ATM, POS বা Internet Banking লেনদেন যুক্ত করার জাতীয় সুইচ।"
+    },
+    {
+      "term": "BINIMOY",
+      "fullForm": "Interoperable Digital Transaction Platform (IDTP)",
+      "category": "পেমেন্ট ও ক্লিয়ারিং",
+      "explanation": "ব্যাংক, MFS (বিকাশ/নগদ/রকেট) ও PSP-এর মধ্যে তাৎক্ষণিক আন্তঃসংযোগযোগ্য ডিজিটাল লেনদেন প্ল্যাটফর্ম।"
+    },
+    {
+      "term": "MICR",
+      "fullForm": "Magnetic Ink Character Recognition",
+      "category": "পেমেন্ট ও ক্লিয়ারিং",
+      "explanation": "ব্যাংক চেকের নিচে থাকা বিশেষ চুম্বকীয় কালি ও ফন্টে লেখা কোড, যা দিয়ে চেক নম্বর ও রাউটিং নম্বর দ্রুত পড়া হয়।"
+    },
+    {
+      "term": "SWIFT",
+      "fullForm": "Society for Worldwide Interbank Financial Telecommunication",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "আন্তর্জাতিক ব্যাংকগুলোর মধ্যে নিরাপদ বার্তা ও অর্থ প্রেরণের বৈশ্বিক নেটওয়ার্ক (সদর দপ্তর: লা হুল্প, বেলজিয়াম); প্রতিটি ব্যাংকের ৮ বা ১১ ডিজিটের BIC/SWIFT কোড থাকে।"
+    },
+    {
+      "term": "IBAN",
+      "fullForm": "International Bank Account Number",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "সীমান্তপারের লেনদেনে ব্যাংক অ্যাকাউন্ট নির্ভুলভাবে শনাক্ত করার আন্তর্জাতিক মানদণ্ডের নম্বর।"
+    },
+    {
+      "term": "LC",
+      "fullForm": "Letter of Credit (প্রত্যয়নপত্র)",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "আমদানি-রপ্তানি বাণিজ্যে ক্রেতার ব্যাংক বিক্রেতাকে নির্দিষ্ট শর্ত পূরণ সাপেক্ষে মূল্য পরিশোধের লিখিত নিশ্চয়তা দেয়।"
+    },
+    {
+      "term": "Nostro & Vostro",
+      "fullForm": "Our Account with You / Your Account with Us",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "দেশীয় ব্যাংকের বিদেশি ব্যাংকে বৈদেশিক মুদ্রার হিসাবকে Nostro Account এবং বিদেশি ব্যাংকের দেশীয় ব্যাংকে হিসাবকে Vostro Account বলে।"
+    },
+    {
+      "term": "FOB & CIF",
+      "fullForm": "Free on Board / Cost, Insurance and Freight",
+      "category": "আন্তর্জাতিক বাণিজ্য",
+      "explanation": "আন্তর্জাতিক বাণিজ্য শর্ত (Incoterms): FOB-তে জাহাজে তোলা পর্যন্ত দায় বিক্রেতার; CIF-তে গন্তব্য বন্দর পর্যন্ত পণ্যমূল্য, বিমা ও ভাড়া বিক্রেতা বহন করে।"
+    },
+    {
+      "term": "KYC & e-KYC",
+      "fullForm": "Know Your Customer / Electronic KYC",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "গ্রাহকের পরিচয়, ঠিকানা ও আয়ের উৎস যাচাইয়ের বাধ্যতামূলক প্রক্রিয়া; NID ও বায়োমেট্রিক দিয়ে ডিজিটালভাবে করলে তা e-KYC।"
+    },
+    {
+      "term": "AML & CFT",
+      "fullForm": "Anti-Money Laundering / Combating the Financing of Terrorism",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "মানি লন্ডারিং প্রতিরোধ এবং সন্ত্রাসে অর্থায়ন দমনসংক্রান্ত ব্যাংকিং কমপ্লায়েন্স; বাংলাদেশে BFIU এটি তদারকি করে।"
+    },
+    {
+      "term": "BFIU",
+      "fullForm": "Bangladesh Financial Intelligence Unit",
+      "category": "সংস্থা ও নিয়ন্ত্রক",
+      "explanation": "মানি লন্ডারিং ও সন্ত্রাসে অর্থায়ন প্রতিরোধে সন্দেহজনক লেনদেন (STR) ও নগদ লেনদেন (CTR) বিশ্লেষণকারী বাংলাদেশের কেন্দ্রীয় গোয়েন্দা সংস্থা।"
+    },
+    {
+      "term": "CIB",
+      "fullForm": "Credit Information Bureau",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "বাংলাদেশ ব্যাংকের ঋণ তথ্য ব্যুরো; কোনো গ্রাহক নতুন ঋণ নেওয়ার আগে তার পূর্ববর্তী ঋণ ও খেলাপি ইতিহাস এখানে যাচাই করা হয়।"
+    },
+    {
+      "term": "CAMELS",
+      "fullForm": "Capital, Asset quality, Management, Earnings, Liquidity, Sensitivity",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "কোনো ব্যাংকের আর্থিক স্বাস্থ্য ও কর্মদক্ষতা মূল্যায়নের আন্তর্জাতিক ৬-সূচক রেটিং পদ্ধতি (১ ভালো, ৫ দুর্বল)।"
+    },
+    {
+      "term": "BASEL III",
+      "fullForm": "Basel Committee Banking Supervision Framework III",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "ব্যাংকগুলোর মূলধন পর্যাপ্ততা (CRAR), লিভারেজ ও তারল্য ঝুঁকি (LCR, NSFR) মোকাবিলার আন্তর্জাতিক মানদণ্ড (সুইজারল্যান্ডের বাসেল শহর থেকে নামকরণ)।"
+    },
+    {
+      "term": "CRAR / CAR",
+      "fullForm": "Capital to Risk-Weighted Assets Ratio",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "ঝুঁকি-ভারিত সম্পদের বিপরীতে ব্যাংকের মূলধনের অনুপাত; BASEL III অনুযায়ী বাংলাদেশে ন্যূনতম ১০% (+ ২.৫% Conservation Buffer = ১২.৫%) রাখতে হয়।"
+    },
+    {
+      "term": "NPL",
+      "fullForm": "Non-Performing Loan (খেলাপি ঋণ)",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "নির্দিষ্ট সময়ে কিস্তি বা সুদ পরিশোধ না হওয়া শ্রেণিকৃত ঋণ। শ্রেণিবিন্যাসের ধাপ: Sub-standard (SS), Doubtful (DF), Bad/Loss (BL)।"
+    },
+    {
+      "term": "SMA",
+      "fullForm": "Special Mention Account",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "খেলাপি হওয়ার ঠিক আগের সতর্কতামূলক ঋণ শ্রেণি; নিয়মিত (UC) থেকে ঝুঁকিপূর্ণ হলে SMA-তে পড়ে।"
+    },
+    {
+      "term": "STR & CTR",
+      "fullForm": "Suspicious Transaction Report / Cash Transaction Report",
+      "category": "ব্যাংকিং ঝুঁকি ও বিধিমালা",
+      "explanation": "অস্বাভাবিক লেনদেন হলে ব্যাংক BFIU-তে STR পাঠায় এবং নির্দিষ্ট সীমার বেশি নগদ লেনদেন (১০ লাখ টাকা বা তদূর্ধ্ব এক দিনে) CTR হিসেবে রিপোর্ট করে।"
+    },
+    {
+      "term": "CBS",
+      "fullForm": "Core Banking Solution",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "কেন্দ্রীয় সার্ভারের মাধ্যমে ব্যাংকের সব শাখাকে যুক্ত করে যে সফটওয়্যার সিস্টেম; এর ফলে যেকোনো শাখা থেকে লেনদেন সম্ভব হয়।"
+    },
+    {
+      "term": "MFS",
+      "fullForm": "Mobile Financial Services",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "মোবাইল ফোনের মাধ্যমে ব্যাংকিং ও অর্থ লেনদেন সেবা (যেমন: bKash, Rocket, Nagad, Upay)।"
+    },
+    {
+      "term": "EMV & NFC",
+      "fullForm": "Europay, Mastercard, Visa / Near Field Communication",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "EMV হলো চিপ-ভিত্তিক নিরাপদ ডেবিট/ক্রেডিট কার্ড স্ট্যান্ডার্ড এবং NFC হলো কন্ট্যাক্টলেস ট্যাপ-অ্যান্ড-পে প্রযুক্তি।"
+    },
+    {
+      "term": "POS",
+      "fullForm": "Point of Sale",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "দোকান বা ব্যবসাপ্রতিষ্ঠানে কার্ড বা QR স্ক্যান করে মূল্য পরিশোধের ইলেকট্রনিক টার্মিনাল যন্ত্র।"
+    },
+    {
+      "term": "Mudaraba",
+      "fullForm": "Profit-Sharing Partnership (Trustee Financing)",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "ইসলামিক ব্যাংকিংয়ে একজন মূলধন (রাব্বুল মাল) দেয় এবং অন্যজন শ্রম ও দক্ষতা (মুদারিব) দেয়; লাভ চুক্তি অনুযায়ী ভাগ হয়, ক্ষতি মূলধনদাতার।"
+    },
+    {
+      "term": "Musharaka",
+      "fullForm": "Joint Venture Profit-and-Loss Sharing",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "ব্যাংক ও গ্রাহক উভয়ই মূলধন বিনিয়োগ করে; মুনাফা পূর্বনির্ধারিত অনুপাতে এবং ক্ষতি মূলধনের অনুপাতে বণ্টন হয়।"
+    },
+    {
+      "term": "Murabaha",
+      "fullForm": "Cost-Plus Mark-up Sale",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "ব্যাংক পণ্য ক্রয় করে নির্ধারিত মুনাফা (Mark-up) যোগ করে গ্রাহকের কাছে কিস্তি বা বিলম্বিত মূল্যে বিক্রয় করে।"
+    },
+    {
+      "term": "Ijara",
+      "fullForm": "Islamic Leasing",
+      "category": "ডিজিটাল ও ইসলামিক ব্যাংকিং",
+      "explanation": "ইসলামিক ব্যাংকিংয়ে যন্ত্রপাতি বা সম্পত্তি কিনে নির্দিষ্ট ভাড়ার বিনিময়ে গ্রাহককে ব্যবহারের জন্য লিজ দেওয়া।"
+    },
+    {
+      "term": "BIBM",
+      "fullForm": "Bangladesh Institute of Bank Management",
+      "category": "সংস্থা ও নিয়ন্ত্রক",
+      "explanation": "বাংলাদেশের ব্যাংকগুলোর গবেষণা, প্রশিক্ষণ ও উচ্চতর ব্যাংকিং ডিগ্রির (MBM) জাতীয় প্রতিষ্ঠান (মিরপুর, ঢাকা; প্রতিষ্ঠা ১৯৭৪)।"
+    },
+    {
+      "term": "BSEC",
+      "fullForm": "Bangladesh Securities and Exchange Commission",
+      "category": "সংস্থা ও নিয়ন্ত্রক",
+      "explanation": "বাংলাদেশের পুঁজিবাজার (DSE ও CSE) এবং সিকিউরিটিজ লেনদেনের নিয়ন্ত্রক সংস্থা।"
+    },
+    {
+      "term": "MRA & IDRA",
+      "fullForm": "Microcredit Regulatory Authority / Insurance Development & Regulatory Authority",
+      "category": "সংস্থা ও নিয়ন্ত্রক",
+      "explanation": "MRA ক্ষুদ্রঋণ প্রতিষ্ঠানসমূহ (NGO-MFI) নিয়ন্ত্রণ করে এবং IDRA দেশের বিমা খাত নিয়ন্ত্রণ করে।"
+    },
+    {
+      "term": "NBFI",
+      "fullForm": "Non-Bank Financial Institution",
+      "category": "সংস্থা ও নিয়ন্ত্রক",
+      "explanation": "বাংলাদেশ ব্যাংকের লাইসেন্সপ্রাপ্ত আর্থিক প্রতিষ্ঠান যারা আমানত চেক ইস্যু করতে পারে না তবে লিজিং, মেয়াদি ঋণ ও বিনিয়োগ সেবা দেয় (যেমন: IDLC, LankaBangla, IPDC)।"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "chk-fw-1",
+      "group": "focus_writing",
+      "label": "Focus Writing ৫-অংশ কাঠামো আয়ত্ত",
+      "detail": "Catchy Hook + Context → Definition/Core Concept → Data & Analysis → Challenges → Actionable Way Forward + Conclusion।"
+    },
+    {
+      "id": "chk-fw-2",
+      "group": "focus_writing",
+      "label": "সাম্প্রতিক অর্থনৈতিক ডেটা শিট তৈরি",
+      "detail": "সর্বশেষ GDP প্রবৃদ্ধি, মুদ্রাস্ফীতি, বৈদেশিক মুদ্রার রিজার্ভ, রেমিট্যান্স, রপ্তানি ও Repo রেট নোট করে রাখা।"
+    },
+    {
+      "id": "chk-fw-3",
+      "group": "focus_writing",
+      "label": "ইংরেজি Focus Writing অনুশীলন (অন্তত ৫টি)",
+      "detail": "Cashless Bangladesh, Inflation Control, Green Banking, NPL Management, Remittance Growth।"
+    },
+    {
+      "id": "chk-fw-4",
+      "group": "focus_writing",
+      "label": "বাংলা Focus Writing অনুশীলন (অন্তত ৫টি)",
+      "detail": "আর্থিক অন্তর্ভুক্তি, স্মার্ট কৃষি ঋণ, ডিজিটাল ব্যাংকিং, মুদ্রাস্ফীতি ও বাজার ব্যবস্থাপনা, শিল্পায়নে ব্যাংক খাত।"
+    },
+    {
+      "id": "chk-fw-5",
+      "group": "focus_writing",
+      "label": "শব্দসীমা ও সময় নিয়ন্ত্রণ (২৫ মিনিটে ৩৫০ শব্দ)",
+      "detail": "পরীক্ষার হলে সময়ের মধ্যে গোছানো প্যারাগ্রাফ ও বুলেট ব্যবহার করে লেখা শেষ করার অভ্যাস।"
+    },
+    {
+      "id": "chk-tr-1",
+      "group": "translation_written",
+      "label": "Newspaper Editorial থেকে নিয়মিত Translation চর্চা",
+      "detail": "The Daily Star / Financial Express ও প্রথম আলো/বণিক বার্তা থেকে অর্থনৈতিক অনুচ্ছেদ অনুবাদ করা।"
+    },
+    {
+      "id": "chk-tr-2",
+      "group": "translation_written",
+      "label": "Bank Vocabulary ও Idiomatic Phrases অনুবাদ লিস্ট",
+      "detail": "Fiscal discipline, Monetary tightening, Financial inclusion, Default culture ইত্যাদি শব্দের বাংলা-ইংরেজি প্রতিশব্দ।"
+    },
+    {
+      "id": "chk-tr-3",
+      "group": "translation_written",
+      "label": "Precis Writing ১/৩ নিয়ম ও শিরোনাম চর্চা",
+      "detail": "নিজের ভাষায়, তৃতীয় পুরুষে (Third Person), কোনো উদাহরণ বা উদ্ধৃতি ছাড়া মূল প্যাসেজের এক-তৃতীয়াংশ লেখা।"
+    },
+    {
+      "id": "chk-tr-4",
+      "group": "translation_written",
+      "label": "Business Letter / Application ফরম্যাট মুখস্থ",
+      "detail": "Date, Reference, Inside Address, Subject, Salutation, Body, Complimentary Close নির্ভুলভাবে সাজানো।"
+    },
+    {
+      "id": "chk-tr-5",
+      "group": "translation_written",
+      "label": "Written Math হাতে ক্যালকুলেশন অনুশীলন",
+      "detail": "ধাপে ধাপে সমীকরণ লেখা, সঠিক একক (Tk, %, years) উল্লেখ এবং ক্যালকুলেটর ছাড়া দ্রুত গুণ-ভাগ।"
+    },
+    {
+      "id": "chk-tr-6",
+      "group": "translation_written",
+      "label": "বাংলা-ইংরেজি হাতের লেখা ও উপস্থাপনা পরিষ্কার রাখা",
+      "detail": "কাটাকাটি কম রাখা এবং গুরুত্বপূর্ণ ডেটা/সমীকরণ আন্ডারলাইন করে উপস্থাপন করা।"
+    },
+    {
+      "id": "chk-vv-1",
+      "group": "viva",
+      "label": "Introduce Yourself (বাংলা ও ইংরেজিতে ১.৫ মিনিটের স্ক্রিপ্ট)",
+      "detail": "নাম, জেলা, শিক্ষাগত যোগ্যতা, শক্তি ও ব্যাংকিংয়ে আসার সুস্পষ্ট কারণ আত্মবিশ্বাসের সাথে বলা।"
+    },
+    {
+      "id": "chk-vv-2",
+      "group": "viva",
+      "label": "Why Banking? (বিশেষত নিজের Academic Subject-এর সাথে সংযোগ)",
+      "detail": "বিজ্ঞান, প্রকৌশল বা কলা/ব্যবসায় শাখা থেকে কেন ব্যাংকে আসতে চান — যুক্তিপূর্ণ উত্তর তৈরি।"
+    },
+    {
+      "id": "chk-vv-3",
+      "group": "viva",
+      "label": "কেন্দ্রীয় ব্যাংক ও সমন্বিত ব্যাংকের মৌলিক তথ্য ঝালিয়ে নেওয়া",
+      "detail": "বাংলাদেশ ব্যাংকের গভর্নর, কার্যাবলি, তফসিলি ব্যাংকের সংখ্যা, রাষ্ট্রায়ত্ত ব্যাংকের তালিকা ও প্রধান সেবা।"
+    },
+    {
+      "id": "chk-vv-4",
+      "group": "viva",
+      "label": "নতুন ব্যাংকিং আইন, Repo/CRR/SLR ও NPL-এর উত্তর প্রস্তুত",
+      "detail": "বোর্ড সাধারণত মৌলিক কনসেপ্ট (যেমন: Repo কী? LC কীভাবে কাজ করে?) দিয়ে যাচাই করে।"
+    },
+    {
+      "id": "chk-vv-5",
+      "group": "viva",
+      "label": "নিজ জেলার ইতিহাস, অর্থনীতি ও বিখ্যাত ব্যক্তিত্ব",
+      "detail": "জেলার অর্থনৈতিক ফসল/শিল্প, নদ-নদী ও মুক্তিযুদ্ধের সেক্টর জেনে রাখা।"
+    },
+    {
+      "id": "chk-vv-6",
+      "group": "viva",
+      "label": "ফরমাল ড্রেস, কাগজপত্র ফোল্ডার ও বোর্ড শিষ্টাচার",
+      "detail": "অনুমতি নিয়ে প্রবেশ, আই কন্ট্যাক্ট, না জানা প্রশ্নে বিনয়ের সাথে 'I am sorry sir, I don't know right now' বলা।"
+    }
+  ]
+}

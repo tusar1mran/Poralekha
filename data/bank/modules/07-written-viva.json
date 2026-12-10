@@ -1,0 +1,489 @@
+{
+  "slug": "written-viva",
+  "order": 7,
+  "title": "মডিউল ৭: ব্যাংক লিখিত (Focus Writing, Translation, Letter) ও ভাইভা প্রস্তুতি",
+  "shortTitle": "লিখিত ও ভাইভা প্রস্তুতি",
+  "subtitle": "Focus Writing (English & Bangla), Newspaper Translation, Precis, Business Letter ও Viva বোর্ডের কমন প্রশ্নোত্তর",
+  "examWeight": "২০০ নম্বর (লিখিত) + ২৫ নম্বর (ভাইভা)",
+  "iconName": "pen",
+  "summary": "ব্যাংক চাকরির চূড়ান্ত মেধাতালিকা নির্ধারিত হয় ২০০ নম্বরের লিখিত পরীক্ষা ও ২৫ নম্বরের ভাইভার মাধ্যমে। এই মডিউলে Focus Writing-এর ৫-অংশের কাঠামো, অনুবাদ কৌশল, Business Letter ও Precis ফরম্যাট, ১৬টি ইন্টারেক্টিভ নমুনা উত্তর (Flashcards) এবং ১২টি প্রিলি/কনসেপ্ট MCQ দেওয়া হয়েছে।",
+  "examTrend": "বাংলাদেশ ব্যাংক AD ও সমন্বিত সিনিয়র অফিসার লিখিত পরীক্ষায় প্রিলির পর মাত্র ৩–৬ সপ্তাহ সময় পাওয়া যায়। তাই Focus Writing, Translation ও Written Math প্রিলির পাশাপাশি চর্চা শুরু করাই সবচেয়ে কার্যকর।",
+  "notes": [
+    {
+      "id": "bm7-h1",
+      "type": "heading",
+      "content": "১. Focus Writing (English & Bangla) — উচ্চ নম্বর তোলার ৫-অংশ কাঠামো"
+    },
+    {
+      "id": "bm7-t1",
+      "type": "table",
+      "title": "আদর্শ ৩৫০–৪০০ শব্দের Focus Writing ব্লুপ্রিন্ট (সময়: ২৫ মিনিট)",
+      "headers": [
+        "অংশ",
+        "শব্দসংখ্যা",
+        "কী লিখবেন"
+      ],
+      "rows": [
+        [
+          "১. Introduction",
+          "৫০ – ৬০ শব্দ",
+          "সাম্প্রতিক প্রেক্ষাপট বা প্রাসঙ্গিক তথ্য দিয়ে শুরু + মূল বিষয়বস্তুর সংজ্ঞা ও থিসিস স্টেটমেন্ট"
+        ],
+        [
+          "২. Present Scenario & Data",
+          "৮০ – ১০০ শব্দ",
+          "বাংলাদেশের বর্তমান চিত্র, ২–৩টি বাস্তব সূচক (যেমন GDP, রেমিট্যান্স, রিজার্ভ, মূল্যস্ফীতি বা বাংলাদেশ ব্যাংকের উদ্যোগ)"
+        ],
+        [
+          "৩. Benefits / Impacts",
+          "৭০ – ৯০ শব্দ",
+          "অর্থনীতি, ব্যাংকিং খাত ও সাধারণ মানুষের ওপর ইতিবাচক প্রভাব (বুলেট পয়েন্ট + সংক্ষিপ্ত ব্যাখ্যা ব্যবহার করুন)"
+        ],
+        [
+          "৪. Key Challenges",
+          "৭০ – ৮০ শব্দ",
+          "বাস্তবায়নের বাধা, খেলাপি ঋণ, সাইবার ঝুঁকি, দক্ষতার ঘাটতি বা নীতিগত সীমাবদ্ধতা"
+        ],
+        [
+          "৫. Way Forward & Conclusion",
+          "৬০ – ৮০ শব্দ",
+          "বাস্তবসম্মত সুপারিশ (৩–৪টি নির্দিষ্ট পদক্ষেপ) এবং একটি দূরদর্শী সমাপনী বাক্য"
+        ]
+      ]
+    },
+    {
+      "id": "bm7-c1",
+      "type": "callout",
+      "variant": "tip",
+      "title": "Focus Writing-এ পরীক্ষকের দৃষ্টি কাড়ার কৌশল",
+      "content": "একই কথা ঘুরিয়ে না লিখে ছোট ছোট Sub-heading বা numbered points ব্যবহার করুন। অপ্রাসঙ্গিক মুখস্থ কবিতা বা অতিরঞ্জিত প্রশংসা বাদ দিয়ে ভারসাম্যপূর্ণ নীতিগত বিশ্লেষণ (Policy-oriented tone) বজায় রাখুন।"
+    },
+    {
+      "id": "bm7-h2",
+      "type": "heading",
+      "content": "২. Translation, Precis ও Business Letter লেখার নিয়ম"
+    },
+    {
+      "id": "bm7-b1",
+      "type": "bullets",
+      "title": "অনুবাদ ও পত্রলিখনে নির্ভুল থাকার নিয়ম",
+      "items": [
+        "Translation (ইংরেজি ↔ বাংলা): আক্ষরিক (word-by-word) অনুবাদ নয়, বরং ভাবানুবাদ (sense-for-sense) করুন। বড় জটিল ইংরেজি বাক্য ভেঙে দুটি সাবলীল বাংলা বাক্যে লেখা যায়, তবে কোনো তথ্য বাদ দেওয়া যাবে না।",
+        "Precis Writing: মূল প্যাসেজের শিরোনাম দিন (Title), ১/৩ শব্দসীমা মানুন, Third Person-এ লিখুন এবং নিজস্ব মতামত যোগ করবেন না।",
+        "Business Letter: বাম প্রান্ত ঘেঁষে আধুনিক Block Format অনুসরণ করুন (Date → Inside Address → Subject → Salutation → Body [3 short paragraphs] → Sign-off)।"
+      ]
+    },
+    {
+      "id": "bm7-h3",
+      "type": "heading",
+      "content": "৩. Written Math ও Viva বোর্ডের মূল প্রস্তুতি"
+    },
+    {
+      "id": "bm7-qa1",
+      "type": "qa",
+      "title": "লিখিত গণিত ও ভাইভা — গুরুত্বপূর্ণ নির্দেশিকা",
+      "pairs": [
+        { "q": "Written Math-এ শর্টকাট ফর্মুলা সরাসরি লেখা যাবে?", "a": "না, ধাপে ধাপে সমীকরণ ও ভাষা লিখে ব্যাখ্যা দেখাতে হবে" },
+        { "q": "উত্তরের একক (Tk, %, km/h, years) না লিখলে কী হয়?", "a": "পূর্ণ নম্বর কাটা যায়, তাই শেষ লাইনে স্পষ্ট এককসহ উত্তর লিখুন" },
+        { "q": "ভাইভা বোর্ডে সবচেয়ে কমন প্রথম প্রশ্ন কী?", "a": "Introduce yourself / আপনার নিজ জেলা ও Academic Subject সম্পর্কে বলুন" },
+        { "q": "বাংলা নাকি ইংরেজি—ভাইভায় কোন ভাষায় উত্তর দেবেন?", "a": "বোর্ড যে ভাষায় প্রশ্ন করবে, সেই ভাষায় উত্তর দেওয়া সবচেয়ে ভালো" }
+      ]
+    }
+  ],
+  "revision": [
+    "Focus Writing-এ ৫টি ধাপ: Intro → Current Data → Impact → Challenges → Way Forward।",
+    "Translation-এ অর্থ ও কাল (Tense) ঠিক রেখে স্বাভাবিক বাংলা বা ইংরেজি বাক্যগঠন ব্যবহার করুন।",
+    "Business Letter-এ Subject লাইনটি এক লাইনে স্পষ্ট ও সংক্ষিপ্ত হতে হবে।",
+    "ভাইভায় নিজের Academic Subject, বাংলাদেশ ব্যাংকের ভূমিকা, মুদ্রানীতি ও নিজ জেলা নিয়ে ১০০% প্রস্তুতি রাখুন।"
+  ],
+  "references": [
+    "The Daily Star & The Financial Express Editorials",
+    "Bangladesh Bank Recent Annual Report & MPS Summary",
+    "Oracle / Professors' Bank Written Guide"
+  ],
+  "writtenItems": [
+    {
+      "id": "witem-1",
+      "category": "focus_en",
+      "title": "English Focus Writing 1: Cashless Economy & Smart Banking in Bangladesh",
+      "prompt": "Write a focused essay (approx. 300-350 words) on 'Transition Toward a Cashless Economy in Bangladesh: Prospects and Challenges'.",
+      "keyPoints": [
+        "Define cashless economy & mention Bangladesh Bank's 'Cashless Bangladesh' drive",
+        "Highlight key enablers: MFS (bKash, Nagad, Rocket), Bangla QR, NPSB, BEFTN, RTGS, BINIMOY",
+        "Benefits: Transparency, lower currency printing cost, tax compliance, financial inclusion",
+        "Challenges: Cyber fraud, digital literacy gap, merchant MDR cost, rural network reliability",
+        "Way forward: Zero/low-cost QR incentives, strong cyber laws, financial literacy campaigns"
+      ],
+      "modelAnswer": "Introduction: A cashless economy relies on digital payment instruments—such as mobile financial services (MFS), cards, QR codes, and internet banking—rather than physical banknotes. Driven by Bangladesh Bank's 'Cashless Bangladesh' initiative, digital transactions have expanded rapidly across urban and semi-urban centers.\n\nPresent Scenario & Drivers: Infrastructure such as NPSB, BEFTN, RTGS, Bangla QR, and the interoperable platform BINIMOY now connects banks and MFS providers. Millions of unbanked citizens regularly pay utility bills, send remittances, and conduct merchant payments via mobile phones.\n\nEconomic Benefits: Digital payments reduce the heavy cost of printing, transporting, and securing physical cash. They create verifiable audit trails that curb tax evasion and money laundering while bringing small entrepreneurs into formal credit scoring.\n\nKey Challenges: Despite progress, cash still dominates retail trade. Major hurdles include fear of phishing and cyber fraud, limited digital literacy among elderly and rural populations, internet connectivity gaps, and small merchants' reluctance due to transaction fees.\n\nWay Forward & Conclusion: To accelerate the transition, policymakers should incentivize micro-merchants with fee waivers on Bangla QR, enforce strict cybersecurity standards under BFIU and central bank guidelines, and run nationwide digital literacy drives. A secure, inclusive digital ecosystem will make Bangladesh's financial sector more resilient and transparent.",
+      "tips": "পরীক্ষার খাতায় প্যারাগ্রাফ শিরোনাম আন্ডারলাইন করলে পরীক্ষকের পড়তে সুবিধা হয়।"
+    },
+    {
+      "id": "witem-2",
+      "category": "focus_en",
+      "title": "English Focus Writing 2: Non-Performing Loans (NPLs) and Banking Sector Stability",
+      "prompt": "Analyze the causes of Non-Performing Loans (NPLs) in Bangladesh's banking sector and suggest sustainable measures to restore asset quality.",
+      "keyPoints": [
+        "Define NPL (loans overdue beyond prescribed thresholds: SS, DF, BL)",
+        "Root causes: Weak credit appraisal, collateral overvaluation, willful default, political/corporate interference",
+        "Impacts: Erodes bank capital (CRAR), raises provisioning requirement, squeezes credit for genuine SMEs",
+        "Solutions: Strict CIB verification, independent board oversight, Asset Management Company (AMC), speedy Artha Rin Adalat disposal"
+      ],
+      "modelAnswer": "Introduction: Non-Performing Loans (NPLs)—loans whose principal or interest remains overdue—pose one of the gravest threats to financial stability. High NPL ratios weaken commercial banks' profitability, capital adequacy, and lending capacity.\n\nCauses of Rising NPLs: Weak credit risk assessment, inadequate collateral valuation, loan diversion into unrelated ventures, and willful defaulting have historically inflated classified loans. Delays in legal recovery through the Artha Rin Adalat further encourage a default culture.\n\nMacroeconomic Consequences: When banks must set aside heavy loan-loss provisions, their investable funds shrink. As a result, genuine productive sectors—especially CMSMEs and export-oriented industries—face higher borrowing costs and tighter credit access.\n\nRemedial Measures: Restoring asset quality requires rigorous due diligence via the Credit Information Bureau (CIB), zero tolerance for willful defaulters, stronger corporate governance, and strict enforcement of BASEL III capital buffers. Establishing an effective Asset Management Company (AMC) and fast-tracking commercial courts can speed up recovery.\n\nConclusion: Sustainable economic growth depends on a sound, well-governed banking system where credit flows to creditworthy borrowers rather than habitual defaulters.",
+      "tips": "NPL, CIB, BASEL III, CMSME-এর মতো নির্ভুল ব্যাংকিং টার্ম ব্যবহার করলে ভালো নম্বর পাওয়া যায়।"
+    },
+    {
+      "id": "witem-3",
+      "category": "focus_bn",
+      "title": "বাংলা ফোকাস রাইটিং ১: মুদ্রাস্ফীতি নিয়ন্ত্রণ ও সাধারণ মানুষের জীবনযাত্রা",
+      "prompt": "বাংলাদেশের সাম্প্রতিক মুদ্রাস্ফীতির কারণ, অর্থনৈতিক প্রভাব এবং নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংক ও সরকারের করণীয় আলোচনা করুন।",
+      "keyPoints": [
+        "মুদ্রাস্ফীতির সংজ্ঞা ও CPI ভিত্তিক পরিমাপ",
+        "কারণ: বৈশ্বিক সরবরাহ সংকট, ডলার বিনিময় হারের চাপ, বাজার সিন্ডিকেট, উৎপাদন ও পরিবহন ব্যয়",
+        "কেন্দ্রীয় ব্যাংকের পদক্ষেপ: সংকোচনমূলক মুদ্রানীতি (Repo Rate বৃদ্ধি, অর্থ সরবরাহ নিয়ন্ত্রণ)",
+        "রাজস্ব ও বাজার পদক্ষেপ: কৃষি উৎপাদন বৃদ্ধি, টিসিবি কার্যক্রম, সরবরাহ চেইন মনিটরিং"
+      ],
+      "modelAnswer": "ভূমিকা: নিত্যপ্রয়োজনীয় পণ্য ও সেবার মূল্যস্তর ক্রমাগত বৃদ্ধি পাওয়ার ফলে অর্থের ক্রয়ক্ষমতা হ্রাস পাওয়াকে মুদ্রাস্ফীতি (Inflation) বলে। ভোক্তা মূল্যসূচক (CPI)-এর মাধ্যমে এটি পরিমাপ করা হয়।\n\nমূল কারণসমূহ: বৈশ্বিক জ্বালানি ও খাদ্যপণ্য বাজারের অস্থিরতা, আমদানি ব্যয় বৃদ্ধি ও বৈদেশিক মুদ্রার বিনিময় হারের চাপ বাংলাদেশে মূল্যস্ফীতি বাড়িয়েছে। এর পাশাপাশি অভ্যন্তরীণ সরবরাহ শৃঙ্খলে মধ্যস্বত্বভোগীদের দৌরাত্ম্য এবং পরিবহন ব্যয় বৃদ্ধিও দায়ী।\n\nপ্রভাব: উচ্চ মুদ্রাস্ফীতি সবচেয়ে বেশি আঘাত করে নির্দিষ্ট ও নিম্ন আয়ের মানুষকে। প্রকৃত মজুরি কমে যাওয়ায় সঞ্চয় হ্রাস পায় এবং দারিদ্র্য ঝুঁকি বাড়ে।\n\nনিয়ন্ত্রণের উপায়: মুদ্রাস্ফীতি নিয়ন্ত্রণে বাংলাদেশ ব্যাংক সংকোচনমূলক মুদ্রানীতির অংশ হিসেবে পলিসি রেট (Repo Rate) বাড়িয়ে অতিরিক্ত তারল্য নিয়ন্ত্রণ করে। একই সাথে সরকারের পক্ষ থেকে কৃষি ও শিল্প উৎপাদন বৃদ্ধি, শুল্ক সমন্বয়, বাজার তদারকি জোরদার এবং টিসিবির মাধ্যমে ন্যায্যমূল্যে পণ্য সরবরাহ নিশ্চিত করা প্রয়োজন।\n\nউপসংহার: মুদ্রানীতি ও রাজস্ব নীতির (Monetary & Fiscal Policy) সমন্বিত প্রয়োগই কেবল টেকসইভাবে মূল্যস্ফীতি সহনীয় পর্যায়ে নামিয়ে আনতে পারে।",
+      "tips": "Monetary Policy ও Fiscal Policy-র সমন্বয়ের কথা অবশ্যই উল্লেখ করুন।"
+    },
+    {
+      "id": "witem-4",
+      "category": "focus_bn",
+      "title": "বাংলা ফোকাস রাইটিং ২: গ্রামীণ অর্থনীতি ও আর্থিক অন্তর্ভুক্তিতে ব্যাংক খাতের ভূমিকা",
+      "prompt": "বাংলাদেশের গ্রামীণ অর্থনীতির উন্নয়নে কৃষি ঋণ, এসএমই অর্থায়ন ও এজেন্ট ব্যাংকিংয়ের ভূমিকা মূল্যায়ন করুন।",
+      "keyPoints": [
+        "আর্থিক অন্তর্ভুক্তি (Financial Inclusion): ১০ টাকার হিসাব, এজেন্ট ব্যাংকিং, মোবাইল ব্যাংকিং",
+        "কৃষি ও এসএমই ঋণ: খাদ্য নিরাপত্তা, গ্রামীণ কর্মসংস্থান ও নারী উদ্যোক্তা তৈরি",
+        "চ্যালেঞ্জ: জামানতের অভাব, ডিজিটাল প্রতারণা ও তদারকি",
+        "করণীয়: সহজ শর্তে জামানতবিহীন ক্ষুদ্র ঋণ, প্রশিক্ষণ ও ডিজিটাল নিরাপত্তা"
+      ],
+      "modelAnswer": "ভূমিকা: একটি দেশের টেকসই উন্নয়নের জন্য শহরের পাশাপাশি গ্রামীণ জনগোষ্ঠীকে আনুষ্ঠানিক ব্যাংকিং সেবার আওতায় আনা বা আর্থিক অন্তর্ভুক্তি (Financial Inclusion) অপরিহার্য।\n\nব্যাংক খাতের অবদান: বাংলাদেশ ব্যাংকের নির্দেশনায় কৃষকদের জন্য ১০ টাকার ব্যাংক হিসাব, স্কুল ব্যাংকিং, এজেন্ট ব্যাংকিং এবং বাধ্যতামূলক কৃষি ও পল্লী ঋণ বিতরণ গ্রামীণ অর্থনীতিতে গতি এনেছে। এজেন্ট ব্যাংকিংয়ের মাধ্যমে দুর্গম এলাকার মানুষও আজ সহজে রেমিট্যান্স গ্রহণ, সঞ্চয় ও ক্ষুদ্র ঋণ সুবিধা পাচ্ছেন।\n\nএসএমই ও নারী উদ্যোক্তা: ক্ষুদ্র ও মাঝারি শিল্পে (CMSME) স্বল্প সুদের পুনঃঅর্থায়ন তহবিল গ্রামীণ হস্তশিল্প, পোল্ট্রি, মৎস্য ও কৃষি প্রক্রিয়াজাতকরণ শিল্পে কর্মসংস্থান সৃষ্টি করেছে।\n\nসুপারিশ ও উপসংহার: জামানত সংক্রান্ত জটিলতা কমিয়ে প্রকৃত কৃষক ও উদ্যোক্তাদের ঋণ নিশ্চিত করা এবং এজেন্ট ব্যাংকিং আউটলেটগুলোতে শক্তিশালী তদারকি বজায় রাখলে গ্রামীণ অর্থনীতি আরও সমৃদ্ধ হবে।",
+      "tips": "১০ টাকার ব্যাংক হিসাব, এজেন্ট ব্যাংকিং ও CMSME পুনঃঅর্থায়ন তহবিলের কথা উল্লেখ করলে উত্তর সমৃদ্ধ হয়।"
+    },
+    {
+      "id": "witem-5",
+      "category": "translation",
+      "title": "English to Bangla Translation 1 (Monetary Policy)",
+      "prompt": "Translate into natural Bangla: 'To contain persistent inflationary pressure, the central bank has adopted a contractionary monetary stance by raising the policy rate, while simultaneously encouraging commercial banks to channel credit toward productive agricultural and export-oriented sectors.'",
+      "modelAnswer": "দীর্ঘস্থায়ী মূল্যস্ফীতির চাপ নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংক নীতি-সুদহার (পলিসি রেট) বাড়িয়ে সংকোচনমূলক মুদ্রানীতি গ্রহণ করেছে; একই সাথে উৎপাদনশীল কৃষি ও রপ্তানিমুখী খাতে ঋণপ্রবাহ বাড়াতে বাণিজ্যিক ব্যাংকগুলোকে উৎসাহিত করছে।",
+      "tips": "contain = নিয়ন্ত্রণ করা; contractionary monetary stance = সংকোচনমূলক মুদ্রানীতি; channel credit = ঋণপ্রবাহ পরিচালনা করা।"
+    },
+    {
+      "id": "witem-6",
+      "category": "translation",
+      "title": "English to Bangla Translation 2 (Remittance & Reserves)",
+      "prompt": "Translate into natural Bangla: 'Strengthening formal banking channels and offering competitive exchange rates are crucial to attracting expatriate workers' remittances, which play a vital role in bolstering foreign exchange reserves and stabilizing the balance of payments.'",
+      "modelAnswer": "বৈদেশিক মুদ্রার রিজার্ভ শক্তিশালী করা এবং লেনদেন ভারসাম্য (ব্যালান্স অব পেমেন্টস) স্থিতিশীল রাখতে প্রবাসী কর্মীদের রেমিট্যান্স অত্যন্ত গুরুত্বপূর্ণ ভূমিকা পালন করে; আর এই রেমিট্যান্স আকর্ষণে আনুষ্ঠানিক ব্যাংকিং চ্যানেল জোরদার করা ও প্রতিযোগিতামূলক বিনিময় হার প্রদান করা অপরিহার্য।",
+      "tips": "বড় ইংরেজি বাক্যের শেষের অংশ (which clause) আগে এনে বাংলায় সাজালে অনুবাদ খুব প্রাঞ্জল হয়।"
+    },
+    {
+      "id": "witem-7",
+      "category": "translation",
+      "title": "Bangla to English Translation 1 (ডিজিটাল ব্যাংকিং ও গ্রাহক আস্থা)",
+      "prompt": "Translate into idiomatic English: 'আধুনিক প্রযুক্তিনির্ভর ব্যাংকিং সেবা মানুষের দৈনন্দিন লেনদেনকে সহজ করলেও সাইবার নিরাপত্তা নিশ্চিত করা না গেলে গ্রাহকদের আস্থা ধরে রাখা কঠিন হবে।'",
+      "modelAnswer": "Although modern technology-driven banking services have simplified people's daily financial transactions, it will be difficult to retain customer trust unless robust cybersecurity is ensured.",
+      "tips": "'যদিও... তবুও' কাঠামোতে Although + clause + comma + main clause ব্যবহার করুন; অতিরিক্ত 'but' দেবেন না।"
+    },
+    {
+      "id": "witem-8",
+      "category": "translation",
+      "title": "Bangla to English Translation 2 (শিল্পায়ন ও ব্যাংক ঋণ)",
+      "prompt": "Translate into idiomatic English: 'টেকসই শিল্পায়ন ও কর্মসংস্থান সৃষ্টির জন্য ব্যাংকগুলোর উচিত স্বচ্ছতা ও জবাবদিহিতার সাথে প্রকৃত উদ্যোক্তাদের হাতে দীর্ঘমেয়াদি পুঁজি পৌঁছে দেওয়া।'",
+      "modelAnswer": "For sustainable industrialization and employment generation, banks should deliver long-term capital to genuine entrepreneurs with transparency and accountability.",
+      "tips": "'স্বচ্ছতা ও জবাবদিহিতা' = transparency and accountability; 'প্রকৃত উদ্যোক্তা' = genuine entrepreneurs।"
+    },
+    {
+      "id": "witem-9",
+      "category": "letter",
+      "title": "Business Letter Model: Requesting Sanction of Working Capital Loan (SME)",
+      "prompt": "Write a formal letter on behalf of an agro-processing SME to a commercial bank branch manager requesting a working capital credit facility.",
+      "modelAnswer": "December 10, 2026\n\nThe Branch Manager\nSonali Bank PLC, Motijheel Branch\nDhaka-1000\n\nSubject: Application for Sanction of Working Capital Loan of Tk. 25,00,000.\n\nDear Sir/Madam,\n\nI am writing on behalf of 'Green Harvest Agro-Processing Ltd.', a registered SME maintaining a Current Account (No. 0123456789) with your esteemed branch for the past four years.\n\nTo meet rising seasonal demand for packaged food exports, our company requires working capital of Tk. 25,00,000 for raw material procurement and packaging. Enclosed please find our audited financial statements for the last two years, trade license, TIN certificate, bank statements, and collateral valuation documents.\n\nWe assure you of timely installment repayments as per bank policy. I would be grateful if you kindly review our proposal and approve the credit facility at your earliest convenience.\n\nYours faithfully,\n\n[Signature]\nMd. Tariqul Islam\nManaging Director, Green Harvest Agro-Processing Ltd.",
+      "tips": "Block format (সব বাম দিকে), স্পষ্ট Subject, ৩টি সংক্ষিপ্ত প্যারাগ্রাফ—এটাই সেরা কাঠামো।"
+    },
+    {
+      "id": "witem-10",
+      "category": "letter",
+      "title": "Newspaper Editor Letter Model: Addressing Youth Financial Literacy",
+      "prompt": "Write a letter to the Editor of a national daily highlighting the need for financial literacy among university students.",
+      "modelAnswer": "December 10, 2026\n\nThe Editor\nThe Daily Star\nDhaka\n\nSubject: Urgent Need for Financial Literacy Among Youth.\n\nSir/Madam,\n\nThrough the columns of your esteemed daily, I wish to draw the attention of policymakers and academic institutions to the growing need for financial literacy among university students in Bangladesh.\n\nWhile young people rapidly adopt mobile banking and digital apps, many lack foundational knowledge of budgeting, compound interest, credit scores, and cyber fraud prevention. Integrating short practical modules on personal finance and safe digital banking at the undergraduate level can empower youth to make sound economic decisions and avoid financial traps.\n\nI hope the relevant authorities will take timely initiatives in this regard.\n\nSincerely,\n\nA Concerned Citizen\nDhaka",
+      "tips": "সম্পাদকীয় চিঠিতে সমস্যা ও বাস্তবসম্মত সমাধান সংক্ষেপে ১ প্যারায় তুলে ধরা সবচেয়ে কার্যকর।"
+    },
+    {
+      "id": "witem-11",
+      "category": "viva",
+      "title": "Viva Q&A 1: Why do you want to join the banking sector? (বিশেষত Non-Business Graduate হলে)",
+      "prompt": "আপনি তো বিজ্ঞান/ইঞ্জিনিয়ারিং/মানবিক বিভাগ থেকে পড়েছেন, তাহলে ব্যাংকিং সেক্টরে কেন আসতে চান?",
+      "modelAnswer": "Sir/Madam, modern banking is no longer limited to traditional ledger-keeping; it is driven by quantitative analysis, digital technology, customer communication, and risk assessment. My academic background has trained me in analytical problem-solving, precision, and structured thinking—skills that directly support credit appraisal, financial data analysis, and digital banking operations. Moreover, the banking sector in Bangladesh offers a structured career path and the opportunity to contribute directly to national economic development.",
+      "tips": "নিজের বিষয়কে ছোট না করে বরং নিজের অর্জিত Analytical/Technical দক্ষতা কীভাবে ব্যাংকে কাজে লাগবে তা তুলে ধরুন।"
+    },
+    {
+      "id": "witem-12",
+      "category": "viva",
+      "title": "Viva Q&A 2: Repo Rate এবং Bank Rate-এর মধ্যে পার্থক্য কী?",
+      "prompt": "বোর্ড প্রশ্ন করল: 'Repo Rate ও Bank Rate—দুটোই তো কেন্দ্রীয় ব্যাংকের সুদের হার, এদের মূল পার্থক্য কোথায়?'",
+      "modelAnswer": "স্যার, মূল পার্থক্য দুটি জায়গায়—সময়সীমা এবং জামানত (Collateral)। Repo Rate হলো স্বল্পমেয়াদি ঋণের সুদহার, যেখানে বাণিজ্যিক ব্যাংকগুলো সরকারি সিকিউরিটিজ জামানত রেখে বাংলাদেশ ব্যাংক থেকে সাধারণত ১ থেকে ৭/১৪ দিনের জন্য টাকা ধার নেয়। অন্যদিকে Bank Rate হলো দীর্ঘমেয়াদি ঋণের হার, যেখানে কোনো জামানত ছাড়াই কেন্দ্রীয় ব্যাংক বাণিজ্যিক ব্যাংকগুলোকে ঋণ দেয় বা প্রথম শ্রেণির বিল রি-ডিসকাউন্ট করে।",
+      "tips": "সময়সীমা + জামানত (Collateral)—এই দুটি মূল শব্দ দিয়ে শুরু করলে বোর্ড সাথে সাথে সন্তুষ্ট হয়।"
+    },
+    {
+      "id": "witem-13",
+      "category": "viva",
+      "title": "Viva Q&A 3: যদি কোনো গ্রাহক ভুয়া বা সন্দেহজনক নগদ লেনদেন করতে চান, একজন অফিসার হিসেবে কী করবেন?",
+      "prompt": "ব্যাংকের একজন অফিসার হিসেবে মানি লন্ডারিং প্রতিরোধে (AML) আপনার তাৎক্ষণিক দায়িত্ব কী?",
+      "modelAnswer": "স্যার, প্রথমেই আমি লেনদেনটির ধরন, গ্রাহকের KYC প্রোফাইল ও আয়ের ঘোষিত উৎসের সাথে তা সামঞ্জস্যপূর্ণ কি না তা যাচাই করব। লেনদেনটি সন্দেহজনক মনে হলে গ্রাহকের সাথে তর্ক না করে বা তাকে সতর্ক না করে (No tipping-off) ব্যাংকের শাখা ব্যবস্থাপক ও BAMLCO (Branch Anti-Money Laundering Compliance Officer)-কে জানাব, যাতে প্রয়োজনে BFIU-তে Suspicious Transaction Report (STR) দাখিল করা যায়।",
+      "tips": "'No tipping-off' (গ্রাহককে সন্দেহের কথা বুঝতে না দেওয়া) ও 'BAMLCO / STR' উল্লেখ করা অত্যন্ত পেশাদার উত্তর।"
+    },
+    {
+      "id": "witem-14",
+      "category": "viva",
+      "title": "Viva Q&A 4: LC (Letter of Credit) কীভাবে আমদানিকারক ও রপ্তানিকারক উভয়ের ঝুঁকি কমায়?",
+      "prompt": "আন্তর্জাতিক বাণিজ্যে LC কেন এত জনপ্রিয়?",
+      "modelAnswer": "স্যার, আন্তর্জাতিক বাণিজ্যে ক্রেতা ও বিক্রেতা ভিন্ন দেশে থাকায় একে অপরকে সরাসরি বিশ্বাস করা কঠিন। LC-তে ক্রেতার ব্যাংক (Issuing Bank) রপ্তানিকারককে লিখিত নিশ্চয়তা দেয় যে নির্ধারিত শর্ত ও জাহাজীকরণ দলিল (Shipping Documents) ঠিক থাকলে ব্যাংক মূল্য পরিশোধ করবে। এতে রপ্তানিকারক মূল্য পাওয়ার নিশ্চয়তা পান, আর আমদানিকারক নিশ্চিত হন যে কাগজপত্র যাচাই ছাড়া টাকা পরিশোধ হবে না।",
+      "tips": "Issuing Bank-এর নিশ্চয়তা ও Document-ভিত্তিক পরিশোধের কথা সংক্ষেপে বলুন।"
+    },
+    {
+      "id": "witem-15",
+      "category": "viva",
+      "title": "Viva Q&A 5: Debit Card এবং Credit Card-এর মৌলিক পার্থক্য কী?",
+      "prompt": "একজন সাধারণ গ্রাহককে সহজ ভাষায় Debit Card ও Credit Card-এর পার্থক্য কীভাবে বোঝাবেন?",
+      "modelAnswer": "স্যার, Debit Card-এ গ্রাহক তার নিজের ব্যাংক অ্যাকাউন্টে জমা থাকা টাকা খরচ করেন ('Pay Now')—এতে কোনো ঋণ বা সুদ তৈরি হয় না। অপরদিকে Credit Card হলো ব্যাংকের দেওয়া একটি স্বল্পমেয়াদি ক্রেডিট সীমা বা ঋণ ('Pay Later'), যেখানে গ্রাহক নির্দিষ্ট সীমা পর্যন্ত খরচ করে নির্ধারিত গ্রেস পিরিয়ডের মধ্যে বিল পরিশোধ করেন; দেরি করলে সুদ ও চার্জ প্রযোজ্য হয়।",
+      "tips": "'Pay Now' বনাম 'Pay Later' দিয়ে সহজ ও পরিষ্কার উত্তর দিন।"
+    },
+    {
+      "id": "witem-16",
+      "category": "viva",
+      "title": "Viva Q&A 6: Inflation কমানোর জন্য কি সুদের হার বাড়ানো সবসময়ই একমাত্র সমাধান?",
+      "prompt": "অর্থনীতি ও ব্যাংকিং বিষয়ক বিশ্লেষণধর্মী প্রশ্ন: মুদ্রাস্ফীতি কি শুধু সুদের হার বাড়িয়েই নিয়ন্ত্রণ করা যায়?",
+      "modelAnswer": "স্যার, চাহিদাজনিত মুদ্রাস্ফীতি (Demand-pull inflation) কমাতে সুদের হার বাড়ানো কার্যকর, কারণ এতে ঋণ ও ব্যয় কমে। তবে বাংলাদেশে মূল্যস্ফীতির একটি বড় অংশ সরবরাহজনিত বা ব্যয়বৃদ্ধিজনিত (Cost-push / Supply-side), যেমন আমদানি খরচ, ডলার রেট ও বাজার সিন্ডিকেট। তাই সংকোচনমূলক মুদ্রানীতির পাশাপাশি কৃষি উৎপাদন বৃদ্ধি, সরবরাহ শৃঙ্খল সচল রাখা ও বাজার তদারকি জোরদার করা জরুরি।",
+      "tips": "Demand-pull বনাম Cost-push inflation পার্থক্য দেখিয়ে উত্তর দিলে বোর্ড আপনার বিশ্লেষণী ক্ষমতা বুঝতে পারে।"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "bank-m7-q1",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "Focus Writing",
+      "subtopic": "Structure",
+      "question": "ব্যাংক লিখিত পরীক্ষার Focus Writing-এ কোন অংশটি অনুপস্থিত থাকলে লেখাটি নীতি-বিশ্লেষণমূলক হিসেবে অসম্পূর্ণ মনে হয়?",
+      "options": {
+        "ক": "ব্যক্তিগত জীবনের গল্প",
+        "খ": "প্রাসঙ্গিক ডেটা, চ্যালেঞ্জ ও বাস্তবসম্মত Way Forward",
+        "গ": "কবিতার পঙ্‌ক্তি ও উপমা",
+        "ঘ": "একই বাক্য তিনবার পুনরাবৃত্তি"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Focus Writing-এ বর্তমান চিত্র (তথ্যসহ), বিদ্যমান চ্যালেঞ্জ এবং কার্যকর সমাধান/Way Forward থাকতে হয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q2",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "Precis Writing",
+      "subtopic": "Rules",
+      "question": "ইংরেজি Precis Writing-এ নিচের কোনটি বর্জন করা উচিত?",
+      "options": {
+        "ক": "সংক্ষিপ্ত ও প্রাসঙ্গিক শিরোনাম (Title)",
+        "খ": "Third Person বর্ণনা",
+        "গ": "নিজস্ব ব্যক্তিগত মতামত ও মূল প্যাসেজের বাইরে নতুন উদাহরণ",
+        "ঘ": "মূল বক্তব্যের ধারাবাহিকতা"
+      },
+      "correctAnswer": "গ",
+      "explanation": "Precis মূল প্যাসেজের সংক্ষিপ্ত ও নিরপেক্ষ সারমর্ম; এতে নিজের মতামত বা অতিরিক্ত উদাহরণ যোগ করা যায় না।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q3",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "Business Letter",
+      "subtopic": "Format",
+      "question": "একটি ফরমাল Business Letter 'Dear Sir/Madam' দিয়ে শুরু করলে প্রচলিত রীতি অনুযায়ী শেষ (Complimentary Close) কোনটি হওয়া উচিত?",
+      "options": {
+        "ক": "Yours affectionately",
+        "খ": "Yours faithfully",
+        "গ": "Best wishes forever",
+        "ঘ": "Your loving customer"
+      },
+      "correctAnswer": "খ",
+      "explanation": "যখন প্রাপকের নাম জানা থাকে না ('Dear Sir/Madam'), তখন 'Yours faithfully' এবং নাম উল্লেখ করলে ('Dear Mr. Karim') 'Yours sincerely' ব্যবহার করা হয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q4",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "Translation",
+      "subtopic": "Bangla to English",
+      "question": "'আর্থিক অন্তর্ভুক্তি' শব্দটির সঠিক ব্যাংকিং ইংরেজি প্রতিশব্দ কোনটি?",
+      "options": {
+        "ক": "Financial Inflation",
+        "খ": "Financial Inclusion",
+        "গ": "Monetary Expansion",
+        "ঘ": "Fiscal Deficit"
+      },
+      "correctAnswer": "খ",
+      "explanation": "আর্থিক অন্তর্ভুক্তি = Financial Inclusion; অর্থাৎ সমাজের সুবিধাবঞ্চিত ও প্রান্তিক জনগোষ্ঠীকে আনুষ্ঠানিক আর্থিক সেবার আওতায় আনা।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q5",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "Translation",
+      "subtopic": "English to Bangla",
+      "question": "'Willful Defaulter' পরিভাষাটির সঠিক বাংলা অর্থ কী?",
+      "options": {
+        "ক": "অনিচ্ছাকৃত ঋণগ্রহীতা",
+        "খ": "ইচ্ছাকৃত ঋণখেলাপি",
+        "গ": "ক্ষুদ্র আমানতকারী",
+        "ঘ": "দক্ষ নিরীক্ষক"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Willful Defaulter অর্থ ইচ্ছাকৃত ঋণখেলাপি—যাদের সামর্থ্য থাকা সত্ত্বেও ব্যাংকের ঋণ পরিশোধ করে না।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q6",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "Viva Compliance",
+      "subtopic": "AML",
+      "question": "সন্দেহজনক লেনদেন শনাক্ত হলে ব্যাংক অফিসারের কোন কাজটি আইনত নিষিদ্ধ (Tipping-off)?",
+      "options": {
+        "ক": "BAMLCO-কে অবহিত করা",
+        "খ": "গ্রাহকের KYC নথি পুনরায় যাচাই করা",
+        "গ": "গ্রাহককে জানিয়ে দেওয়া যে তার বিরুদ্ধে STR রিপোর্ট করা হচ্ছে",
+        "ঘ": "সন্দেহজনক লেনদেনের রেকর্ড সংরক্ষণ করা"
+      },
+      "correctAnswer": "গ",
+      "explanation": "মানি লন্ডারিং প্রতিরোধ আইনে 'Tipping-off' বা গ্রাহককে তদন্ত/STR রিপোর্ট সম্পর্কে সতর্ক করে দেওয়া কঠোরভাবে নিষিদ্ধ।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q7",
+      "week": 0,
+      "subject": "bank_bangla",
+      "topic": "ব্যাংক বাংলা শুদ্ধি",
+      "subtopic": "বানান শুদ্ধি",
+      "question": "নিচের কোন বানানটি বাংলা একাডেমি ও সরকারি প্রমিত বানানরীতি অনুযায়ী শুদ্ধ?",
+      "options": {
+        "ক": "সমীচীন",
+        "খ": "সমিচীন",
+        "গ": "সমীচিন",
+        "ঘ": "সমিচিন"
+      },
+      "correctAnswer": "ক",
+      "explanation": "শুদ্ধ বানান হলো 'সমীচীন' (ম-এ দীর্ঘ ঈ-কার ও চ-এ দীর্ঘ ঈ-কার)।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q8",
+      "week": 0,
+      "subject": "bank_bangla",
+      "topic": "ব্যাংক বাংলা ব্যাকরণ",
+      "subtopic": "সন্ধি",
+      "question": "'অর্থনীতি' শব্দের সঠিক সন্ধি বিচ্ছেদ বা গঠন কোনটি, এবং 'গবেষণা' শব্দের সন্ধি বিচ্ছেদ কোনটি?",
+      "options": {
+        "ক": "গো + এষণা",
+        "খ": "গব + এষণা",
+        "গ": "গৌ + এষণা",
+        "ঘ": "গ + বেষণা"
+      },
+      "correctAnswer": "ক",
+      "explanation": "নিপাতনে সিদ্ধ স্বরসন্ধি অনুযায়ী 'গো + এষণা = গবেষণা'।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q9",
+      "week": 0,
+      "subject": "bank_bangla",
+      "topic": "ব্যাংক বাংলা বাগধারা",
+      "subtopic": "বাগধারা",
+      "question": "'শাঁখের করাত' বাগধারাটির অর্থ কী?",
+      "options": {
+        "ক": "কঠোর পরিশ্রম",
+        "খ": "দুই দিকেই বিপদ / উভয় সংকট",
+        "গ": "অসম্ভব বস্তু",
+        "ঘ": "ক্ষীণ আশা"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'শাঁখের করাত' যেতেও কাটে আসতেও কাটে—তাই এর অর্থ দুই দিকেই বিপদ বা উভয় সংকট।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q10",
+      "week": 0,
+      "subject": "bank_bangla",
+      "topic": "ব্যাংক বাংলা এক কথায় প্রকাশ",
+      "subtopic": "এক কথায় প্রকাশ",
+      "question": "'আয় অনুসারে ব্যয় করে যে'—এক কথায় তাকে কী বলে?",
+      "options": {
+        "ক": "অমিতব্যয়ী",
+        "খ": "মিতব্যয়ী",
+        "গ": "কৃতঘ্ন",
+        "ঘ": "সদাচারী"
+      },
+      "correctAnswer": "খ",
+      "explanation": "আয় বুঝে ব্যয় করে যে = মিতব্যয়ী; আর হিসাব ছাড়া বেশি খরচ করে যে = অমিতব্যয়ী।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q11",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "Written Math",
+      "subtopic": "Presentation",
+      "question": "ব্যাংক Written Math-এ পূর্ণ নম্বর পেতে কোন বিষয়টি সবচেয়ে জরুরি?",
+      "options": {
+        "ক": "রাফ কাগজে করে শুধু এক লাইনে উত্তর লেখা",
+        "খ": "স্পষ্ট ধাপ, প্রয়োজনীয় সমীকরণ ও সঠিক এককসহ পরিচ্ছন্ন উপস্থাপনা",
+        "গ": "প্রতিটি অঙ্কে লগারিদম টেবিল আঁকা",
+        "ঘ": "শুধুমাত্র শর্টকাট ট্রিক লিখে দেওয়া"
+      },
+      "correctAnswer": "খ",
+      "explanation": "লিখিত পরীক্ষায় স্টেপ-মার্কিং থাকে, তাই স্পষ্ট ধাপ, যুক্তি এবং সঠিক এককসহ পরিচ্ছন্ন সমাধান করলে পূর্ণ নম্বর পাওয়া যায়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m7-q12",
+      "week": 0,
+      "subject": "bank_bangla",
+      "topic": "ব্যাংক বাংলা সাহিত্য",
+      "subtopic": "মুক্তিযুদ্ধ ও সাহিত্য",
+      "question": "'জাহান্নাম হইতে বিদায়' উপন্যাসটির রচয়িতা কে?",
+      "options": {
+        "ক": "শওকত ওসমান",
+        "খ": "জহির রায়হান",
+        "গ": "আহমদ ছফা",
+        "ঘ": "সৈয়দ শামসুল হক"
+      },
+      "correctAnswer": "ক",
+      "explanation": "মুক্তিযুদ্ধভিত্তিক বিখ্যাত উপন্যাস 'জাহান্নাম হইতে বিদায়'-এর রচয়িতা শওকত ওসমান।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    }
+  ]
+}

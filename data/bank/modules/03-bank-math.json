@@ -1,0 +1,542 @@
+{
+  "slug": "bank-math",
+  "order": 3,
+  "title": "মডিউল ৩: ব্যাংক ম্যাথ (English Medium Quantitative Aptitude)",
+  "shortTitle": "ব্যাংক ম্যাথ (English)",
+  "subtitle": "Percentage, Profit-Loss, Interest, Ratio-Mixture, Time-Work, Speed-Boat-Train, Probability & Mensuration",
+  "examWeight": "২০ – ৩০ নম্বর (প্রিলি) + ৬০–৭০ নম্বর (Written Math)",
+  "iconName": "calculator",
+  "summary": "ব্যাংক পরীক্ষার সব গণিত প্রশ্ন ইংরেজিতে আসে এবং ক্যালকুলেটর ছাড়াই দ্রুত ও নির্ভুলভাবে সমাধান করতে হয়। এই মডিউলে ব্যাংক পরীক্ষার সবচেয়ে বেশি আসা ৭টি অধ্যায়ের সূত্র, বাংলা ব্যাখ্যাসহ ইংরেজি উদাহরণ (Worked Examples) ও ২০টি স্ট্যান্ডার্ড ব্যাংক MCQ যুক্ত করা হয়েছে।",
+  "examTrend": "সমন্বিত ব্যাংক ও বাংলাদেশ ব্যাংক AD-তে পাটিগণিত (Percentage, Profit-Loss, Interest, Ratio, Time-Work, Boat-Train) থেকে ৬০–৭০% এবং বীজগণিত-জ্যামিতি-Probability থেকে ৩০–৪০% প্রশ্ন আসে। লিখিত পরীক্ষাতেও এই অধ্যায়গুলো থেকেই ৫–৭টি বড় অঙ্ক থাকে।",
+  "notes": [
+    {
+      "id": "bm3-h1",
+      "type": "heading",
+      "content": "১. Percentage, Profit-Loss & Discount (শতকরা ও লাভ-ক্ষতি)"
+    },
+    {
+      "id": "bm3-t1",
+      "type": "table",
+      "title": "ব্যাংক ম্যাথে দ্রুত হিসাবের ভগ্নাংশ ছক (ক্যালকুলেটর ছাড়া গতি বাড়াতে)",
+      "headers": [
+        "Percentage",
+        "Fraction",
+        "Percentage",
+        "Fraction"
+      ],
+      "rows": [
+        ["50%", "1/2", "12.5%", "1/8"],
+        ["33.33%", "1/3", "11.11%", "1/9"],
+        ["25%", "1/4", "16.67%", "1/6"],
+        ["20%", "1/5", "8.33%", "1/12"],
+        ["15%", "3/20", "37.5%", "3/8"]
+      ]
+    },
+    {
+      "id": "bm3-b1",
+      "type": "bullets",
+      "title": "মূল সূত্র (Profit, Loss & Successive Change)",
+      "items": [
+        "Profit % বা Loss % সবসময় Cost Price (CP)-এর ওপর হিসাব হয়: Profit% = ((SP − CP) / CP) × 100।",
+        "Discount % সবসময় Marked Price (MP)-এর ওপর হিসাব হয়: SP = MP × (1 − d/100)।",
+        "দুটি ক্রমিক পরিবর্তন a% ও b% হলে নিট পরিবর্তন = (a + b + ab/100)%।"
+      ]
+    },
+    {
+      "id": "bm3-ex1",
+      "type": "example",
+      "title": "Worked Example 1: Marked Price & Discount",
+      "content": "A trader marks his goods 40% above the cost price and allows a discount of 25%. Find his net profit percentage.",
+      "items": [
+        "Let Cost Price (CP) = 100.",
+        "Marked Price (MP) = 100 + 40% of 100 = 140.",
+        "Selling Price (SP) after 25% discount = 140 × (1 − 0.25) = 140 × 0.75 = 105.",
+        "Net Profit = 105 − 100 = 5 on CP 100."
+      ],
+      "answer": "5% profit (Quick check via formula: 40 − 25 − (40×25)/100 = 15 − 10 = 5%)."
+    },
+    {
+      "id": "bm3-h2",
+      "type": "heading",
+      "content": "২. Simple & Compound Interest (সরল ও চক্রবৃদ্ধি সুদ)"
+    },
+    {
+      "id": "bm3-b2",
+      "type": "bullets",
+      "title": "গুরুত্বপূর্ণ সূত্র",
+      "items": [
+        "Simple Interest: I = (P × R × T) / 100 এবং Amount A = P + I।",
+        "Compound Amount (বার্ষিক): A = P(1 + R/100)^n; অর্ধবার্ষিক (Half-yearly) হলে R/2 ও 2n ব্যবহার করুন।",
+        "২ বছরের জন্য CI ও SI-এর পার্থক্য: Difference = P × (R/100)^2 — ব্যাংক পরীক্ষায় অত্যন্ত কমন।"
+      ]
+    },
+    {
+      "id": "bm3-ex2",
+      "type": "example",
+      "title": "Worked Example 2: CI vs SI Difference",
+      "content": "The difference between compound interest and simple interest on a certain sum at 10% per annum for 2 years is Tk. 65. Find the principal.",
+      "items": [
+        "Use formula for 2 years: CI − SI = P × (R/100)^2",
+        "65 = P × (10/100)^2 = P × (1/100)",
+        "P = 65 × 100 = 6,500"
+      ],
+      "answer": "Tk. 6,500"
+    },
+    {
+      "id": "bm3-h3",
+      "type": "heading",
+      "content": "৩. Ratio, Mixture & Alligation (অনুপাত ও মিশ্রণ)"
+    },
+    {
+      "id": "bm3-ex3",
+      "type": "example",
+      "title": "Worked Example 3: Mixture Ratio",
+      "content": "A 60-liter mixture of milk and water contains milk and water in the ratio 2:1. How many liters of water must be added to make the ratio 1:2?",
+      "items": [
+        "Initial Milk = 60 × (2/3) = 40 L; Initial Water = 60 × (1/3) = 20 L.",
+        "Milk remains unchanged (40 L). Let x L of water be added.",
+        "40 / (20 + x) = 1 / 2 ⇒ 20 + x = 80 ⇒ x = 60 L."
+      ],
+      "answer": "60 liters"
+    },
+    {
+      "id": "bm3-h4",
+      "type": "heading",
+      "content": "৪. Time & Work, Pipes, Speed-Train & Boat-Stream"
+    },
+    {
+      "id": "bm3-c1",
+      "type": "callout",
+      "variant": "rule",
+      "title": "কাজ, ট্রেন ও নৌকা-স্রোতের অপরিহার্য নিয়ম",
+      "items": [
+        "কাজ ও নল: A একা x দিনে এবং B একা y দিনে করলে একত্রে সময় লাগবে = (xy)/(x + y) দিন।",
+        "গতি রূপান্তর: km/h থেকে m/s করতে 5/18 দিয়ে গুণ, আর m/s থেকে km/h করতে 18/5 দিয়ে গুণ করুন।",
+        "নৌকা ও স্রোত: Downstream speed = u + v, Upstream speed = u − v; যেখানে u = স্থির পানিতে নৌকার বেগ, v = স্রোতের বেগ।"
+      ]
+    },
+    {
+      "id": "bm3-ex4",
+      "type": "example",
+      "title": "Worked Example 4: Train Crossing a Platform",
+      "content": "A 150 m long train running at 54 km/h crosses a platform in 25 seconds. What is the length of the platform?",
+      "items": [
+        "Speed in m/s = 54 × (5/18) = 15 m/s.",
+        "Total distance covered in 25 s = 15 × 25 = 375 m.",
+        "Total distance = Train length + Platform length ⇒ 375 = 150 + Platform ⇒ Platform = 225 m."
+      ],
+      "answer": "225 meters"
+    },
+    {
+      "id": "bm3-h5",
+      "type": "heading",
+      "content": "৫. Permutation, Combination, Probability & Mensuration"
+    },
+    {
+      "id": "bm3-qa1",
+      "type": "qa",
+      "title": "সম্ভাবনা ও পরিমিতি — দ্রুত সূত্র",
+      "pairs": [
+        { "q": "বিন্যাস (Permutation) সূত্র", "a": "nPr = n! / (n − r)!" },
+        { "q": "সমাবেশ (Combination) সূত্র", "a": "nCr = n! / [r! × (n − r)!]" },
+        { "q": "সম্ভাবনা (Probability)", "a": "P(E) = Favorable outcomes / Total outcomes" },
+        { "q": "আয়তক্ষেত্রের কর্ণ (Diagonal)", "a": "√(l² + b²)" },
+        { "q": "বৃত্তের ক্ষেত্রফল ও পরিধি", "a": "Area = πr², Circumference = 2πr" },
+        { "q": "সমবাহু ত্রিভুজের ক্ষেত্রফল", "a": "(√3 / 4) × a²" }
+      ]
+    }
+  ],
+  "revision": [
+    "Profit/Loss হিসাব হয় Cost Price-এর ওপর; Discount হিসাব হয় Marked Price-এর ওপর।",
+    "২ বছরের CI − SI = P(R/100)² সূত্রটি সরাসরি বহু অঙ্কের সময় বাঁচায়।",
+    "km/h × (5/18) = m/s; ট্রেন সেতু বা প্ল্যাটফর্ম অতিক্রম করলে দূরত্ব = ট্রেন + প্ল্যাটফর্মের দৈর্ঘ্য।",
+    "Permutation-এ ক্রম (Order) গুরুত্বপূর্ণ, Combination-এ শুধু নির্বাচন (Selection)।"
+  ],
+  "references": [
+    "Khairul's Bank Math",
+    "R.S. Aggarwal — Quantitative Aptitude",
+    "GMAT Official Guide (Problem Solving)"
+  ],
+  "mcqs": [
+    {
+      "id": "bank-m3-q1",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Percentage",
+      "subtopic": "Successive Change",
+      "question": "If the length of a rectangle is increased by 20% and the breadth is decreased by 10%, what is the percentage change in its area?",
+      "options": {
+        "ক": "8% increase",
+        "খ": "10% increase",
+        "গ": "8% decrease",
+        "ঘ": "12% increase"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Net change = 20 − 10 + (20 × −10)/100 = 10 − 2 = +8%, i.e., 8% increase.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q2",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Profit & Loss",
+      "subtopic": "Cost & Selling Price",
+      "question": "By selling an article for Tk. 720, a merchant loses 10%. At what price should he sell it to gain 15%?",
+      "options": {
+        "ক": "Tk. 880",
+        "খ": "Tk. 900",
+        "গ": "Tk. 920",
+        "ঘ": "Tk. 960"
+      },
+      "correctAnswer": "গ",
+      "explanation": "90% of CP = 720 ⇒ CP = 720 / 0.9 = 800. To gain 15%, SP = 800 × 1.15 = Tk. 920.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q3",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Profit & Loss",
+      "subtopic": "CP vs SP",
+      "question": "If the cost price of 15 pens is equal to the selling price of 12 pens, what is the profit percentage?",
+      "options": {
+        "ক": "20%",
+        "খ": "25%",
+        "গ": "30%",
+        "ঘ": "15%"
+      },
+      "correctAnswer": "খ",
+      "explanation": "15 × CP = 12 × SP ⇒ SP/CP = 15/12 = 5/4 = 1.25. So profit = (1.25 − 1) × 100 = 25%.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q4",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Interest",
+      "subtopic": "Simple Interest",
+      "question": "In how many years will a sum of money double itself at 8% per annum simple interest?",
+      "options": {
+        "ক": "10 years",
+        "খ": "12 years",
+        "গ": "12.5 years",
+        "ঘ": "15 years"
+      },
+      "correctAnswer": "গ",
+      "explanation": "To double, Interest I = P. So P = (P × 8 × T)/100 ⇒ T = 100/8 = 12.5 years.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q5",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Interest",
+      "subtopic": "Compound Interest",
+      "question": "What is the compound interest on Tk. 10,000 for 2 years at 10% per annum compounded annually?",
+      "options": {
+        "ক": "Tk. 2,000",
+        "খ": "Tk. 2,100",
+        "গ": "Tk. 2,200",
+        "ঘ": "Tk. 1,900"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Amount = 10000 × (1.1)^2 = 10000 × 1.21 = 12,100. Compound Interest = 12,100 − 10,000 = Tk. 2,100.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q6",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Ratio & Partnership",
+      "subtopic": "Ratio",
+      "question": "If A : B = 3 : 4 and B : C = 6 : 5, what is A : B : C?",
+      "options": {
+        "ক": "9 : 12 : 10",
+        "খ": "6 : 8 : 5",
+        "গ": "3 : 6 : 5",
+        "ঘ": "12 : 16 : 15"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Make B equal (LCM of 4 and 6 is 12): A:B = 9:12 and B:C = 12:10 ⇒ A:B:C = 9:12:10.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q7",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Mixture",
+      "subtopic": "Alligation",
+      "question": "In what ratio must rice at Tk. 60/kg be mixed with rice at Tk. 80/kg so that the mixture is worth Tk. 68/kg?",
+      "options": {
+        "ক": "2 : 3",
+        "খ": "3 : 2",
+        "গ": "4 : 3",
+        "ঘ": "5 : 3"
+      },
+      "correctAnswer": "খ",
+      "explanation": "By alligation: (80 − 68) : (68 − 60) = 12 : 8 = 3 : 2.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q8",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Time & Work",
+      "subtopic": "Combined Work",
+      "question": "A can complete a work in 12 days and B can complete it in 18 days. If they work together, in how many days will the work be finished?",
+      "options": {
+        "ক": "6.5 days",
+        "খ": "7.2 days",
+        "গ": "8 days",
+        "ঘ": "7.5 days"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Combined time = (12 × 18) / (12 + 18) = 216 / 30 = 7.2 days.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q9",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Pipes & Cisterns",
+      "subtopic": "Pipes",
+      "question": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 15 hours. If both are opened together, in how many hours will the tank be full?",
+      "options": {
+        "ক": "25 hours",
+        "খ": "30 hours",
+        "গ": "20 hours",
+        "ঘ": "35 hours"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Net 1-hour work = 1/10 − 1/15 = (3 − 2)/30 = 1/30. So the tank fills in 30 hours.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q10",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Trains",
+      "subtopic": "Speed-Distance",
+      "question": "A train 180 meters long is running at 72 km/h. How many seconds will it take to cross an electric pole?",
+      "options": {
+        "ক": "8 seconds",
+        "খ": "9 seconds",
+        "গ": "10 seconds",
+        "ঘ": "12 seconds"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Speed = 72 × (5/18) = 20 m/s. Time to cross a pole = 180 / 20 = 9 seconds.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q11",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Boats & Streams",
+      "subtopic": "Speed-Distance",
+      "question": "A boat travels 24 km downstream in 2 hours and 12 km upstream in 2 hours. What is the speed of the current?",
+      "options": {
+        "ক": "2 km/h",
+        "খ": "3 km/h",
+        "গ": "4 km/h",
+        "ঘ": "5 km/h"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Downstream speed = 24/2 = 12 km/h; Upstream speed = 12/2 = 6 km/h. Speed of current = (12 − 6)/2 = 3 km/h.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q12",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Average Speed",
+      "subtopic": "Speed-Distance",
+      "question": "A car travels from A to B at 40 km/h and returns from B to A at 60 km/h. What is the average speed for the whole journey?",
+      "options": {
+        "ক": "48 km/h",
+        "খ": "50 km/h",
+        "গ": "52 km/h",
+        "ঘ": "45 km/h"
+      },
+      "correctAnswer": "ক",
+      "explanation": "For equal distances, Average speed = 2xy/(x + y) = (2 × 40 × 60)/(40 + 60) = 4800/100 = 48 km/h.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q13",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Age Problems",
+      "subtopic": "Ratio & Equations",
+      "question": "The present ages of Rahim and Karim are in the ratio 4 : 5. After 6 years, the ratio becomes 5 : 6. What is Rahim's present age?",
+      "options": {
+        "ক": "20 years",
+        "খ": "24 years",
+        "গ": "30 years",
+        "ঘ": "18 years"
+      },
+      "correctAnswer": "খ",
+      "explanation": "1 unit increase in both parts equals 6 years (from 4:5 to 5:6). So Rahim's present age = 4 × 6 = 24 years.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q14",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Percentage",
+      "subtopic": "Price & Consumption",
+      "question": "If the price of sugar increases by 25%, by what percentage must a household reduce its consumption so that expenditure remains unchanged?",
+      "options": {
+        "ক": "20%",
+        "খ": "25%",
+        "গ": "16.67%",
+        "ঘ": "15%"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Required reduction = [r / (100 + r)] × 100 = (25 / 125) × 100 = 20%.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q15",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Permutation",
+      "subtopic": "Word Arrangement",
+      "question": "In how many different ways can the letters of the word 'BANK' be arranged?",
+      "options": {
+        "ক": "12",
+        "খ": "16",
+        "গ": "24",
+        "ঘ": "32"
+      },
+      "correctAnswer": "গ",
+      "explanation": "'BANK' has 4 distinct letters, so number of arrangements = 4! = 4 × 3 × 2 × 1 = 24.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q16",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Combination",
+      "subtopic": "Committee Selection",
+      "question": "In how many ways can a committee of 3 members be formed from 5 officers?",
+      "options": {
+        "ক": "10",
+        "খ": "15",
+        "গ": "20",
+        "ঘ": "60"
+      },
+      "correctAnswer": "ক",
+      "explanation": "5C3 = (5 × 4 × 3) / (3 × 2 × 1) = 10.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q17",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Probability",
+      "subtopic": "Dice",
+      "question": "Two fair dice are thrown simultaneously. What is the probability of getting a sum of 7?",
+      "options": {
+        "ক": "1/6",
+        "খ": "1/9",
+        "গ": "5/36",
+        "ঘ": "7/36"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Total outcomes = 36. Pairs with sum 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6 pairs. Probability = 6/36 = 1/6.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q18",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Algebra",
+      "subtopic": "Identities",
+      "question": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+      "options": {
+        "ক": "25",
+        "খ": "23",
+        "গ": "27",
+        "ঘ": "21"
+      },
+      "correctAnswer": "খ",
+      "explanation": "x² + 1/x² = (x + 1/x)² − 2 = 5² − 2 = 25 − 2 = 23.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q19",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Mensuration",
+      "subtopic": "Rectangle",
+      "question": "The perimeter of a rectangular field is 70 m and its length is 20 m. What is the length of its diagonal?",
+      "options": {
+        "ক": "22 m",
+        "খ": "24 m",
+        "গ": "25 m",
+        "ঘ": "26 m"
+      },
+      "correctAnswer": "গ",
+      "explanation": "2(l + b) = 70 ⇒ 20 + b = 35 ⇒ b = 15 m. Diagonal = √(20² + 15²) = √(400 + 225) = √625 = 25 m.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m3-q20",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "Average",
+      "subtopic": "Replacement",
+      "question": "The average weight of 8 persons increases by 2.5 kg when a new person comes in place of one of them weighing 65 kg. What is the weight of the new person?",
+      "options": {
+        "ক": "75 kg",
+        "খ": "80 kg",
+        "গ": "85 kg",
+        "ঘ": "90 kg"
+      },
+      "correctAnswer": "গ",
+      "explanation": "Total weight increase = 8 × 2.5 = 20 kg. So new person's weight = 65 + 20 = 85 kg.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    }
+  ]
+}

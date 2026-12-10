@@ -1,0 +1,385 @@
+{
+  "slug": "exam-roadmap",
+  "order": 1,
+  "title": "মডিউল ১: ব্যাংক পরীক্ষার পূর্ণাঙ্গ কাঠামো, কৌশল ও বইয়ের তালিকা",
+  "shortTitle": "পরীক্ষার কাঠামো ও কৌশল",
+  "subtitle": "বাংলাদেশ ব্যাংক (AD/OG), সমন্বিত ব্যাংক (BRC) এবং বেসরকারি ব্যাংকের প্রিলিমিনারি, লিখিত ও ভাইভা রোডম্যাপ",
+  "examWeight": "সকল ব্যাংক পরীক্ষা • ভিত্তি মডিউল",
+  "iconName": "map",
+  "summary": "ব্যাংক চাকরির পরীক্ষা কীভাবে হয়, -০.২৫ নেগেটিভ মার্কিং কীভাবে সামলাবেন, কোন বিষয়ে কত মিনিট বরাদ্দ রাখবেন এবং কোন বই ও কৌশল অনুসরণ করলে প্রিলি ও লিখিত উভয় ধাপে এগিয়ে থাকবেন—তার পূর্ণাঙ্গ গাইড।",
+  "examTrend": "বাংলাদেশ ব্যাংক ও BRC সমন্বিত ব্যাংক প্রিলিমিনারিতে ৬০ মিনিটে ১০০ নম্বরের পরীক্ষা হয় (প্রতি ভুল উত্তরে -০.২৫ কাটা যায়)। সাধারণত বাংলা ও জিকে অংশে কম সময়ে বেশি নম্বর তুলে English ও Bank Math-এ পর্যাপ্ত সময় দেওয়াই পাস করার মূল কৌশল।",
+  "notes": [
+    {
+      "id": "bm1-h1",
+      "type": "heading",
+      "content": "১. সরকারি বনাম ব্যাংক চাকরি পরীক্ষার মূল পার্থক্য"
+    },
+    {
+      "id": "bm1-t1",
+      "type": "table",
+      "title": "১১–২০তম গ্রেড বনাম ব্যাংক (AD / Senior Officer / Officer)",
+      "headers": [
+        "তুলনার বিষয়",
+        "সাধারণ সরকারি চাকরি",
+        "ব্যাংক চাকরি (BB / BRC / Private)"
+      ],
+      "rows": [
+        [
+          "গণিতের ভাষা",
+          "বাংলায় পাটিগণিত ও বীজগণিত",
+          "English-medium Word Problems (GMAT/Aggarwal ধাঁচের)"
+        ],
+        [
+          "ইংরেজির গভীরতা",
+          "মৌলিক Grammar ও Translation",
+          "High-frequency Vocabulary, Analogy, Error Detection, Reading"
+        ],
+        [
+          "নেগেটিভ মার্কিং",
+          "অনেক পদে ০ বা ০.২৫/০.৫০",
+          "প্রায় সব প্রিলিতেই বাধ্যতামূলক -০.২৫ প্রতি ভুল উত্তরে"
+        ],
+        [
+          "লিখিত পরীক্ষা",
+          "৭০–৯০ নম্বরের বাংলা-ইংরেজি-গণিত-জিকে",
+          "২০০ নম্বরের Focus Writing, Translation, Precis ও Written Math"
+        ],
+        [
+          "কম্পিউটার ও অর্থনীতি",
+          "মৌলিক তথ্যপ্রযুক্তি",
+          "Networking, DBMS, Cyber Security, Monetary Policy ও ব্যাংকিং টার্মস"
+        ]
+      ]
+    },
+    {
+      "id": "bm1-c1",
+      "type": "callout",
+      "variant": "highlight",
+      "title": "ব্যাংক প্রস্তুতির গোল্ডেন রুল",
+      "content": "ব্যাংক প্রিলিমিনারি ও লিখিত পরীক্ষার ৭০% মূল লড়াই হয় তিনটি জায়গায়: (১) English Vocabulary & Comprehension, (২) English-medium Written/Prelim Math এবং (৩) সমসাময়িক অর্থনীতি ও ব্যাংকিং কনসেপ্ট।"
+    },
+    {
+      "id": "bm1-h2",
+      "type": "heading",
+      "content": "২. ৬০ মিনিটের প্রিলিমিনারি টাইম ম্যানেজমেন্ট ও -০.২৫ কৌশল"
+    },
+    {
+      "id": "bm1-t2",
+      "type": "table",
+      "title": "১০০ নম্বরের আদর্শ সময় বণ্টন (মোট ৬০ মিনিট)",
+      "headers": [
+        "বিষয়",
+        "প্রশ্ন সংখ্যা",
+        "লক্ষ্য সময়",
+        "কৌশল"
+      ],
+      "rows": [
+        [
+          "বাংলা",
+          "২০টি",
+          "৮ – ৯ মিনিট",
+          "জানা প্রশ্ন একটানে উত্তর করুন; দ্বিধা থাকলে স্কিপ করুন"
+        ],
+        [
+          "GK, Banking & ICT",
+          "৩০টি",
+          "১০ – ১১ মিনিট",
+          "তথ্যভিত্তিক অংশ; দ্রুত পড়ে উত্তর করুন বা ছাড়ুন"
+        ],
+        [
+          "English",
+          "২০টি",
+          "১২ – ১৩ মিনিট",
+          "Vocabulary/Analogy দ্রুত করে Grammar ও Reading-এ মন দিন"
+        ],
+        [
+          "Math (+ Analytical)",
+          "২০ – ৩০টি",
+          "২৫ – ২৮ মিনিট",
+          "সহজ ১ মিনিটের অঙ্ক আগে, জটিল শব্দের অঙ্ক দ্বিতীয় রাউন্ডে"
+        ]
+      ]
+    },
+    {
+      "id": "bm1-c2",
+      "type": "callout",
+      "variant": "trap",
+      "title": "-০.২৫ নেগেটিভ মার্কিংয়ের ফাঁদ",
+      "content": "১০০% অজানা প্রশ্নে অনুমান (blind guess) করা মানে নিজের নিশ্চিত নম্বর কমানো। যদি ৪টি অপশনের মধ্যে ২টি নিশ্চিতভাবে বাদ দিতে পারেন (৫০-৫০ চান্স), কেবল তখনই ঝুঁকি নেওয়া গাণিতিকভাবে লাভজনক।"
+    },
+    {
+      "id": "bm1-h3",
+      "type": "heading",
+      "content": "৩. এক নজরে ব্যাংক পরীক্ষার গুরুত্বপূর্ণ তথ্য"
+    },
+    {
+      "id": "bm1-qa1",
+      "type": "qa",
+      "title": "ব্যাংক পরীক্ষার কাঠামো — তথ্যকণিকা",
+      "pairs": [
+        { "q": "সমন্বিত সরকারি ব্যাংক নিয়োগ পরীক্ষা পরিচালনা করে কোন সংস্থা?", "a": "Bankers' Selection Committee (BSC)" },
+        { "q": "বাংলাদেশ ব্যাংকের প্রিলিমিনারি পরীক্ষার পূর্ণমান ও সময় কত?", "a": "১০০ নম্বর, ৬০ মিনিট" },
+        { "q": "সমন্বিত ব্যাংকের প্রিলিতে প্রতিটি ভুল উত্তরের নেগেটিভ মার্ক কত?", "a": "০.২৫ নম্বর" },
+        { "q": "বাংলাদেশ ব্যাংক AD ও Senior Officer লিখিত পরীক্ষার পূর্ণমান কত?", "a": "২০০ নম্বর (২ ঘণ্টা)" },
+        { "q": "ব্যাংক লিখিত পরীক্ষায় ক্যালকুলেটর ব্যবহারের নিয়ম কী?", "a": "সাধারণত প্রিলি ও লিখিত উভয়েই ক্যালকুলেটর নিষিদ্ধ" }
+      ]
+    },
+    {
+      "id": "bm1-h4",
+      "type": "heading",
+      "content": "৪. প্রিলিমিনারি থেকে লিখিত—সমন্বিত প্রস্তুতি পরিকল্পনা"
+    },
+    {
+      "id": "bm1-b1",
+      "type": "bullets",
+      "title": "প্রথম দিন থেকেই লিখিত প্রস্তুতি এগিয়ে রাখার ৪ উপায়",
+      "items": [
+        "প্রিলির English-medium Math করার সময় শর্টকাটের পাশাপাশি ২–৩ লাইনের সমীকরণ লিখে অভ্যাস করুন—এতে Written Math সহজ হয়ে যাবে।",
+        "প্রতিদিন ১টি ইংরেজি পত্রিকার (The Daily Star / The Financial Express) অর্থনৈতিক সম্পাদকীয় অনুবাদসহ পড়ুন।",
+        "Focus Writing-এর জন্য বাংলাদেশ ব্যাংকের মুদ্রানীতি, মূল্যস্ফীতি, NPL, কৃষি ঋণ ও স্মার্ট ব্যাংকিং-এর ১০–১৫টি মূল ডেটা আলাদা নোটবুকে রাখুন।",
+        "বাংলা অংশে নবম-দশম শ্রেণির ব্যাকরণ বোর্ড বই ও বাগধারা-সমার্থক শব্দ নিয়মিত রিভিশন দিন।"
+      ]
+    }
+  ],
+  "revision": [
+    "প্রিলি ৬০ মিনিটে ১০০ নম্বর: বাংলা + জিকে + আইসিটি ২০ মিনিটের মধ্যে শেষ করে বাকি ৪০ মিনিট English ও Math-এ দিন।",
+    "৪টি ভুল উত্তরে ১টি সঠিক উত্তরের নম্বর কাটা যায় (-০.২৫ প্রতি ভুল)।",
+    "লিখিত পরীক্ষা ২০০ নম্বরের: Focus Writing (EN+BN), Translation, Comprehension/Precis ও Written Math।",
+    "ক্যালকুলেটর ছাড়া দ্রুত ভাগ-গুণ ও শতাংশ হিসাব করার অভ্যাস ব্যাংক পরীক্ষার জন্য অপরিহার্য।"
+  ],
+  "references": [
+    "Recent Combined Bank & Bangladesh Bank Question Bank",
+    "Bangladesh Bank Monetary Policy Statement (MPS) Summary",
+    "The Financial Express & The Daily Star Business/Editorial Page"
+  ],
+  "mcqs": [
+    {
+      "id": "bank-m1-q1",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "ব্যাংক পরীক্ষার কাঠামো",
+      "subtopic": "নিয়োগ ও কাঠামো",
+      "question": "বাংলাদেশের রাষ্ট্রায়ত্ত ও বিশেষায়িত ব্যাংকগুলোর সমন্বিত নিয়োগ পরীক্ষা কোন কমিটির তত্ত্বাবধানে অনুষ্ঠিত হয়?",
+      "options": {
+        "ক": "বাংলাদেশ সরকারি কর্ম কমিশন (BPSC)",
+        "খ": "ব্যাংকার্স সিলেকশন কমিটি (BSC)",
+        "গ": "অর্থ মন্ত্রণালয় নিয়োগ বোর্ড",
+        "ঘ": "বাংলাদেশ ব্যাংক গবেষণা সেল"
+      },
+      "correctAnswer": "খ",
+      "explanation": "বাংলাদেশ ব্যাংকের গভর্নরের সভাপতিত্বে গঠিত ব্যাংকার্স সিলেকশন কমিটি (BSC) এবং এর সচিবালয় সমন্বিত সরকারি ও বিশেষায়িত ব্যাংকের নিয়োগ কার্যক্রম পরিচালনা করে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q2",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "নেগেটিভ মার্কিং",
+      "subtopic": "স্কোরিং কৌশল",
+      "question": "১০০ নম্বরের ব্যাংক প্রিলিমিনারি পরীক্ষায় (-০.২৫ নেগেটিভ মার্ক) একজন প্রার্থী ৭২টি সঠিক এবং ১৬টি ভুল উত্তর দিলে তার চূড়ান্ত নম্বর কত হবে?",
+      "options": {
+        "ক": "৬৮.০০",
+        "খ": "৬৮.৫০",
+        "গ": "৭০.০০",
+        "ঘ": "৬৬.০০"
+      },
+      "correctAnswer": "ক",
+      "explanation": "সঠিক উত্তর = ৭২ নম্বর। ১৬টি ভুলের জন্য কাটা যাবে = ১৬ × ০.২৫ = ৪ নম্বর। অতএব চূড়ান্ত স্কোর = ৭২ − ৪ = ৬৮.০০।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q3",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "লিখিত পরীক্ষার কাঠামো",
+      "subtopic": "Focus Writing",
+      "question": "বাংলাদেশ ব্যাংক AD ও সমন্বিত সিনিয়র অফিসার লিখিত পরীক্ষায় সাধারণত কত নম্বরের পরীক্ষা হয়?",
+      "options": {
+        "ক": "১০০ নম্বর",
+        "খ": "১৫০ নম্বর",
+        "গ": "২০০ নম্বর",
+        "ঘ": "২৫০ নম্বর"
+      },
+      "correctAnswer": "গ",
+      "explanation": "বাংলাদেশ ব্যাংক AD ও BRC সমন্বিত সিনিয়র অফিসার/অফিসার লিখিত পরীক্ষা সাধারণত ২ ঘণ্টায় ২০০ নম্বরের হয়ে থাকে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q4",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "লিখিত পরীক্ষার কাঠামো",
+      "subtopic": "Precis Writing",
+      "question": "ইংরেজি Precis Writing লেখার ক্ষেত্রে মূল প্যাসেজের কত অংশের মধ্যে সারাংশ সীমাবদ্ধ রাখা আদর্শ?",
+      "options": {
+        "ক": "অর্ধেক (১/২)",
+        "খ": "এক-তৃতীয়াংশ (১/৩)",
+        "গ": "দুই-তৃতীয়াংশ (২/৩)",
+        "ঘ": "এক-চতুর্থাংশ (১/৪)"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Precis লেখার স্বীকৃত নিয়ম হলো মূল প্যাসেজের শব্দসংখ্যার প্রায় এক-তৃতীয়াংশের (one-third) মধ্যে মূল ভাব সম্পূর্ণ নিজের ভাষায় ও তৃতীয় পুরুষে লেখা।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q5",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "গতি ও কৌশল",
+      "subtopic": "স্কোরিং কৌশল",
+      "question": "A candidate attempts 85 questions out of 100 in a bank preliminary test with 0.25 negative marking per wrong answer and scores 67.50. How many questions did the candidate answer incorrectly?",
+      "options": {
+        "ক": "12",
+        "খ": "14",
+        "গ": "16",
+        "ঘ": "18"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Let wrong = w, so correct = 85 − w. Score: (85 − w) − 0.25w = 67.50 ⇒ 85 − 1.25w = 67.50 ⇒ 1.25w = 17.50 ⇒ w = 14.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q6",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "প্রতিষ্ঠান পরিচিতি",
+      "subtopic": "ব্যাংক প্রশিক্ষণ",
+      "question": "বাংলাদেশের ব্যাংকসমূহের গবেষণা ও প্রশিক্ষণবিষয়ক জাতীয় প্রতিষ্ঠান BIBM-এর পূর্ণরূপ কী?",
+      "options": {
+        "ক": "Bangladesh Institute of Banking and Monetary Studies",
+        "খ": "Bangladesh Institute of Bank Management",
+        "গ": "Board of International Bank Management",
+        "ঘ": "Bangladesh Integrated Banking Mission"
+      },
+      "correctAnswer": "খ",
+      "explanation": "BIBM-এর পূর্ণরূপ Bangladesh Institute of Bank Management, যা ১৯৭৪ সালে প্রতিষ্ঠিত হয় এবং ঢাকার মিরপুরে অবস্থিত।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q7",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "প্রস্তুতি কৌশল",
+      "subtopic": "Vocabulary",
+      "question": "In Bank English exams, which type of question tests the relationship between two pairs of words?",
+      "options": {
+        "ক": "Pinpoint Error",
+        "খ": "Analogy",
+        "গ": "Cloze Test",
+        "ঘ": "One-word Substitution"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Analogy প্রশ্নে একটি শব্দ-জোড়ার (word pair) পারস্পরিক সম্পর্ক বুঝে বিকল্প থেকে একই সম্পর্কের অপর একটি জোড়া বেছে নিতে হয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q8",
+      "week": 0,
+      "subject": "written_viva",
+      "topic": "ভাইভা প্রস্তুতি",
+      "subtopic": "Viva Etiquette",
+      "question": "ব্যাংক ভাইভা বোর্ডে কোনো প্রশ্নের উত্তর জানা না থাকলে সবচেয়ে গ্রহণযোগ্য আচরণ কোনটি?",
+      "options": {
+        "ক": "ভুল তথ্য দিয়ে আত্মবিশ্বাসের সাথে বানিয়ে বলা",
+        "খ": "চুপ করে মাথা নিচু করে থাকা",
+        "গ": "বিনয়ের সাথে 'দুঃখিত স্যার, এই মুহূর্তে আমার জানা নেই' বলা",
+        "ঘ": "অন্য বিষয়ে কথা ঘুরিয়ে নেওয়া"
+      },
+      "correctAnswer": "গ",
+      "explanation": "ভাইভা বোর্ড প্রার্থীর সততা ও আত্মনিয়ন্ত্রণ যাচাই করে; না জানা বিষয়ে ভুল উত্তর না দিয়ে বিনয়ের সাথে স্বীকার করা পেশাদারিত্বের পরিচয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q9",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "সিলেবাস বিশ্লেষণ",
+      "subtopic": "ICT Weightage",
+      "question": "ব্যাংক প্রিলিমিনারি পরীক্ষার ICT অংশে নিচের কোন টপিকগুলো থেকে তুলনামূলক বেশি প্রশ্ন আসে?",
+      "options": {
+        "ক": "শুধুমাত্র ফটোশপ ও ভিডিও এডিটিং",
+        "খ": "Networking, DBMS, Cyber Security ও Number System",
+        "গ": "শুধুমাত্র কম্পিউটার প্রজন্ম ও মাউসের ইতিহাস",
+        "ঘ": "HTML কালার কোড ও CSS অ্যানিমেশন"
+      },
+      "correctAnswer": "খ",
+      "explanation": "ব্যাংকের কাজে ডেটা নিরাপত্তা, নেটওয়ার্ক এবং ডেটাবেস সরাসরি ব্যবহৃত হওয়ায় Networking (OSI/TCP), DBMS, Cyber Security ও Number System থেকে সর্বাধিক প্রশ্ন আসে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q10",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "বেসরকারি ব্যাংক কাঠামো",
+      "subtopic": "MTO/PO",
+      "question": "বেসরকারি ব্যাংকের Management Trainee Officer (MTO) নিয়োগে সাধারণত কোন ধরনের প্রশ্নের গুরুত্ব বেশি থাকে?",
+      "options": {
+        "ক": "শুধুমাত্র বাংলা সাহিত্য ও ব্যাকরণ",
+        "খ": "IBA-ধাঁচের English, Quantitative Math ও Analytical Puzzles",
+        "গ": "শুধুমাত্র ভূগোল ও ইতিহাস",
+        "ঘ": "হাতে বাংলা টাইপিং টেস্ট"
+      },
+      "correctAnswer": "খ",
+      "explanation": "বেসরকারি ব্যাংকের MTO/PO নিয়োগে সাধারণত IBA বা BIBM-ধাঁচের English Comprehension/Correction, Quantitative Math এবং Analytical Puzzles/Data Sufficiency-তে বেশি নম্বর থাকে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q11",
+      "week": 0,
+      "subject": "bank_math",
+      "topic": "নেগেটিভ মার্ক ক্যালকুলেশন",
+      "subtopic": "স্কোরিং কৌশল",
+      "question": "If you randomly guess 20 MCQs (each with 4 options and -0.25 penalty for wrong answers), what is your expected net score from those 20 guesses?",
+      "options": {
+        "ক": "+2.50",
+        "খ": "+1.25",
+        "গ": "0.00",
+        "ঘ": "-1.25"
+      },
+      "correctAnswer": "খ",
+      "explanation": "For each 4-option question, P(correct) = 1/4 (+1) and P(wrong) = 3/4 (-0.25). Expected score per question = 0.25 - 0.1875 = +0.0625. For 20 questions, 20 × 0.0625 = +1.25 (pure guessing gives very small gain, whereas educated elimination of 2 options doubles expected value).",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m1-q12",
+      "week": 0,
+      "subject": "bank_bangla",
+      "topic": "ব্যাংক বাংলা সিলেবাস",
+      "subtopic": "প্রশ্নের ধরন",
+      "question": "ব্যাংক প্রিলিমিনারির বাংলা অংশে কোন বিষয়ে সবচেয়ে বেশি প্রশ্ন কমন পাওয়া যায়?",
+      "options": {
+        "ক": "শুধুমাত্র ছন্দ ও অলংকার",
+        "খ": "সন্ধি, সমাস, বানান শুদ্ধি, বাগধারা, এক কথায় প্রকাশ ও প্রধান সাহিত্যিক",
+        "গ": "মধ্যযুগের সব মঙ্গলকাব্যের বিস্তারিত কাহিনী",
+        "ঘ": "বাংলা ভাষার উপভাষাগুলোর ধ্বনিতাত্ত্বিক গ্রাফ"
+      },
+      "correctAnswer": "খ",
+      "explanation": "ব্যাংক বাংলা অংশে ২০ নম্বরের মধ্যে ব্যাকরণের মৌলিক অংশ (সন্ধি, সমাস, কারক, বানান-বাক্য শুদ্ধি), মুখস্থ অংশ (বাগধারা, এক কথায় প্রকাশ, সমার্থক-বিপরীত) এবং রবীন্দ্র-নজরুল-মুক্তিযুদ্ধভিত্তিক সাহিত্য থেকে নিয়মিত প্রশ্ন আসে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    }
+  ]
+}

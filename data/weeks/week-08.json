@@ -1,0 +1,2921 @@
+{
+  "week": 8,
+  "month": 2,
+  "theme": "মূল ব্যাকরণ ও পাটিগণিত",
+  "title": "সপ্তাহ ৮: মূল ব্যাকরণ ও পাটিগণিত",
+  "status": "complete",
+  "sections": [
+    {
+      "key": "bangla",
+      "title": "বাংলা",
+      "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+      "summary": "সার্থক বাক্যের ৩টি গুণ, গঠন ও অর্থভেদে বাক্যের প্রকারভেদ, খণ্ডবাক্য, এবং বাহুল্য দোষ ও অপপ্রয়োগজনিত বাক্য শুদ্ধির নিয়মাবলি।",
+      "notes": [
+        {
+          "id": "w8-bn-n1",
+          "type": "heading",
+          "content": "১. বাক্যের সংজ্ঞা ও সার্থক বাক্যের গুণ"
+        },
+        {
+          "id": "w8-bn-x01",
+          "type": "paragraph",
+          "title": "বাক্যের সংজ্ঞা",
+          "content": "মনের ভাব সম্পূর্ণভাবে প্রকাশ করতে পারে এমন সুবিন্যস্ত পদসমষ্টিকে বাক্য বলে। বাক্যের প্রধান দুটি অংশ: উদ্দেশ্য (কর্তা ও তার সম্প্রসারক) এবং বিধেয় (ক্রিয়া ও তার সম্প্রসারক)।"
+        },
+        {
+          "id": "w8-bn-n2",
+          "type": "bullets",
+          "title": "একটি সার্থক বাক্যের ৩টি অপরিহার্য গুণ ও অংশ",
+          "items": [
+            "আকাঙ্ক্ষা: বাক্যের অর্থ পরিষ্কারভাবে বোঝার জন্য এক পদের পর অন্য পদ শোনার ইচ্ছা (যেমন: 'চন্দ্র পৃথিবীর চারদিকে...' বললে আকাঙ্ক্ষা থেকে যায়)।",
+            "আসত্তি: বাক্যের অর্থসংগতি রক্ষার জন্য সুশৃঙ্খল পদবিন্যাস (যেমন: 'কাল বিতরণী হবে উৎসব স্কুলে পুরস্কার আমাদের' — এখানে আসত্তির অভাব রয়েছে)।",
+            "যোগ্যতা: বাক্যস্থিত পদসমূহের অন্তর্গত ও ভাবগত মিলবন্ধন (যেমন: 'গরু আকাশে ওড়ে' বা 'বর্ষার রৌদ্রে প্লাবন হয়' — এখানে যোগ্যতার অভাব রয়েছে)।",
+            "প্রতিটি বাক্যের দুটি অংশ থাকে: ১. উদ্দেশ্য (যার সম্পর্কে কিছু বলা হয়) ও ২. বিধেয় (উদ্দেশ্য সম্পর্কে যা বলা হয়)।"
+          ]
+        },
+        {
+          "id": "w8-bn-x02",
+          "type": "table",
+          "title": "সার্থক বাক্যের গুণ এক নজরে",
+          "headers": [
+            "গুণ",
+            "অর্থ",
+            "অভাব হলে"
+          ],
+          "rows": [
+            [
+              "আকাঙ্ক্ষা",
+              "অর্থ পূর্ণ করতে আরও পদ শোনার ইচ্ছা",
+              "'আমি ভাত...' (অসম্পূর্ণ)"
+            ],
+            [
+              "আসত্তি",
+              "পদগুলোর সুশৃঙ্খল বিন্যাস",
+              "'খায় ভাত আমি' (বিন্যাস নেই)"
+            ],
+            [
+              "যোগ্যতা",
+              "পদের অর্থগত ও ভাবগত সংগতি",
+              "'গরু আকাশে ওড়ে'"
+            ]
+          ]
+        },
+        {
+          "id": "w8-bn-x03",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল",
+          "content": "আকাঙ্ক্ষা = চাহিদা/শোনার আগ্রহ; আসত্তি = আসন বা সাজানো (পদের বসার ক্রম); যোগ্যতা = মানানসই অর্থ। 'আ-আ-যো'।"
+        },
+        {
+          "id": "w8-bn-x04",
+          "type": "heading",
+          "content": "২. গঠন অনুসারে বাক্যের শ্রেণিবিভাগ"
+        },
+        {
+          "id": "w8-bn-n3",
+          "type": "table",
+          "title": "গঠন অনুসারে বাক্যের শ্রেণিবিভাগ (৩ প্রকার)",
+          "headers": [
+            "বাক্যের ধরন",
+            "সংজ্ঞা ও বৈশিষ্ট্য",
+            "গুরুত্বপূর্ণ যোজক / চিহ্ন",
+            "উদাহরণ"
+          ],
+          "rows": [
+            [
+              "সরল বাক্য",
+              "১টি মাত্র কর্তা (উদ্দেশ্য) ও ১টি মাত্র সমাপিকা ক্রিয়া (বিধেয়) থাকে",
+              "কোনো যোজক থাকে না; অসমাপিকা ক্রিয়া থাকতে পারে",
+              "পুকুরে পদ্মফুল জন্মে। / পরিশ্রম করলে সফল হবে।"
+            ],
+            [
+              "জটিল বা মিশ্র বাক্য",
+              "১টি প্রধান খণ্ডবাক্য ও এক বা একাধিক আশ্রিত খণ্ডবাক্য থাকে",
+              "যে-সে, যিনি-তিনি, যদি-তবে, যখন-তখন, যা-তা",
+              "যে পরিশ্রম করে, সে-ই সুখ লাভ করে।"
+            ],
+            [
+              "যৌগিক বাক্য",
+              "দুই বা ততোধিক নিরপেক্ষ ও সরল বাক্য অব্যয় দ্বারা যুক্ত হয়",
+              "এবং, ও, আর, কিন্তু, অথচ, অথবা, নতুবা, বরং, তাই",
+              "তিনি দরিদ্র, কিন্তু সৎ। / উদয়াস্ত পরিশ্রম করব, তথাপি অন্যের দ্বারস্থ হব না।"
+            ]
+          ]
+        },
+        {
+          "id": "w8-bn-x05",
+          "type": "bullets",
+          "title": "অর্থ অনুসারে বাক্যের শ্রেণি (৭ প্রকার)",
+          "items": [
+            "বিবৃতিমূলক: সংবাদ বা তথ্য জানায় (পাখি ওড়ে)।",
+            "প্রশ্নসূচক: প্রশ্ন করে (তুমি কোথায় যাচ্ছ?)।",
+            "অনুজ্ঞাসূচক: আদেশ/অনুরোধ/নিষেধ (দরজা বন্ধ করো)।",
+            "ইচ্ছাসূচক/প্রার্থনাসূচক: ইচ্ছা বা শুভকামনা (সুখী হও)।",
+            "আবেগসূচক/বিস্ময়সূচক: আবেগ প্রকাশ (কী সুন্দর দৃশ্য!)।",
+            "সন্দেহবাচক: সম্ভাবনা/সন্দেহ (সে হয়তো আসবে)।",
+            "শর্তসূচক: শর্ত প্রকাশ (যদি বৃষ্টি হয় তবে যাব না)।"
+          ]
+        },
+        {
+          "id": "w8-bn-x06",
+          "type": "example",
+          "title": "উদাহরণ: বাক্য রূপান্তর (সরল → জটিল → যৌগিক)",
+          "content": "'পরিশ্রম করলে সফল হবে' — বাক্যটিকে জটিল ও যৌগিকে রূপান্তর করুন।",
+          "items": [
+            "সরল: পরিশ্রম করলে সফল হবে।",
+            "জটিল: যদি পরিশ্রম করো, তবে সফল হবে।",
+            "যৌগিক: পরিশ্রম করো এবং সফল হবে। (অথবা: পরিশ্রম করো, নতুবা সফল হবে না।)"
+          ],
+          "answer": "সরল → জটিল (যদি-তবে) → যৌগিক (এবং/নতুবা)"
+        },
+        {
+          "id": "w8-bn-n6",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট: জটিল বনাম যৌগিক বাক্য চেনার সহজ সূত্র",
+          "content": "বাক্যে জোড়া সাপেক্ষ সর্বনাম বা অব্যয় (যদি-তবে, যে-সে, যিনি-তিনি, যখন-তখন, যদিও-তবুও) থাকলে সেটি জটিল/মিশ্র বাক্য। আর মাঝে 'এবং, ও, আর, কিন্তু, অথচ, তাই, বা, নতুবা' দিয়ে দুটি স্বাধীন বাক্য জোড়া লাগলে সেটি যৌগিক বাক্য।"
+        },
+        {
+          "id": "w8-bn-x07",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "একটি সমাপিকা ক্রিয়ার সাথে অসমাপিকা (করে, গিয়ে, খেয়ে) থাকলেও বাক্য সরল থাকে। যেমন: 'সে বাড়ি গিয়ে ভাত খেল' — সরল। 'যে... সে' থাকলেই জটিল, শুধু 'এবং/কিন্তু' থাকলে যৌগিক।"
+        },
+        {
+          "id": "w8-bn-x08",
+          "type": "heading",
+          "content": "৩. বাক্য শুদ্ধি"
+        },
+        {
+          "id": "w8-bn-n4",
+          "type": "table",
+          "title": "বাক্য শুদ্ধি: বাহুল্য দোষ ও শব্দের অপপ্রয়োগ (বিগত সালের প্রশ্ন)",
+          "headers": [
+            "অশুদ্ধ প্রয়োগ",
+            "শুদ্ধ প্রয়োগ",
+            "কারণ (দোষের ধরন)"
+          ],
+          "rows": [
+            [
+              "অশ্রুজল / কেবলমাত্র / শুধু মাত্র",
+              "অশ্রু (বা চোখের জল) / কেবল (বা মাত্র)",
+              "বাহুল্য দোষ (অতিরিক্ত শব্দ প্রয়োগ)"
+            ],
+            [
+              "সখ্যতা / দারিদ্রতা / উৎকর্ষতা",
+              "সখ্য / দারিদ্র্য (বা দরিদ্রতা) / উৎকর্ষ",
+              "অশুদ্ধ প্রত্যয়যোগ (সখি+য=সখ্য, দরিদ্র+য=দারিদ্র্য)"
+            ],
+            [
+              "স্বপরিবারে / স্বস্ত্রীক",
+              "সপরিবারে / সস্ত্রীক",
+              "'সহিত' অর্থে 'স' বসে ('স্ব' মানে নিজ)"
+            ],
+            [
+              "আয়ত্তাধীন / অধ্যায়নাধীন",
+              "আয়ত্ত (বা অধীন) / অধ্যয়নরত",
+              "দ্বিত্ব/বাহুল্য ও অর্থগত অসংগতি"
+            ],
+            [
+              "বিদেহী আত্মার মাগফিরাত",
+              "বিদেহ আত্মা (বা মৃতের আত্মা)",
+              "ইতিমধ্যে দেহহীন = বিদেহ, এর সাথে 'ঈ' হয় না"
+            ],
+            [
+              "গীতাঞ্জলী / সমৃদ্ধশালী",
+              "গীতাঞ্জলি / সমৃদ্ধ",
+              "বানান অশুদ্ধি ও প্রত্যয়জনিত অপপ্রয়োগ"
+            ]
+          ]
+        },
+        {
+          "id": "w8-bn-x09",
+          "type": "bullets",
+          "title": "বাক্য শুদ্ধির আরও কিছু নিয়ম",
+          "items": [
+            "দুটি সমার্থক শব্দ একসঙ্গে ব্যবহার বাহুল্য দোষ: 'সম্পূর্ণ সমাপ্ত', 'আবশ্যক প্রয়োজন'।",
+            "ভাব + তা/ত্ব একসঙ্গে অশুদ্ধ: 'সৌন্দর্যতা', 'মহত্ত্বতা' ভুল; শুদ্ধ: 'সৌন্দর্য', 'মহত্ত্ব'।",
+            "'সকল ছাত্রবৃন্দ', 'সকল জনতা' ইত্যাদি দ্বিবচন দোষ।",
+            "ব্যক্তিবাচক শব্দে 'গণ' ব্যবহার: 'শিক্ষকগণ' শুদ্ধ, 'শিক্ষকেরা' ও শুদ্ধ; কিন্তু 'সকল শিক্ষকগণ' অশুদ্ধ।"
+          ]
+        },
+        {
+          "id": "w8-bn-n5",
+          "type": "callout",
+          "variant": "rule",
+          "title": "বিশেষ নিয়ম: গুরুচণ্ডালী দোষ ও যোগ্যতার অভাব",
+          "content": "সাধু ও চলিত ভাষারীতির মিশ্রণকে 'গুরুচণ্ডালী দোষ' বলে (যেমন: 'গরুর গাড়ি' শুদ্ধ, কিন্তু 'মড়াদাহ' বা 'গরুর শকট' দোষযুক্ত — শুদ্ধ হবে 'শবদাহ' বা 'মড়াপোড়া')। এছাড়া দুর্বোধ্যতা, অপ্রচলিত শব্দের ব্যবহার, উপমার ভুল প্রয়োগ এবং বাগধারার রদবদল করলে বাক্য যোগ্যতা হারায় (যেমন: 'অরণ্যে রোদন'-এর জায়গায় 'বনে ক্রন্দন' লেখা ভুল)।"
+        },
+        {
+          "id": "w8-bn-x10",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "(১) সরল/জটিল/যৌগিক চেনা; (২) আকাঙ্ক্ষা-আসত্তি-যোগ্যতা; (৩) গুরুচণ্ডালী দোষ; (৪) বাহুল্য ও প্রত্যয়-ঘটিত অশুদ্ধি (সখ্যতা, দারিদ্রতা); (৫) সস্ত্রীক/সপরিবারে।"
+        },
+        {
+          "id": "w8-bn-x11",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "সার্থক বাক্যের গুণ কয়টি?",
+              "a": "৩টি (আকাঙ্ক্ষা, আসত্তি, যোগ্যতা)"
+            },
+            {
+              "q": "পদের সুশৃঙ্খল বিন্যাসকে কী বলে?",
+              "a": "আসত্তি"
+            },
+            {
+              "q": "'গরু আকাশে ওড়ে' বাক্যে কীসের অভাব?",
+              "a": "যোগ্যতা"
+            },
+            {
+              "q": "বাক্যের প্রধান অংশ কয়টি?",
+              "a": "২টি (উদ্দেশ্য ও বিধেয়)"
+            },
+            {
+              "q": "গঠন অনুসারে বাক্য কত প্রকার?",
+              "a": "৩ প্রকার (সরল, জটিল, যৌগিক)"
+            },
+            {
+              "q": "জটিল বাক্যে কতটি প্রধান খণ্ডবাক্য থাকে?",
+              "a": "১টি (এক বা একাধিক আশ্রিত খণ্ডবাক্যসহ)"
+            },
+            {
+              "q": "'যদি-তবে' কোন বাক্যের চিহ্ন?",
+              "a": "জটিল বাক্য"
+            },
+            {
+              "q": "'এবং, কিন্তু, অথচ' দিয়ে যুক্ত বাক্য?",
+              "a": "যৌগিক বাক্য"
+            },
+            {
+              "q": "সাধু-চলিতের মিশ্রণ কী দোষ?",
+              "a": "গুরুচণ্ডালী দোষ"
+            },
+            {
+              "q": "'সখ্যতা'-এর শুদ্ধ রূপ?",
+              "a": "সখ্য"
+            },
+            {
+              "q": "'স্বস্ত্রীক'-এর শুদ্ধ রূপ?",
+              "a": "সস্ত্রীক"
+            },
+            {
+              "q": "'কেবলমাত্র' কোন দোষ?",
+              "a": "বাহুল্য দোষ"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w8-bn-03",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'যদি সত্য বলো, তবে মুক্তি পাবে'—গঠন অনুসারে এটি কোন ধরনের বাক্য?",
+          "options": {
+            "ক": "সরল বাক্য",
+            "খ": "জটিল বাক্য",
+            "গ": "যৌগিক বাক্য",
+            "ঘ": "খণ্ডবাক্য"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বাক্যে 'যদি...তবে' সাপেক্ষ অব্যয় এবং একটি আশ্রিত খণ্ডবাক্য ও একটি প্রধান খণ্ডবাক্য থাকায় এটি জটিল (মিশ্র) বাক্য।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-04",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'তিনি দরিদ্র, কিন্তু অত্যন্ত সৎ'—এটি কোন ধরনের বাক্য?",
+          "options": {
+            "ক": "সরল বাক্য",
+            "খ": "জটিল বাক্য",
+            "গ": "যৌগিক বাক্য",
+            "ঘ": "আজ্ঞাসূচক বাক্য"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'কিন্তু' সংকোচক অব্যয় দ্বারা দুটি স্বাধীন সরল বাক্য যুক্ত হওয়ায় এটি একটি যৌগিক বাক্য।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-07",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "বাক্যে পদের সুশৃঙ্খল বিন্যাসকে কী বলে?",
+          "options": {
+            "ক": "আকাঙ্ক্ষা",
+            "খ": "আসত্তি",
+            "গ": "যোগ্যতা",
+            "ঘ": "বিধেয়"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বাক্যের অর্থসংগতি রক্ষার জন্য পদগুলোর সুশৃঙ্খল সাজানো বা নৈকট্যকে 'আসত্তি' বলে।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-10",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'পরিশ্রম করলে ফল পাবে'—এটি কোন ধরনের বাক্য?",
+          "options": {
+            "ক": "সরল বাক্য",
+            "খ": "জটিল বাক্য",
+            "গ": "যৌগিক বাক্য",
+            "ঘ": "সংযুক্ত বাক্য"
+          },
+          "correctAnswer": "ক",
+          "explanation": "এই বাক্যে 'করলে' একটি অসমাপিকা ক্রিয়া এবং 'পাবে' একটিমাত্র সমাপিকা ক্রিয়া রয়েছে, তাই এটি সরল বাক্য।",
+          "examOrg": "অন্যান্য সরকারি চাকরি",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-01",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "একটি সার্থক বাক্যের কয়টি গুণ থাকা আবশ্যক?",
+          "options": {
+            "ক": "২টি",
+            "খ": "৩টি",
+            "গ": "৪টি",
+            "ঘ": "৫টি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "একটি সার্থক বাক্যের ৩টি গুণ থাকা প্রয়োজন: আকাঙ্ক্ষা, আসত্তি ও যোগ্যতা।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-02",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'বর্ষার রৌদ্রে প্লাবনের সৃষ্টি হয়'—বাক্যটিতে কীসের অভাব রয়েছে?",
+          "options": {
+            "ক": "আকাঙ্ক্ষা",
+            "খ": "আসত্তি",
+            "গ": "যোগ্যতা",
+            "ঘ": "সমন্বয়"
+          },
+          "correctAnswer": "গ",
+          "explanation": "রৌদ্রে নয়, বরং বর্ষার বৃষ্টিতে প্লাবনের সৃষ্টি হয়। বাস্তব অর্থসংগতি না থাকায় বাক্যটি যোগ্যতা হারিয়েছে।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-new01",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'সে বাড়ি গিয়ে ভাত খেল' — গঠন অনুসারে বাক্যটি কোন ধরনের?",
+          "options": {
+            "ক": "জটিল বাক্য",
+            "খ": "যৌগিক বাক্য",
+            "গ": "মিশ্র বাক্য",
+            "ঘ": "সরল বাক্য"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "একটিই সমাপিকা ক্রিয়া (খেল); 'গিয়ে' অসমাপিকা। তাই সরল বাক্য। জেনে রাখুন: জটিল বাক্যকে মিশ্র বাক্যও বলে।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-new02",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'সে বলল, কিন্তু আমি বিশ্বাস করলাম না' — বাক্যটি কোন ধরনের?",
+          "options": {
+            "ক": "যৌগিক",
+            "খ": "সরল",
+            "গ": "জটিল",
+            "ঘ": "বিবৃতিমূলক মাত্র"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'কিন্তু' যোজক দিয়ে দুটি স্বাধীন বাক্য যুক্ত — যৌগিক বাক্য।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-new03",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'আমি ভাত...' বাক্যটিতে কোন গুণের অভাব?",
+          "options": {
+            "ক": "আসত্তি",
+            "খ": "যোগ্যতা",
+            "গ": "উদ্দেশ্য",
+            "ঘ": "আকাঙ্ক্ষা"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "অর্থ পূর্ণ করার জন্য আরও পদ শোনার ইচ্ছা থেকে যায়, তাই আকাঙ্ক্ষা পূর্ণ হয়নি।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাক্য প্রকরণ"
+        },
+        {
+          "id": "w8-bn-09",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "'কেবলমাত্র তিনিই এ কাজ করতে পারবেন'—বাক্যটি কোন দোষে দুষ্ট?",
+          "options": {
+            "ক": "দুর্বোধ্যতা",
+            "খ": "বাহুল্য দোষ",
+            "গ": "গুরুচণ্ডালী দোষ",
+            "ঘ": "আসত্তির অভাব"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'কেবল' এবং 'মাত্র' একই অর্থবোধক শব্দ; একসাথে 'কেবলমাত্র' ব্যবহার করলে বাহুল্য দোষ হয়।",
+          "examOrg": "এলজিইডি",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "বাক্য শুদ্ধি"
+        },
+        {
+          "id": "w8-bn-06",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "কোন বাক্যটিতে গুরুচণ্ডালী দোষ ঘটেছে?",
+          "options": {
+            "ক": "গরুর গাড়ি চলছে।",
+            "খ": "শবদাহ করা হয়েছে।",
+            "গ": "মড়াদাহ করা হয়েছে।",
+            "ঘ": "ঘোড়ার গাড়ি দ্রুত চলে।"
+          },
+          "correctAnswer": "গ",
+          "explanation": "দেশি শব্দ 'মড়া'-এর সাথে তৎসম শব্দ 'দাহ' যুক্ত হয়ে গুরুচণ্ডালী দোষ হয়েছে। শুদ্ধ রূপ 'মড়াপোড়া' বা 'শবদাহ'।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "বাক্য শুদ্ধি"
+        },
+        {
+          "id": "w8-bn-08",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "কোন বাক্যটি শুদ্ধ?",
+          "options": {
+            "ক": "আমার কথাই প্রমাণিত হলো।",
+            "খ": "আমার কথাই প্রমাণ হলো।",
+            "গ": "দারিদ্রতা আমাদের প্রধান সমস্যা।",
+            "ঘ": "কাব্যটির উৎকর্ষতা প্রশংসনীয়।"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'প্রমাণিত হলো' শুদ্ধ। 'দারিদ্রতা' (শুদ্ধ: দারিদ্র্য/দরিদ্রতা) এবং 'উৎকর্ষতা' (শুদ্ধ: উৎকর্ষ) অশুদ্ধ।",
+          "examOrg": "জনপ্রশাসন মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2022,
+          "subtopic": "বাক্য শুদ্ধি"
+        },
+        {
+          "id": "w8-bn-05",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+          "options": {
+            "ক": "তার দুচোখ অশ্রুজলে ভেসে গেল।",
+            "খ": "তিনি সস্ত্রীক ঢাকা এসেছেন।",
+            "গ": "বাংলাদেশ একটি সমৃদ্ধশালী দেশ।",
+            "ঘ": "এ ব্যাপারে আমাদের সখ্যতা রয়েছে।"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'সহিত' অর্থে 'স' বসে (সস্ত্রীক শুদ্ধ)। বাকিগুলোতে বাহুল্য ও প্রত্যয় দোষ আছে (শুদ্ধ: অশ্রুতে, সমৃদ্ধ, সখ্য)।",
+          "examOrg": "৪১তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "বাক্য শুদ্ধি"
+        },
+        {
+          "id": "w8-bn-new04",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "কোনটি শুদ্ধ?",
+          "options": {
+            "ক": "সৌন্দর্যতা",
+            "খ": "সুন্দর্য",
+            "গ": "সৌন্দর্য",
+            "ঘ": "সৌন্দর্যতাই"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'সুন্দর + য' = সৌন্দর্য। 'সৌন্দর্যতা' ভাব-প্রত্যয়ের দ্বিরুক্তি, অশুদ্ধ।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাক্য শুদ্ধি"
+        },
+        {
+          "id": "w8-bn-new05",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "কোনটি শুদ্ধ?",
+          "options": {
+            "ক": "সপরিবারে",
+            "খ": "স্বপরিবারে",
+            "গ": "সপরিবারেতে",
+            "ঘ": "সমপরিবারে"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'সহ' অর্থে 'স' বসে। 'স্ব' অর্থ নিজ।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাক্য শুদ্ধি"
+        },
+        {
+          "id": "w8-bn-new06",
+          "week": 8,
+          "subject": "bangla",
+          "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+          "question": "কোন বাক্যে বাহুল্য দোষ আছে?",
+          "options": {
+            "ক": "তিনি অশ্রু ফেললেন।",
+            "খ": "কেবল তিনিই পারবেন।",
+            "গ": "তিনি কেবলমাত্র পারবেন।",
+            "ঘ": "তিনি পারবেন।"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'কেবল' ও 'মাত্র' সমার্থক; একসঙ্গে ব্যবহারে বাহুল্য দোষ।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "বাক্য শুদ্ধি"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় বাংলা ব্যাকরণ অংশ থেকে বাক্য প্রকরণ ও বাক্য শুদ্ধি থেকে সাধারণত ২–৩টি প্রশ্ন আসে। সরল-জটিল-যৌগিক চেনা, আকাঙ্ক্ষা-আসত্তি-যোগ্যতা এবং শুদ্ধ বাক্য নির্বাচন সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "সার্থক বাক্যের ৩ গুণ: আকাঙ্ক্ষা, আসত্তি, যোগ্যতা।",
+        "বাক্যের দুই অংশ: উদ্দেশ্য ও বিধেয়।",
+        "সরল বাক্যে একটি মাত্র সমাপিকা ক্রিয়া।",
+        "জটিল বাক্যে এক প্রধান ও এক বা একাধিক আশ্রিত খণ্ডবাক্য।",
+        "যৌগিক বাক্যে একাধিক স্বাধীন বাক্য যোজকে যুক্ত।",
+        "যদি-তবে, যে-সে = জটিল বাক্যের চিহ্ন।",
+        "'গরু আকাশে ওড়ে' = যোগ্যতার অভাব।",
+        "সাধু-চলিতের মিশ্রণ = গুরুচণ্ডালী দোষ।",
+        "সখ্য, দারিদ্র্য, উৎকর্ষ — 'তা' যুক্ত করা ভুল।",
+        "সপরিবারে, সস্ত্রীক শুদ্ধ; স্বপরিবারে, স্বস্ত্রীক অশুদ্ধ।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: বাংলা ব্যাকরণ ও নির্মিতি (NCTB) — বাক্য প্রকরণ",
+        "একাদশ-দ্বাদশ শ্রেণি: বাংলা ২য় পত্র (NCTB)",
+        "বাংলা একাডেমি: প্রমিত বাংলা ব্যাকরণ"
+      ]
+    },
+    {
+      "key": "english",
+      "title": "ইংরেজি",
+      "topic": "Narration (Direct-Indirect)",
+      "summary": "Direct থেকে Indirect Speech-এ Tense, Person, Time/Place শব্দ পরিবর্তন এবং Assertive, Interrogative, Imperative, Optative ও Exclamatory বাক্যের নিয়ম।",
+      "notes": [
+        {
+          "id": "w8-en-n1",
+          "type": "heading",
+          "content": "১. Narration-এর ধারণা ও Direct থেকে Indirect পরিবর্তনের মূল নিয়ম"
+        },
+        {
+          "id": "w8-en-x01",
+          "type": "paragraph",
+          "title": "Narration-এর সংজ্ঞা",
+          "content": "কারও বলা কথা হুবহু উদ্ধৃতি চিহ্নের ভেতরে প্রকাশ করলে Direct Speech, আর নিজের ভাষায় (উদ্ধৃতি চিহ্ন ছাড়া) প্রকাশ করলে Indirect Speech। প্রথম অংশ Reporting Speech (He said), উদ্ধৃতি অংশ Reported Speech।"
+        },
+        {
+          "id": "w8-en-x02",
+          "type": "bullets",
+          "title": "Direct → Indirect পরিবর্তনের ৪টি ধাপ",
+          "items": [
+            "Reporting Verb ঠিক করুন (said → told/asked/ordered ইত্যাদি, Sentence-এর ধরন অনুযায়ী)।",
+            "Inverted comma তুলে Linker (that/if/whether/to) বসান।",
+            "Person পরিবর্তন করুন (SON সূত্র)।",
+            "Tense ও Adverb (now → then ইত্যাদি) পরিবর্তন করুন।"
+          ]
+        },
+        {
+          "id": "w8-en-n2",
+          "type": "table",
+          "title": "Reporting Verb Past Tense-এ থাকলে Tense ও Adverb পরিবর্তনের ছক",
+          "headers": [
+            "Direct Speech",
+            "Indirect Speech",
+            "সময় / স্থানবাচক শব্দের পরিবর্তন"
+          ],
+          "rows": [
+            [
+              "Present Indefinite (V1)",
+              "Past Indefinite (V2)",
+              "Now → Then; Here → There"
+            ],
+            [
+              "Present Continuous (am/is/are + ing)",
+              "Past Continuous (was/were + ing)",
+              "Today → That day; Tonight → That night"
+            ],
+            [
+              "Present Perfect (have/has + V3)",
+              "Past Perfect (had + V3)",
+              "Tomorrow → The next day / The following day"
+            ],
+            [
+              "Past Indefinite (V2)",
+              "Past Perfect (had + V3)",
+              "Yesterday → The previous day / The day before"
+            ],
+            [
+              "Past Continuous (was/were + ing)",
+              "Past Perfect Continuous (had been + ing)",
+              "Last night → The previous night; Ago → Before"
+            ],
+            [
+              "Will / Shall / Can / May",
+              "Would / Should (বা would) / Could / Might",
+              "This → That; These → Those; Come → Go (ক্ষেত্রবিশেষে)"
+            ]
+          ]
+        },
+        {
+          "id": "w8-en-x03",
+          "type": "table",
+          "title": "সময় ও স্থানসূচক শব্দের পরিবর্তন",
+          "headers": [
+            "Direct",
+            "Indirect"
+          ],
+          "rows": [
+            [
+              "now",
+              "then"
+            ],
+            [
+              "here",
+              "there"
+            ],
+            [
+              "today",
+              "that day"
+            ],
+            [
+              "tomorrow",
+              "the next/following day"
+            ],
+            [
+              "yesterday",
+              "the previous day / the day before"
+            ],
+            [
+              "ago",
+              "before"
+            ],
+            [
+              "this/these",
+              "that/those"
+            ],
+            [
+              "thus",
+              "so"
+            ]
+          ]
+        },
+        {
+          "id": "w8-en-x04",
+          "type": "example",
+          "title": "উদাহরণ: Assertive",
+          "content": "Change into Indirect: She said, \"I am reading a book now.\"",
+          "items": [
+            "Reporting verb: said (Past) → Tense পরিবর্তন হবে",
+            "I → she (Subject-এর সাথে); am reading → was reading; now → then",
+            "She said that she was reading a book then."
+          ],
+          "answer": "She said that she was reading a book then."
+        },
+        {
+          "id": "w8-en-x05",
+          "type": "heading",
+          "content": "২. Sentence-এর ধরন অনুযায়ী Narration"
+        },
+        {
+          "id": "w8-en-n3",
+          "type": "table",
+          "title": "Sentence-এর ধরন অনুযায়ী Reporting Verb ও Linker পরিবর্তন",
+          "headers": [
+            "Sentence Type",
+            "Reporting Verb (said / said to →)",
+            "Linker",
+            "বাক্য রূপান্তরের মূল নিয়ম"
+          ],
+          "rows": [
+            [
+              "Assertive",
+              "said / told (object থাকলে)",
+              "that",
+              "Subject + Verb (Assertive structure)"
+            ],
+            [
+              "Interrogative (Yes/No)",
+              "asked / inquired of",
+              "if / whether",
+              "প্রশ্নবোধক নয়, Assertive হয় (Sub + Verb)"
+            ],
+            [
+              "Interrogative (WH-word)",
+              "asked / wanted to know",
+              "WH-word নিজেই",
+              "WH-word + Subject + Verb (do/does/did বাদ)"
+            ],
+            [
+              "Imperative (আদেশ/অনুরোধ/নিষেধ)",
+              "ordered / requested / advised / forbade",
+              "to / not to",
+              "forbade বসালে 'not to' নয়, শুধু 'to' বসে"
+            ],
+            [
+              "Imperative (Let us প্রস্তাব)",
+              "proposed to / suggested",
+              "that",
+              "Subject + should + V1"
+            ],
+            [
+              "Optative (ইচ্ছা/প্রার্থনা)",
+              "wished / prayed",
+              "that",
+              "Subject + might + V1"
+            ],
+            [
+              "Exclamatory (বিস্ময়/আনন্দ/দুঃখ)",
+              "exclaimed with joy / sorrow / wonder",
+              "that",
+              "What/How থাকলে very/great বসে"
+            ]
+          ]
+        },
+        {
+          "id": "w8-en-x06",
+          "type": "example",
+          "title": "উদাহরণ: Interrogative ও Imperative",
+          "content": "Change into Indirect: (a) He said to me, \"Why are you late?\" (b) The teacher said to the boy, \"Do not make a noise.\"",
+          "items": [
+            "(a) said to → asked; WH-word থাকে; Assertive order: why I was late",
+            "(a) He asked me why I was late.",
+            "(b) said to → forbade (ব্যবহার না করলে advised/told + not to)",
+            "(b) The teacher forbade the boy to make a noise. / The teacher advised the boy not to make a noise."
+          ],
+          "answer": "(a) He asked me why I was late. (b) The teacher forbade the boy to make a noise."
+        },
+        {
+          "id": "w8-en-x07",
+          "type": "example",
+          "title": "উদাহরণ: Exclamatory ও Optative",
+          "content": "Change into Indirect: (a) He said, \"Alas! I am ruined.\" (b) She said, \"May you be happy.\"",
+          "items": [
+            "(a) exclaimed with sorrow that + Assertive; am → was",
+            "(a) He exclaimed with sorrow that he was ruined.",
+            "(b) wished/prayed that + might",
+            "(b) She prayed that I might be happy."
+          ],
+          "answer": "(a) He exclaimed with sorrow that he was ruined. (b) She prayed that I might be happy."
+        },
+        {
+          "id": "w8-en-x08",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "(১) 'told' এর পর Object ছাড়া 'that' ব্যবহার (He told that... ভুল; He told me that... শুদ্ধ)। (২) Interrogative-এ do/does/did রেখে দেওয়া। (৩) 'said to' কে সব সময় 'told' করা (প্রশ্ন হলে 'asked', আদেশ হলে 'ordered/requested')। (৪) Request হলে 'requested' ও 'to' নেওয়া — 'requested that' নয়।"
+        },
+        {
+          "id": "w8-en-x09",
+          "type": "heading",
+          "content": "৩. ব্যতিক্রম ও বিশেষ নিয়ম"
+        },
+        {
+          "id": "w8-en-n4",
+          "type": "bullets",
+          "title": "ব্যতিক্রম নিয়ম (যেখানে Reported Speech-এর Tense পরিবর্তন হয় না)",
+          "items": [
+            "Reporting verb যদি Present Tense (says) বা Future Tense (will say) হয়, তবে Reported speech-এর Tense পরিবর্তিত হয় না।",
+            "Reported speech দ্বারা চিরন্তন সত্য (Universal truth), বৈজ্ঞানিক সত্য বা অভ্যাসগত কাজ বোঝালে Tense অপরিবর্তিত থাকে (যেমন: The teacher said that the earth moves round the sun)।",
+            "Must দ্বারা চিরন্তন বাধ্যবাধকতা বোঝালে must অপরিবর্তিত থাকে, অন্যথায় had to হয়।"
+          ]
+        },
+        {
+          "id": "w8-en-n5",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট: Person পরিবর্তনের 'SON' সূত্র",
+          "content": "S = Subject (1st Person: I, We পরিবর্তিত হয় Reporting Verb-এর Subject অনুযায়ী); O = Object (2nd Person: You পরিবর্তিত হয় Object অনুযায়ী); N = No change (3rd Person: He, She, It, They পরিবর্তন হয় না)।"
+        },
+        {
+          "id": "w8-en-x10",
+          "type": "bullets",
+          "title": "অন্যান্য বিশেষ নিয়ম",
+          "items": [
+            "Let's/Let us (প্রস্তাব) → proposed/suggested that + we should + V1।",
+            "Greeting (Good morning) → greeted/wished: He said, \"Good morning\" → He wished me good morning.",
+            "Yes/No উত্তর: He said, \"Yes\" → He replied in the affirmative / agreed; \"No\" → replied in the negative / refused.",
+            "ধন্যবাদ জানালে: thanked + obj; অভিবাদনে: bade/greeted।"
+          ]
+        },
+        {
+          "id": "w8-en-n6",
+          "type": "callout",
+          "variant": "rule",
+          "title": "গুরুত্বপূর্ণ সতর্কতা: Interrogative Indirect কখনো Question থাকে না",
+          "content": "Direct: He said to me, \"Where do you live?\" → Indirect: He asked me where I lived. (ভুলেও 'where did I live' লেখা যাবে না)। Indirect speech-এ সর্বদা Auxiliary verb-টি Subject-এর পরে বসে এবং শেষে ফুলস্টপ (.) হয়।"
+        },
+        {
+          "id": "w8-en-x11",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "(১) Interrogative Yes/No → if/whether; (২) Let us → proposed/suggested; (৩) Optative → prayed/wished + might; (৪) Exclamatory → exclaimed with joy/sorrow; (৫) Universal truth-এ Tense অপরিবর্তিত; (৬) Do not → forbade/advised not to।"
+        },
+        {
+          "id": "w8-en-x12",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল: Reporting Verb",
+          "content": "Assertive = said that; Question = asked; Order = ordered; Request = requested; Advice = advised; Prohibition = forbade; Proposal = proposed/suggested; Prayer = prayed; Exclamation = exclaimed।"
+        },
+        {
+          "id": "w8-en-x13",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "Narration কত প্রকার?",
+              "a": "২ প্রকার: Direct ও Indirect"
+            },
+            {
+              "q": "Yes/No প্রশ্নে কোন Linker?",
+              "a": "if / whether"
+            },
+            {
+              "q": "WH-question-এ Linker?",
+              "a": "WH-word নিজেই"
+            },
+            {
+              "q": "Assertive-এ Linker?",
+              "a": "that"
+            },
+            {
+              "q": "Command-এ Linker?",
+              "a": "to"
+            },
+            {
+              "q": "'Do not' এর Indirect-এ?",
+              "a": "forbade / advised not to"
+            },
+            {
+              "q": "Let us → ?",
+              "a": "proposed/suggested that we should"
+            },
+            {
+              "q": "May God bless you → ?",
+              "a": "prayed that God might bless you"
+            },
+            {
+              "q": "Alas! → ?",
+              "a": "exclaimed with sorrow"
+            },
+            {
+              "q": "Hurrah! → ?",
+              "a": "exclaimed with joy"
+            },
+            {
+              "q": "Reporting verb Present হলে Tense?",
+              "a": "পরিবর্তন হয় না"
+            },
+            {
+              "q": "Universal truth-এ Tense?",
+              "a": "পরিবর্তন হয় না"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w8-en-04",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "She said, \"I wrote a letter yesterday.\" — Indirect form is:",
+          "options": {
+            "ক": "She said that she wrote a letter the previous day.",
+            "খ": "She said that she had written a letter the previous day.",
+            "গ": "She said that she has written a letter yesterday.",
+            "ঘ": "She told that she had written a letter the previous day."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Past Indefinite (wrote) পরিবর্তিত হয়ে Past Perfect (had written) হয় এবং 'yesterday' পরিবর্তিত হয়ে 'the previous day' হয়।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Assertive ও Interrogative"
+        },
+        {
+          "id": "w8-en-10",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He said to me, \"Did you go to school?\" — Indirect speech is:",
+          "options": {
+            "ক": "He asked me if I went to school.",
+            "খ": "He asked me if I had gone to school.",
+            "গ": "He asked me that if I had gone to school.",
+            "ঘ": "He asked me did I go to school."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Yes/No question-এ Linker হিসেবে 'if' বসে এবং Past Indefinite (Did you go) পরিবর্তিত হয়ে Past Perfect (I had gone) হয়।",
+          "examOrg": "অন্যান্য সরকারি চাকরি",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "Assertive ও Interrogative"
+        },
+        {
+          "id": "w8-en-01",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He said to me, \"Where do you live?\" — Indirect speech is:",
+          "options": {
+            "ক": "He asked me where did I live.",
+            "খ": "He asked me where I live.",
+            "গ": "He asked me where I lived.",
+            "ঘ": "He told me where I lived."
+          },
+          "correctAnswer": "গ",
+          "explanation": "WH-question Indirect করার সময় Linker হিসেবে WH-word বসে এবং বাক্যটি Assertive (Subject + Past verb) হয়; তাই 'where I lived' সঠিক।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "Assertive ও Interrogative"
+        },
+        {
+          "id": "w8-en-new01",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "She said to him, \"What are you doing?\" — Indirect:",
+          "options": {
+            "ক": "She asked him what he was doing.",
+            "খ": "She asked him what was he doing.",
+            "গ": "She told him what he is doing.",
+            "ঘ": "She asked him that what he was doing."
+          },
+          "correctAnswer": "ক",
+          "explanation": "WH-question → asked + WH-word + Subject + Verb; are doing → was doing। জেনে রাখুন: প্রশ্নচিহ্ন থাকে না।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Assertive ও Interrogative"
+        },
+        {
+          "id": "w8-en-new02",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He said, \"I have finished the work.\" — Indirect:",
+          "options": {
+            "ক": "He said that he has finished the work.",
+            "খ": "He told that he had finished the work.",
+            "গ": "He said that I had finished the work.",
+            "ঘ": "He said that he had finished the work."
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Present Perfect → Past Perfect (had + V3); I → he।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Assertive ও Interrogative"
+        },
+        {
+          "id": "w8-en-05",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "Mother said to me, \"May Allah bless you.\" — Indirect speech is:",
+          "options": {
+            "ক": "Mother wished that Allah might bless me.",
+            "খ": "Mother prayed that Allah might bless me.",
+            "গ": "Mother prayed me that Allah may bless me.",
+            "ঘ": "Mother told that Allah might bless me."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Optative sentence-এ আল্লাহ বা সৃষ্টিকর্তার কাছে প্রার্থনা বোঝালে 'prayed that + subject + might + V1' বসে।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Imperative, Optative ও Exclamatory"
+        },
+        {
+          "id": "w8-en-08",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "Father said to his son, \"Do not tell a lie.\" — Indirect speech is:",
+          "options": {
+            "ক": "Father forbade his son not to tell a lie.",
+            "খ": "Father forbade his son to tell a lie.",
+            "গ": "Father advised his son to not tell a lie.",
+            "ঘ": "Father ordered his son do not tell a lie."
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Forbade' নিজেই নেতিবাচক অর্থ বহন করে, তাই এর পর 'not to' বসে না, শুধু 'to' বসে।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "Imperative, Optative ও Exclamatory"
+        },
+        {
+          "id": "w8-en-06",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He said to me, \"Please help me.\" — Indirect speech is:",
+          "options": {
+            "ক": "He ordered me to help him.",
+            "খ": "He requested me to help him.",
+            "গ": "He requested me that I help him.",
+            "ঘ": "He told me to please help him."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Imperative sentence-এ 'Please' থাকলে Reporting verb হিসেবে 'requested' বসে এবং Linker হিসেবে 'to' বসে (Please বাদ যায়)।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "Imperative, Optative ও Exclamatory"
+        },
+        {
+          "id": "w8-en-07",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He said, \"What a nice bird it is!\" — Indirect speech is:",
+          "options": {
+            "ক": "He exclaimed with joy that it was a very nice bird.",
+            "খ": "He exclaimed with joy that what a nice bird it was.",
+            "গ": "He said that it is a very nice bird.",
+            "ঘ": "He wondered that it was a nice bird."
+          },
+          "correctAnswer": "ক",
+          "explanation": "Exclamatory sentence-এ আনন্দ/বিস্ময় বোঝালে 'exclaimed with joy/wonder that' এবং 'What a' এর পরিবর্তে 'a very' বসে।",
+          "examOrg": "অর্থ মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2022,
+          "subtopic": "Imperative, Optative ও Exclamatory"
+        },
+        {
+          "id": "w8-en-03",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He said to me, \"Let us go for a walk.\" — Indirect speech is:",
+          "options": {
+            "ক": "He told me to go for a walk.",
+            "খ": "He proposed to me that we should go for a walk.",
+            "গ": "He suggested me to go for a walk.",
+            "ঘ": "He proposed me that we went for a walk."
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Let us' দিয়ে প্রস্তাব বোঝালে Reporting verb 'proposed to' বা 'suggested to' + that + we/they + should + V1 বসে।",
+          "examOrg": "৪০তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2019,
+          "subtopic": "Imperative, Optative ও Exclamatory"
+        },
+        {
+          "id": "w8-en-new03",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "The officer said to the clerk, \"Bring the file.\" — Indirect:",
+          "options": {
+            "ক": "The officer told the clerk to bring the file.",
+            "খ": "The officer ordered the clerk that he bring the file.",
+            "গ": "The officer said the clerk bring the file.",
+            "ঘ": "The officer asked the clerk bringing the file."
+          },
+          "correctAnswer": "ক",
+          "explanation": "Command → told/ordered + object + to + V1। জেনে রাখুন: 'ordered that' ভুল।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Imperative, Optative ও Exclamatory"
+        },
+        {
+          "id": "w8-en-new04",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He said, \"Hurrah! We have won the match.\" — Indirect:",
+          "options": {
+            "ক": "He exclaimed that they have won the match.",
+            "খ": "He exclaimed with joy that they had won the match.",
+            "গ": "He said with joy that we had won the match.",
+            "ঘ": "He exclaimed with sorrow that they won the match."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Hurrah = joy; Present Perfect → Past Perfect; we → they।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Imperative, Optative ও Exclamatory"
+        },
+        {
+          "id": "w8-en-09",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "She says, \"I am happy.\" — Indirect form is:",
+          "options": {
+            "ক": "She says that she was happy.",
+            "খ": "She says that she is happy.",
+            "গ": "She said that she is happy.",
+            "ঘ": "She tells that she is happy."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Reporting verb 'says' (Present tense) হওয়ায় Reported speech-এর Tense পরিবর্তিত হবে না, কেবল Person পরিবর্তিত হয়ে 'she is happy' হবে।",
+          "examOrg": "এলজিইডি",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ব্যতিক্রম ও Tense"
+        },
+        {
+          "id": "w8-en-02",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "The teacher said, \"Man is mortal.\" — Indirect form is:",
+          "options": {
+            "ক": "The teacher said that man was mortal.",
+            "খ": "The teacher said that man is mortal.",
+            "গ": "The teacher told that man is mortal.",
+            "ঘ": "The teacher said that man has been mortal."
+          },
+          "correctAnswer": "খ",
+          "explanation": "চিরন্তন সত্য (Universal truth) হলে Reporting verb Past হলেও Reported speech-এর Tense পরিবর্তিত হয় না।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "ব্যতিক্রম ও Tense"
+        },
+        {
+          "id": "w8-en-new05",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "The teacher said, \"Honesty is the best policy.\" — Indirect:",
+          "options": {
+            "ক": "The teacher said that honesty was the best policy.",
+            "খ": "The teacher said that honesty is the best policy.",
+            "গ": "The teacher told honesty is the best policy.",
+            "ঘ": "The teacher asked that honesty was best."
+          },
+          "correctAnswer": "খ",
+          "explanation": "প্রবাদ/চিরন্তন সত্যে Tense অপরিবর্তিত।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ব্যতিক্রম ও Tense"
+        },
+        {
+          "id": "w8-en-new06",
+          "week": 8,
+          "subject": "english",
+          "topic": "Narration (Direct-Indirect)",
+          "question": "He will say, \"I am busy.\" — Indirect:",
+          "options": {
+            "ক": "He will say that he was busy.",
+            "খ": "He will say that he is busy.",
+            "গ": "He will say that he had been busy.",
+            "ঘ": "He will say that I am busy."
+          },
+          "correctAnswer": "খ",
+          "explanation": "Reporting verb Future হলে Reported speech-এর Tense বদলায় না; শুধু Person বদলায়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ব্যতিক্রম ও Tense"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ইংরেজি ব্যাকরণে Narration থেকে সাধারণত ১–২টি প্রশ্ন আসে। Interrogative (if/whether), Let us, Optative ও Exclamatory-এর Indirect রূপ এবং Universal truth-এ Tense অপরিবর্তন সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "Reporting verb Past হলে Reported speech-এর Tense এক ধাপ পেছায়।",
+        "Present/Future reporting verb-এ Tense অপরিবর্তিত।",
+        "Universal truth ও habitual fact-এ Tense অপরিবর্তিত।",
+        "Yes/No question → asked + if/whether।",
+        "WH-question → asked + WH-word + Sub + Verb।",
+        "Command → ordered/told + to; Request → requested + to।",
+        "Do not → forbade (to)/advised (not to)।",
+        "Let us → proposed/suggested that we should।",
+        "Optative → prayed/wished + might।",
+        "now→then, here→there, today→that day, tomorrow→next day, yesterday→previous day।"
+      ],
+      "references": [
+        "Higher Secondary English Grammar and Composition (NCTB, একাদশ-দ্বাদশ)",
+        "English for Today (NCTB, নবম-দশম) — Grammar অংশ",
+        "High School English Grammar and Composition — Wren & Martin"
+      ]
+    },
+    {
+      "key": "math",
+      "title": "গণিত",
+      "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+      "summary": "দূরত্ব-গতিবেগ রূপান্তর, গড় গতিবেগ, ট্রেন ও প্ল্যাটফর্ম সংক্রান্ত সমস্যা এবং নৌকা ও স্রোতের অনুকূল-প্রতিকূল বেগের শর্টকাট সূত্র।",
+      "notes": [
+        {
+          "id": "w8-ma-n1",
+          "type": "heading",
+          "content": "১. সময়, দূরত্ব ও গতিবেগের মৌলিক সূত্র"
+        },
+        {
+          "id": "w8-ma-x01",
+          "type": "paragraph",
+          "title": "মৌলিক সম্পর্ক",
+          "content": "দূরত্ব = গতিবেগ × সময়; গতিবেগ = দূরত্ব ÷ সময়; সময় = দূরত্ব ÷ গতিবেগ। তিনটি রাশির একক সামঞ্জস্যপূর্ণ রাখতে হবে (কিমি–ঘণ্টা বা মিটার–সেকেন্ড)। দূরত্ব সমান হলে গতিবেগ ও সময় ব্যস্ত অনুপাতে থাকে।"
+        },
+        {
+          "id": "w8-ma-n2",
+          "type": "table",
+          "title": "গতিবেগ, ট্রেন ও নৌকা-স্রোত সংক্রান্ত সকল সূত্র",
+          "headers": [
+            "বিষয়",
+            "মূল সূত্র",
+            "গুরুত্বপূর্ণ নোট"
+          ],
+          "rows": [
+            [
+              "মৌলিক সম্পর্ক",
+              "দূরত্ব (d) = গতিবেগ (v) × সময় (t)",
+              "একই ইউনিটে রেখে হিসাব করতে হবে"
+            ],
+            [
+              "একক রূপান্তর (কিমি/ঘণ্টা ↔ মি/সে)",
+              "কিমি/ঘণ্টা × (৫/১৮) = মিটার/সেকেন্ড; মিটার/সেকেন্ড × (১৮/৫) = কিমি/ঘণ্টা",
+              "যেমন: ৭২ কিমি/ঘণ্টা = ৭২ × (৫/১৮) = ২০ মি/সে"
+            ],
+            [
+              "সমদূরত্বে গড় গতিবেগ",
+              "গড় গতিবেগ = (২xy) / (x + y)",
+              "x বেগে গিয়ে y বেগে ফিরে এলে প্রযোজ্য"
+            ],
+            [
+              "ট্রেন সংক্রান্ত সমস্যা",
+              "খুঁটি/মানুষ অতিক্রমে দূরত্ব = ট্রেনের দৈর্ঘ্য (L); সেতু/প্ল্যাটফর্ম অতিক্রমে দূরত্ব = L + P",
+              "দুটি ট্রেন বিপরীত দিকে চললে আপেক্ষিক বেগ = v1 + v2; একই দিকে = |v1 - v2|"
+            ],
+            [
+              "নৌকা ও স্রোত",
+              "অনুকূলে বেগ (D) = নৌকা (b) + স্রোত (s); প্রতিকূলে বেগ (U) = b - s",
+              "নৌকার বেগ b = (D + U) / ২; স্রোতের বেগ s = (D - U) / ২"
+            ]
+          ]
+        },
+        {
+          "id": "w8-ma-x02",
+          "type": "table",
+          "title": "একক রূপান্তর ছক",
+          "headers": [
+            "কিমি/ঘণ্টা",
+            "মি/সে"
+          ],
+          "rows": [
+            [
+              "১৮",
+              "৫"
+            ],
+            [
+              "৩৬",
+              "১০"
+            ],
+            [
+              "৫৪",
+              "১৫"
+            ],
+            [
+              "৭২",
+              "২০"
+            ],
+            [
+              "৯০",
+              "২৫"
+            ],
+            [
+              "১০৮",
+              "৩০"
+            ]
+          ]
+        },
+        {
+          "id": "w8-ma-x03",
+          "type": "example",
+          "title": "উদাহরণ: একক ও সময়",
+          "content": "১৮০ মিটার দীর্ঘ ট্রেন ঘণ্টায় ৫৪ কিমি বেগে একটি খুঁটি পার হতে কত সময় নেবে?",
+          "items": [
+            "৫৪ কিমি/ঘণ্টা = ১৫ মি/সে (৫/১৮ দিয়ে গুণ)",
+            "খুঁটি অতিক্রমে দূরত্ব = ট্রেনের দৈর্ঘ্য = ১৮০ মি",
+            "সময় = ১৮০ ÷ ১৫ = ১২ সেকেন্ড"
+          ],
+          "answer": "১২ সেকেন্ড"
+        },
+        {
+          "id": "w8-ma-x04",
+          "type": "example",
+          "title": "উদাহরণ: গড় গতিবেগ",
+          "content": "রহিম যাওয়ার সময় ৬ কিমি/ঘণ্টা ও ফেরার সময় ৩ কিমি/ঘণ্টা বেগে হাঁটলে গড় বেগ কত?",
+          "items": [
+            "সমদূরত্বে গড় বেগ = ২xy/(x+y)",
+            "= (২×৬×৩)/(৬+৩) = ৩৬/৯ = ৪"
+          ],
+          "answer": "৪ কিমি/ঘণ্টা"
+        },
+        {
+          "id": "w8-ma-n3",
+          "type": "bullets",
+          "title": "পরীক্ষার অঙ্ক দ্রুত সমাধানের কৌশল",
+          "items": [
+            "১৮-এর গুণিতক দেখলেই ৫/১৮ দিয়ে গুণ মনে রাখুন: ১৮ কিমি/ঘণ্টা = ৫ মি/সে, ৩৬ = ১০ মি/সে, ৫৪ = ১৫ মি/সে, ৭২ = ২০ মি/সে, ৯০ = ২৫ মি/সে।",
+            "ট্রেনের অঙ্কে গতিবেগ কিমি/ঘণ্টায় এবং দৈর্ঘ্য মিটারে থাকলে প্রথমেই গতিবেগকে ৫/১৮ দিয়ে গুণ করে মিটার/সেকেন্ডে নিয়ে আসুন।",
+            "নৌকার অঙ্কে কোনো নির্দিষ্ট দূরত্ব গিয়ে আবার ফিরে আসতে মোট সময় চাইলে: মোট সময় = (দূরত্ব / অনুকূল বেগ) + (দূরত্ব / প্রতিকূল বেগ)।"
+          ]
+        },
+        {
+          "id": "w8-ma-n4",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট ১: আগে বা দেরিতে পৌঁছানোর অঙ্কে দূরত্ব নির্ণয়",
+          "content": "সূত্র: দূরত্ব D = {(v1 × v2) / |v1 - v2|} × সময়ের পার্থক্য (ঘণ্টায়)। যেমন: ৪ কিমি/ঘণ্টা বেগে ১০ মিনিট দেরি এবং ৫ কিমি/ঘণ্টা বেগে ৫ মিনিট আগে পৌঁছালে, সময়ের পার্থক্য = ১০ + ৫ = ১৫ মিনিট = ১৫/৬০ = ১/৪ ঘণ্টা। দূরত্ব = {(৪×৫)/(৫-৪)} × (১/৪) = ২০ × (১/৪) = ৫ কিমি।"
+        },
+        {
+          "id": "w8-ma-x05",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "(১) গড় বেগ কখনও (x+y)/2 নয় — দূরত্ব সমান হলে ২xy/(x+y)। (২) মিনিটকে ঘণ্টায় না এনে সূত্রে বসানো। (৩) সেতু পার হতে ট্রেনের দৈর্ঘ্য যোগ না করা। (৪) বিপরীত দিকে 'যোগ', একই দিকে 'বিয়োগ' উল্টে ফেলা।"
+        },
+        {
+          "id": "w8-ma-x06",
+          "type": "heading",
+          "content": "২. ট্রেন সংক্রান্ত অঙ্ক"
+        },
+        {
+          "id": "w8-ma-x07",
+          "type": "bullets",
+          "title": "ট্রেনের অঙ্কে ৪টি ছাঁচ",
+          "items": [
+            "খুঁটি/মানুষ/গাছ অতিক্রম: দূরত্ব = ট্রেনের দৈর্ঘ্য (L)।",
+            "প্ল্যাটফর্ম/সেতু অতিক্রম: দূরত্ব = L + প্ল্যাটফর্মের দৈর্ঘ্য।",
+            "বিপরীত দিকের ট্রেন: আপেক্ষিক বেগ = v1 + v2; দূরত্ব = L1 + L2।",
+            "একই দিকের ট্রেন: আপেক্ষিক বেগ = v1 − v2; দূরত্ব = L1 + L2।"
+          ]
+        },
+        {
+          "id": "w8-ma-x08",
+          "type": "example",
+          "title": "উদাহরণ: বিপরীত দিকের ট্রেন",
+          "content": "১০০ মি ও ১৫০ মি দীর্ঘ দুটি ট্রেন বিপরীত দিক থেকে ৪০ ও ৫০ কিমি/ঘণ্টা বেগে আসছে। পরস্পরকে অতিক্রম করতে কত সময়?",
+          "items": [
+            "আপেক্ষিক বেগ = ৯০ কিমি/ঘণ্টা = ২৫ মি/সে",
+            "মোট দূরত্ব = ১০০ + ১৫০ = ২৫০ মি",
+            "সময় = ২৫০ ÷ ২৫ = ১০ সেকেন্ড"
+          ],
+          "answer": "১০ সেকেন্ড"
+        },
+        {
+          "id": "w8-ma-x09",
+          "type": "example",
+          "title": "উদাহরণ: সেতু অতিক্রম",
+          "content": "১২০ মি দীর্ঘ ট্রেন ১৮০ মি সেতু ২০ সেকেন্ডে পার হলে বেগ কত কিমি/ঘণ্টা?",
+          "items": [
+            "মোট দূরত্ব = ১২০ + ১৮০ = ৩০০ মি",
+            "বেগ = ৩০০ ÷ ২০ = ১৫ মি/সে",
+            "১৫ × ১৮/৫ = ৫৪ কিমি/ঘণ্টা"
+          ],
+          "answer": "৫৪ কিমি/ঘণ্টা"
+        },
+        {
+          "id": "w8-ma-x10",
+          "type": "heading",
+          "content": "৩. নৌকা ও স্রোত"
+        },
+        {
+          "id": "w8-ma-x11",
+          "type": "bullets",
+          "title": "মূল সূত্র",
+          "items": [
+            "অনুকূলে বেগ D = b + s; প্রতিকূলে বেগ U = b − s।",
+            "b = (D+U)/২; s = (D−U)/২।",
+            "যাওয়া-আসায় মোট সময় = d/(b+s) + d/(b−s)।",
+            "গড় বেগ (যাওয়া-আসা) = (b²−s²)/b।"
+          ]
+        },
+        {
+          "id": "w8-ma-n5",
+          "type": "callout",
+          "variant": "rule",
+          "title": "শর্টকাট ২: স্রোতের অনুকূল ও প্রতিকূলের বেগ থেকে সরাসরি নৌকা ও স্রোতের বেগ",
+          "content": "স্রোতের অনুকূলে বেগ ১৮ কিমি/ঘণ্টা এবং প্রতিকূলে বেগ ১২ কিমি/ঘণ্টা হলে, সমীকরণ না সাজিয়েই: নৌকার বেগ = (১৮ + ১২)/২ = ১৫ কিমি/ঘণ্টা এবং স্রোতের বেগ = (১৮ - ১২)/২ = ৩ কিমি/ঘণ্টা।"
+        },
+        {
+          "id": "w8-ma-x12",
+          "type": "example",
+          "title": "উদাহরণ: যাওয়া-আসা",
+          "content": "স্থির পানিতে নৌকার বেগ ৯ কিমি/ঘণ্টা ও স্রোতের বেগ ৩ কিমি/ঘণ্টা। অনুকূলে ২৪ কিমি গিয়ে ফিরে আসতে মোট সময়?",
+          "items": [
+            "অনুকূলে বেগ = ১২, প্রতিকূলে = ৬",
+            "সময় = ২৪/১২ + ২৪/৬ = ২ + ৪ = ৬ ঘণ্টা"
+          ],
+          "answer": "৬ ঘণ্টা"
+        },
+        {
+          "id": "w8-ma-x13",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "(১) কিমি/ঘণ্টা ↔ মি/সে; (২) গড় গতিবেগ ২xy/(x+y); (৩) ট্রেন-সেতু ও বিপরীত ট্রেন; (৪) নৌকার বেগ ও স্রোতের বেগ নির্ণয়; (৫) দেরি/আগে পৌঁছানোর দূরত্ব।"
+        },
+        {
+          "id": "w8-ma-x14",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল",
+          "content": "অনুকূলে 'যোগ' (নৌকা + স্রোত), প্রতিকূলে 'বিয়োগ'। বিপরীত দিকে ট্রেন = 'যোগ' বেগ; একই দিকে = 'বিয়োগ' বেগ। ৫/১৮ = কিমি/ঘণ্টা থেকে মি/সে।"
+        },
+        {
+          "id": "w8-ma-x15",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "৭২ কিমি/ঘণ্টা = কত মি/সে?",
+              "a": "২০"
+            },
+            {
+              "q": "৫৪ কিমি/ঘণ্টা = কত মি/সে?",
+              "a": "১৫"
+            },
+            {
+              "q": "১ মি/সে = কত কিমি/ঘণ্টা?",
+              "a": "৩.৬"
+            },
+            {
+              "q": "সমদূরত্বে গড় বেগ?",
+              "a": "২xy/(x+y)"
+            },
+            {
+              "q": "৪০ ও ৬০ কিমি/ঘণ্টায় যাওয়া-আসার গড় বেগ?",
+              "a": "৪৮ কিমি/ঘণ্টা"
+            },
+            {
+              "q": "নৌকার বেগ সূত্র?",
+              "a": "(D+U)/২"
+            },
+            {
+              "q": "স্রোতের বেগ সূত্র?",
+              "a": "(D−U)/২"
+            },
+            {
+              "q": "বিপরীত দিকে ট্রেনের আপেক্ষিক বেগ?",
+              "a": "v1 + v2"
+            },
+            {
+              "q": "সেতু অতিক্রমে দূরত্ব?",
+              "a": "ট্রেনের দৈর্ঘ্য + সেতুর দৈর্ঘ্য"
+            },
+            {
+              "q": "অনুকূলে ১৮, প্রতিকূলে ১২ হলে স্রোতের বেগ?",
+              "a": "৩ কিমি/ঘণ্টা"
+            },
+            {
+              "q": "১ কিমি = কত মিটার?",
+              "a": "১০০০"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w8-ma-05",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "একটি গাড়ি ঘণ্টায় ৪০ কিমি বেগে ঢাকা থেকে চট্টগ্রাম গিয়ে ৬০ কিমি বেগে ফিরে আসে। গাড়িটির গড় গতিবেগ কত?",
+          "options": {
+            "ক": "৪৮ কিমি/ঘণ্টা",
+            "খ": "৫০ কিমি/ঘণ্টা",
+            "গ": "৫২ কিমি/ঘণ্টা",
+            "ঘ": "৫৪ কিমি/ঘণ্টা"
+          },
+          "correctAnswer": "ক",
+          "explanation": "গড় গতিবেগ = (২ × ৪০ × ৬০) / (৪০ + ৬০) = ৪৮০০ / ১০০ = ৪৮ কিমি/ঘণ্টা।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "গতিবেগ ও গড় গতিবেগ"
+        },
+        {
+          "id": "w8-ma-01",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "ঘণ্টায় ৭২ কিলোমিটার বেগে চলমান একটি গাড়ির গতিবেগ প্রতি সেকেন্ডে কত মিটার?",
+          "options": {
+            "ক": "১৫ মিটার",
+            "খ": "১৮ মিটার",
+            "গ": "২০ মিটার",
+            "ঘ": "২৫ মিটার"
+          },
+          "correctAnswer": "গ",
+          "explanation": "৭২ কিমি/ঘণ্টা = ৭২ × (৫/১৮) = ৪ × ৫ = ২০ মিটার/সেকেন্ড।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "গতিবেগ ও গড় গতিবেগ"
+        },
+        {
+          "id": "w8-ma-04",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "একজন লোক ঘণ্টায় ৪ কিমি বেগে হাঁটলে গন্তব্যে পৌঁছাতে ১০ মিনিট দেরি হয়, কিন্তু ৫ কিমি বেগে হাঁটলে ৫ মিনিট আগে পৌঁছায়। গন্তব্যের দূরত্ব কত?",
+          "options": {
+            "ক": "৪ কিমি",
+            "খ": "৫ কিমি",
+            "গ": "৬ কিমি",
+            "ঘ": "৮ কিমি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "শর্টকাট: দূরত্ব = {(৪×৫)/(৫-৪)} × {(১০+৫)/৬০} = ২০ × (১৫/৬০) = ২০ × (১/৪) = ৫ কিমি।",
+          "examOrg": "৪২তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "গতিবেগ ও গড় গতিবেগ"
+        },
+        {
+          "id": "w8-ma-new01",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "একজন লোক যাওয়ার সময় ঘণ্টায় ৬ কিমি এবং ফেরার সময় ঘণ্টায় ৩ কিমি বেগে হাঁটল। তার গড় গতিবেগ কত?",
+          "options": {
+            "ক": "৪.৫ কিমি/ঘণ্টা",
+            "খ": "৪ কিমি/ঘণ্টা",
+            "গ": "৫ কিমি/ঘণ্টা",
+            "ঘ": "৩.৫ কিমি/ঘণ্টা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "২×৬×৩/(৬+৩) = ৪। জেনে রাখুন: গড় বেগ কখনোই সরল গড় (৪.৫) নয়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "গতিবেগ ও গড় গতিবেগ"
+        },
+        {
+          "id": "w8-ma-new02",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "৯০ কিমি/ঘণ্টা বেগ মিটার/সেকেন্ডে কত?",
+          "options": {
+            "ক": "২০",
+            "খ": "২৫",
+            "গ": "৩০",
+            "ঘ": "১৮"
+          },
+          "correctAnswer": "খ",
+          "explanation": "৯০ × ৫/১৮ = ২৫ মি/সে।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "গতিবেগ ও গড় গতিবেগ"
+        },
+        {
+          "id": "w8-ma-10",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "১০০ মিটার ও ১৫০ মিটার দীর্ঘ দুটি ট্রেন পরস্পরের বিপরীত দিক থেকে যথাক্রমে ঘণ্টায় ৪০ কিমি ও ৫০ কিমি বেগে এগিয়ে আসছে। পরস্পরকে অতিক্রম করতে কত সময় লাগবে?",
+          "options": {
+            "ক": "৮ সেকেন্ড",
+            "খ": "১০ সেকেন্ড",
+            "গ": "১২ সেকেন্ড",
+            "ঘ": "১৫ সেকেন্ড"
+          },
+          "correctAnswer": "খ",
+          "explanation": "মোট দূরত্ব = ১০০ + ১৫০ = ২৫০ মিটার। আপেক্ষিক বেগ = ৪০ + ৫০ = ৯০ কিমি/ঘণ্টা = ৯০ × (৫/১৮) = ২৫ মি/সে। সময় = ২৫০ / ২৫ = ১০ সেকেন্ড।",
+          "examOrg": "অন্যান্য সরকারি চাকরি",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "ট্রেনের অঙ্ক"
+        },
+        {
+          "id": "w8-ma-02",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "১৫০ মিটার দীর্ঘ একটি ট্রেন ঘণ্টায় ৫৪ কিমি বেগে চললে একটি টেলিগ্রাফ খুঁটি অতিক্রম করতে কত সময় লাগবে?",
+          "options": {
+            "ক": "৮ সেকেন্ড",
+            "খ": "১০ সেকেন্ড",
+            "গ": "১২ সেকেন্ড",
+            "ঘ": "১৫ সেকেন্ড"
+          },
+          "correctAnswer": "খ",
+          "explanation": "গতিবেগ = ৫৪ × (৫/১৮) = ১৫ মি/সে। খুঁটি অতিক্রমের সময় = ১৫০ / ১৫ = ১০ সেকেন্ড।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "ট্রেনের অঙ্ক"
+        },
+        {
+          "id": "w8-ma-03",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "১২০ মিটার দীর্ঘ একটি ট্রেন ১৮০ মিটার দীর্ঘ একটি সেতু ২০ সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘণ্টায় কত কিমি?",
+          "options": {
+            "ক": "৪৫ কিমি",
+            "খ": "৫০ কিমি",
+            "গ": "৫৪ কিমি",
+            "ঘ": "৬০ কিমি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মোট দূরত্ব = ১২০ + ১৮০ = ৩০০ মিটার। বেগ = ৩০০ / ২০ = ১৫ মি/সে = ১৫ × (১৮/৫) = ৫৪ কিমি/ঘণ্টা।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "ট্রেনের অঙ্ক"
+        },
+        {
+          "id": "w8-ma-new03",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "২০০ মিটার দীর্ঘ ট্রেন ঘণ্টায় ৭২ কিমি বেগে একটি খুঁটি অতিক্রম করতে কত সময় নেবে?",
+          "options": {
+            "ক": "১৫ সেকেন্ড",
+            "খ": "২০ সেকেন্ড",
+            "গ": "১০ সেকেন্ড",
+            "ঘ": "৮ সেকেন্ড"
+          },
+          "correctAnswer": "গ",
+          "explanation": "৭২ কিমি/ঘণ্টা = ২০ মি/সে; ২০০ ÷ ২০ = ১০ সেকেন্ড।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ট্রেনের অঙ্ক"
+        },
+        {
+          "id": "w8-ma-new04",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "১৫০ মিটার ট্রেন ১৫০ মিটার প্ল্যাটফর্ম ২০ সেকেন্ডে পার হলে ট্রেনের বেগ কত কিমি/ঘণ্টা?",
+          "options": {
+            "ক": "৪৫",
+            "খ": "৫৪",
+            "গ": "৬০",
+            "ঘ": "৭২"
+          },
+          "correctAnswer": "খ",
+          "explanation": "৩০০ মি ÷ ২০ সে = ১৫ মি/সে = ১৫ × ১৮/৫ = ৫৪ কিমি/ঘণ্টা।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ট্রেনের অঙ্ক"
+        },
+        {
+          "id": "w8-ma-06",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "স্থির পানিতে একটি নৌকার বেগ ঘণ্টায় ১০ কিমি এবং স্রোতের বেগ ঘণ্টায় ২ কিমি। স্রোতের অনুকূলে ৩৬ কিমি যেতে কত সময় লাগবে?",
+          "options": {
+            "ক": "২ ঘণ্টা",
+            "খ": "৩ ঘণ্টা",
+            "গ": "৪ ঘণ্টা",
+            "ঘ": "৪.৫ ঘণ্টা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "অনুকূলে বেগ = ১০ + ২ = ১২ কিমি/ঘণ্টা। অতএব সময় = ৩৬ / ১২ = ৩ ঘণ্টা।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "নৌকা ও স্রোত"
+        },
+        {
+          "id": "w8-ma-08",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "স্রোতের অনুকূলে নৌকার বেগ ১৮ কিমি/ঘণ্টা এবং প্রতিকূলে বেগ ১২ কিমি/ঘণ্টা হলে স্রোতের বেগ কত?",
+          "options": {
+            "ক": "২ কিমি/ঘণ্টা",
+            "খ": "৩ কিমি/ঘণ্টা",
+            "গ": "৪ কিমি/ঘণ্টা",
+            "ঘ": "৬ কিমি/ঘণ্টা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "স্রোতের বেগ = (১৮ - ১২) / ২ = ৬ / ২ = ৩ কিমি/ঘণ্টা।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "নৌকা ও স্রোত"
+        },
+        {
+          "id": "w8-ma-09",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "স্থির পানিতে একটি নৌকার বেগ ঘণ্টায় ৯ কিমি এবং স্রোতের বেগ ৩ কিমি। স্রোতের অনুকূলে ২৪ কিমি গিয়ে আবার প্রতিকূলে ফিরে আসতে মোট কত সময় লাগবে?",
+          "options": {
+            "ক": "৫ ঘণ্টা",
+            "খ": "৬ ঘণ্টা",
+            "গ": "৭ ঘণ্টা",
+            "ঘ": "৮ ঘণ্টা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "অনুকূলে বেগ = ৯+৩ = ১২ কিমি/ঘণ্টা (সময় ২৪/১২ = ২ ঘণ্টা)। প্রতিকূলে বেগ = ৯-৩ = ৬ কিমি/ঘণ্টা (সময় ২৪/৬ = ৪ ঘণ্টা)। মোট সময় = ২ + ৪ = ৬ ঘণ্টা।",
+          "examOrg": "এলজিইডি",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "নৌকা ও স্রোত"
+        },
+        {
+          "id": "w8-ma-07",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "স্রোতের অনুকূলে একটি নৌকা ঘণ্টায় ১৫ কিমি এবং স্রোতের প্রতিকূলে ঘণ্টায় ৯ কিমি যায়। স্থির পানিতে নৌকার বেগ কত?",
+          "options": {
+            "ক": "১০ কিমি/ঘণ্টা",
+            "খ": "১১ কিমি/ঘণ্টা",
+            "গ": "১২ কিমি/ঘণ্টা",
+            "ঘ": "১৩ কিমি/ঘণ্টা"
+          },
+          "correctAnswer": "গ",
+          "explanation": "স্থির পানিতে নৌকার বেগ = (অনুকূলে বেগ + প্রতিকূলে বেগ) / ২ = (১৫ + ৯) / ২ = ২৪ / ২ = ১২ কিমি/ঘণ্টা।",
+          "examOrg": "জনপ্রশাসন মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2022,
+          "subtopic": "নৌকা ও স্রোত"
+        },
+        {
+          "id": "w8-ma-new05",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "স্থির পানিতে নৌকার বেগ ১২ কিমি/ঘণ্টা ও স্রোতের বেগ ৪ কিমি/ঘণ্টা হলে প্রতিকূলে বেগ কত?",
+          "options": {
+            "ক": "১৬ কিমি/ঘণ্টা",
+            "খ": "১০ কিমি/ঘণ্টা",
+            "গ": "৮ কিমি/ঘণ্টা",
+            "ঘ": "৬ কিমি/ঘণ্টা"
+          },
+          "correctAnswer": "গ",
+          "explanation": "প্রতিকূলে বেগ = ১২ − ৪ = ৮ কিমি/ঘণ্টা; অনুকূলে ১৬।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "নৌকা ও স্রোত"
+        },
+        {
+          "id": "w8-ma-new06",
+          "week": 8,
+          "subject": "math",
+          "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+          "question": "অনুকূলে ২০ ও প্রতিকূলে ১০ কিমি/ঘণ্টা হলে স্রোতের বেগ কত?",
+          "options": {
+            "ক": "৫ কিমি/ঘণ্টা",
+            "খ": "১০ কিমি/ঘণ্টা",
+            "গ": "১৫ কিমি/ঘণ্টা",
+            "ঘ": "২ কিমি/ঘণ্টা"
+          },
+          "correctAnswer": "ক",
+          "explanation": "স্রোতের বেগ = (২০−১০)/২ = ৫; নৌকার বেগ = ১৫।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "নৌকা ও স্রোত"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় গণিতে সময়-দূরত্ব-গতিবেগ ও নৌকা-স্রোত থেকে সাধারণত ১–৩টি প্রশ্ন আসে। ট্রেন-সেতু, গড় গতিবেগ ও নৌকার বেগ নির্ণয় সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "দূরত্ব = বেগ × সময়।",
+        "কিমি/ঘণ্টা × ৫/১৮ = মি/সে।",
+        "গড় গতিবেগ (সমদূরত্ব) = ২xy/(x+y)।",
+        "খুঁটি পার: দূরত্ব = ট্রেনের দৈর্ঘ্য।",
+        "সেতু পার: দূরত্ব = ট্রেন + সেতু।",
+        "বিপরীত দিকে বেগ যোগ, একই দিকে বিয়োগ।",
+        "অনুকূলে বেগ = b + s; প্রতিকূলে = b − s।",
+        "b = (D+U)/২; s = (D−U)/২।",
+        "যাওয়া-আসার মোট সময় = d/D + d/U।",
+        "একক মিলিয়ে তবে সূত্র বসান।"
+      ],
+      "references": [
+        "নবম-দশম শ্রেণি: গণিত (NCTB) — অনুপাত ও গতি সংক্রান্ত অংশ",
+        "ষষ্ঠ-অষ্টম শ্রেণি: গণিত (NCTB)",
+        "চাকরি-প্রস্তুতির গণিত গাইড (প্রচলিত বই; সংস্করণ মিলিয়ে নিন)"
+      ]
+    },
+    {
+      "key": "gk_and_ict",
+      "title": "সাধারণ জ্ঞান ও আইসিটি",
+      "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+      "summary": "অপারেটিং সিস্টেমের কাজ ও উদাহরণ, PAN/LAN/MAN/WAN, টপোলজি, নেটওয়ার্কিং ডিভাইস (Hub, Switch, Router) এবং TCP/IP, HTTP, DNS, IPv4/IPv6 ও Wi-Fi তথ্য।",
+      "notes": [
+        {
+          "id": "w8-gk-n1",
+          "type": "heading",
+          "content": "১. অপারেটিং সিস্টেম (OS)"
+        },
+        {
+          "id": "w8-gk-x01",
+          "type": "paragraph",
+          "title": "OS-এর সংজ্ঞা ও কাজ",
+          "content": "অপারেটিং সিস্টেম এমন একটি সিস্টেম সফটওয়্যার যা কম্পিউটারের হার্ডওয়্যার ও অ্যাপ্লিকেশন সফটওয়্যারের মধ্যে সংযোগ ঘটায়। এর প্রধান কাজ: প্রসেস ম্যানেজমেন্ট, মেমোরি ম্যানেজমেন্ট, ফাইল ম্যানেজমেন্ট, ডিভাইস ম্যানেজমেন্ট ও ইউজার ইন্টারফেস সরবরাহ।"
+        },
+        {
+          "id": "w8-gk-n2",
+          "type": "bullets",
+          "title": "অপারেটিং সিস্টেমের মূল তথ্য",
+          "items": [
+            "অপারেটিং সিস্টেম একটি System Software, যা ব্যবহারকারী ও কম্পিউটার হার্ডওয়্যারের মধ্যে সেতুবন্ধন হিসেবে কাজ করে।",
+            "জনপ্রিয় OS: Windows (Microsoft), macOS (Apple), Linux (Open Source — জনক লিনাস টরভাল্ডস, ১৯৯১), UNIX, Android ও iOS।",
+            "GUI = Graphical User Interface (যেমন: Windows); CLI/CUI = Command Line Interface (যেমন: MS-DOS)।",
+            "Kernel হলো অপারেটিং সিস্টেমের মূল অংশ। কম্পিউটার চালু হওয়ার সময় OS মেমোরিতে লোড হওয়ার প্রক্রিয়াকে Booting বলে।"
+          ]
+        },
+        {
+          "id": "w8-gk-x02",
+          "type": "table",
+          "title": "জনপ্রিয় OS ও বৈশিষ্ট্য",
+          "headers": [
+            "OS",
+            "ধরন",
+            "মন্তব্য"
+          ],
+          "rows": [
+            [
+              "Windows",
+              "প্রোপাইটরি, GUI",
+              "Microsoft; ডেস্কটপে সবচেয়ে জনপ্রিয়"
+            ],
+            [
+              "Linux",
+              "ওপেন সোর্স",
+              "লিনাস টরভাল্ডস, ১৯৯১; Kernel"
+            ],
+            [
+              "macOS / iOS",
+              "প্রোপাইটরি",
+              "Apple"
+            ],
+            [
+              "Android",
+              "ওপেন সোর্স-ভিত্তিক (Linux Kernel)",
+              "মোবাইলে সবচেয়ে বেশি ব্যবহৃত; Google"
+            ],
+            [
+              "MS-DOS",
+              "CLI",
+              "কমান্ড-ভিত্তিক"
+            ]
+          ]
+        },
+        {
+          "id": "w8-gk-x03",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "পরীক্ষায় বারবার আসে",
+          "content": "(১) ওপেন সোর্স OS = Linux; (২) Kernel কী; (৩) GUI বনাম CLI; (৪) Booting; (৫) Linux-এর জনক।"
+        },
+        {
+          "id": "w8-gk-x04",
+          "type": "heading",
+          "content": "২. কম্পিউটার নেটওয়ার্কিং"
+        },
+        {
+          "id": "w8-gk-n3",
+          "type": "table",
+          "title": "কম্পিউটার নেটওয়ার্কের ধরন ও নেটওয়ার্কিং ডিভাইস",
+          "headers": [
+            "নেটওয়ার্ক / ডিভাইস",
+            "পূর্ণরূপ / কাজ",
+            "গুরুত্বপূর্ণ তথ্য / উদাহরণ"
+          ],
+          "rows": [
+            [
+              "PAN / LAN",
+              "Personal Area Network / Local Area Network",
+              "PAN (যেমন: Bluetooth - IEEE 802.15); LAN (একই ভবন বা ক্যাম্পাস; Wi-Fi - IEEE 802.11)"
+            ],
+            [
+              "MAN / WAN",
+              "Metropolitan Area Network / Wide Area Network",
+              "MAN (একই শহর); WAN (বিশ্বব্যাপী নেটওয়ার্ক, যেমন: ইন্টারনেট)"
+            ],
+            [
+              "Hub ও Switch",
+              "একাধিক কম্পিউটারকে LAN-এ সংযুক্ত করে",
+              "Hub ডাটা ব্রডকাস্ট করে (Physical Layer); Switch বুদ্ধিমান ডিভাইস ও MAC অ্যাড্রেস দেখে পাঠায় (Data Link Layer)"
+            ],
+            [
+              "Router ও Gateway",
+              "ভিন্ন নেটওয়ার্ক যুক্ত করা ও সঠিক পথ (Routing) নির্ধারণ",
+              "Router IP অ্যাড্রেস ব্যবহার করে (Network Layer); Gateway ভিন্ন প্রোটোকলের নেটওয়ার্ক যুক্ত করে"
+            ],
+            [
+              "Modem",
+              "Modulator-Demodulator",
+              "ডিজিটাল সংকেতকে অ্যানালগ (Modulation) এবং অ্যানালগকে ডিজিটালে (Demodulation) রূপান্তর করে"
+            ]
+          ]
+        },
+        {
+          "id": "w8-gk-x05",
+          "type": "table",
+          "title": "নেটওয়ার্ক টপোলজি",
+          "headers": [
+            "টপোলজি",
+            "গঠন",
+            "সুবিধা/অসুবিধা"
+          ],
+          "rows": [
+            [
+              "Bus",
+              "একটি মূল কেবল",
+              "সস্তা; কেবল নষ্ট হলে সব বন্ধ"
+            ],
+            [
+              "Star",
+              "কেন্দ্রীয় Hub/Switch",
+              "একটি নোড নষ্ট হলে অন্যরা চলে; কেন্দ্র নষ্ট হলে সব বন্ধ"
+            ],
+            [
+              "Ring",
+              "বৃত্তাকার",
+              "ডাটা এক দিকে ঘোরে"
+            ],
+            [
+              "Mesh",
+              "সবাই সবার সাথে যুক্ত",
+              "সবচেয়ে নির্ভরযোগ্য, ব্যয়বহুল"
+            ],
+            [
+              "Tree/Hybrid",
+              "একাধিক টপোলজির সমন্বয়",
+              "বড় নেটওয়ার্কে ব্যবহৃত"
+            ]
+          ]
+        },
+        {
+          "id": "w8-gk-n6",
+          "type": "callout",
+          "variant": "shortcut",
+          "title": "শর্টকাট: টপোলজি মনে রাখার কৌশল",
+          "content": "কেন্দ্রীয় ডিভাইস (Hub/Switch) ঘিরে থাকলে Star Topology; একটি মূল কেবলের (Backbone) সাথে সব যুক্ত থাকলে Bus Topology; বৃত্তাকার হলে Ring Topology; প্রতিটি কম্পিউটার সরাসরি অন্য সবার সাথে যুক্ত থাকলে Mesh Topology (সবচেয়ে নির্ভরযোগ্য কিন্তু ব্যয়বহুল)।"
+        },
+        {
+          "id": "w8-gk-x06",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল: Hub বনাম Switch বনাম Router",
+          "content": "Hub = সবাইকে ডাকে (ব্রডকাস্ট); Switch = ঠিকানা (MAC) দেখে পাঠায়; Router = শহর (নেটওয়ার্ক) পার করে (IP)।"
+        },
+        {
+          "id": "w8-gk-x07",
+          "type": "heading",
+          "content": "৩. ইন্টারনেট, প্রোটোকল ও OSI মডেল"
+        },
+        {
+          "id": "w8-gk-n4",
+          "type": "table",
+          "title": "ইন্টারনেট প্রোটোকল, অ্যাড্রেস ও OSI মডেল",
+          "headers": [
+            "প্রোটোকল / প্রযুক্তি",
+            "পূর্ণরূপ",
+            "কাজ / বিট সংখ্যা"
+          ],
+          "rows": [
+            [
+              "TCP/IP",
+              "Transmission Control Protocol / Internet Protocol",
+              "ইন্টারনেটের মূল যোগাযোগ প্রোটোকল"
+            ],
+            [
+              "HTTP / HTTPS",
+              "HyperText Transfer Protocol (Secure)",
+              "ওয়েব ব্রাউজার ও সার্ভারের মধ্যে তথ্য আদান-প্রদান (Port: HTTP 80, HTTPS 443)"
+            ],
+            [
+              "SMTP / POP3 / IMAP",
+              "Simple Mail Transfer Protocol / Post Office Protocol",
+              "SMTP ইমেইল পাঠাতে; POP3 ও IMAP ইমেইল গ্রহণ করতে ব্যবহৃত হয়"
+            ],
+            [
+              "DNS / URL",
+              "Domain Name System / Uniform Resource Locator",
+              "DNS ডোমেইন নামকে IP অ্যাড্রেসে রূপান্তর করে; URL হলো ওয়েবপেজের ঠিকানা"
+            ],
+            [
+              "IPv4 / IPv6 / MAC",
+              "Internet Protocol v4 / v6 / Media Access Control",
+              "IPv4 = ৩২ বিট (৪ বাইট), IPv6 = ১২৮ বিট (১৬ বাইট), MAC = ৪৮ বিট (৬ বাইট)"
+            ]
+          ]
+        },
+        {
+          "id": "w8-gk-x08",
+          "type": "table",
+          "title": "OSI মডেলের ৭ স্তর",
+          "headers": [
+            "স্তর নম্বর",
+            "নাম",
+            "মূল কাজ"
+          ],
+          "rows": [
+            [
+              "১",
+              "Physical",
+              "বিট ট্রান্সমিশন, কেবল"
+            ],
+            [
+              "২",
+              "Data Link",
+              "MAC অ্যাড্রেস, ফ্রেম"
+            ],
+            [
+              "৩",
+              "Network",
+              "IP, রাউটিং"
+            ],
+            [
+              "৪",
+              "Transport",
+              "TCP/UDP, এন্ড-টু-এন্ড"
+            ],
+            [
+              "৫",
+              "Session",
+              "সেশন নিয়ন্ত্রণ"
+            ],
+            [
+              "৬",
+              "Presentation",
+              "এনক্রিপশন, ফরম্যাট"
+            ],
+            [
+              "৭",
+              "Application",
+              "HTTP, SMTP, FTP"
+            ]
+          ]
+        },
+        {
+          "id": "w8-gk-n5",
+          "type": "callout",
+          "variant": "highlight",
+          "title": "হাইলাইট পয়েন্ট: ইন্টারনেট ও WWW-এর ইতিহাস",
+          "content": "ইন্টারনেটের পূর্বসূরি ARPANET চালু হয় ১৯৬৯ সালে। আধুনিক ইন্টারনেটের জনক ভিন্টন জি কার্ফ (Vinton G. Cerf)। আর World Wide Web (WWW)-এর জনক স্যার টিম বার্নার্স লি (১৯৮৯)। OSI মডেলে মোট ৭টি স্তর (Layer) রয়েছে: Physical, Data Link, Network, Transport, Session, Presentation, Application।"
+        },
+        {
+          "id": "w8-gk-x09",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "মনে রাখার কৌশল: OSI স্তর (নিচ থেকে উপরে)",
+          "content": "'Please Do Not Throw Sausage Pizza Away' = Physical, Data link, Network, Transport, Session, Presentation, Application।"
+        },
+        {
+          "id": "w8-gk-x10",
+          "type": "bullets",
+          "title": "বাংলাদেশের ইন্টারনেট ও আইসিটি সংক্রান্ত স্থির তথ্য",
+          "items": [
+            "বাংলাদেশ প্রথম সাবমেরিন ক্যাবল SEA-ME-WE-4-এ যুক্ত হয় ২০০৬ সালে (কক্সবাজার)।",
+            "SEA-ME-WE-5 ক্যাবল সংযোগ কুয়াকাটায় ২০১৭ সালে চালু।",
+            "বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণ ১২ মে ২০১৮ (মার্কিন যুক্তরাষ্ট্রের ফ্লোরিডা থেকে)।"
+          ]
+        },
+        {
+          "id": "w8-gk-x11",
+          "type": "callout",
+          "variant": "trap",
+          "title": "কমন ভুল",
+          "content": "Hub ও Switch গুলিয়ে ফেলা: Hub ডাটা সবাইকে ব্রডকাস্ট করে, Switch নির্দিষ্ট গন্তব্যে পাঠায়। DNS ও URL আলাদা: DNS নাম থেকে IP বের করে; URL হলো ঠিকানা। ইন্টারনেটের জনক ভিন্টন সার্ফ, WWW-এর জনক টিম বার্নার্স লি।"
+        },
+        {
+          "id": "w8-gk-x12",
+          "type": "qa",
+          "title": "তথ্যকণিকা / এক নজরে",
+          "pairs": [
+            {
+              "q": "ওপেন সোর্স OS কোনটি?",
+              "a": "Linux"
+            },
+            {
+              "q": "Linux-এর জনক?",
+              "a": "লিনাস টরভাল্ডস"
+            },
+            {
+              "q": "OS-এর মূল অংশ?",
+              "a": "Kernel"
+            },
+            {
+              "q": "IPv4 কত বিট?",
+              "a": "৩২ বিট"
+            },
+            {
+              "q": "IPv6 কত বিট?",
+              "a": "১২৮ বিট"
+            },
+            {
+              "q": "MAC অ্যাড্রেস কত বিট?",
+              "a": "৪৮ বিট"
+            },
+            {
+              "q": "OSI মডেলের স্তর কয়টি?",
+              "a": "৭টি"
+            },
+            {
+              "q": "WWW-এর জনক?",
+              "a": "টিম বার্নার্স লি (১৯৮৯)"
+            },
+            {
+              "q": "ইন্টারনেটের পূর্বসূরি?",
+              "a": "ARPANET (১৯৬৯)"
+            },
+            {
+              "q": "Wi-Fi কোন স্ট্যান্ডার্ড?",
+              "a": "IEEE 802.11"
+            },
+            {
+              "q": "Bluetooth কোন স্ট্যান্ডার্ড?",
+              "a": "IEEE 802.15"
+            },
+            {
+              "q": "DNS-এর কাজ?",
+              "a": "ডোমেইন নাম → IP"
+            },
+            {
+              "q": "ইমেইল পাঠানোর প্রোটোকল?",
+              "a": "SMTP"
+            },
+            {
+              "q": "HTTPS-এর পোর্ট?",
+              "a": "৪৪৩"
+            },
+            {
+              "q": "বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণ?",
+              "a": "১২ মে ২০১৮"
+            }
+          ]
+        }
+      ],
+      "mcqs": [
+        {
+          "id": "w8-gk-01",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "নিচের কোনটি একটি ওপেন সোর্স (Open Source) অপারেটিং সিস্টেম?",
+          "options": {
+            "ক": "Windows 11",
+            "খ": "macOS",
+            "গ": "Linux",
+            "ঘ": "iOS"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Linux হলো একটি জনপ্রিয় ওপেন সোর্স অপারেটিং সিস্টেম (১৯৯১ সালে লিনাস টরভাল্ডস উদ্ভাবিত)। বাকিগুলো প্রোপ্রাইটারি OS।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2022,
+          "subtopic": "অপারেটিং সিস্টেম"
+        },
+        {
+          "id": "w8-gk-new01",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "অপারেটিং সিস্টেমের মূল অংশ কোনটি?",
+          "options": {
+            "ক": "Shell",
+            "খ": "Driver",
+            "গ": "Kernel",
+            "ঘ": "Compiler"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Kernel হার্ডওয়্যার ও সফটওয়্যারের মধ্যে মূল নিয়ন্ত্রণ করে।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "অপারেটিং সিস্টেম"
+        },
+        {
+          "id": "w8-gk-new02",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "Linux-এর জনক কে?",
+          "options": {
+            "ক": "বিল গেটস",
+            "খ": "লিনাস টরভাল্ডস",
+            "গ": "স্টিভ জবস",
+            "ঘ": "ডেনিস রিচি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "লিনাস টরভাল্ডস ১৯৯১ সালে Linux Kernel তৈরি করেন।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "অপারেটিং সিস্টেম"
+        },
+        {
+          "id": "w8-gk-04",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "কম্পিউটার থেকে ইন্টারনেটে ডাটা পাঠাতে এবং অ্যানালগ-ডিজিটাল রূপান্তরে কোন ডিভাইস ব্যবহৃত হয়?",
+          "options": {
+            "ক": "হাব",
+            "খ": "সুইচ",
+            "গ": "মডেম",
+            "ঘ": "রিপিটার"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মডেম (Modulator-Demodulator) ডিজিটাল সিগন্যালকে অ্যানালগে এবং অ্যানালগ সিগন্যালকে ডিজিটালে রূপান্তর করে।",
+          "examOrg": "খাদ্য অধিদপ্তর",
+          "examCategory": "খাদ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "নেটওয়ার্কিং"
+        },
+        {
+          "id": "w8-gk-10",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "নেটওয়ার্কের কোন ডিভাইসটি IP অ্যাড্রেস অনুযায়ী ডাটা প্যাকেটকে সঠিক গন্তব্যে (Routing) পৌঁছে দেয়?",
+          "options": {
+            "ক": "হাব",
+            "খ": "রিপিটার",
+            "গ": "রাউটার",
+            "ঘ": "সুইচ"
+          },
+          "correctAnswer": "গ",
+          "explanation": "রাউটার OSI মডেলের Network Layer-এ কাজ করে এবং IP অ্যাড্রেস ব্যবহার করে এক নেটওয়ার্ক থেকে অন্য নেটওয়ার্কে ডাটা পাঠায়।",
+          "examOrg": "এলজিইডি",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "নেটওয়ার্কিং"
+        },
+        {
+          "id": "w8-gk-07",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "Wi-Fi কোন IEEE স্ট্যান্ডার্ডের ওপর ভিত্তি করে কাজ করে?",
+          "options": {
+            "ক": "IEEE 802.3",
+            "খ": "IEEE 802.11",
+            "গ": "IEEE 802.15",
+            "ঘ": "IEEE 802.16"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Wi-Fi এর স্ট্যান্ডার্ড IEEE 802.11 (Bluetooth হলো 802.15 এবং Ethernet হলো 802.3)।",
+          "examOrg": "বাংলাদেশ রেলওয়ে",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "নেটওয়ার্কিং"
+        },
+        {
+          "id": "w8-gk-08",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "কোন নেটওয়ার্ক টপোলজিতে প্রতিটি কম্পিউটার পরস্পরের সাথে সরাসরি যুক্ত থাকে?",
+          "options": {
+            "ক": "Bus Topology",
+            "খ": "Star Topology",
+            "গ": "Ring Topology",
+            "ঘ": "Mesh Topology"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Mesh Topology-তে নেটওয়ার্কের প্রতিটি নোড বা কম্পিউটার অন্য সব নোডের সাথে সরাসরি (Point-to-Point) যুক্ত থাকে।",
+          "examOrg": "জনপ্রশাসন মন্ত্রণালয়",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2022,
+          "subtopic": "নেটওয়ার্কিং"
+        },
+        {
+          "id": "w8-gk-new03",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "MAC অ্যাড্রেস কত বিটের?",
+          "options": {
+            "ক": "৩২",
+            "খ": "৬৪",
+            "গ": "১২৮",
+            "ঘ": "৪৮"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "MAC অ্যাড্রেস ৪৮ বিট (৬ বাইট)। জেনে রাখুন: IPv4 ৩২ বিট, IPv6 ১২৮ বিট।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "নেটওয়ার্কিং"
+        },
+        {
+          "id": "w8-gk-new04",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "কোন ডিভাইস ডাটা সবার কাছে ব্রডকাস্ট করে?",
+          "options": {
+            "ক": "Hub",
+            "খ": "Switch",
+            "গ": "Router",
+            "ঘ": "Gateway"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Hub Physical Layer-এ কাজ করে এবং সব পোর্টে ডাটা পাঠায়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "নেটওয়ার্কিং"
+        },
+        {
+          "id": "w8-gk-05",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "কোন প্রোটোকলটি ইমেইল পাঠানোর (Send) কাজে ব্যবহৃত হয়?",
+          "options": {
+            "ক": "HTTP",
+            "খ": "FTP",
+            "গ": "SMTP",
+            "ঘ": "POP3"
+          },
+          "correctAnswer": "গ",
+          "explanation": "SMTP (Simple Mail Transfer Protocol) ইমেইল পাঠাতে এবং POP3/IMAP ইমেইল গ্রহণ করতে ব্যবহৃত হয়।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ইন্টারনেট ও প্রোটোকল"
+        },
+        {
+          "id": "w8-gk-09",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "World Wide Web (WWW)-এর জনক কে?",
+          "options": {
+            "ক": "ভিন্টন জি কার্ফ",
+            "খ": "টিম বার্নার্স লি",
+            "গ": "চার্লস ব্যাবেজ",
+            "ঘ": "লিনাস টরভাল্ডস"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৯৮৯ সালে ব্রিটিশ বিজ্ঞানী স্যার টিম বার্নার্স লি World Wide Web (WWW) উদ্ভাবন করেন।",
+          "examOrg": "প্রাথমিক সহকারী শিক্ষক নিয়োগ",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2023,
+          "subtopic": "ইন্টারনেট ও প্রোটোকল"
+        },
+        {
+          "id": "w8-gk-03",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "OSI মডেলে মোট কয়টি স্তর (Layer) রয়েছে?",
+          "options": {
+            "ক": "৪টি",
+            "খ": "৫টি",
+            "গ": "৭টি",
+            "ঘ": "৮টি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "OSI (Open Systems Interconnection) মডেলে ৭টি লেয়ার রয়েছে: Physical, Data Link, Network, Transport, Session, Presentation ও Application।",
+          "examOrg": "১৭তম শিক্ষক নিবন্ধন (NTRCA)",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2022,
+          "subtopic": "ইন্টারনেট ও প্রোটোকল"
+        },
+        {
+          "id": "w8-gk-02",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "IPv4 অ্যাড্রেস কত বিটের হয়ে থাকে?",
+          "options": {
+            "ক": "১৬ বিট",
+            "খ": "৩২ বিট",
+            "গ": "৪৮ বিট",
+            "ঘ": "১২৮ বিট"
+          },
+          "correctAnswer": "খ",
+          "explanation": "IPv4 অ্যাড্রেস ৩২ বিটের (৪ বাইট), IPv6 অ্যাড্রেস ১২৮ বিটের এবং MAC অ্যাড্রেস ৪৮ বিটের হয়ে থাকে।",
+          "examOrg": "৪৩তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "ইন্টারনেট ও প্রোটোকল"
+        },
+        {
+          "id": "w8-gk-06",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "ডোমেইন নামকে (Domain Name) IP অ্যাড্রেসে রূপান্তর করে কোনটি?",
+          "options": {
+            "ক": "URL",
+            "খ": "DNS",
+            "গ": "HTTP",
+            "ঘ": "TCP"
+          },
+          "correctAnswer": "খ",
+          "explanation": "DNS (Domain Name System) মানুষের পাঠযোগ্য ডোমেইন নামকে (যেমন example.com) কম্পিউটারের বোধগম্য IP অ্যাড্রেসে রূপান্তর করে।",
+          "examOrg": "৪১তম বিসিএস",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2021,
+          "subtopic": "ইন্টারনেট ও প্রোটোকল"
+        },
+        {
+          "id": "w8-gk-new05",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "HTTPS-এর ডিফল্ট পোর্ট কত?",
+          "options": {
+            "ক": "৮০",
+            "খ": "২৫",
+            "গ": "২১",
+            "ঘ": "৪৪৩"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "HTTPS পোর্ট ৪৪৩; HTTP পোর্ট ৮০।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ইন্টারনেট ও প্রোটোকল"
+        },
+        {
+          "id": "w8-gk-new06",
+          "week": 8,
+          "subject": "gk_and_ict",
+          "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+          "question": "বঙ্গবন্ধু স্যাটেলাইট-১ কবে উৎক্ষেপণ করা হয়?",
+          "options": {
+            "ক": "১২ মে ২০১৮",
+            "খ": "১৬ ডিসেম্বর ২০১৭",
+            "গ": "২৬ মার্চ ২০১৮",
+            "ঘ": "১২ মে ২০১৯"
+          },
+          "correctAnswer": "ক",
+          "explanation": "বঙ্গবন্ধু স্যাটেলাইট-১ ১২ মে ২০১৮ উৎক্ষেপিত হয়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "ইন্টারনেট ও প্রোটোকল"
+        }
+      ],
+      "examTrend": "গ্রেড ১১–২০ পরীক্ষায় আইসিটি অংশ থেকে সাধারণত ২–৩টি প্রশ্ন আসে, যার মধ্যে অপারেটিং সিস্টেম, নেটওয়ার্ক ডিভাইস, IP/DNS/প্রোটোকল ও টপোলজি বেশি পুনরাবৃত্ত হয়।",
+      "revision": [
+        "ওপেন সোর্স OS = Linux; জনক লিনাস টরভাল্ডস।",
+        "Kernel = OS-এর মূল অংশ।",
+        "IPv4 = ৩২ বিট; IPv6 = ১২৮ বিট; MAC = ৪৮ বিট।",
+        "OSI মডেল = ৭ স্তর।",
+        "Hub ব্রডকাস্ট করে; Switch MAC দেখে; Router IP দেখে।",
+        "Modem = Modulator + Demodulator।",
+        "DNS = নাম → IP।",
+        "SMTP = ইমেইল পাঠানো; POP3/IMAP = গ্রহণ।",
+        "Wi-Fi = IEEE 802.11; Bluetooth = 802.15।",
+        "WWW = টিম বার্নার্স লি; ARPANET ১৯৬৯।",
+        "Mesh টপোলজি সবচেয়ে নির্ভরযোগ্য।",
+        "বঙ্গবন্ধু স্যাটেলাইট-১ = ১২ মে ২০১৮।"
+      ],
+      "references": [
+        "একাদশ-দ্বাদশ শ্রেণি: তথ্য ও যোগাযোগ প্রযুক্তি (NCTB)",
+        "নবম-দশম শ্রেণি: তথ্য ও যোগাযোগ প্রযুক্তি (NCTB)",
+        "বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন (BTRC) ওয়েবসাইট (আপডেটের জন্য)"
+      ]
+    }
+  ],
+  "modelTest": {
+    "title": "সপ্তাহ ৮-এর সাপ্তাহিক মডেল টেস্ট (২০ নম্বর)",
+    "totalMarks": 20,
+    "durationMinutes": 20,
+    "questions": [
+      {
+        "id": "w8-mt-01",
+        "week": 8,
+        "subject": "bangla",
+        "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+        "question": "'অরণ্যে রোদন' পরিবর্তন করে 'বনে ক্রন্দন' লিখলে বাক্যটি কী হারায়?",
+        "options": {
+          "ক": "আকাঙ্ক্ষা",
+          "খ": "আসত্তি",
+          "গ": "যোগ্যতা",
+          "ঘ": "সংহতি"
+        },
+        "correctAnswer": "গ",
+        "explanation": "বাগধারার শব্দের রদবদল করলে বাক্যটি তার ভাবগত মিল বা 'যোগ্যতা' হারায়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-02",
+        "week": 8,
+        "subject": "bangla",
+        "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+        "question": "'যিনি বিদ্বান, তিনিই সর্বত্র আদরণীয়'—এটি কোন ধরনের বাক্য?",
+        "options": {
+          "ক": "সরল বাক্য",
+          "খ": "জটিল বাক্য",
+          "গ": "যৌগিক বাক্য",
+          "ঘ": "আবেগসূচক বাক্য"
+        },
+        "correctAnswer": "খ",
+        "explanation": "'যিনি...তিনি' সাপেক্ষ সর্বনাম দ্বারা প্রধান ও আশ্রিত খণ্ডবাক্য যুক্ত থাকায় এটি জটিল (মিশ্র) বাক্য।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-03",
+        "week": 8,
+        "subject": "bangla",
+        "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+        "question": "নিচের কোন শব্দটি শুদ্ধ?",
+        "options": {
+          "ক": "সখ্যতা",
+          "খ": "দারিদ্রতা",
+          "গ": "উৎকর্ষতা",
+          "ঘ": "দরিদ্রতা"
+        },
+        "correctAnswer": "ঘ",
+        "explanation": "'দরিদ্রতা' অথবা 'দারিদ্র্য' শুদ্ধ, কিন্তু 'দারিদ্রতা', 'সখ্যতা' (শুদ্ধ: সখ্য) এবং 'উৎকর্ষতা' (শুদ্ধ: উৎকর্ষ) অশুদ্ধ।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-04",
+        "week": 8,
+        "subject": "bangla",
+        "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+        "question": "বাক্যে যার সম্পর্কে কিছু বলা হয়, তাকে কী বলে?",
+        "options": {
+          "ক": "উদ্দেশ্য",
+          "খ": "বিধেয়",
+          "গ": "প্রসারক",
+          "ঘ": "আসত্তি"
+        },
+        "correctAnswer": "ক",
+        "explanation": "বাক্যে যার সম্পর্কে কিছু বলা হয় তাকে উদ্দেশ্য এবং উদ্দেশ্য সম্পর্কে যা বলা হয় তাকে বিধেয় বলে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-05",
+        "week": 8,
+        "subject": "bangla",
+        "topic": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+        "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+        "options": {
+          "ক": "তিনি স্বপরিবারে বেড়াতে গেছেন।",
+          "খ": "তিনি সপরিবারে বেড়াতে গেছেন।",
+          "গ": "বিদেহী আত্মার শান্তি কামনা করছি।",
+          "ঘ": "বিষয়টি আমার আয়ত্তাধীন।"
+        },
+        "correctAnswer": "খ",
+        "explanation": "'সহিত' অর্থে 'স' বসে (সপরিবারে শুদ্ধ)। 'বিদেহী' নয় 'বিদেহ', এবং 'আয়ত্তাধীন' নয় 'আয়ত্ত' বা 'অধীন' হবে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-06",
+        "week": 8,
+        "subject": "english",
+        "topic": "Narration (Direct-Indirect)",
+        "question": "He said to me, \"Are you ill?\" — Indirect speech is:",
+        "options": {
+          "ক": "He asked me if I am ill.",
+          "খ": "He asked me if I was ill.",
+          "গ": "He asked me if was I ill.",
+          "ঘ": "He told me that I was ill."
+        },
+        "correctAnswer": "খ",
+        "explanation": "Yes/No question হওয়ায় Linker হিসেবে 'if' এবং 'you' (2nd person) Object 'me' অনুযায়ী 'I' হয়ে Past tense-এ 'I was ill' হবে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-07",
+        "week": 8,
+        "subject": "english",
+        "topic": "Narration (Direct-Indirect)",
+        "question": "She said, \"I will come tomorrow.\" — Indirect form is:",
+        "options": {
+          "ক": "She said that she will come the next day.",
+          "খ": "She said that she would go the next day.",
+          "গ": "She said that she would come the next day.",
+          "ঘ": "She said that she would come tomorrow."
+        },
+        "correctAnswer": "গ",
+        "explanation": "'will' পরিবর্তিত হয়ে 'would' এবং 'tomorrow' পরিবর্তিত হয়ে 'the next day' হয়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-08",
+        "week": 8,
+        "subject": "english",
+        "topic": "Narration (Direct-Indirect)",
+        "question": "He said, \"Alas! I am undone.\" — Indirect speech is:",
+        "options": {
+          "ক": "He exclaimed with sorrow that he was undone.",
+          "খ": "He exclaimed with joy that he was undone.",
+          "গ": "He said with sorrow that I was undone.",
+          "ঘ": "He exclaimed with sorrow that he is undone."
+        },
+        "correctAnswer": "ক",
+        "explanation": "'Alas!' দ্বারা দুঃখ বোঝানোয় 'exclaimed with sorrow that' এবং 'I am' পরিবর্তিত হয়ে 'he was' বসে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-09",
+        "week": 8,
+        "subject": "english",
+        "topic": "Narration (Direct-Indirect)",
+        "question": "The doctor said to the patient, \"Take medicine regularly.\" — Indirect form is:",
+        "options": {
+          "ক": "The doctor ordered the patient to take medicine regularly.",
+          "খ": "The doctor advised the patient to take medicine regularly.",
+          "গ": "The doctor requested the patient to take medicine regularly.",
+          "ঘ": "The doctor told the patient that take medicine regularly."
+        },
+        "correctAnswer": "খ",
+        "explanation": "ডাক্তার রোগীকে উপদেশ দেওয়ায় Reporting verb 'advised' এবং Linker 'to' বসে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-10",
+        "week": 8,
+        "subject": "english",
+        "topic": "Narration (Direct-Indirect)",
+        "question": "He said, \"I have been working since morning.\" — Indirect speech is:",
+        "options": {
+          "ক": "He said that he was working since morning.",
+          "খ": "He said that he had been working since morning.",
+          "গ": "He said that he has been working since morning.",
+          "ঘ": "He told that he had been working since morning."
+        },
+        "correctAnswer": "খ",
+        "explanation": "Present Perfect Continuous (have been working) পরিবর্তিত হয়ে Past Perfect Continuous (had been working) হয়।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-11",
+        "week": 8,
+        "subject": "math",
+        "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+        "question": "প্রতি সেকেন্ডে ২৫ মিটার বেগ ঘণ্টায় কত কিলোমিটারের সমান?",
+        "options": {
+          "ক": "৭২ কিমি",
+          "খ": "৮০ কিমি",
+          "গ": "৯০ কিমি",
+          "ঘ": "১০০ কিমি"
+        },
+        "correctAnswer": "গ",
+        "explanation": "২৫ মি/সে = ২৫ × (১৮/৫) = ৫ × ১৮ = ৯০ কিমি/ঘণ্টা।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-12",
+        "week": 8,
+        "subject": "math",
+        "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+        "question": "ঘণ্টায় ৬০ কিমি বেগে চলমান একটি ট্রেন ৩ ঘণ্টায় কত দূরত্ব অতিক্রম করবে?",
+        "options": {
+          "ক": "১২০ কিমি",
+          "খ": "১৫০ কিমি",
+          "গ": "১৮০ কিমি",
+          "ঘ": "২০০ কিমি"
+        },
+        "correctAnswer": "গ",
+        "explanation": "দূরত্ব = গতিবেগ × সময় = ৬০ × ৩ = ১৮০ কিমি।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-13",
+        "week": 8,
+        "subject": "math",
+        "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+        "question": "২০০ মিটার দীর্ঘ একটি ট্রেনের গতিবেগ ঘণ্টায় ৭২ কিমি। ট্রেনটি ১০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম কত সময়ে অতিক্রম করবে?",
+        "options": {
+          "ক": "১০ সেকেন্ড",
+          "খ": "১২ সেকেন্ড",
+          "গ": "১৫ সেকেন্ড",
+          "ঘ": "২০ সেকেন্ড"
+        },
+        "correctAnswer": "গ",
+        "explanation": "মোট দূরত্ব = ২০০ + ১০০ = ৩০০ মিটার। গতিবেগ = ৭২ × (৫/১৮) = ২০ মি/সে। সময় = ৩০০ / ২০ = ১৫ সেকেন্ড।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-14",
+        "week": 8,
+        "subject": "math",
+        "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+        "question": "স্রোতের অনুকূলে একটি নৌকার বেগ ১৪ কিমি/ঘণ্টা এবং স্রোতের বেগ ৩ কিমি/ঘণ্টা হলে, স্রোতের প্রতিকূলে নৌকার বেগ কত?",
+        "options": {
+          "ক": "৮ কিমি/ঘণ্টা",
+          "খ": "৯ কিমি/ঘণ্টা",
+          "গ": "১০ কিমি/ঘণ্টা",
+          "ঘ": "১১ কিমি/ঘণ্টা"
+        },
+        "correctAnswer": "ক",
+        "explanation": "স্থির পানিতে নৌকার বেগ = ১৪ - ৩ = ১১ কিমি/ঘণ্টা। অতএব প্রতিকূলে বেগ = ১১ - ৩ = ৮ কিমি/ঘণ্টা।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-15",
+        "week": 8,
+        "subject": "math",
+        "topic": "সময়, দূরত্ব, গতিবেগ ও নৌকা-স্রোত",
+        "question": "এক ব্যক্তি ৬ কিমি/ঘণ্টা বেগে কোনো স্থানে গিয়ে ১২ কিমি/ঘণ্টা বেগে ফিরে এলে তার গড় গতিবেগ কত?",
+        "options": {
+          "ক": "৮ কিমি/ঘণ্টা",
+          "খ": "৯ কিমি/ঘণ্টা",
+          "গ": "৯.৫ কিমি/ঘণ্টা",
+          "ঘ": "১০ কিমি/ঘণ্টা"
+        },
+        "correctAnswer": "ক",
+        "explanation": "গড় গতিবেগ = (২ × ৬ × ১২) / (৬ + ১২) = ১৪৪ / ১৮ = ৮ কিমি/ঘণ্টা।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-16",
+        "week": 8,
+        "subject": "gk_and_ict",
+        "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+        "question": "কম্পিউটার চালু করার সময় অপারেটিং সিস্টেম মেমোরিতে লোড হওয়ার প্রক্রিয়াকে কী বলে?",
+        "options": {
+          "ক": "পোস্টিং",
+          "খ": "বুটিং (Booting)",
+          "গ": "রাউটিং",
+          "ঘ": "লগিং"
+        },
+        "correctAnswer": "খ",
+        "explanation": "কম্পিউটার পাওয়ার অন করার পর অপারেটিং সিস্টেম র‍্যামে লোড হওয়ার প্রক্রিয়াকে Booting বলে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-17",
+        "week": 8,
+        "subject": "gk_and_ict",
+        "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+        "question": "IPv6 অ্যাড্রেস কত বিটের?",
+        "options": {
+          "ক": "৩২ বিট",
+          "খ": "৪৮ বিট",
+          "গ": "৬৪ বিট",
+          "ঘ": "১২৮ বিট"
+        },
+        "correctAnswer": "ঘ",
+        "explanation": "IPv6 (Internet Protocol Version 6) অ্যাড্রেস ১২৮ বিটের (১৬ বাইট) হয়ে থাকে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-18",
+        "week": 8,
+        "subject": "gk_and_ict",
+        "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+        "question": "ব্লুটুথ (Bluetooth) কোন ধরনের নেটওয়ার্কের উদাহরণ?",
+        "options": {
+          "ক": "PAN",
+          "খ": "LAN",
+          "গ": "MAN",
+          "ঘ": "WAN"
+        },
+        "correctAnswer": "ক",
+        "explanation": "স্বল্প দূরত্বে (সাধারণত ১০ মিটার) ব্যক্তিগত ডিভাইসগুলোর মধ্যে সংযোগ তৈরি করায় Bluetooth হলো PAN (Personal Area Network)-এর উদাহরণ।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-19",
+        "week": 8,
+        "subject": "gk_and_ict",
+        "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+        "question": "কোন টপোলজিতে কেন্দ্রীয় ডিভাইস (Hub বা Switch) নষ্ট হলে সম্পূর্ণ নেটওয়ার্ক অচল হয়ে যায়?",
+        "options": {
+          "ক": "Bus Topology",
+          "খ": "Star Topology",
+          "গ": "Mesh Topology",
+          "ঘ": "Ring Topology"
+        },
+        "correctAnswer": "খ",
+        "explanation": "Star Topology-তে সকল কম্পিউটার একটি কেন্দ্রীয় Hub বা Switch-এর সাথে যুক্ত থাকে, তাই কেন্দ্রীয় ডিভাইস অচল হলে পুরো নেটওয়ার্ক অচল হয়ে পড়ে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      },
+      {
+        "id": "w8-mt-20",
+        "week": 8,
+        "subject": "gk_and_ict",
+        "topic": "অপারেটিং সিস্টেম, নেটওয়ার্কিং ও ইন্টারনেট",
+        "question": "URL-এর পূর্ণরূপ কী?",
+        "options": {
+          "ক": "Universal Resource Locator",
+          "খ": "Uniform Resource Locator",
+          "গ": "Uniform Retrieval Link",
+          "ঘ": "Universal Reference Locator"
+        },
+        "correctAnswer": "খ",
+        "explanation": "URL-এর পূর্ণরূপ হলো Uniform Resource Locator, যা ইন্টারনেটে কোনো ওয়েবসাইট বা রিসোর্সের নির্দিষ্ট ঠিকানা নির্দেশ করে।",
+        "examOrg": "মডেল টেস্ট (সপ্তাহ ৮)",
+        "examCategory": "অন্যান্য সরকারি চাকরি",
+        "year": 2024,
+        "isModelTest": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "slug": "banking-economy",
+  "order": 2,
+  "title": "মডিউল ২: ব্যাংকিং, কেন্দ্রীয় ব্যাংক ও অর্থনীতি (Banking & Economy)",
+  "shortTitle": "ব্যাংকিং ও অর্থনীতি",
+  "subtitle": "বাংলাদেশ ব্যাংক, মুদ্রানীতি, বাণিজ্যিক ব্যাংকিং, LC, পেমেন্ট সিস্টেম (BEFTN/RTGS/NPSB), BASEL-III, NPL ও ইসলামিক ব্যাংকিং",
+  "examWeight": "২০ – ২৫ নম্বর (প্রিলি) + Focus Writing & Viva",
+  "iconName": "landmark",
+  "summary": "যেকোনো ব্যাংক পরীক্ষার সবচেয়ে গুরুত্বপূর্ণ বিশেষায়িত অংশ। কেন্দ্রীয় ব্যাংকের মুদ্রানীতির হাতিয়ার (CRR, SLR, Repo, Reverse Repo), তফসিলি ব্যাংক, চেক ও নেগোশিয়েবল ইনস্ট্রুমেন্টস, আন্তর্জাতিক বাণিজ্য (LC, SWIFT), ব্যাংকিং ঝুঁকি (CAMELS, BASEL-III, NPL) এবং বাংলাদেশের অর্থনৈতিক সূচকের পূর্ণাঙ্গ নোট।",
+  "examTrend": "বাংলাদেশ ব্যাংক AD ও সমন্বিত ব্যাংক পরীক্ষায় ব্যাংকিং টার্মস (Repo vs Bank Rate, CRR vs SLR, Nostro vs Vostro, BACH/BEFTN/RTGS, AML/CFT, Basel III) থেকে সরাসরি ৪–৮টি MCQ এবং ভাইভায় প্রায় সব প্রার্থীকেই প্রশ্ন করা হয়।",
+  "notes": [
+    {
+      "id": "bm2-h1",
+      "type": "heading",
+      "content": "১. কেন্দ্রীয় ব্যাংক ও বাংলাদেশ ব্যাংক পরিচিতি"
+    },
+    {
+      "id": "bm2-b1",
+      "type": "bullets",
+      "title": "বাংলাদেশ ব্যাংক — মৌলিক তথ্য",
+      "items": [
+        "প্রতিষ্ঠা: ১৬ ডিসেম্বর ১৯৭১ (কার্যকর), আইনগত ভিত্তি: Bangladesh Bank Order, 1972 (President's Order No. 127 of 1972)।",
+        "প্রধান নির্বাহী: গভর্নর (বাংলাদেশের প্রথম গভর্নর ছিলেন এ. এন. এম. হামিদুল্লাহ)।",
+        "মালিকানা ও মর্যাদা: বাংলাদেশের কেন্দ্রীয় ব্যাংক ও দেশের পুরো ব্যাংকিং ও মুদ্রাব্যবস্থার নিয়ন্ত্রক।",
+        "প্রধান কার্যাবলি: নোট ও মুদ্রা ইস্যু (২ টাকা ও তদূর্ধ্ব কাগজের নোট বাংলাদেশ ব্যাংক; ১ ও ২ টাকার সরকারি নোট/ধাতব মুদ্রা অর্থ মন্ত্রণালয়), মুদ্রানীতি প্রণয়ন, বৈদেশিক মুদ্রার রিজার্ভ সংরক্ষণ, ঋণ নিয়ন্ত্রণ ও বাণিজ্যিক ব্যাংকের শেষ আশ্রয়স্থল (Lender of Last Resort)।"
+      ]
+    },
+    {
+      "id": "bm2-c1",
+      "type": "callout",
+      "variant": "trap",
+      "title": "নোট ইস্যু নিয়ে কমন ভুল",
+      "content": "বাংলাদেশে ১ টাকা, ২ টাকা ও ৫ টাকার সরকারি নোট/ধাতব মুদ্রায় অর্থ সচিবের স্বাক্ষর থাকে (১ ও ২ টাকা মূলত সরকারি মুদ্রা হিসেবে অর্থ মন্ত্রণালয়ের অধীন; ৫ টাকাও পরবর্তীতে সরকারি মুদ্রা করা হয়), আর ১০, ২০, ৫০, ১০০, ২০০, ৫০০ ও ১০০০ টাকার ব্যাংক নোটে বাংলাদেশ ব্যাংকের গভর্নরের স্বাক্ষর থাকে।"
+    },
+    {
+      "id": "bm2-h2",
+      "type": "heading",
+      "content": "২. মুদ্রানীতি (Monetary Policy) ও ঋণ নিয়ন্ত্রণের হাতিয়ার"
+    },
+    {
+      "id": "bm2-t1",
+      "type": "table",
+      "title": "মুদ্রানীতির পরিমাণগত হাতিয়ার (Quantitative Tools)",
+      "headers": [
+        "হাতিয়ার",
+        "সংজ্ঞা",
+        "মুদ্রাস্ফীতি (Inflation) বাড়লে করণীয়"
+      ],
+      "rows": [
+        [
+          "Repo Rate (Policy Rate)",
+          "সরকারি সিকিউরিটিজ জামানতে স্বল্পমেয়াদে কেন্দ্রীয় ব্যাংক থেকে বাণিজ্যিক ব্যাংকের ঋণের সুদহার",
+          "বাড়ানো হয় (ঋণ ব্যয়বহুল করে অর্থ সরবরাহ কমাতে)"
+        ],
+        [
+          "Reverse Repo / SDF",
+          "বাণিজ্যিক ব্যাংকের অতিরিক্ত তারল্য কেন্দ্রীয় ব্যাংক যে হারে তুলে নেয়",
+          "বাড়ানো হয় (বাজার থেকে অতিরিক্ত টাকা টেনে নিতে)"
+        ],
+        [
+          "CRR (Cash Reserve Ratio)",
+          "আমানতের নির্দিষ্ট অংশ নগদ হিসেবে কেন্দ্রীয় ব্যাংকে বাধ্যতামূলক জমা",
+          "বাড়ানো হয় (ব্যাংকের ঋণ দেওয়ার ক্ষমতা কমাতে)"
+        ],
+        [
+          "SLR (Statutory Liquidity Ratio)",
+          "আমানতের নির্দিষ্ট অংশ নগদ, স্বর্ণ বা অনুমোদিত সরকারি বন্ডে নিজস্ব সংরক্ষণ",
+          "বাড়ানো হয়"
+        ],
+        [
+          "Bank Rate",
+          "জামানত ছাড়া দীর্ঘমেয়াদি ঋণ বা বিল পুনঃবাট্টার হার",
+          "বাড়ানো হয়"
+        ],
+        [
+          "OMO (Open Market Operation)",
+          "খোলাবাজারে সরকারি ট্রেজারি বিল/বন্ড ক্রয়-বিক্রয়",
+          "বন্ড বিক্রি করা হয় (বাজার থেকে নগদ টাকা তুলে নিতে)"
+        ]
+      ]
+    },
+    {
+      "id": "bm2-c2",
+      "type": "callout",
+      "variant": "mnemonic",
+      "title": "মনে রাখার সহজ সূত্র: Repo vs Reverse Repo",
+      "content": "Repo = ব্যাংক টাকা নেয় বাংলাদেশ ব্যাংক থেকে (Liquidity Injection)। Reverse Repo = বাংলাদেশ ব্যাংক টাকা তুলে নেয় বাজার থেকে (Liquidity Absorption)। মূল্যস্ফীতি নিয়ন্ত্রণে সংকোচনমূলক মুদ্রানীতিতে (Contractionary MPS) সুদের হার ও CRR বাড়ানো হয়।"
+    },
+    {
+      "id": "bm2-h3",
+      "type": "heading",
+      "content": "৩. বাণিজ্যিক ব্যাংক, চেক ও পেমেন্ট সিস্টেম (BACH, BEFTN, RTGS, NPSB)"
+    },
+    {
+      "id": "bm2-t2",
+      "type": "table",
+      "title": "আধুনিক আন্তঃব্যাংক পেমেন্ট ব্যবস্থা",
+      "headers": [
+        "সিস্টেম",
+        "পূর্ণরূপ",
+        "প্রধান ব্যবহার"
+      ],
+      "rows": [
+        [
+          "BACPS",
+          "Bangladesh Automated Cheque Processing System",
+          "MICR চেকের ইমেজের মাধ্যমে আন্তঃব্যাংক চেক ক্লিয়ারিং"
+        ],
+        [
+          "BEFTN",
+          "Bangladesh Electronic Funds Transfer Network",
+          "বেতন, লভ্যাংশ ও সাধারণ ইলেকট্রনিক ফান্ড ট্রান্সফার (ব্যাচভিত্তিক)"
+        ],
+        [
+          "RTGS",
+          "Real Time Gross Settlement",
+          "তাৎক্ষণিক (Real-time) উচ্চমূল্যের (১ লাখ টাকা বা বেশি) ফান্ড ট্রান্সফার"
+        ],
+        [
+          "NPSB",
+          "National Payment Switch Bangladesh",
+          "আন্তঃব্যাংক ATM, POS ও ইন্টারনেট ব্যাংকিং কার্ড/ট্রানজেকশন সংযোগ"
+        ],
+        [
+          "SWIFT",
+          "Society for Worldwide Interbank Financial Telecommunication",
+          "আন্তর্জাতিক আন্তঃব্যাংক নিরাপদ বার্তা ও রেমিট্যান্স/LC নেটওয়ার্ক"
+        ]
+      ]
+    },
+    {
+      "id": "bm2-b2",
+      "type": "bullets",
+      "title": "চেক ও Negotiable Instruments Act, 1881",
+      "items": [
+        "Negotiable Instrument মূলত ৩ প্রকার (Section 13): Promissory Note (Section 4), Bill of Exchange (Section 5) ও Cheque (Section 6)।",
+        "Crossed Cheque (দাগকাটা চেক): চেকের বাম দিকের ওপরের কোণায় দুটি সমান্তরাল রেখা টানলে তাকে Crossed Cheque বলে; এর টাকা নগদ কাউন্টারে না দিয়ে কেবল ব্যাংক অ্যাকাউন্টে জমা হয়।",
+        "Stale Cheque (বাসি চেক): ইস্যুর তারিখ থেকে ৬ মাস (১৮০ দিন) পার হয়ে গেলে ব্যাংক সেই চেকের টাকা পরিশোধ করে না।",
+        "Bounced / Dishonoured Cheque: অ্যাকাউন্টে পর্যাপ্ত তহবিল না থাকলে বা স্বাক্ষর না মিললে ব্যাংক চেক প্রত্যাখ্যান করে (Section 138 অনুযায়ী আইনগত ব্যবস্থা নেওয়া যায়)।"
+      ]
+    },
+    {
+      "id": "bm2-h4",
+      "type": "heading",
+      "content": "৪. আন্তর্জাতিক বাণিজ্য, CAMELS, BASEL-III ও খেলাপি ঋণ (NPL)"
+    },
+    {
+      "id": "bm2-t3",
+      "type": "table",
+      "title": "ঝুঁকি ব্যবস্থাপনা, মূলধন ও ঋণের শ্রেণিবিন্যাস",
+      "headers": [
+        "ধারণা",
+        "ব্যাখ্যা / মানদণ্ড"
+      ],
+      "rows": [
+        [
+          "Letter of Credit (LC)",
+          "আমদানিকারকের ব্যাংক রপ্তানিকারককে শর্তসাপেক্ষে মূল্য পরিশোধের যে লিখিত নিশ্চয়তা দেয়"
+        ],
+        [
+          "Nostro vs Vostro",
+          "Nostro = আমাদের অ্যাকাউন্ট তোমাদের ব্যাংকে (বিদেশে); Vostro = তোমাদের অ্যাকাউন্ট আমাদের ব্যাংকে (দেশে)"
+        ],
+        [
+          "CAMELS Rating",
+          "C=Capital Adequacy, A=Asset Quality, M=Management, E=Earnings, L=Liquidity, S=Sensitivity to Market Risk"
+        ],
+        [
+          "BASEL III",
+          "আন্তর্জাতিক ব্যাংকিং মূলধন ও তারল্য মানদণ্ড (বাংলাদেশে ন্যূনতম CRAR ১০% + ২.৫% Buffer = ১২.৫%)"
+        ],
+        [
+          "NPL শ্রেণিবিন্যাস",
+          "Unclassified (Standard, SMA) এবং Classified/NPL: Sub-standard (SS), Doubtful (DF), Bad/Loss (BL)"
+        ],
+        [
+          "AML & BFIU",
+          "Money Laundering Prevention Act অনুযায়ী সন্দেহজনক লেনদেন (STR) ও নগদ লেনদেন (CTR) তদারকি করে BFIU"
+        ]
+      ]
+    },
+    {
+      "id": "bm2-h5",
+      "type": "heading",
+      "content": "৫. ইসলামিক ব্যাংকিংয়ের মূল পরিভাষা (এক নজরে)"
+    },
+    {
+      "id": "bm2-qa1",
+      "type": "qa",
+      "title": "শরিয়াহভিত্তিক ব্যাংকিং — তথ্যকণিকা",
+      "pairs": [
+        { "q": "এক পক্ষের মূলধন ও অন্য পক্ষের শ্রমে অংশীদারি চুক্তিকে কী বলে?", "a": "মুদারাবা (Mudaraba)" },
+        { "q": "উভয় পক্ষের মূলধনে যৌথ বিনিয়োগ ও লাভ-ক্ষতি বণ্টন কী?", "a": "মুশারাকা (Musharaka)" },
+        { "q": "ব্যাংক পণ্য কিনে নির্ধারিত লাভে (Mark-up) বিক্রি করলে তা কী?", "a": "মুরাবাহা (Murabaha)" },
+        { "q": "ইসলামিক ব্যাংকিংয়ে লিজিং বা ভাড়াভিত্তিক বিনিয়োগ কী?", "a": "ইজারা (Ijara)" },
+        { "q": "ইসলামিক ব্যাংকিং বন্ড বা সার্টিফিকেট কী নামে পরিচিত?", "a": "সুকুক (Sukuk)" },
+        { "q": "সুদমুক্ত কল্যাণমূলক ঋণকে কী বলে?", "a": "করজে হাসানা (Qard-e-Hasana)" }
+      ]
+    }
+  ],
+  "revision": [
+    "Bangladesh Bank Order 1972-এর মাধ্যমে কেন্দ্রীয় ব্যাংক প্রতিষ্ঠিত; Lender of Last Resort হিসেবে কাজ করে।",
+    "মুদ্রাস্ফীতি কমাবেন → Repo, Reverse Repo, CRR, SLR বাড়ান ও OMO-তে বন্ড বিক্রি করুন।",
+    "Negotiable Instruments Act 1881: Promissory Note (Sec 4), Bill of Exchange (Sec 5), Cheque (Sec 6); Stale cheque ৬ মাস।",
+    "CAMELS-এর S হলো Sensitivity to Market Risk; BASEL-III মূলধন পর্যাপ্ততা (CRAR), LCR ও NSFR নির্ধারণ করে।",
+    "NPL-এর তিনটি ধাপ: Sub-standard (SS), Doubtful (DF), Bad/Loss (BL); তার আগের সতর্ক ধাপ SMA।"
+  ],
+  "references": [
+    "Bangladesh Bank Order, 1972 & Bank Company Act, 1991",
+    "Negotiable Instruments Act, 1881",
+    "Bangladesh Bank Monetary Policy Statement (MPS) & Annual Report"
+  ],
+  "mcqs": [
+    {
+      "id": "bank-m2-q1",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "কেন্দ্রীয় ব্যাংক",
+      "subtopic": "বাংলাদেশ ব্যাংক",
+      "question": "বাংলাদেশ ব্যাংকের আইনগত ভিত্তি কোন অধ্যাদেশের মাধ্যমে প্রতিষ্ঠিত হয়?",
+      "options": {
+        "ক": "Bank Company Act, 1991",
+        "খ": "Bangladesh Bank Order, 1972 (P.O. 127)",
+        "গ": "Negotiable Instruments Act, 1881",
+        "ঘ": "Financial Institutions Act, 1993"
+      },
+      "correctAnswer": "খ",
+      "explanation": "১৯৭২ সালের রাষ্ট্রপতির ১২৭ নম্বর আদেশ (Bangladesh Bank Order, 1972) অনুযায়ী ১৬ ডিসেম্বর ১৯৭১ থেকে কার্যকরভাবে বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q2",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "মুদ্রানীতি",
+      "subtopic": "Repo & Reverse Repo",
+      "question": "বাজারে মুদ্রাস্ফীতি (Inflation) নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংক সাধারণত Policy Rate (Repo Rate) নিয়ে কোন পদক্ষেপ নেয়?",
+      "options": {
+        "ক": "Repo Rate কমিয়ে দেয়",
+        "খ": "Repo Rate বাড়িয়ে দেয়",
+        "গ": "CRR শূন্য করে দেয়",
+        "ঘ": "খোলাবাজারে বন্ড ক্রয় করে"
+      },
+      "correctAnswer": "খ",
+      "explanation": "মুদ্রাস্ফীতি নিয়ন্ত্রণের জন্য সংকোচনমূলক মুদ্রানীতিতে Repo Rate বাড়ানো হয়, ফলে ব্যাংকগুলোর তহবিল সংগ্রহ ব্যয়বহুল হয় এবং বাজারে অর্থ সরবরাহ কমে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q3",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "মুদ্রানীতি",
+      "subtopic": "CRR & SLR",
+      "question": "বাণিজ্যিক ব্যাংকগুলোর মোট চাহিদা ও মেয়াদি আমানতের যে অংশ বাধ্যতামূলকভাবে 'নগদ আকারে কেন্দ্রীয় ব্যাংকে' জমা রাখতে হয়, তাকে কী বলে?",
+      "options": {
+        "ক": "SLR",
+        "খ": "CRR",
+        "গ": "CAR",
+        "ঘ": "Call Money"
+      },
+      "correctAnswer": "খ",
+      "explanation": "CRR (Cash Reserve Ratio) নগদ আকারে বাংলাদেশ ব্যাংকে রাখতে হয়; আর SLR (Statutory Liquidity Ratio) ব্যাংক নিজের কাছে নগদ, স্বর্ণ বা সরকারি সিকিউরিটিজ হিসেবে রাখে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q4",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "ব্যাংকিং আইন",
+      "subtopic": "Negotiable Instruments",
+      "question": "Negotiable Instruments Act, 1881 অনুযায়ী কোনটি Negotiable Instrument নয়?",
+      "options": {
+        "ক": "Promissory Note",
+        "খ": "Bill of Exchange",
+        "গ": "Cheque",
+        "ঘ": "Letter of Credit (LC)"
+      },
+      "correctAnswer": "ঘ",
+      "explanation": "Negotiable Instruments Act, 1881-এর ১৩ ধারা অনুযায়ী Promissory Note, Bill of Exchange এবং Cheque—এই তিনটি হলো Negotiable Instrument। LC হলো বাণিজ্যিক নিশ্চয়তাপত্র।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q5",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "চেক ও ক্লিয়ারিং",
+      "subtopic": "চেক",
+      "question": "ইস্যুর তারিখ থেকে কত সময় অতিবাহিত হলে একটি ব্যাংক চেক 'Stale Cheque' (বাসি চেক) হিসেবে গণ্য হয়?",
+      "options": {
+        "ক": "৩ মাস",
+        "খ": "৬ মাস",
+        "গ": "৯ মাস",
+        "ঘ": "১২ মাস"
+      },
+      "correctAnswer": "খ",
+      "explanation": "বাংলাদেশে প্রচলিত ব্যাংকিং রীতি অনুযায়ী ইস্যুর তারিখ থেকে ৬ মাস (১৮০ দিন) পার হয়ে গেলে চেকটি Stale হয়ে যায় এবং ব্যাংক তা পরিশোধ করে না।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q6",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "পেমেন্ট সিস্টেম",
+      "subtopic": "RTGS & BEFTN",
+      "question": "বাংলাদেশে বড় অঙ্কের (১ লাখ টাকা বা তদূর্ধ্ব) আন্তঃব্যাংক লেনদেন তাৎক্ষণিকভাবে নিষ্পত্তির জন্য কোন সিস্টেম ব্যবহৃত হয়?",
+      "options": {
+        "ক": "BEFTN",
+        "খ": "RTGS",
+        "গ": "BACPS",
+        "ঘ": "MICR"
+      },
+      "correctAnswer": "খ",
+      "explanation": "RTGS (Real Time Gross Settlement) তাৎক্ষণিকভাবে (real-time) উচ্চমূল্যের আন্তঃব্যাংক লেনদেন নিষ্পত্তি করে; BEFTN ব্যাচভিত্তিক ইলেকট্রনিক ট্রান্সফার করে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q7",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "ব্যাংক রেটিং",
+      "subtopic": "CAMELS",
+      "question": "ব্যাংক মূল্যায়নের CAMELS রেটিং পদ্ধতিতে 'S' বর্ণটি কী নির্দেশ করে?",
+      "options": {
+        "ক": "Solvency",
+        "খ": "Sensitivity to Market Risk",
+        "গ": "Security of Deposits",
+        "ঘ": "Statutory Reserve"
+      },
+      "correctAnswer": "খ",
+      "explanation": "CAMELS = Capital adequacy, Asset quality, Management, Earnings, Liquidity, Sensitivity to market risk।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q8",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "আন্তর্জাতিক ব্যাংকিং",
+      "subtopic": "SWIFT",
+      "question": "আন্তর্জাতিক আন্তঃব্যাংক লেনদেন বার্তার নেটওয়ার্ক SWIFT-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": {
+        "ক": "জেনেভা, সুইজারল্যান্ড",
+        "খ": "লা হুল্প, বেলজিয়াম",
+        "গ": "লন্ডন, যুক্তরাজ্য",
+        "ঘ": "নিউইয়র্ক, যুক্তরাষ্ট্র"
+      },
+      "correctAnswer": "খ",
+      "explanation": "SWIFT (Society for Worldwide Interbank Financial Telecommunication)-এর সদর দপ্তর বেলজিয়ামের লা হুল্প (La Hulpe)-এ অবস্থিত।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q9",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "আন্তর্জাতিক বাণিজ্য",
+      "subtopic": "Nostro & Vostro",
+      "question": "বাংলাদেশের সোনালী ব্যাংক যুক্তরাষ্ট্রের সিটিব্যাংকে একটি USD অ্যাকাউন্ট খুললে সোনালী ব্যাংকের দৃষ্টিতে ঐ অ্যাকাউন্টটিকে কী বলা হবে?",
+      "options": {
+        "ক": "Vostro Account",
+        "খ": "Nostro Account",
+        "গ": "Escrow Account",
+        "ঘ": "Loro Account"
+      },
+      "correctAnswer": "খ",
+      "explanation": "দেশীয় ব্যাংকের বিদেশি ব্যাংকে খোলা বৈদেশিক মুদ্রার হিসাবকে Nostro Account ('Our account with you') বলে; সিটিব্যাংকের কাছে সেটি Vostro Account।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q10",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "খেলাপি ঋণ",
+      "subtopic": "NPL",
+      "question": "নিচের কোনটি শ্রেণিকৃত বা খেলাপি ঋণের (NPL) ধাপ নয়, বরং খেলাপি হওয়ার ঠিক আগের সতর্কতামূলক শ্রেণি?",
+      "options": {
+        "ক": "Sub-standard (SS)",
+        "খ": "Doubtful (DF)",
+        "গ": "Special Mention Account (SMA)",
+        "ঘ": "Bad/Loss (BL)"
+      },
+      "correctAnswer": "গ",
+      "explanation": "SMA (Special Mention Account) হলো Unclassified ঋণের সতর্কতামূলক ধাপ। আর SS, DF ও BL হলো Classified বা NPL (Non-Performing Loan)-এর তিনটি ধাপ।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q11",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "ব্যাংকিং কমপ্লায়েন্স",
+      "subtopic": "AML & BFIU",
+      "question": "বাংলাদেশে সন্দেহজনক আর্থিক লেনদেন (STR) ও মানি লন্ডারিং প্রতিরোধ সংক্রান্ত তথ্য কোন সংস্থা সংগ্রহ ও বিশ্লেষণ করে?",
+      "options": {
+        "ক": "CIB",
+        "খ": "BFIU",
+        "গ": "BSEC",
+        "ঘ": "NBR"
+      },
+      "correctAnswer": "খ",
+      "explanation": "BFIU (Bangladesh Financial Intelligence Unit) বাংলাদেশে মানি লন্ডারিং ও সন্ত্রাসে অর্থায়ন প্রতিরোধে STR ও CTR বিশ্লেষণকারী কেন্দ্রীয় সংস্থা।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q12",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "মূলধন মানদণ্ড",
+      "subtopic": "BASEL III",
+      "question": "BASEL III অনুযায়ী ব্যাংকের ঝুঁকি-ভারিত সম্পদের বিপরীতে মূলধনের অনুপাতকে কী বলা হয়?",
+      "options": {
+        "ক": "SLR",
+        "খ": "CRAR (বা CAR)",
+        "গ": "CRR",
+        "ঘ": "FDR"
+      },
+      "correctAnswer": "খ",
+      "explanation": "CRAR (Capital to Risk-Weighted Assets Ratio) বা CAR দিয়ে ঝুঁকি-ভারিত সম্পদের বিপরীতে ব্যাংকের মূলধন পর্যাপ্ততা মাপা হয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q13",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "ইসলামিক ব্যাংকিং",
+      "subtopic": "শরিয়াহ পরিভাষা",
+      "question": "ইসলামিক ব্যাংকিংয়ে ব্যাংক নিজে পণ্য ক্রয় করে নির্ধারিত মুনাফা (Mark-up) যোগ করে গ্রাহকের কাছে বিক্রি করলে সেই চুক্তিকে কী বলে?",
+      "options": {
+        "ক": "মুদারাবা (Mudaraba)",
+        "খ": "মুরাবাহা (Murabaha)",
+        "গ": "ইজারা (Ijara)",
+        "ঘ": "করজে হাসানা"
+      },
+      "correctAnswer": "খ",
+      "explanation": "মুরাবাহা (Murabaha) হলো Cost-plus Mark-up Sale; এতে ব্যাংক পণ্যের ক্রয়মূল্যের সাথে নির্দিষ্ট মুনাফা যুক্ত করে ক্রেতাকে পরিশোধের সময় দেয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q14",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "আন্তর্জাতিক অর্থনীতি",
+      "subtopic": "SDR",
+      "question": "কোন আন্তর্জাতিক সংস্থার রিজার্ভ সম্পদ SDR (Special Drawing Rights)-কে 'Paper Gold' বলা হয়?",
+      "options": {
+        "ক": "World Bank",
+        "খ": "IMF",
+        "গ": "ADB",
+        "ঘ": "WTO"
+      },
+      "correctAnswer": "খ",
+      "explanation": "আন্তর্জাতিক মুদ্রা তহবিল (IMF) ১৯৬৯ সালে SDR চালু করে, যা সদস্য দেশগুলোর রিজার্ভ সম্পদ হিসেবে ব্যবহৃত হয় এবং একে Paper Gold বলা হয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q15",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "পেমেন্ট সিস্টেম",
+      "subtopic": "NPSB",
+      "question": "একটি ব্যাংকের ডেবিট কার্ড দিয়ে অন্য ব্যাংকের ATM থেকে টাকা তোলার ক্ষেত্রে বাংলাদেশে কোন প্ল্যাটফর্ম সংযোগ সেতু হিসেবে কাজ করে?",
+      "options": {
+        "ক": "BACPS",
+        "খ": "NPSB",
+        "গ": "CIB",
+        "ঘ": "SWIFT"
+      },
+      "correctAnswer": "খ",
+      "explanation": "NPSB (National Payment Switch Bangladesh) দেশের ব্যাংকগুলোর মধ্যে আন্তঃব্যাংক ATM, POS ও ইন্টারনেট ব্যাংকিং লেনদেন যুক্ত করে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q16",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "কেন্দ্রীয় ব্যাংক",
+      "subtopic": "মুদ্রা ও নোট",
+      "question": "বাংলাদেশের কোন নোটগুলোতে বাংলাদেশ ব্যাংকের গভর্নরের পরিবর্তে অর্থ সচিবের স্বাক্ষর থাকে?",
+      "options": {
+        "ক": "১০ ও ২০ টাকার নোট",
+        "খ": "১, ২ ও ৫ টাকার সরকারি নোট",
+        "গ": "১০০ ও ৫০০ টাকার নোট",
+        "ঘ": "সবগুলো নোটে গভর্নরের স্বাক্ষর থাকে"
+      },
+      "correctAnswer": "খ",
+      "explanation": "১, ২ ও ৫ টাকার নোট/কয়েন সরকারি মুদ্রা হওয়ায় এগুলোতে অর্থ মন্ত্রণালয়ের অর্থ সচিবের স্বাক্ষর থাকে; ১০ টাকা থেকে ১০০০ টাকার ব্যাংক নোটে গভর্নরের স্বাক্ষর থাকে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q17",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "ব্যাংকিং পরিভাষা",
+      "subtopic": "Call Money",
+      "question": "একটি ব্যাংক এক রাতের (Overnight) জন্য অন্য ব্যাংকের কাছ থেকে যে সুদের হারে স্বল্পমেয়াদি ধার নেয়, তাকে কী বলে?",
+      "options": {
+        "ক": "Bank Rate",
+        "খ": "Call Money Rate",
+        "গ": "Base Rate",
+        "ঘ": "Prime Rate"
+      },
+      "correctAnswer": "খ",
+      "explanation": "আন্তঃব্যাংক মুদ্রাবাজারে অতি স্বল্পমেয়াদে (সাধারণত ১ দিন বা overnight) তহবিল ধারের সুদহারকে Call Money Rate বলে।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q18",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "ঋণ যাচাই",
+      "subtopic": "CIB",
+      "question": "ব্যাংক থেকে কোনো গ্রাহককে নতুন ঋণ দেওয়ার আগে তার পূর্বের ঋণ ও খেলাপি ইতিহাস যাচাই করতে বাংলাদেশ ব্যাংকের কোন রিপোর্ট দেখা হয়?",
+      "options": {
+        "ক": "STR Report",
+        "খ": "CIB Report",
+        "গ": "CAR Report",
+        "ঘ": "KYC Report"
+      },
+      "correctAnswer": "খ",
+      "explanation": "CIB (Credit Information Bureau) রিপোর্টের মাধ্যমে কোনো ব্যক্তি বা প্রতিষ্ঠানের বর্তমান ও পূর্বের সব ঋণ এবং খেলাপি অবস্থান জানা যায়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q19",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "আন্তর্জাতিক বাণিজ্য",
+      "subtopic": "Incoterms",
+      "question": "আন্তর্জাতিক বাণিজ্যে কোন শর্তের অধীনে রপ্তানিকারক গন্তব্য বন্দর পর্যন্ত পণ্যের মূল্য, বিমা ও জাহাজ ভাড়া (Freight) বহন করে?",
+      "options": {
+        "ক": "FOB",
+        "খ": "CIF",
+        "গ": "EXW",
+        "ঘ": "FAS"
+      },
+      "correctAnswer": "খ",
+      "explanation": "CIF (Cost, Insurance and Freight)-এ বিক্রেতা গন্তব্য বন্দর পর্যন্ত পণ্যের মূল্য, বিমা এবং জাহাজ ভাড়া পরিশোধ করে। FOB (Free on Board)-তে জাহাজে তোলা পর্যন্ত দায় বিক্রেতার।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q20",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "অর্থনীতির সূচক",
+      "subtopic": "GDP vs GNI",
+      "question": "GDP-এর সাথে কোন উপাদানটি সমন্বয় করলে GNI (Gross National Income) পাওয়া যায়?",
+      "options": {
+        "ক": "শুধুমাত্র সরকারি কর",
+        "খ": "Net Factor Income from Abroad (বিদেশ থেকে নিট উপাদান আয়)",
+        "গ": "মোট আমদানি ব্যয়",
+        "ঘ": "ব্যাংকের মোট আমানত"
+      },
+      "correctAnswer": "খ",
+      "explanation": "GNI = GDP + Net Factor Income from Abroad (দেশের নাগরিকদের বিদেশে অর্জিত আয় − বিদেশিদের দেশে অর্জিত আয়)।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q21",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "চেক ও নিরাপত্তা",
+      "subtopic": "MICR",
+      "question": "ব্যাংক চেকের নিচে বিশেষ চুম্বকীয় কালিতে মুদ্রিত রাউটিং ও চেক নম্বর পড়ার প্রযুক্তিকে কী বলে?",
+      "options": {
+        "ক": "OCR",
+        "খ": "OMR",
+        "গ": "MICR",
+        "ঘ": "QR"
+      },
+      "correctAnswer": "গ",
+      "explanation": "MICR-এর পূর্ণরূপ Magnetic Ink Character Recognition, যা ব্যাংকিংয়ে চেক যাচাই ও স্বয়ংক্রিয় ক্লিয়ারিংয়ে ব্যবহৃত হয়।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m2-q22",
+      "week": 0,
+      "subject": "banking_economy",
+      "topic": "নিয়ন্ত্রক সংস্থা",
+      "subtopic": "আর্থিক খাত",
+      "question": "বাংলাদেশে নন-ব্যাংক আর্থিক প্রতিষ্ঠান (NBFI) যেমন IDLC বা LankaBangla কোন সংস্থার লাইসেন্স ও নিয়ন্ত্রণে পরিচালিত হয়?",
+      "options": {
+        "ক": "IDRA",
+        "খ": "MRA",
+        "গ": "বাংলাদেশ ব্যাংক",
+        "ঘ": "BSEC"
+      },
+      "correctAnswer": "গ",
+      "explanation": "বাংলাদেশে তফসিলি ব্যাংকের পাশাপাশি Non-Bank Financial Institutions (NBFI)-ও বাংলাদেশ ব্যাংকের লাইসেন্স ও তদারকিতে পরিচালিত হয় (ফিন্যান্স কোম্পানি আইন অনুযায়ী)।",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    }
+  ]
+}

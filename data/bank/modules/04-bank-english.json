@@ -1,0 +1,491 @@
+{
+  "slug": "bank-english",
+  "order": 4,
+  "title": "মডিউল ৪: ব্যাংক ইংলিশ (Vocabulary, Analogy, Grammar & Comprehension)",
+  "shortTitle": "ব্যাংক ইংলিশ",
+  "subtitle": "High-Frequency Bank Vocabulary, Analogy Bridge Strategy, Pinpoint Error, Sentence Completion ও Idioms",
+  "examWeight": "২০ – ৩০ নম্বর (প্রিলি) + লিখিত পরীক্ষা",
+  "iconName": "languages",
+  "summary": "ব্যাংক পরীক্ষার ইংরেজি অংশ সাধারণ সরকারি চাকরির চেয়ে অনেক বেশি Vocabulary ও Context নির্ভর। এখানে High-Frequency শব্দভান্ডার ছক, Analogy সমাধানের Bridge কৌশল, Grammar-এর কমন ফাঁদ (Subjunctive, Inversion, Dangling Modifier, Parallelism) ও ২০টি ব্যাংক-স্ট্যান্ডার্ড MCQ দেওয়া হলো।",
+  "examTrend": "Bangladesh Bank ও Combined Bank-এ Synonym/Antonym + Analogy + Sentence Completion মিলিয়ে ১০–১২ নম্বর এবং Error Detection / Preposition / Idioms থেকে ৮–১০ নম্বর আসে।",
+  "notes": [
+    {
+      "id": "bm4-h1",
+      "type": "heading",
+      "content": "১. High-Frequency Bank Vocabulary (অর্থ, Synonym ও Antonym)"
+    },
+    {
+      "id": "bm4-t1",
+      "type": "table",
+      "title": "ব্যাংক পরীক্ষায় বারবার আসা ১৫টি গুরুত্বপূর্ণ শব্দ",
+      "headers": [
+        "Word",
+        "বাংলা অর্থ",
+        "Synonyms",
+        "Antonyms"
+      ],
+      "rows": [
+        ["Alleviate", "উপশম করা / কমানো", "Mitigate, Ease, Lessen", "Aggravate, Worsen"],
+        ["Prudent", "বিচক্ষণ / দূরদর্শী", "Wise, Judicious, Shrewd", "Reckless, Rash"],
+        ["Pragmatic", "বাস্তবসম্মত", "Practical, Realistic", "Idealistic, Impractical"],
+        ["Ephemeral", "ক্ষণস্থায়ী", "Transient, Fleeting", "Perpetual, Eternal"],
+        ["Ubiquitous", "সর্বব্যাপী", "Omnipresent, Pervasive", "Rare, Scarce"],
+        ["Mitigate", "প্রশমিত করা", "Assuage, Moderate", "Intensify, Exacerbate"],
+        ["Lucid", "সহজবোধ্য / স্বচ্ছ", "Clear, Pellucid", "Obscure, Ambiguous"],
+        ["Ambiguous", "দ্ব্যর্থবোধক / অস্পষ্ট", "Vague, Equivocal", "Explicit, Unambiguous"],
+        ["Frugal", "মিতব্যয়ী", "Thrifty, Economical", "Extravagant, Lavish"],
+        ["Austerity", "কঠোর মিতব্যয়িতা", "Frugality, Rigor", "Extravagance, Luxury"],
+        ["Proliferate", "দ্রুত বৃদ্ধি পাওয়া", "Multiply, Escalate", "Dwindle, Diminish"],
+        ["Stringent", "কঠোর (নিয়ম/নীতি)", "Strict, Rigorous", "Lenient, Lax"],
+        ["Candid", "স্পষ্টভাষী / অকপট", "Frank, Forthright", "Evasive, Deceitful"],
+        ["Bolster", "শক্তিশালী করা / সমর্থন", "Reinforce, Strengthen", "Undermine, Weaken"],
+        ["Volatile", "অস্থির / পরিবর্তনশীল", "Unstable, Erratic", "Stable, Steady"]
+      ]
+    },
+    {
+      "id": "bm4-h2",
+      "type": "heading",
+      "content": "২. Analogy সমাধানের Bridge Strategy"
+    },
+    {
+      "id": "bm4-c1",
+      "type": "callout",
+      "variant": "shortcut",
+      "title": "৩ ধাপে Analogy নির্ভুল করার নিয়ম",
+      "items": [
+        "ধাপ ১ (Bridge Sentence): মূল জোড়ার দুটি শব্দ দিয়ে একটি সুনির্দিষ্ট বাক্য তৈরি করুন। যেমন: THERMOMETER : TEMPERATURE → 'A thermometer measures temperature.'",
+        "ধাপ ২ (Order Check): ক্রম ঠিক রাখুন (Instrument : Quantity)। উল্টো ক্রম (Quantity : Instrument) বাদ দিন।",
+        "ধাপ ৩ (Narrow the Bridge): একাধিক অপশন মিললে সম্পর্ক আরও সূক্ষ্ম করুন (যেমন: Degree, Lack of, Tool-User, Part-Whole)।"
+      ]
+    },
+    {
+      "id": "bm4-h3",
+      "type": "heading",
+      "content": "৩. Bank Grammar-এর ৬টি কমন ফাঁদ (Pinpoint Error Traps)"
+    },
+    {
+      "id": "bm4-b1",
+      "type": "bullets",
+      "title": "সবচেয়ে বেশি আসা Grammar Rules",
+      "items": [
+        "Subjunctive Mood: suggest, demand, insist, recommend, vital, essential + that + subject + base verb (V1)। যেমন: 'The central bank insisted that every bank maintain (not maintains) adequate reserves.'",
+        "Inversion (Negative Adverb): Hardly/Scarcely...when, No sooner...than, Not only...but also, Seldom বাক্যের শুরুতে থাকলে verb আগে বসে। যেমন: 'No sooner had he arrived than the meeting began.'",
+        "Dangling Modifier: কমা-র পরের মূল subject অবশ্যই শুরুর participle phrase-এর কর্তা হতে হবে। ভুল: 'Walking down the street, the bank appeared.' সঠিক: 'Walking down the street, I saw the bank.'",
+        "Parallelism: and, or, both...and, not only...but also-র দুই পাশে একই grammatical form থাকতে হবে।",
+        "Prepositional Trap: 'Comprise' active voice-এ 'of' নেয় না; 'Discuss / Emphasize / Resign / Enter (room)'-এর পরেও অপ্রয়োজনীয় preposition বসে না।",
+        "Number of vs A number of: 'A number of + plural noun + plural verb', কিন্তু 'The number of + plural noun + singular verb'।"
+      ]
+    },
+    {
+      "id": "bm4-h4",
+      "type": "heading",
+      "content": "৪. ব্যাংক পরীক্ষায় বহুল ব্যবহৃত Idioms & Appropriate Prepositions"
+    },
+    {
+      "id": "bm4-qa1",
+      "type": "qa",
+      "title": "গুরুত্বপূর্ণ Preposition ও Idioms",
+      "pairs": [
+        { "q": "Abide by / Comply with", "a": "মেনে চলা (Follow rules)" },
+        { "q": "Cope with (NOT cope up with)", "a": "সামলে নেওয়া / খাপ খাওয়ানো" },
+        { "q": "In the red / In the black", "a": "লোকসানে থাকা / লাভে থাকা" },
+        { "q": "White elephant", "a": "অত্যন্ত ব্যয়বহুল কিন্তু কম লাভজনক সম্পদ" },
+        { "q": "Break even", "a": "লাভ-ক্ষতি সমান হওয়া (No profit, no loss)" },
+        { "q": "Cut corners", "a": "খরচ বা সময় বাঁচাতে মান কমিয়ে কাজ করা" }
+      ]
+    }
+  ],
+  "revision": [
+    "Subjunctive: insist/recommend/vital that + S + V1 (base form)।",
+    "Cope with সঠিক; 'cope up with' ব্যাকরণগতভাবে ভুল।",
+    "The number of → singular verb; A number of → plural verb।",
+    "Analogy-তে সবসময় নির্দিষ্ট Bridge Sentence ও ক্রম (Order) মিলিয়ে অপশন বাছাই করুন।"
+  ],
+  "references": [
+    "Word Smart Vol 1 & 2",
+    "Cliffs TOEFL Preparation Guide",
+    "Barron's GRE High-Frequency Word List"
+  ],
+  "mcqs": [
+    {
+      "id": "bank-m4-q1",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym",
+      "question": "Choose the word closest in meaning to 'MITIGATE':",
+      "options": {
+        "ক": "Aggravate",
+        "খ": "Alleviate",
+        "গ": "Proliferate",
+        "ঘ": "Instigate"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'Mitigate' means to make less severe or painful; 'Alleviate' is its direct synonym. 'Aggravate' is an antonym.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q2",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Vocabulary",
+      "subtopic": "Antonym",
+      "question": "What is the antonym of 'FRUGAL'?",
+      "options": {
+        "ক": "Thrifty",
+        "খ": "Prudent",
+        "গ": "Extravagant",
+        "ঘ": "Economical"
+      },
+      "correctAnswer": "গ",
+      "explanation": "'Frugal' means economical or thrifty with money; its opposite is 'Extravagant' (অপব্যয়ী).",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q3",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym",
+      "question": "The word 'EPHEMERAL' means:",
+      "options": {
+        "ক": "Everlasting",
+        "খ": "Short-lived",
+        "গ": "Hazardous",
+        "ঘ": "Conspicuous"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'Ephemeral' means lasting for a very short time (ক্ষণস্থায়ী), i.e., short-lived or transient.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q4",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Vocabulary",
+      "subtopic": "Antonym",
+      "question": "Select the antonym of 'AMBIGUOUS':",
+      "options": {
+        "ক": "Vague",
+        "খ": "Equivocal",
+        "গ": "Explicit",
+        "ঘ": "Obscure"
+      },
+      "correctAnswer": "গ",
+      "explanation": "'Ambiguous' means unclear or having multiple interpretations; 'Explicit' (সুস্পষ্ট) is its antonym.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q5",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Analogy",
+      "subtopic": "Analogy",
+      "question": "BAROMETER : ATMOSPHERIC PRESSURE ::",
+      "options": {
+        "ক": "Thermometer : Mercury",
+        "খ": "Odometer : Distance",
+        "গ": "Clock : Pendulum",
+        "ঘ": "Scale : Gram"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Bridge: A barometer measures atmospheric pressure. Similarly, an odometer measures distance.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q6",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Analogy",
+      "subtopic": "Analogy",
+      "question": "DROUGHT : RAIN ::",
+      "options": {
+        "ক": "Famine : Nourishment",
+        "খ": "Flood : River",
+        "গ": "Heat : Thermometer",
+        "ঘ": "Desert : Oasis"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Bridge: Drought is an extreme lack of rain. Similarly, famine is an extreme lack of nourishment (food).",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q7",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Grammar",
+      "subtopic": "Subjunctive",
+      "question": "The regulator insisted that the bank _____ its capital adequacy ratio immediately.",
+      "options": {
+        "ক": "strengthens",
+        "খ": "strengthen",
+        "গ": "strengthened",
+        "ঘ": "to strengthen"
+      },
+      "correctAnswer": "খ",
+      "explanation": "With verbs of demand/insistence (insist, suggest, demand) + 'that', the subjunctive takes the bare base verb ('strengthen').",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q8",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Grammar",
+      "subtopic": "Subject-Verb Agreement",
+      "question": "The number of digital banking transactions _____ significantly over the last year.",
+      "options": {
+        "ক": "have risen",
+        "খ": "has risen",
+        "গ": "are rising",
+        "ঘ": "were rising"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'The number of + plural noun' always takes a singular verb ('has risen'), whereas 'A number of' takes a plural verb.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q9",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Grammar",
+      "subtopic": "Inversion",
+      "question": "No sooner had the governor finished the speech _____ the journalists started asking questions.",
+      "options": {
+        "ক": "when",
+        "খ": "then",
+        "গ": "than",
+        "ঘ": "while"
+      },
+      "correctAnswer": "গ",
+      "explanation": "The correlative pair is 'No sooner ... than' (whereas 'Hardly/Scarcely' pairs with 'when').",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q10",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Preposition",
+      "subtopic": "Appropriate Preposition",
+      "question": "Small businesses often struggle to cope _____ sudden increases in borrowing costs.",
+      "options": {
+        "ক": "up with",
+        "খ": "with",
+        "গ": "over",
+        "ঘ": "against"
+      },
+      "correctAnswer": "খ",
+      "explanation": "The correct idiom is 'cope with' (not 'cope up with').",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q11",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Preposition",
+      "subtopic": "Appropriate Preposition",
+      "question": "The committee comprises _____ five senior executives from commercial banks.",
+      "options": {
+        "ক": "of",
+        "খ": "with",
+        "গ": "no preposition needed",
+        "ঘ": "by"
+      },
+      "correctAnswer": "গ",
+      "explanation": "In active voice, 'comprise' means 'consist of' and does not take 'of'. Correct: 'comprises five senior executives'.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q12",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Idioms & Phrases",
+      "subtopic": "Business Idioms",
+      "question": "What does the business idiom 'break even' mean?",
+      "options": {
+        "ক": "To suffer severe bankruptcy",
+        "খ": "To neither make a profit nor suffer a loss",
+        "গ": "To divide shares equally",
+        "ঘ": "To close a bank branch"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'Break even' refers to the point where total revenue equals total cost (no profit, no loss).",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q13",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Idioms & Phrases",
+      "subtopic": "Business Idioms",
+      "question": "If a company is 'in the red', it means the company is:",
+      "options": {
+        "ক": "Generating record profits",
+        "খ": "Operating at a loss or in debt",
+        "গ": "Expanding into foreign markets",
+        "ঘ": "Audited by the central bank"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'In the red' means owing money or operating at a financial loss; 'in the black' means profitable.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q14",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Sentence Completion",
+      "subtopic": "Context Clues",
+      "question": "Because the inflation figures were highly _____, policymakers adopted a _____ approach rather than making drastic rate cuts.",
+      "options": {
+        "ক": "volatile ... cautious",
+        "খ": "predictable ... reckless",
+        "গ": "lucid ... ambiguous",
+        "ঘ": "stable ... hasty"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Volatile (অস্থির) figures logically lead to a cautious (সতর্ক) approach instead of drastic action.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q15",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "One-Word Substitution",
+      "subtopic": "Vocabulary",
+      "question": "A person who is fluent in two languages is called:",
+      "options": {
+        "ক": "Polyglot",
+        "খ": "Bilingual",
+        "গ": "Linguist",
+        "ঘ": "Eloquent"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Bilingual = speaking two languages fluently; Polyglot = speaking many languages.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q16",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Spelling",
+      "subtopic": "Spelling",
+      "question": "Identify the correctly spelled word:",
+      "options": {
+        "ক": "Accomodation",
+        "খ": "Accommodation",
+        "গ": "Acommodation",
+        "ঘ": "Accommodasion"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'Accommodation' has double 'c' and double 'm'.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q17",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Grammar",
+      "subtopic": "Modifier",
+      "question": "Which sentence is free from a dangling modifier?",
+      "options": {
+        "ক": "Reviewing the loan application, several errors were found.",
+        "খ": "Reviewing the loan application, the officer found several errors.",
+        "গ": "Having audited the branch, the report was submitted.",
+        "ঘ": "Walking into the bank, the counter looked crowded."
+      },
+      "correctAnswer": "খ",
+      "explanation": "The subject after the comma ('the officer') must be the one performing the action of 'Reviewing the loan application'.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q18",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym",
+      "question": "Choose the closest synonym of 'PRAGMATIC':",
+      "options": {
+        "ক": "Visionary",
+        "খ": "Practical",
+        "গ": "Dogmatic",
+        "ঘ": "Whimsical"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'Pragmatic' means dealing with things sensibly and realistically in a practical way.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q19",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Grammar",
+      "subtopic": "Conditional",
+      "question": "Had the borrower repaid the installments on time, his account _____ classified as non-performing.",
+      "options": {
+        "ক": "will not be",
+        "খ": "would not be",
+        "গ": "would not have been",
+        "ঘ": "had not been"
+      },
+      "correctAnswer": "গ",
+      "explanation": "Third conditional inversion ('Had + S + V3') requires 'would/could/might + have + V3' in the main clause.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m4-q20",
+      "week": 0,
+      "subject": "bank_english",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym",
+      "question": "The word 'STRINGENT' in 'stringent banking regulations' most nearly means:",
+      "options": {
+        "ক": "Flexible",
+        "খ": "Strict",
+        "গ": "Outdated",
+        "ঘ": "Optional"
+      },
+      "correctAnswer": "খ",
+      "explanation": "'Stringent' means strict, precise, and exacting.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    }
+  ]
+}

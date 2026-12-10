@@ -1,0 +1,448 @@
+{
+  "slug": "analytical-ability",
+  "order": 5,
+  "title": "মডিউল ৫: অ্যানালিটিক্যাল অ্যাবিলিটি ও আইকিউ (Analytical Ability)",
+  "shortTitle": "অ্যানালিটিক্যাল অ্যাবিলিটি",
+  "subtitle": "Seating Arrangement, Blood Relations, Coding-Decoding, Direction Sense, Syllogism, Series & Data Sufficiency",
+  "examWeight": "১০ – ২০ নম্বর (BB AD ও বেসরকারি ব্যাংক MTO/PO)",
+  "iconName": "brain",
+  "summary": "বাংলাদেশ ব্যাংক AD এবং বেসরকারি ব্যাংকের (BRAC, City, EBL, DBBL) পরীক্ষায় Analytical Ability-তে দ্রুত ও নির্ভুলভাবে নম্বর তোলা সম্ভব। এই মডিউলে পাজল আঁকার কৌশল, Blood Relation ফ্যামিলি ট্রি, Syllogism-এর Venn Diagram ও Data Sufficiency-এর ৫-অপশন নিয়মসহ ১৮টি অনুশীলন MCQ দেওয়া হলো।",
+  "examTrend": "Analytical পাজলে একবার সঠিক ডায়াগ্রাম আঁকতে পারলে একটি পাজল থেকেই ৩–৫টি প্রশ্নের উত্তর নিশ্চিত করা যায়। Data Sufficiency ও Syllogism-এ অপশন যাচাইয়ের শৃঙ্খলা বজায় রাখলে ভুল হওয়ার সম্ভাবনা শূন্যের কাছাকাছি থাকে।",
+  "notes": [
+    {
+      "id": "bm5-h1",
+      "type": "heading",
+      "content": "১. Seating Arrangement ও Puzzle সমাধানের কৌশল"
+    },
+    {
+      "id": "bm5-b1",
+      "type": "bullets",
+      "title": "সারিবদ্ধ ও বৃত্তাকার বিন্যাসের নিয়ম",
+      "items": [
+        "সবাই কেন্দ্রের দিকে (facing center) মুখ করে বসলে: বাম (Left) মানে ঘড়ির কাঁটার দিকে (Clockwise) এবং ডান (Right) মানে ঘড়ির কাঁটার বিপরীতে (Anti-clockwise)।",
+        "বৃত্তের বাইরের দিকে মুখ করলে ঠিক উল্টোটি হবে।",
+        "সবসময় সবচেয়ে নির্দিষ্ট (Definite) শর্ত দিয়ে শুরু করুন এবং শর্তাধীন (Conditional) তথ্যগুলো পাশে সংক্ষেপে লিখে রাখুন (যেমন: A ≠ B বা C-এর পাশে D নয়)।"
+      ]
+    },
+    {
+      "id": "bm5-ex1",
+      "type": "example",
+      "title": "Worked Puzzle: Linear Seating",
+      "content": "Five bankers P, Q, R, S, and T are sitting in a row facing North. R is to the immediate left of T. Q is at one extreme end. P is between Q and S. Who is sitting in the middle?",
+      "items": [
+        "Suppose Q is at the left end (Position 1): Q _ _ _ _",
+        "P is between Q and S ⇒ Q - P - S (Positions 1, 2, 3).",
+        "R is to the immediate left of T ⇒ Positions 4 and 5 must be R and T.",
+        "Complete order: Q, P, S, R, T."
+      ],
+      "answer": "S is sitting in the middle (Position 3)."
+    },
+    {
+      "id": "bm5-h2",
+      "type": "heading",
+      "content": "২. Blood Relations, Direction Sense ও Coding-Decoding"
+    },
+    {
+      "id": "bm5-t1",
+      "type": "table",
+      "title": "দ্রুত শনাক্ত করার চিহ্ন ও নিয়ম",
+      "headers": [
+        "টপিক",
+        "কৌশল / চিহ্ন"
+      ],
+      "rows": [
+        [
+          "Blood Relation",
+          "পুরুষ (+), নারী (−), দম্পতি (=), ভাই-বোন (—), প্রজন্ম ওপর-নিচে (|)। নিজের ওপর প্রয়োগ না করে ট্রি আঁকুন।"
+        ],
+        [
+          "Direction Sense",
+          "উত্তর (উপরে), দক্ষিণ (নিচে), পূর্ব (ডানে), পশ্চিম (বামে)। পিথাগোরাসের ত্রয়ী (3-4-5, 5-12-13, 8-15-17) মনে রাখুন।"
+        ],
+        [
+          "Coding-Decoding",
+          "EJOTY (5, 10, 15, 20, 25) ও বিপরীত জোড়া (A↔Z=27, B↔Y=27) ব্যবহার করে শিফট (+2, −3) খুঁজুন।"
+        ]
+      ]
+    },
+    {
+      "id": "bm5-h3",
+      "type": "heading",
+      "content": "৩. Syllogism ও Data Sufficiency"
+    },
+    {
+      "id": "bm5-c1",
+      "type": "callout",
+      "variant": "trap",
+      "title": "Data Sufficiency-তে কমন ফাঁদ (Never Assume!)",
+      "content": "Statement I আলাদাভাবে যথেষ্ট কি না দেখার সময় Statement II-এর তথ্য ভুলেও মনে রাখবেন না। আবার 'Yes/No' প্রশ্নে নিশ্চিত 'No' উত্তর এলেও সেটি Sufficient হিসেবে গণ্য হয়—শুধু 'Maybe/Cannot be determined' হলে Insufficient হয়।"
+    },
+    {
+      "id": "bm5-ex2",
+      "type": "example",
+      "title": "Worked Example: Syllogism",
+      "content": "Statements: (1) All banks are institutions. (2) Some institutions are digital. Conclusions: (I) Some banks are digital. (II) Some institutions are banks.",
+      "items": [
+        "Draw Venn diagram: 'Banks' circle lies completely inside 'Institutions' circle.",
+        "'Digital' overlaps 'Institutions', so it may or may not touch 'Banks' ⇒ Conclusion I does NOT necessarily follow.",
+        "Since all Banks are inside Institutions, definitely some Institutions are Banks ⇒ Conclusion II follows."
+      ],
+      "answer": "Only Conclusion II follows."
+    }
+  ],
+  "revision": [
+    "বৃত্তে কেন্দ্রমুখী বসলে: Left = Clockwise, Right = Anti-clockwise।",
+    "EJOTY (E=5, J=10, O=15, T=20, Y=25) দিয়ে Letter Coding কয়েক সেকেন্ডে ভেঙে ফেলা যায়।",
+    "দূরত্বের প্রশ্নে 3-4-5, 5-12-13, 6-8-10, 8-15-17 পিথাগোরিয়ান ত্রয়ী মুখস্থ রাখুন।",
+    "Data Sufficiency-তে সংখ্যা বের করতে না পারলেও যদি মান ইউনিক কি না তা নিশ্চিত হওয়া যায়, তবেই Sufficient।"
+  ],
+  "references": [
+    "IBA MBA Admission Analytical Guide",
+    "R.S. Aggarwal — Verbal & Non-Verbal Reasoning",
+    "GMAT Data Sufficiency & Critical Reasoning"
+  ],
+  "mcqs": [
+    {
+      "id": "bank-m5-q1",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Number Series",
+      "subtopic": "Series",
+      "question": "Find the next number in the series: 3, 7, 15, 31, 63, ?",
+      "options": {
+        "ক": "95",
+        "খ": "125",
+        "গ": "127",
+        "ঘ": "129"
+      },
+      "correctAnswer": "গ",
+      "explanation": "Each term follows (previous × 2) + 1: 63 × 2 + 1 = 127 (differences are 4, 8, 16, 32, 64).",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q2",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Coding-Decoding",
+      "subtopic": "Coding",
+      "question": "If 'BANK' is coded as 'CBOL', how is 'LOAN' coded in the same language?",
+      "options": {
+        "ক": "MPBO",
+        "খ": "MPCO",
+        "গ": "KMZM",
+        "ঘ": "NPBO"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Each letter is shifted +1 forward: L→M, O→P, A→B, N→O ⇒ MPBO.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q3",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree",
+      "question": "Pointing to a photograph, Arif said, 'She is the daughter of my grandfather's only son.' How is the girl in the photograph related to Arif?",
+      "options": {
+        "ক": "Aunt",
+        "খ": "Cousin",
+        "গ": "Sister",
+        "ঘ": "Mother"
+      },
+      "correctAnswer": "গ",
+      "explanation": "Arif's grandfather's only son is Arif's father. The daughter of Arif's father is Arif's sister.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q4",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Direction Sense",
+      "subtopic": "Pythagorean Distance",
+      "question": "Nadia walks 8 km East, then turns left and walks 6 km North. How far is she from her starting point?",
+      "options": {
+        "ক": "10 km",
+        "খ": "12 km",
+        "গ": "14 km",
+        "ঘ": "2 km"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Shortest distance = √(8² + 6²) = √(64 + 36) = √100 = 10 km.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q5",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Direction Sense",
+      "subtopic": "Facing Direction",
+      "question": "A man is facing South. He turns 90° clockwise and then 180° anti-clockwise. Which direction is he facing now?",
+      "options": {
+        "ক": "North",
+        "খ": "East",
+        "গ": "West",
+        "ঘ": "South-East"
+      },
+      "correctAnswer": "খ",
+      "explanation": "From South, 90° clockwise leads to West. From West, 180° anti-clockwise leads to East.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q6",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Seating Arrangement",
+      "subtopic": "Circular",
+      "question": "Six friends A, B, C, D, E, F sit around a circular table facing the center. A sits opposite D. B is to the immediate right of A, and F is to the immediate left of D. Who is to the immediate left of A?",
+      "options": {
+        "ক": "C",
+        "খ": "E",
+        "গ": "F",
+        "ঘ": "Cannot be determined"
+      },
+      "correctAnswer": "ঘ",
+      "explanation": "Since A and D are opposite each other, B sits to the immediate right of A and F sits to the immediate left of D (leaving the seats at A's immediate left and D's immediate right for C and E). Nothing fixes which of C or E sits immediately left of A, so it cannot be determined.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q7",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Syllogism",
+      "subtopic": "Venn Diagram",
+      "question": "Statements: All officers are graduates. Some graduates are analysts. Which conclusion definitely follows?",
+      "options": {
+        "ক": "All analysts are officers",
+        "খ": "Some officers are analysts",
+        "গ": "Some graduates are officers",
+        "ঘ": "No officer is an analyst"
+      },
+      "correctAnswer": "গ",
+      "explanation": "Since all officers are inside the set of graduates, 'Some graduates are officers' must be true.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q8",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Ranking & Order",
+      "subtopic": "Row Rank",
+      "question": "In a row of candidates, Tariq is 15th from the left end and 18th from the right end. How many candidates are in the row?",
+      "options": {
+        "ক": "31",
+        "খ": "32",
+        "গ": "33",
+        "ঘ": "34"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Total = Left rank + Right rank − 1 = 15 + 18 − 1 = 32.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q9",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Data Sufficiency",
+      "subtopic": "Sufficiency",
+      "question": "What is the value of integer x? Statement (1): x² = 25. Statement (2): x > 0.",
+      "options": {
+        "ক": "Statement (1) alone is sufficient",
+        "খ": "Statement (2) alone is sufficient",
+        "গ": "Both statements together are sufficient, but neither alone",
+        "ঘ": "Even together they are not sufficient"
+      },
+      "correctAnswer": "গ",
+      "explanation": "From (1), x can be +5 or −5 (not unique). Combining with (2) x > 0 gives unique x = 5. So both together are sufficient.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q10",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Odd One Out",
+      "subtopic": "Classification",
+      "question": "Find the odd one out: CRR, SLR, Repo Rate, Balance Sheet",
+      "options": {
+        "ক": "CRR",
+        "খ": "SLR",
+        "গ": "Repo Rate",
+        "ঘ": "Balance Sheet"
+      },
+      "correctAnswer": "ঘ",
+      "explanation": "CRR, SLR, and Repo Rate are monetary policy tools, whereas Balance Sheet is a financial statement.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q11",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Letter Series",
+      "subtopic": "Series",
+      "question": "Complete the letter series: B, E, H, K, N, ?",
+      "options": {
+        "ক": "P",
+        "খ": "Q",
+        "গ": "R",
+        "ঘ": "S"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Positions: B(2), E(5), H(8), K(11), N(14) — each increases by +3, so 14 + 3 = 17 = Q.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q12",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Logical Deduction",
+      "subtopic": "Conditionals",
+      "question": "Statement: 'If the central bank raises interest rates, borrowing slows down.' Which statement is logically equivalent?",
+      "options": {
+        "ক": "If borrowing slows down, the central bank raised interest rates",
+        "খ": "If borrowing does not slow down, the central bank did not raise interest rates",
+        "গ": "If the central bank does not raise rates, borrowing speeds up",
+        "ঘ": "Borrowing slows down only when rates fall"
+      },
+      "correctAnswer": "খ",
+      "explanation": "The contrapositive of 'If P then Q' is 'If not Q then not P', which is always logically equivalent.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q13",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Clock & Calendar",
+      "subtopic": "Clock Angle",
+      "question": "What is the angle between the hour hand and the minute hand of a clock at 3:30?",
+      "options": {
+        "ক": "60°",
+        "খ": "75°",
+        "গ": "90°",
+        "ঘ": "105°"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Angle = |30H − 5.5M| = |30(3) − 5.5(30)| = |90 − 165| = 75°.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q14",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Coding-Decoding",
+      "subtopic": "Number Coding",
+      "question": "If CAT = 24 and DOG = 26, what is BANK?",
+      "options": {
+        "ক": "28",
+        "খ": "29",
+        "গ": "30",
+        "ঘ": "32"
+      },
+      "correctAnswer": "ক",
+      "explanation": "Sum of alphabet positions (A=1...Z=26): CAT = 3+1+20 = 24; DOG = 4+15+7 = 26; BANK = 2+1+14+11 = 28.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q15",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Venn Diagram",
+      "subtopic": "Set Logic",
+      "question": "In a branch of 50 employees, 30 speak English, 25 speak Hindi, and 10 speak both. How many speak neither?",
+      "options": {
+        "ক": "5",
+        "খ": "10",
+        "গ": "15",
+        "ঘ": "0"
+      },
+      "correctAnswer": "ক",
+      "explanation": "At least one = 30 + 25 − 10 = 45. Neither = 50 − 45 = 5.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q16",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Comparison Puzzle",
+      "subtopic": "Ordering",
+      "question": "Among five banks P, Q, R, S, T: P has more branches than Q but fewer than R. S has more branches than R, and T has fewer than Q. Which bank has the fewest branches?",
+      "options": {
+        "ক": "P",
+        "খ": "Q",
+        "গ": "T",
+        "ঘ": "S"
+      },
+      "correctAnswer": "গ",
+      "explanation": "Order from most to fewest: S > R > P > Q > T. So T has the fewest branches.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q17",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Calendar",
+      "subtopic": "Day Calculation",
+      "question": "If January 1 of a non-leap year is a Monday, what day of the week will January 1 of the next year be?",
+      "options": {
+        "ক": "Monday",
+        "খ": "Tuesday",
+        "গ": "Wednesday",
+        "ঘ": "Sunday"
+      },
+      "correctAnswer": "খ",
+      "explanation": "A non-leap year has 365 days = 52 weeks + 1 odd day. So Jan 1 shifts forward by 1 day to Tuesday.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    },
+    {
+      "id": "bank-m5-q18",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Critical Reasoning",
+      "subtopic": "Assumption",
+      "question": "Argument: 'To reduce cyber fraud, the bank mandated Two-Factor Authentication (2FA) for all online transfers.' Which assumption underlies this action?",
+      "options": {
+        "ক": "Customers will stop using online banking altogether",
+        "খ": "Unauthorized actors find it significantly harder to bypass a second verification factor",
+        "গ": "Offline branch transfers are immune to errors",
+        "ঘ": "Passwords are no longer needed once 2FA is enabled"
+      },
+      "correctAnswer": "খ",
+      "explanation": "Mandating 2FA to reduce cyber fraud assumes that adding a second factor makes unauthorized transfers substantially harder.",
+      "examOrg": "ব্যাংক অনুশীলনী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 0
+    }
+  ]
+}
