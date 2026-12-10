@@ -143,7 +143,10 @@ export function AppShell({
       href: "/",
       label: "ড্যাশবোর্ড (২৪ সপ্তাহ)",
       icon: BookOpen,
-      active: pathname === "/" || pathname.startsWith("/week"),
+      active:
+        pathname === "/" ||
+        pathname.startsWith("/week") ||
+        pathname.startsWith("/analysis"),
     },
     {
       href: "/bank",

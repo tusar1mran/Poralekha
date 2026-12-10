@@ -205,6 +205,36 @@ export interface ProgressData {
   bankModules: Record<string, TopicProgressEntry>;
   bankChecklist: Record<string, boolean>;
   bankTestAttempts: BankModelTestAttempt[];
+  analysisCompleted: Record<string, boolean>;
+}
+
+export type AnalysisSubjectKey = "bangla" | "english" | "math" | "gk";
+export type TopicPriority = "must" | "important" | "moderate" | "skip";
+
+export interface AnalysisTopicItem {
+  id: string;
+  subject: AnalysisSubjectKey;
+  title: string;
+  priority: TopicPriority;
+  expectedMarks: string;
+  frequency: string;
+  focusNote: string;
+  weekRefs?: number[];
+}
+
+export interface AnalysisSubjectMeta {
+  key: AnalysisSubjectKey;
+  label: string;
+  shortLabel: string;
+  examMarksHint: string;
+  strategyTip: string;
+}
+
+export interface TopicAnalysisData {
+  title: string;
+  subtitle: string;
+  subjects: AnalysisSubjectMeta[];
+  topics: AnalysisTopicItem[];
 }
 
 export interface BankMCQQuestion extends Omit<MCQQuestion, "subject"> {

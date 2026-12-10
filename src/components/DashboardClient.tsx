@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Circle } from "lucide-react";
+import { ArrowRight, BarChart3, CheckCircle2, Circle } from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
 import { toBanglaDigits } from "@/lib/format";
 import type { ProgressData, StudyPlan, WeekSummary } from "@/lib/types";
@@ -180,8 +180,23 @@ function DashboardContent({
         }}
       >
         <div className="space-y-2 border-b pb-4" style={{ borderColor: "var(--border-subtle)" }}>
-          <div className="text-sm font-semibold" style={{ color: "var(--accent-text)" }}>
-            বাংলাদেশ সরকারি চাকরি প্রস্তুতি (১১–২০তম গ্রেড) • ৬ মাস / ২৪ সপ্তাহ
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="text-sm font-semibold" style={{ color: "var(--accent-text)" }}>
+              বাংলাদেশ সরকারি চাকরি প্রস্তুতি (১১–২০তম গ্রেড) • ৬ মাস / ২৪ সপ্তাহ
+            </div>
+            <Link
+              href="/analysis"
+              title="বিষয়ভিত্তিক টপিক অ্যানালাইসিস ও প্রায়োরিটি চেকলিস্ট"
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md border text-xs font-semibold transition-colors hover:opacity-90"
+              style={{
+                backgroundColor: "var(--accent-soft)",
+                borderColor: "var(--accent)",
+                color: "var(--accent-text)",
+              }}
+            >
+              <BarChart3 className="w-3.5 h-3.5" />
+              <span>Analysis</span>
+            </Link>
           </div>
           <h1 className="text-2xl sm:text-3xl font-bold">
             সাপ্তাহিক স্টাডি সূচিপত্র ও কোচিং লেকচার শিট

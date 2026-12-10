@@ -8,6 +8,7 @@ import type {
   PromptTemplateData,
   StudyPlan,
   SubjectKey,
+  TopicAnalysisData,
   UserSettings,
   WeekData,
   WeekSummary,
@@ -18,6 +19,7 @@ const WEEKS_DIR = path.join(DATA_DIR, "weeks");
 const STUDY_PLAN_PATH = path.join(DATA_DIR, "study-plan.json");
 const PROMPT_TEMPLATE_PATH = path.join(DATA_DIR, "prompt-template.json");
 const PROGRESS_PATH = path.join(DATA_DIR, "progress.json");
+const ANALYSIS_PATH = path.join(DATA_DIR, "topic-analysis.json");
 
 // Simple per-file mutex queue to prevent concurrent JSON write corruption
 const writeQueues = new Map<string, Promise<void>>();
@@ -65,6 +67,10 @@ export async function getStudyPlan(): Promise<StudyPlan> {
 
 export async function getPromptTemplate(): Promise<PromptTemplateData> {
   return readJsonFile<PromptTemplateData>(PROMPT_TEMPLATE_PATH);
+}
+
+export async function getTopicAnalysis(): Promise<TopicAnalysisData> {
+  return readJsonFile<TopicAnalysisData>(ANALYSIS_PATH);
 }
 
 export async function getWeek(weekNumber: number): Promise<WeekData | null> {
@@ -328,6 +334,7 @@ const DEFAULT_PROGRESS: ProgressData = {
   bankModules: {},
   bankChecklist: {},
   bankTestAttempts: [],
+  analysisCompleted: {},
 };
 
 export async function getProgress(): Promise<ProgressData> {
@@ -339,6 +346,7 @@ export async function getProgress(): Promise<ProgressData> {
       bankModules: data.bankModules ?? {},
       bankChecklist: data.bankChecklist ?? {},
       bankTestAttempts: data.bankTestAttempts ?? [],
+      analysisCompleted: data.analysisCompleted ?? {},
       settings: {
         ...DEFAULT_SETTINGS,
         ...(data.settings ?? {}),

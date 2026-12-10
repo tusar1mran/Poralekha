@@ -65,6 +65,11 @@ type PatchBody =
   | {
       action: "saveBankTestAttempt";
       attempt: BankModelTestAttempt;
+    }
+  | {
+      action: "toggleAnalysisTopic";
+      topicId: string;
+      completed: boolean;
     };
 
 export async function PATCH(req: NextRequest) {
@@ -139,6 +144,11 @@ export async function PATCH(req: NextRequest) {
           body.attempt,
           ...(progress.bankTestAttempts ?? []).slice(0, 49),
         ];
+        break;
+      }
+      case "toggleAnalysisTopic": {
+        progress.analysisCompleted = progress.analysisCompleted ?? {};
+        progress.analysisCompleted[body.topicId] = Boolean(body.completed);
         break;
       }
       default:

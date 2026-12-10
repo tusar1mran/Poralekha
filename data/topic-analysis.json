@@ -1,0 +1,790 @@
+{
+  "title": "বিষয়ভিত্তিক টপিক অ্যানালাইসিস ও প্রায়োরিটি চেকলিস্ট",
+  "subtitle": "বাংলা, ইংরেজি, গণিত ও সাধারণ জ্ঞান—কোন টপিক সবচেয়ে বেশি গুরুত্বপূর্ণ (Must Read), কোনটি মাঝারি এবং কোন অপ্রয়োজনীয় টপিক একদম বাদ দিয়ে সময় বাঁচাবেন—তার পূর্ণাঙ্গ বিশ্লেষণ ও চেকমার্ক ট্র্যাকার।",
+  "subjects": [
+    {
+      "key": "bangla",
+      "label": "বাংলা (ব্যাকরণ ও সাহিত্য)",
+      "shortLabel": "বাংলা",
+      "examMarksHint": "২০ – ২৫ নম্বর (১১–২০তম গ্রেড ও নিয়োগ পরীক্ষা)",
+      "strategyTip": "বাংলায় ৭০% নম্বর আসে বানান-বাক্য শুদ্ধি, সন্ধি-সমাস-কারক, মুখস্থ অংশ (বাগধারা, এক কথায় প্রকাশ, সমার্থক-বিপরীত) এবং রবীন্দ্র-নজরুল-মুক্তিযুদ্ধ সাহিত্য থেকে। প্রাচীন ও মধ্যযুগের অপ্রধান কবি বা ছন্দ-অলংকার নিয়ে শুরুতে সময় নষ্ট করবেন না।"
+    },
+    {
+      "key": "english",
+      "label": "ইংরেজি (Grammar & Vocabulary)",
+      "shortLabel": "ইংরেজি",
+      "examMarksHint": "২০ – ২৫ নম্বর",
+      "strategyTip": "Parts of Speech, Right Form of Verbs, Subject-Verb Agreement, Preposition, Voice, Spelling ও Synonym/Antonym—এই ৭টি টপিক শেষ করলেই ইংরেজির ৭৫%+ প্রশ্ন কমন পাওয়া যায়। Grade ১১–২০ পরীক্ষায় English Literature বা Phonetics সাধারণত আসে না বললেই চলে।"
+    },
+    {
+      "key": "math",
+      "label": "গণিত (পাটিগণিত, বীজগণিত ও জ্যামিতি)",
+      "shortLabel": "গণিত",
+      "examMarksHint": "২০ – ২৫ নম্বর",
+      "strategyTip": "পাটিগণিত (শতকরা, লাভ-ক্ষতি, সুদ, অনুপাত, ঐকিক ও গড়) এবং বীজগণিতের সূত্র—এগুলো থেকেই সবচেয়ে বেশি ও সহজ নম্বর ওঠে। উচ্চতর ক্যালকুলাস, ম্যাট্রিক্স বা জটিল ত্রিকোণমিতি একদম বাদ দিন।"
+    },
+    {
+      "key": "gk",
+      "label": "সাধারণ জ্ঞান ও আইসিটি (GK & ICT)",
+      "shortLabel": "সাধারণ জ্ঞান",
+      "examMarksHint": "২০ – ৩০ নম্বর",
+      "strategyTip": "মুক্তিযুদ্ধ (১৯৪৭–১৯৭১), সংবিধান, বাংলাদেশের ভূগোল-নদ-নদী-অর্থনীতি, জাতিসংঘ, কম্পিউটারের বেসিক ও দৈনন্দিন বিজ্ঞান—এই কয়টি হাই-ইল্ড টপিকে জোর দিন। অপ্রচলিত দেশের অভ্যন্তরীণ ইতিহাস বা কোডিং সিনট্যাক্স বাদ দিন।"
+    }
+  ],
+  "topics": [
+    {
+      "id": "an-bn-1",
+      "subject": "bangla",
+      "title": "বানান শুদ্ধি ও ণ-ত্ব / ষ-ত্ব বিধান",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "রেফ, ঋ/র/ষ-এর পর ণ, অতৎসম শব্দে ন, প্রমিত বাংলা একাডেমির ই-কার/ঈ-কার নিয়ম ও কমন ১০০টি শুদ্ধ বানান মুখস্থ রাখুন।",
+      "weekRefs": [2]
+    },
+    {
+      "id": "an-bn-2",
+      "subject": "bangla",
+      "title": "সন্ধি (স্বরসন্ধি, ব্যঞ্জনসন্ধি ও নিপাতনে সিদ্ধ)",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "যণ সন্ধি (ইত্যাদি, প্রত্যেক), ব্যঞ্জনসন্ধির (ত/দ, চ/ছ, শ/ষ/স) নিয়ম ও নিপাতনে সিদ্ধ সন্ধি (গবেষণা, কুলটা, ষোড়শ, তস্কর) থেকে বারবার প্রশ্ন আসে।",
+      "weekRefs": [3]
+    },
+    {
+      "id": "an-bn-3",
+      "subject": "bangla",
+      "title": "সমাস (সব প্রকারভেদ ও ব্যাসবাক্য নির্ণয়)",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "কর্মধারয় (উপমান, উপমিত, রূপক), তৎপুরুষ, বহুব্রীহি ও অব্যয়ীভাব সমাস—বিশেষত নবম-দশম বোর্ড বইয়ের উদাহরণগুলো হুবহু আসে।",
+      "weekRefs": [4]
+    },
+    {
+      "id": "an-bn-4",
+      "subject": "bangla",
+      "title": "বাগধারা ও প্রবাদ-প্রবচন",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "বিগত ১০ বছরের সরকারি চাকরির পরীক্ষায় আসা বাগধারাগুলো পড়লেই ৯০% কমন পড়ে; দ্ব্যর্থবোধক বাগধারা আলাদা নোট করুন।",
+      "weekRefs": [9]
+    },
+    {
+      "id": "an-bn-5",
+      "subject": "bangla",
+      "title": "এক কথায় প্রকাশ (বাক্য সংকোচন)",
+      "priority": "must",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "কমন ১৫০টি এক কথায় প্রকাশ (যেমন: অবিমৃশ্যকারী, জিজ্ঞীষা, মৃন্ময়, চাক্ষুষ) নিয়মিত রিভিশন দিন।",
+      "weekRefs": [9]
+    },
+    {
+      "id": "an-bn-6",
+      "subject": "bangla",
+      "title": "সমার্থক ও বিপরীতার্থক শব্দ",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "আগুন, পানি, সূর্য, চাঁদ, আকাশ, পৃথিবী, সমুদ্র, নদী, নারী, অরণ্য—এই প্রধান শব্দগুলোর সমার্থক ও বোর্ড বইয়ের বিপরীত শব্দ পড়ুন।",
+      "weekRefs": [10]
+    },
+    {
+      "id": "an-bn-7",
+      "subject": "bangla",
+      "title": "আধুনিক বাংলা সাহিত্য (রবীন্দ্র, নজরুল, বঙ্কিম, শরৎ, মুক্তিযুদ্ধ)",
+      "priority": "must",
+      "expectedMarks": "৩ – ৪ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "রবীন্দ্রনাথ ঠাকুর, কাজী নজরুল ইসলাম, বঙ্কিমচন্দ্র, শরৎচন্দ্র, মাইকেল মধুসূদন, জসীমউদ্‌দীন, বেগম রোকেয়া ও মুক্তিযুদ্ধভিত্তিক গ্রন্থ-রচয়িতা পড়ুন।",
+      "weekRefs": [12, 13]
+    },
+    {
+      "id": "an-bn-8",
+      "subject": "bangla",
+      "title": "ধ্বনি, বর্ণ ও উচ্চারণ স্থান",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "মৌলিক স্বরধ্বনি (৭টি), বর্ণমালা (৫০টি), মাত্রাহীন/অর্ধমাত্রা/পূর্ণমাত্রা বর্ণ, ঘোষ-অঘোষ ও অল্পপ্রাণ-মহাপ্রাণ ছক পড়ুন।",
+      "weekRefs": [1]
+    },
+    {
+      "id": "an-bn-9",
+      "subject": "bangla",
+      "title": "উপসর্গ ও প্রকৃতি-প্রত্যয়",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "খাঁটি বাংলা (২১), তৎসম (২০) ও বিদেশি উপসর্গ; আর ৪টি কমন উপসর্গ (আ, সু, বি, নি) এবং কৃৎ-তদ্ধিত প্রত্যয়ের মূল উদাহরণ।",
+      "weekRefs": [5]
+    },
+    {
+      "id": "an-bn-10",
+      "subject": "bangla",
+      "title": "কারক ও বিভক্তি",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "অপাদান বনাম অধিকরণ (ভয়, উৎপত্তি, তিল থেকে তেল) এবং কর্মে/করণে/সম্প্রদানে বিভক্তির পার্থক্য বোর্ড বইয়ের বাক্য দিয়ে প্র্যাকটিস করুন।",
+      "weekRefs": [6]
+    },
+    {
+      "id": "an-bn-11",
+      "subject": "bangla",
+      "title": "বাক্য প্রকরণ ও বাক্য শুদ্ধি",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "মাঝে মাঝে আসে",
+      "focusNote": "সরল-জটিল-যৌগিক বাক্য, আকাঙ্ক্ষা-আসত্তি-যোগ্যতা এবং বাহুল্য দোষ (যেমন: 'সবিনয়পূর্বক নিবেদন', 'অশ্রুজল') শুদ্ধিকরণ।",
+      "weekRefs": [8]
+    },
+    {
+      "id": "an-bn-12",
+      "subject": "bangla",
+      "title": "প্রাচীন ও মধ্যযুগের মূল সাহিত্য (চর্যাপদ, শ্রীকৃষ্ণকীর্তন, আলাওল)",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "চর্যাপদ (আবিষ্কার, পদসংখ্যা, লুইপা-কাহ্নপা), বড়ু চণ্ডীদাস, বিদ্যাপতি, আলাওল (পদ্মাবতী) ও মঙ্গলকাব্যের প্রধান কবিদের নাম জানলেই যথেষ্ট।",
+      "weekRefs": [11]
+    },
+    {
+      "id": "an-bn-13",
+      "subject": "bangla",
+      "title": "পদ প্রকরণ, বচন, লিঙ্গ ও দ্বিরুক্ত শব্দ",
+      "priority": "moderate",
+      "expectedMarks": "০ – ১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "নিত্য স্ত্রীবাচক/পুরুষবাচক শব্দ এবং বিশেষ্য-বিশেষণের রূপান্তর—সময় পেলে সংক্ষিপ্ত ছক দেখে নেবেন।",
+      "weekRefs": [7]
+    },
+    {
+      "id": "an-bn-14",
+      "subject": "bangla",
+      "title": "পারিভাষিক শব্দ ও বাংলা শব্দভাণ্ডার (তৎসম, তদ্ভব, দেশি, বিদেশি)",
+      "priority": "moderate",
+      "expectedMarks": "১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "জাপানি, পর্তুগিজ, ফরাসি, তুর্কি ও আরবি-ফারসি কমন শব্দ (রিকশা, আলমারি, আনারস, দারোগা, চাকর) এবং মূল অফিসিয়াল পরিভাষা।",
+      "weekRefs": [16]
+    },
+    {
+      "id": "an-bn-15",
+      "subject": "bangla",
+      "title": "ধ্বনি পরিবর্তন (অপিনিহিতি, অভিশ্রুতি, স্বরসংগতি)",
+      "priority": "moderate",
+      "expectedMarks": "০ – ১ নম্বর",
+      "frequency": "কম আসে",
+      "focusNote": "শুধু কমন ৫–৬টি উদাহরণ (আজি > আইজ > আজ, দেশি > দিশি, সত্য > সইত্য) দেখলেই চলবে।",
+      "weekRefs": [1]
+    },
+    {
+      "id": "an-bn-16",
+      "subject": "bangla",
+      "title": "ছন্দ ও অলংকার (অক্ষরবৃত্ত, মাত্রাবৃত্ত, যমক, শ্লেষ ইত্যাদির বিস্তারিত)",
+      "priority": "skip",
+      "expectedMarks": "০ – ০.২৫ নম্বর",
+      "frequency": "খুবই বিরল",
+      "focusNote": "বাদ দিন: ১১–২০তম গ্রেডের চাকরিতে ছন্দ-অলংকারের গভীর বিশ্লেষণ প্রায় কখনোই আসে না; বিসিএস লিখিত বা উচ্চতর একাডেমিক ছাড়া দরকার নেই।"
+    },
+    {
+      "id": "an-bn-17",
+      "subject": "bangla",
+      "title": "প্রাচীন বাংলার ভাষাগত বিবর্তন ও উপভাষার ধ্বনিতত্ত্ব",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "প্রায় আসে না",
+      "focusNote": "বাদ দিন: শুধু 'গৌড়ীয় প্রাকৃত / মাগধী অপভ্রংশ' নাম জানলেই যথেষ্ট; উপভাষার দীর্ঘ ধ্বনিতাত্ত্বিক বিভাজন পড়ার কোনো ROI নেই।"
+    },
+    {
+      "id": "an-bn-18",
+      "subject": "bangla",
+      "title": "মধ্যযুগের অপ্রধান কবি ও মর্সিয়া/রোমান্টিক কাব্যের বিশদ কাহিনী",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "প্রায় আসে না",
+      "focusNote": "বাদ দিন: চর্যাপদ, আলাওল, ভারতচন্দ্র ও বড়ু চণ্ডীদাস বাদে অপ্রধান শত কবির কাব্যগ্রন্থ মুখস্থ করা সময়ের অপচয়।"
+    },
+    {
+      "id": "an-bn-19",
+      "subject": "bangla",
+      "title": "অপ্রচলিত শত শত সাময়িকী ও পত্রিকা-সম্পাদকের দীর্ঘ তালিকা",
+      "priority": "skip",
+      "expectedMarks": "০ – ০.৫ নম্বর",
+      "frequency": "বিরল",
+      "focusNote": "বাদ দিন: কেবল সংবাদ প্রভাকর, তত্ত্ববোধিনী, সবুজপত্র, ধূমকেতু, কল্লোল, শিখা ও সওগাত—এই ৭টি জানলেই যথেষ্ট।"
+    },
+    {
+      "id": "an-en-1",
+      "subject": "english",
+      "title": "Parts of Speech & Word Identification",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "Noun, Adjective, Adverb ও Preposition হিসেবে একই শব্দের ভিন্ন ব্যবহার (যেমন: 'down', 'water', 'fast', 'but')—সব পরীক্ষায় আসে।",
+      "weekRefs": [1]
+    },
+    {
+      "id": "an-en-2",
+      "subject": "english",
+      "title": "Tense & Right Form of Verbs",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "Sequence of Tense, Since/For, Lest, It is high time, Would that, Had better এবং Conditional-এর verb রূপ ১০০% শিখে রাখুন।",
+      "weekRefs": [3, 4]
+    },
+    {
+      "id": "an-en-3",
+      "subject": "english",
+      "title": "Subject-Verb Agreement",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "As well as, Neither..nor, Each/Every, The number of vs A number of, Many a, Uncountable noun—এগুলো থেকেই প্রশ্ন হয়।",
+      "weekRefs": [5]
+    },
+    {
+      "id": "an-en-4",
+      "subject": "english",
+      "title": "Preposition & Appropriate Preposition",
+      "priority": "must",
+      "expectedMarks": "২ – ৪ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "Die of/from/for, Consist of/in, Blind to/of, Cope with, Abide by, Eligible for, Prefer to—হাই-ফ্রিকোয়েন্সি ১৫০টি প্রিপোজিশন মুখস্থ করুন।",
+      "weekRefs": [6]
+    },
+    {
+      "id": "an-en-5",
+      "subject": "english",
+      "title": "Voice Change (Active ↔ Passive)",
+      "priority": "must",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "Imperative sentence, Interrogative (Who/Whom), Quasi-passive (Honey tastes sweet) ও Passive without 'by' (known to, surprised at)।",
+      "weekRefs": [7]
+    },
+    {
+      "id": "an-en-6",
+      "subject": "english",
+      "title": "Spelling & One-Word Substitution",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "Accommodation, Committee, Lieutenant, Questionnaire, Bureaucracy, Cigarette-এর মতো কনফিউজিং বানান ও কমন One-Word Substitution।",
+      "weekRefs": [12]
+    },
+    {
+      "id": "an-en-7",
+      "subject": "english",
+      "title": "Synonym, Antonym & Idioms and Phrases",
+      "priority": "must",
+      "expectedMarks": "৩ – ৪ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "বিগত জব সল্যুশন ও বিসিএস-এর Synonym-Antonym এবং কমন Idioms (Once in a blue moon, At daggers drawn, White elephant) পড়ুন।",
+      "weekRefs": [10, 11]
+    },
+    {
+      "id": "an-en-8",
+      "subject": "english",
+      "title": "Article, Number & Gender",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "Zero article, Vowel sound vs Consonant sound (a European, an honest), এবং Singular-Plural (Datum/Data, Criterion/Criteria)।",
+      "weekRefs": [2]
+    },
+    {
+      "id": "an-en-9",
+      "subject": "english",
+      "title": "Narration (Direct ↔ Indirect)",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "Interrogative, Optative ও Exclamatory বাক্যের Narration পরিবর্তন এবং Universal truth-এর Tense অপরিবর্তিত থাকার নিয়ম।",
+      "weekRefs": [8]
+    },
+    {
+      "id": "an-en-10",
+      "subject": "english",
+      "title": "Transformation of Sentences & Degree",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "Simple-Complex-Compound (In spite of / Though / But), Affirmative-Negative (Only/None but) এবং Positive-Comparative-Superlative।",
+      "weekRefs": [9]
+    },
+    {
+      "id": "an-en-11",
+      "subject": "english",
+      "title": "Sentence Correction & Pinpoint Error",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "Double negative, Parallelism, Pronoun reference ও Redundancy (return back, repeat again) ভুল শনাক্ত করা।",
+      "weekRefs": [15]
+    },
+    {
+      "id": "an-en-12",
+      "subject": "english",
+      "title": "Translation (বাংলা থেকে ইংরেজি)",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর (প্রিলি) + লিখিত",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "সমসাময়িক বাংলা বাক্য ও প্রবাদবাক্যের ইংরেজি অনুবাদ (যেমন: 'সে হাড়ে হাড়ে দুষ্ট', 'এক হাতে তালি বাজে না')।",
+      "weekRefs": [13]
+    },
+    {
+      "id": "an-en-13",
+      "subject": "english",
+      "title": "Conditional, Causative & Subjunctive Verbs",
+      "priority": "moderate",
+      "expectedMarks": "১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "Have/Get/Make causative এবং Insist/Suggest that + base verb নিয়মগুলো সংক্ষেপে দেখে রাখুন।",
+      "weekRefs": [4]
+    },
+    {
+      "id": "an-en-14",
+      "subject": "english",
+      "title": "Clause & Phrase Identification",
+      "priority": "moderate",
+      "expectedMarks": "০ – ১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "Noun clause বনাম Adjective/Adverbial clause চেনার সহজ 'It দিয়ে প্রতিস্থাপন' কৌশল।",
+      "weekRefs": [1]
+    },
+    {
+      "id": "an-en-15",
+      "subject": "english",
+      "title": "Group Verbs (Phrasal Verbs)",
+      "priority": "moderate",
+      "expectedMarks": "১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "Call on/off/in, Put off/out/up with, Look after/into/down upon, Give in/up—কমন ৫০টি পড়লেই চলবে।",
+      "weekRefs": [10]
+    },
+    {
+      "id": "an-en-16",
+      "subject": "english",
+      "title": "English Literature (Elizabethan / Victorian / Modern বিশদ ইতিহাস)",
+      "priority": "skip",
+      "expectedMarks": "০ – ০.৫ নম্বর",
+      "frequency": "১১–২০তম গ্রেডে প্রায় আসে না",
+      "focusNote": "বাদ দিন: BCS-এ ১৫ নম্বর থাকলেও ১১–২০তম গ্রেড বা সাধারণ নিয়োগে English Literature থেকে প্রশ্ন আসে না বললেই চলে (শুধু Shakespeare-এর ২–৩টি কমন নাটক জানলেই হয়)।"
+    },
+    {
+      "id": "an-en-17",
+      "subject": "english",
+      "title": "Phonetics, IPA Transcription ও Stress Patterns",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "প্রায় আসে না",
+      "focusNote": "বাদ দিন: বিশ্ববিদ্যালয় অনার্স ছাড়া সরকারি চাকরিতে IPA symbol বা syllable stress আসে না।"
+    },
+    {
+      "id": "an-en-18",
+      "subject": "english",
+      "title": "বিরল Figures of Speech (Synecdoche, Metonymy, Litotes, Chiasmus)",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "প্রায় আসে না",
+      "focusNote": "বাদ দিন: কেবল Simile, Metaphor ও Personification চিনলেই যথেষ্ট; বাকি বিরল আলংকারিক টার্মস বাদ দিন।"
+    },
+    {
+      "id": "an-en-19",
+      "subject": "english",
+      "title": "Old & Middle English Linguistics / Anglo-Saxon History",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "কখনোই আসে না",
+      "focusNote": "বাদ দিন: চাকরির পরীক্ষায় এগুলোর কোনো প্রয়োজন নেই; পুরোপুরি এড়িয়ে চলুন।"
+    },
+    {
+      "id": "an-ma-1",
+      "subject": "math",
+      "title": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "মৌলিক সংখ্যা (১–১০০ পর্যন্ত ২৫টি), বিভাজ্যতা (৩, ৪, ৮, ৯, ১১), এবং দুটি সংখ্যার গুণফল = ল.সা.গু × গ.সা.গু সূত্র থেকে প্রতি বছর প্রশ্ন আসে।",
+      "weekRefs": [1]
+    },
+    {
+      "id": "an-ma-2",
+      "subject": "math",
+      "title": "ঐকিক নিয়ম ও গড় (Unitary Method & Average)",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "লোক-দিন-খাদ্য ও বয়স/নম্বর পরিবর্তনের গড়—খুব কম সময়ে নিশ্চিত নম্বর তোলা যায়।",
+      "weekRefs": [3]
+    },
+    {
+      "id": "an-ma-3",
+      "subject": "math",
+      "title": "শতকরা (Percentage)",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "মূল্য বৃদ্ধি/হ্রাসে ব্যবহার কমানো, পাশ-ফেল এবং ক্রমিক পরিবর্তন (a + b + ab/100) সূত্র আয়ত্ত রাখুন।",
+      "weekRefs": [4]
+    },
+    {
+      "id": "an-ma-4",
+      "subject": "math",
+      "title": "লাভ-ক্ষতি (Profit & Loss)",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "ক্রয়মূল্য-বিক্রয়মূল্য, 'কয়টি দ্রব্যের ক্রয়মূল্য = কয়টি দ্রব্যের বিক্রয়মূল্য' ও ছাড় (Discount) সংক্রান্ত অঙ্ক সব পরীক্ষায় আসে।",
+      "weekRefs": [5]
+    },
+    {
+      "id": "an-ma-5",
+      "subject": "math",
+      "title": "সরল ও চক্রবৃদ্ধি মুনাফা (Simple & Compound Interest)",
+      "priority": "must",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "I = Pnr, দ্বিগুণ/তিনগুণ হওয়ার সময় বা হার এবং ২ বছরের চক্রবৃদ্ধি ও সরল মুনাফার পার্থক্য P(r/100)²।",
+      "weekRefs": [6]
+    },
+    {
+      "id": "an-ma-6",
+      "subject": "math",
+      "title": "অনুপাত, সমানুপাত ও মিশ্রণ",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "a:b এবং b:c থেকে a:b:c বের করা, সম্পদ/লভ্যাংশ বণ্টন এবং দুধ-পানির মিশ্রণ অঙ্ক।",
+      "weekRefs": [7]
+    },
+    {
+      "id": "an-ma-7",
+      "subject": "math",
+      "title": "বীজগণিতের সূত্র, মান নির্ণয় ও উৎপাদকে বিশ্লেষণ",
+      "priority": "must",
+      "expectedMarks": "৩ – ৪ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "x + 1/x থেকে x² + 1/x² এবং x³ + 1/x³ নির্ণয়, (a+b)² সূত্র ও মধ্যপদ বিশ্লেষণ (Middle term) অষ্টম-নবম শ্রেণির বই থেকে প্র্যাকটিস করুন।",
+      "weekRefs": [9, 10]
+    },
+    {
+      "id": "an-ma-8",
+      "subject": "math",
+      "title": "ভগ্নাংশ, দশমিক ও বর্গমূল-ঘনমূল",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "বড়-ছোট ভগ্নাংশ নির্ণয় (Cross multiplication trick) এবং দশমিকের গুণ-ভাগ ও বর্গমূল।",
+      "weekRefs": [2]
+    },
+    {
+      "id": "an-ma-9",
+      "subject": "math",
+      "title": "সময়, দূরত্ব, গতিবেগ, ট্রেন ও নৌকা-স্রোত",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "km/h থেকে m/s রূপান্তর (× 5/18) এবং অনুকূল-প্রতিকূল বেগের সূত্র (u±v)।",
+      "weekRefs": [8]
+    },
+    {
+      "id": "an-ma-10",
+      "subject": "math",
+      "title": "সূচক, লগারিদম ও সমান্তর-গুণোত্তর ধারা",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "a⁰ = 1, log_a(a) = 1, সমান্তর ধারার n-তম পদ ও ১ থেকে n পর্যন্ত স্বাভাবিক সংখ্যার সমষ্টি n(n+1)/2।",
+      "weekRefs": [11]
+    },
+    {
+      "id": "an-ma-11",
+      "subject": "math",
+      "title": "জ্যামিতি: রেখা, কোণ, ত্রিভুজ ও পিথাগোরাস",
+      "priority": "important",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "পূরক (৯০°)-সম্পূরক (১৮০°) কোণ, ত্রিভুজের তিন কোণের সমষ্টি, সমবাহু-সমদ্বিবাহু ত্রিভুজ এবং পিথাগোরাসের ত্রয়ী (3-4-5, 5-12-13)।",
+      "weekRefs": [12]
+    },
+    {
+      "id": "an-ma-12",
+      "subject": "math",
+      "title": "পরিমিতি, চতুর্ভুজ ও বৃত্ত (ক্ষেত্রফল, পরিসীমা, আয়তন)",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "আয়তক্ষেত্র, বর্গক্ষেত্র, রম্বস, বৃত্তের ক্ষেত্রফল-পরিধি ও বৃত্তস্থ-কেন্দ্রস্থ কোণের উপপাদ্য।",
+      "weekRefs": [13, 14]
+    },
+    {
+      "id": "an-ma-13",
+      "subject": "math",
+      "title": "সময়-কাজ ও নল-চৌবাচ্চা (Time-Work & Pipes)",
+      "priority": "moderate",
+      "expectedMarks": "১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "xy/(x+y) ও পূর্ণ/খালি নলের সহজ অঙ্কগুলো করলে ব্যাংক ও সরকারি দুই পরীক্ষাতেই কাজে দেবে।",
+      "weekRefs": [3]
+    },
+    {
+      "id": "an-ma-14",
+      "subject": "math",
+      "title": "পিতা-পুত্র ও বয়স সংক্রান্ত সমীকরণ",
+      "priority": "moderate",
+      "expectedMarks": "১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "অপশন টেস্ট করে ১৫–২০ সেকেন্ডেই বয়সের অঙ্ক সমাধান করা যায়।",
+      "weekRefs": [10]
+    },
+    {
+      "id": "an-ma-15",
+      "subject": "math",
+      "title": "সেট, ভেনচিত্র ও সরল/দ্বিঘাত সমীকরণ",
+      "priority": "moderate",
+      "expectedMarks": "০ – ১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "প্রকৃত উপসেট (2^n − 1), উভয় বিষয়ে পাশ-ফেলের ভেনচিত্র।",
+      "weekRefs": [10]
+    },
+    {
+      "id": "an-ma-16",
+      "subject": "math",
+      "title": "উচ্চতর ত্রিকোণমিতি (Identities, Inverse & Complex Equations)",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "১১–২০তম গ্রেডে আসে না",
+      "focusNote": "বাদ দিন: শুধু সাধারণ সমকোণী ত্রিভুজের sin/cos/tan বেসিক মান (30°, 45°, 60°) জানলেই যথেষ্ট; একাদশ-দ্বাদশ শ্রেণির ত্রিকোণমিতি একদম বাদ দিন।"
+    },
+    {
+      "id": "an-ma-17",
+      "subject": "math",
+      "title": "ক্যালকুলাস (Differentiation ও Integration)",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "কখনোই আসে না",
+      "focusNote": "বাদ দিন: সাধারণ সরকারি বা ব্যাংক নিয়োগ পরীক্ষায় ক্যালকুলাস সিলেবাসেই থাকে না।"
+    },
+    {
+      "id": "an-ma-18",
+      "subject": "math",
+      "title": "স্থানাঙ্ক জ্যামিতি ও কনিক (Coordinate Geometry, Parabola, Hyperbola)",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "প্রায় আসে না",
+      "focusNote": "বাদ দিন: জ্যামিতিতে রেখা-কোণ-ত্রিভুজ-চতুর্ভুজ-বৃত্ত পড়ুন; কনিক বা কঠিন স্থানাঙ্ক জ্যামিতি বাদ দিন।"
+    },
+    {
+      "id": "an-ma-19",
+      "subject": "math",
+      "title": "ম্যাট্রিক্স ও নির্ণায়ক (Matrices & Determinants)",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "কখনোই আসে না",
+      "focusNote": "বাদ দিন: একাডেমিক উচ্চতর গণিতের বিষয়, সরকারি চাকরি (১১–২০তম গ্রেড) বা ব্যাংক পরীক্ষায় আসে না।"
+    },
+    {
+      "id": "an-gk-1",
+      "subject": "gk",
+      "title": "বাংলাদেশের ভৌগোলিক অবস্থান, সীমানা, জেলা ও নদ-নদী",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "সীমান্তবর্তী জেলা (৩২টি), ছিটমহল, বৃহত্তম-ক্ষুদ্রতম জেলা, পদ্মা-মেঘনা-যমুনা-ব্রহ্মপুত্রের উৎপত্তি ও শাখা-উপনদী পড়ুন।",
+      "weekRefs": [1, 7]
+    },
+    {
+      "id": "an-gk-2",
+      "subject": "gk",
+      "title": "১৯৪৭–১৯৭১: ভাষা আন্দোলন থেকে মহান মুক্তিযুদ্ধ ও স্বাধীনতা",
+      "priority": "must",
+      "expectedMarks": "৩ – ৪ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "৫২-র ভাষা আন্দোলন, ৫৪-র নির্বাচন, ৬৬-র ৬ দফা, ৬৯-র গণঅভ্যুত্থান, ৭০-র নির্বাচন, ১১টি সেক্টর, ৭ বীরশ্রেষ্ঠ ও স্বীকৃতিদানকারী দেশ—১০০% মুখস্থ রাখুন।",
+      "weekRefs": [3, 5]
+    },
+    {
+      "id": "an-gk-3",
+      "subject": "gk",
+      "title": "বাংলাদেশের সংবিধান (মূল অনুচ্ছেদ, মৌলিক অধিকার ও সংশোধনী)",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "প্রস্তাবনা, অনুচ্ছেদ ১–৪৭ (বিশেষত ২৭, ২৮, ৩১, ৩৯, ৪৪, ৭০, ৭৭, ১২৭, ১৩৭) ও প্রধান সংশোধনীসমূহ।",
+      "weekRefs": [6]
+    },
+    {
+      "id": "an-gk-4",
+      "subject": "gk",
+      "title": "বাংলাদেশের অর্থনীতি, বাজেট, কৃষি ও সাম্প্রতিক বাংলাদেশ",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "চলতি জাতীয় বাজেটের আকার, মাথাপিছু আয়, GDP প্রবৃদ্ধি, রেমিট্যান্স, রিজার্ভ ও প্রধান রপ্তানি খাত (RMG) আপডেটেড রাখুন।",
+      "weekRefs": [7, 16, 23]
+    },
+    {
+      "id": "an-gk-5",
+      "subject": "gk",
+      "title": "জাতিসংঘ ও প্রধান আন্তর্জাতিক সংস্থা (SAARC, OIC, EU, BRICS, IMF, WB)",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "জাতিসংঘের ৬টি মূল অঙ্গসংগঠন, সদর দপ্তর, প্রতিষ্ঠা সাল ও প্রধানদের নাম—এই একটি ছক থেকেই নিয়মিত প্রশ্ন আসে।",
+      "weekRefs": [11, 13]
+    },
+    {
+      "id": "an-gk-6",
+      "subject": "gk",
+      "title": "কম্পিউটার মৌলিক, হার্ডওয়্যার, সফটওয়্যার ও মেমোরি",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "Input-Output ডিভাইস, RAM vs ROM, Cache মেমোরি, ১ Byte = ৮ Bit, প্রজন্ম ও অপারেটিং সিস্টেম।",
+      "weekRefs": [4]
+    },
+    {
+      "id": "an-gk-7",
+      "subject": "gk",
+      "title": "ইন্টারনেট, নেটওয়ার্কিং ও MS Word / Excel শর্টকাট",
+      "priority": "must",
+      "expectedMarks": "২ – ৩ নম্বর",
+      "frequency": "প্রতি পরীক্ষায় নিশ্চিত",
+      "focusNote": "Ctrl+C/V/X/Z/S/P/F/H, F1–F12 ফাংশন কি, HTTP/URL/IP/LAN-WAN এবং MS Excel-এর SUM/AVERAGE ফর্মুলা (১১–২০তম গ্রেডে প্র্যাকটিক্যালসহ আসে)।",
+      "weekRefs": [8, 12]
+    },
+    {
+      "id": "an-gk-8",
+      "subject": "gk",
+      "title": "দৈনন্দিন বিজ্ঞান (ভিটামিন, অভাবজনিত রোগ, মানবদেহ ও রক্ত)",
+      "priority": "must",
+      "expectedMarks": "২ নম্বর",
+      "frequency": "প্রায় প্রতি পরীক্ষায়",
+      "focusNote": "ভিটামিন A/B/C/D/K-এর উৎস ও রোগ, রক্তের গ্রুপ (O সর্বজনীন দাতা, AB গ্রহীতা), হরমোন ও শব্দ-আলোর মৌলিক একক।",
+      "weekRefs": [15]
+    },
+    {
+      "id": "an-gk-9",
+      "subject": "gk",
+      "title": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস (পাল, সেন, সুলতানি ও মুঘল)",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "শশাঙ্ক, গোপাল, ধর্মপাল, লক্ষ্মণসেন, ইখতিয়ার উদ্দিন বখতিয়ার খলজী, শামসুদ্দীন ইলিয়াস শাহ, শায়েস্তা খান ও পলাশী (১৭৫৭)।",
+      "weekRefs": [2]
+    },
+    {
+      "id": "an-gk-10",
+      "subject": "gk",
+      "title": "মহাদেশ, গুরুত্বপূর্ণ দেশ, রাজধানী ও মুদ্রা",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "এশিয়া, ইউরোপ ও মধ্যপ্রাচ্যের কমন দেশগুলোর রাজধানী-মুদ্রা এবং বৃহত্তম-ক্ষুদ্রতম মহাদেশ/মহাসাগর।",
+      "weekRefs": [9, 10]
+    },
+    {
+      "id": "an-gk-11",
+      "subject": "gk",
+      "title": "সাম্প্রতিক বিশ্ব, নোবেল পুরস্কার ও আন্তর্জাতিক খেলাধুলা",
+      "priority": "important",
+      "expectedMarks": "১ – ২ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "বিগত ৬ মাসের কারেন্ট অ্যাফেয়ার্স, সর্বশেষ নোবেল বিজয়ী (শান্তি ও সাহিত্য বিশেষত) এবং বিশ্বকাপ/অলিম্পিক।",
+      "weekRefs": [14, 16]
+    },
+    {
+      "id": "an-gk-12",
+      "subject": "gk",
+      "title": "মেগা প্রকল্প, সমুদ্রবন্দর, জ্বালানি ও যোগাযোগ ব্যবস্থা",
+      "priority": "important",
+      "expectedMarks": "১ নম্বর",
+      "frequency": "নিয়মিত আসে",
+      "focusNote": "পদ্মা সেতু (দৈর্ঘ্য ৬.১৫ কিমি), মেট্রোরেল, কর্ণফুলী টানেল, রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র ও পায়রা/মাতারবাড়ী বন্দর।",
+      "weekRefs": [7, 23]
+    },
+    {
+      "id": "an-gk-13",
+      "subject": "gk",
+      "title": "ক্ষুদ্র নৃগোষ্ঠী, জিআই (GI) পণ্য ও জাতীয় পুরস্কার",
+      "priority": "important",
+      "expectedMarks": "১ নম্বর",
+      "frequency": "মাঝে মাঝে আসে",
+      "focusNote": "চাকমা, মারমা, গারো, সাঁওতালদের উৎসব-অবস্থান এবং বাংলাদেশের প্রধান GI পণ্য ও একুশে/স্বাধীনতা পদক।",
+      "weekRefs": [1, 16]
+    },
+    {
+      "id": "an-gk-14",
+      "subject": "gk",
+      "title": "বিশ্ব ইতিহাস, বিশ্বযুদ্ধ, বিখ্যাত চুক্তি ও বিপ্লব",
+      "priority": "moderate",
+      "expectedMarks": "০ – ১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "১ম ও ২য় বিশ্বযুদ্ধের সময়কাল, ভার্সাই চুক্তি, ফরাসি ও রুশ বিপ্লবের মূল সাল ও স্লোগান।",
+      "weekRefs": [14]
+    },
+    {
+      "id": "an-gk-15",
+      "subject": "gk",
+      "title": "বিখ্যাত প্রণালি, সীমারেখা ও ভৌগোলিক উপনাম",
+      "priority": "moderate",
+      "expectedMarks": "০ – ১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "ম্যাকেমহন/র‍্যাডক্লিফ/ডুরান্ড লাইন, পক ও বেরিং প্রণালি এবং বিখ্যাত উপনাম (সূর্যোদয়ের দেশ, নিশীথ সূর্যের দেশ)।",
+      "weekRefs": [9, 10]
+    },
+    {
+      "id": "an-gk-16",
+      "subject": "gk",
+      "title": "পরিবেশ, জলবায়ু পরিবর্তন ও COP সম্মেলন",
+      "priority": "moderate",
+      "expectedMarks": "০ – ১ নম্বর",
+      "frequency": "মাঝে মাঝে",
+      "focusNote": "গ্রিনহাউস গ্যাস (CO₂, CH₄), ওজোন স্তর (CFC), প্যারিস চুক্তি ও সর্বশেষ COP সম্মেলন।",
+      "weekRefs": [15, 16]
+    },
+    {
+      "id": "an-gk-17",
+      "subject": "gk",
+      "title": "ইউরোপ-আমেরিকার অপ্রধান রাজবংশ ও মধ্যযুগীয় বিস্তারিত ইতিহাস",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "প্রায় আসে না",
+      "focusNote": "বাদ দিন: ফরাসি-শিল্প বিপ্লব ও বিশ্বযুদ্ধ বাদে ইউরোপীয় রাজবংশের বিস্তারিত ইতিহাস সরকারি চাকরিতে আসে না।"
+    },
+    {
+      "id": "an-gk-18",
+      "subject": "gk",
+      "title": "অপ্রচলিত ছোট দেশের অভ্যন্তরীণ রাজনীতি, প্রদেশ ও মেয়রের নাম",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "প্রায় আসে না",
+      "focusNote": "বাদ দিন: প্রতিবেশী ভারত, চীন, যুক্তরাষ্ট্র, যুক্তরাজ্য ও গুরুত্বপূর্ণ আন্তর্জাতিক সম্মেলনের বাইরে ক্ষুদ্র দেশের অভ্যন্তরীণ রাজনীতি পড়বেন না।"
+    },
+    {
+      "id": "an-gk-19",
+      "subject": "gk",
+      "title": "পদার্থ ও রসায়নের উচ্চমাধ্যমিক জটিল সমীকরণ ও গাণিতিক বিক্রিয়া",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "১১–২০তম গ্রেডে আসে না",
+      "focusNote": "বাদ দিন: কেবল দৈনন্দিন বিজ্ঞান (ভিটামিন, রোগ, যন্ত্রের কাজ, মৌলিক একক) পড়ুন; জটিল অর্গানিক কেমিস্ট্রি বা কোয়ান্টাম ফিজিক্স বাদ দিন।"
+    },
+    {
+      "id": "an-gk-20",
+      "subject": "gk",
+      "title": "প্রোগ্রামিং কোড সিনট্যাক্স ও অ্যালগরিদম (C / Java / Python কোডিং)",
+      "priority": "skip",
+      "expectedMarks": "০ নম্বর",
+      "frequency": "সাধারণ ও অফিস সহকারী পদে আসে না",
+      "focusNote": "বাদ দিন: কেবল 'Compiler vs Interpreter' ও জনপ্রিয় ভাষার নাম জানলেই যথেষ্ট; প্রোগ্রামিং কোডের আউটপুট নির্ণয় সাধারণ চাকরিতে আসে না।"
+    }
+  ]
+}
