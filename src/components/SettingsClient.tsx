@@ -154,7 +154,9 @@ function SettingsContent() {
   const completedAnalysis = Object.values(progress.analysisCompleted).filter(Boolean).length;
   const bookmarkCount = progress.bookmarks.length;
   const modelTestCount =
-    progress.modelTestAttempts.length + progress.bankTestAttempts.length;
+    progress.modelTestAttempts.length +
+    progress.bankTestAttempts.length +
+    progress.customTestAttempts.length;
 
   const handleSyncLocal = async () => {
     setSyncingLocal(true);

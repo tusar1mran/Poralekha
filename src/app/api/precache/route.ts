@@ -12,6 +12,7 @@ export async function GET() {
       "/",
       "/bank",
       "/questions",
+      "/exam",
       "/analysis",
       "/settings",
       "/login",

@@ -14,6 +14,7 @@ const VALID_ACTIONS = new Set([
   "setBankModuleStatus",
   "toggleBankChecklist",
   "saveBankTestAttempt",
+  "saveCustomTestAttempt",
   "toggleAnalysisTopic",
 ]);
 

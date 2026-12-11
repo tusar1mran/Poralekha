@@ -277,7 +277,7 @@ export function BankModelTestRunner({
         <div className="space-y-4">
           {/* Timer & Score Bar */}
           <div
-            className="sticky top-18 z-20 rounded-md border px-4 py-3 flex flex-wrap items-center justify-between gap-2 shadow-sm"
+            className="sticky top-[calc(var(--header-h,4.5rem)+0.5rem)] z-20 rounded-md border px-4 py-3 flex flex-wrap items-center justify-between gap-2 shadow-sm"
             style={{
               backgroundColor: "var(--bg-elevated)",
               borderColor: "var(--border-strong)",

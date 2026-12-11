@@ -205,6 +205,7 @@ export interface ProgressData {
   bankModules: Record<string, TopicProgressEntry>;
   bankChecklist: Record<string, boolean>;
   bankTestAttempts: BankModelTestAttempt[];
+  customTestAttempts: CustomTestAttempt[];
   analysisCompleted: Record<string, boolean>;
 }
 
@@ -362,6 +363,31 @@ export interface BankModelTestAttempt {
   percentage: number;
   takenAt: string;
   answers?: Record<string, OptionKey>;
+}
+
+export interface CustomTestSubjectResult {
+  subject: AnySubjectKey;
+  total: number;
+  correct: number;
+  wrong: number;
+}
+
+/** A self-built exam from /exam: any mix of subjects and any number of questions. */
+export interface CustomTestAttempt {
+  id: string;
+  title: string;
+  correct: number;
+  wrong: number;
+  unanswered: number;
+  negativeMark: number;
+  finalScore: number;
+  total: number;
+  percentage: number;
+  takenAt: string;
+  durationSeconds: number;
+  /** Time allowed in seconds; null when the exam had no timer. */
+  timeLimitSeconds: number | null;
+  breakdown: CustomTestSubjectResult[];
 }
 
 export interface WeekSummary {

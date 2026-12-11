@@ -16,6 +16,7 @@ import {
   ChevronDown,
   Cloud,
   CloudOff,
+  ClipboardCheck,
   CloudUpload,
   Database,
   Filter,
@@ -87,6 +88,7 @@ export function AppShell({
   const [displayOpen, setDisplayOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement | null>(null);
   const moreRef = useRef<HTMLDivElement | null>(null);
+  const headerRef = useRef<HTMLElement | null>(null);
   const displayRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
@@ -124,6 +126,18 @@ export function AppShell({
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [menuOpen, moreOpen, displayOpen]);
+
+  // Publish the sticky header height so sticky bars below it (exam timer) never hide behind it.
+  useEffect(() => {
+    const el = headerRef.current;
+    if (!el) return;
+    const publish = () =>
+      document.documentElement.style.setProperty("--header-h", `${el.offsetHeight}px`);
+    publish();
+    const observer = new ResizeObserver(publish);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   const showToast = useCallback(
     (message: string, actionLabel?: string, onAction?: () => void) => {
@@ -241,6 +255,14 @@ export function AppShell({
       active: pathname.startsWith("/questions"),
     },
     {
+      href: "/exam",
+      label: "পরীক্ষা",
+      title: "কাস্টম মডেল টেস্ট",
+      primary: true,
+      icon: ClipboardCheck,
+      active: pathname.startsWith("/exam"),
+    },
+    {
       href: "/manage",
       label: "ডাটা ও প্রম্পট",
       title: "ডাটা ও প্রম্পট",
@@ -265,6 +287,7 @@ export function AppShell({
     <AppContext.Provider value={{ settings, updateSettings, showToast }}>
       <div className="min-h-screen flex flex-col">
         <header
+          ref={headerRef}
           className="no-print sticky top-0 z-40 border-b-2"
           style={{
             backgroundColor: "var(--bg-surface)",
@@ -661,7 +684,7 @@ export function AppShell({
 
           {/* Mobile navigation bar */}
           <div
-            className="md:hidden border-t px-1 grid grid-cols-5"
+            className="md:hidden border-t px-0.5 grid grid-cols-6"
             style={{ borderColor: "var(--border-subtle)" }}
           >
             {navLinks.map((item) => {

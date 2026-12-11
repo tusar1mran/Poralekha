@@ -238,7 +238,7 @@ export function PwaManager({ showToast }: { showToast: ShowToast }) {
         <div
           role="dialog"
           aria-label="অ্যাপ ইনস্টল করুন"
-          className="no-print fixed z-40 left-3 right-3 bottom-3 sm:left-auto sm:right-5 sm:bottom-5 sm:w-96 rounded-lg border shadow-lg p-3.5 flex items-start gap-3"
+          className="no-print fixed z-40 left-3 right-3 top-[calc(var(--header-h,4.5rem)+0.5rem)] sm:left-auto sm:right-5 sm:w-96 rounded-lg border shadow-lg p-3.5 flex items-start gap-3"
           style={{
             backgroundColor: "var(--bg-elevated)",
             borderColor: "var(--border-strong)",

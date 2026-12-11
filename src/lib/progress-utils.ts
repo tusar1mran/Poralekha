@@ -1,5 +1,6 @@
 import type {
   BankModelTestAttempt,
+  CustomTestAttempt,
   ModelTestAttempt,
   ProgressData,
   TopicProgressEntry,
@@ -29,6 +30,7 @@ export const DEFAULT_PROGRESS: ProgressData = {
   bankModules: {},
   bankChecklist: {},
   bankTestAttempts: [],
+  customTestAttempts: [],
   analysisCompleted: {},
 };
 
@@ -78,6 +80,10 @@ export type ProgressPatchAction =
       attempt: BankModelTestAttempt;
     }
   | {
+      action: "saveCustomTestAttempt";
+      attempt: CustomTestAttempt;
+    }
+  | {
       action: "toggleAnalysisTopic";
       topicId: string;
       completed: boolean;
@@ -100,6 +106,7 @@ export function normalizeProgress(data?: Partial<ProgressData> | null): Progress
     bankModules: data.bankModules ?? {},
     bankChecklist: data.bankChecklist ?? {},
     bankTestAttempts: Array.isArray(data.bankTestAttempts) ? data.bankTestAttempts : [],
+    customTestAttempts: Array.isArray(data.customTestAttempts) ? data.customTestAttempts : [],
     analysisCompleted: data.analysisCompleted ?? {},
     settings: {
       ...DEFAULT_SETTINGS,
@@ -227,6 +234,16 @@ export function applyProgressPatch(
       };
     }
 
+    case "saveCustomTestAttempt": {
+      return {
+        ...progress,
+        customTestAttempts: [
+          patch.attempt,
+          ...progress.customTestAttempts.filter((a) => a.id !== patch.attempt.id).slice(0, 49),
+        ],
+      };
+    }
+
     case "toggleAnalysisTopic": {
       return {
         ...progress,
@@ -272,6 +289,7 @@ export function hasMeaningfulProgress(raw: ProgressData): boolean {
   if (p.bookmarks.length > 0) return true;
   if (p.modelTestAttempts.length > 0) return true;
   if (p.bankTestAttempts.length > 0) return true;
+  if (p.customTestAttempts.length > 0) return true;
   if (p.typingLogs.length > 0) return true;
   return false;
 }
@@ -347,6 +365,14 @@ export function mergeProgressData(cloudRaw: ProgressData, localRaw: ProgressData
     .sort((a, b) => Date.parse(b.takenAt) - Date.parse(a.takenAt))
     .slice(0, 50);
 
+  const customMap = new Map<string, CustomTestAttempt>();
+  for (const item of [...cloud.customTestAttempts, ...local.customTestAttempts]) {
+    if (!customMap.has(item.id)) customMap.set(item.id, item);
+  }
+  const customTestAttempts = Array.from(customMap.values())
+    .sort((a, b) => Date.parse(b.takenAt) - Date.parse(a.takenAt))
+    .slice(0, 50);
+
   const typingMap = new Map<string, TypingLogEntry>();
   for (const item of local.typingLogs) {
     typingMap.set(item.date, item);
@@ -374,6 +400,7 @@ export function mergeProgressData(cloudRaw: ProgressData, localRaw: ProgressData
     bankModules,
     bankChecklist,
     bankTestAttempts,
+    customTestAttempts,
     analysisCompleted,
   };
 }
