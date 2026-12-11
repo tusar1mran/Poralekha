@@ -15,6 +15,8 @@ import {
   Target,
 } from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
+import { useAuth } from "./AuthProvider";
+import { useProgress } from "./ProgressProvider";
 import { toBanglaDigits } from "@/lib/format";
 import type {
   AnalysisSubjectKey,
@@ -87,12 +89,12 @@ function PriorityIcon({ priority }: { priority: TopicPriority }) {
 
 function TopicAnalysisContent({
   data,
-  initialProgress,
 }: {
   data: TopicAnalysisData;
-  initialProgress: ProgressData;
+  initialProgress?: ProgressData;
 }) {
-  const [progress, setProgress] = useState<ProgressData>(initialProgress);
+  const { progress, dispatchProgress } = useProgress();
+  const { user } = useAuth();
   const [selectedSubject, setSelectedSubject] = useState<AnalysisSubjectKey | "all">("all");
   const [selectedPriority, setSelectedPriority] = useState<TopicPriority | "all">("all");
   const [statusFilter, setStatusFilter] = useState<"all" | "remaining" | "done">("all");
@@ -147,28 +149,13 @@ function TopicAnalysisContent({
 
   const toggleTopic = async (topicId: string) => {
     const nextCompleted = !Boolean(completedMap[topicId]);
-    setProgress((prev) => ({
-      ...prev,
-      analysisCompleted: {
-        ...(prev.analysisCompleted ?? {}),
-        [topicId]: nextCompleted,
-      },
-    }));
 
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          action: "toggleAnalysisTopic",
-          topicId,
-          completed: nextCompleted,
-        }),
+      await dispatchProgress({
+        action: "toggleAnalysisTopic",
+        topicId,
+        completed: nextCompleted,
       });
-      if (res.ok) {
-        const resData = (await res.json()) as { progress: ProgressData };
-        setProgress(resData.progress);
-      }
     } catch {
       showToast("অ্যানালাইসিস চেকমার্ক সেভ করা যায়নি।");
     }
@@ -239,7 +226,9 @@ function TopicAnalysisContent({
           <span>ড্যাশবোর্ডে ফিরুন</span>
         </Link>
         <span className="text-xs font-medium" style={{ color: "var(--text-muted)" }}>
-          চেকমার্ক স্বয়ংক্রিয়ভাবে progress.json-এ সংরক্ষণ হয়
+          {user
+            ? "চেকমার্ক স্বয়ংক্রিয়ভাবে Firebase ক্লাউডে সংরক্ষণ হয়"
+            : "চেকমার্ক স্বয়ংক্রিয়ভাবে লোকাল স্টোরেজে সংরক্ষণ হয় (লগইন করলে ক্লাউডে থাকবে)"}
         </span>
       </div>
 

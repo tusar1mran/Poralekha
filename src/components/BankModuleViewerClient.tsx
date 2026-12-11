@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -14,6 +14,7 @@ import {
   Zap,
 } from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
+import { useProgress } from "./ProgressProvider";
 import { LectureNotesRenderer, NotesTableOfContents } from "./LectureNotesRenderer";
 import {
   DEFAULT_MCQ_FILTER,
@@ -45,20 +46,23 @@ const WRITTEN_CATEGORY_LABELS: Record<BankWrittenItem["category"], string> = {
 function BankModuleViewerContent({
   module,
   allModules,
-  initialProgress,
 }: {
   module: BankModule;
   allModules: BankModuleSummary[];
-  initialProgress: ProgressData;
+  initialProgress?: ProgressData;
 }) {
-  const [progress, setProgress] = useState<ProgressData>(initialProgress);
+  const { progress, dispatchProgress } = useProgress();
   const [notesMode, setNotesMode] = useState<"full" | "revision">("full");
   const [mcqMode, setMcqMode] = useState<"guide" | "practice">(
-    initialProgress.settings.showAnswersByDefault ? "guide" : "practice"
+    progress.settings.showAnswersByDefault ? "guide" : "practice"
   );
   const [mcqFilter, setMcqFilter] = useState<McqFilterState>(DEFAULT_MCQ_FILTER);
   const [writtenCategory, setWrittenCategory] = useState<string>("all");
   const [revealedWritten, setRevealedWritten] = useState<Record<string, boolean>>({});
+
+  useEffect(() => {
+    setMcqMode(progress.settings.showAnswersByDefault ? "guide" : "practice");
+  }, [progress.settings.showAnswersByDefault]);
 
   const { showToast } = useAppShell();
 
@@ -79,40 +83,19 @@ function BankModuleViewerContent({
       completed: boolean,
       options?: { autoMarked?: boolean; manuallyUnmarked?: boolean }
     ) => {
-      setProgress((prev) => ({
-        ...prev,
-        bankModules: {
-          ...(prev.bankModules ?? {}),
-          [slug]: {
-            completed,
-            completedAt: completed ? new Date().toISOString() : undefined,
-            autoMarked: Boolean(options?.autoMarked),
-            manuallyUnmarked: Boolean(options?.manuallyUnmarked),
-          },
-        },
-      }));
-
       try {
-        const res = await fetch("/api/progress", {
-          method: "PATCH",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            action: "setBankModuleStatus",
-            slug,
-            completed,
-            autoMarked: Boolean(options?.autoMarked),
-            manuallyUnmarked: Boolean(options?.manuallyUnmarked),
-          }),
+        await dispatchProgress({
+          action: "setBankModuleStatus",
+          slug,
+          completed,
+          autoMarked: Boolean(options?.autoMarked),
+          manuallyUnmarked: Boolean(options?.manuallyUnmarked),
         });
-        if (res.ok) {
-          const data = (await res.json()) as { progress: ProgressData };
-          setProgress(data.progress);
-        }
       } catch {
         showToast("প্রগ্রেস সেভ করতে সমস্যা হয়েছে।");
       }
     },
-    [showToast]
+    [dispatchProgress, showToast]
   );
 
   const handleAutoMark = useCallback(
@@ -136,24 +119,8 @@ function BankModuleViewerContent({
   );
 
   const handleToggleBookmark = async (questionId: string) => {
-    const exists = progress.bookmarks.includes(questionId);
-    setProgress((prev) => ({
-      ...prev,
-      bookmarks: exists
-        ? prev.bookmarks.filter((id) => id !== questionId)
-        : [...prev.bookmarks, questionId],
-    }));
-
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "toggleBookmark", questionId }),
-      });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
+      await dispatchProgress({ action: "toggleBookmark", questionId });
     } catch {
       // ignore
     }

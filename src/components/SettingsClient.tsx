@@ -1,8 +1,22 @@
 "use client";
 
-import React from "react";
-import { Check, RotateCcw, Settings as SettingsIcon } from "lucide-react";
+import React, { useState } from "react";
+import {
+  Check,
+  Cloud,
+  CloudOff,
+  CloudUpload,
+  Loader2,
+  LogIn,
+  LogOut,
+  RotateCcw,
+  Settings as SettingsIcon,
+  UserPlus,
+} from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
+import { useAuth } from "./AuthProvider";
+import { useProgress } from "./ProgressProvider";
+import { toBanglaDigits } from "@/lib/format";
 import type {
   DashboardLayoutOption,
   FontFamilyOption,
@@ -122,6 +136,46 @@ const DEFAULT_RESET_SETTINGS: UserSettings = {
 
 function SettingsContent() {
   const { settings, updateSettings, showToast } = useAppShell();
+  const { user, loading: authLoading, openAuthModal, logout } = useAuth();
+  const {
+    progress,
+    syncStatus,
+    hasUnsyncedLocalProgress,
+    syncLocalProgressToCloud,
+  } = useProgress();
+  const [imgError, setImgError] = useState(false);
+  const [syncingLocal, setSyncingLocal] = useState(false);
+
+  const completedTopics = Object.values(progress.topics).filter((t) => t?.completed).length;
+  const completedWeeks = Object.values(progress.weeks).filter((w) => w?.completed).length;
+  const completedBankModules = Object.values(progress.bankModules).filter(
+    (m) => m?.completed
+  ).length;
+  const completedAnalysis = Object.values(progress.analysisCompleted).filter(Boolean).length;
+  const bookmarkCount = progress.bookmarks.length;
+  const modelTestCount =
+    progress.modelTestAttempts.length + progress.bankTestAttempts.length;
+
+  const handleSyncLocal = async () => {
+    setSyncingLocal(true);
+    try {
+      await syncLocalProgressToCloud();
+      showToast("লোকাল প্রগ্রেস Firebase ক্লাউডে সিঙ্ক হয়েছে!");
+    } catch {
+      showToast("লোকাল প্রগ্রেস সিঙ্ক করা যায়নি।");
+    } finally {
+      setSyncingLocal(false);
+    }
+  };
+
+  const handleLogout = async () => {
+    try {
+      await logout();
+      showToast("সফলভাবে লগআউট হয়েছেন।");
+    } catch {
+      showToast("লগআউট করতে সমস্যা হয়েছে।");
+    }
+  };
 
   const applyPatch = async (patch: Partial<UserSettings>) => {
     await updateSettings(patch);
@@ -138,6 +192,176 @@ function SettingsContent() {
       className="mx-auto space-y-6"
       style={{ maxWidth: "var(--reading-max-width, 58rem)" }}
     >
+      {/* Account & Firebase Cloud Sync */}
+      <section
+        className="rounded-lg border p-5 sm:p-6 space-y-4"
+        style={{
+          backgroundColor: "var(--bg-surface)",
+          borderColor: "var(--border-subtle)",
+        }}
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b pb-2" style={{ borderColor: "var(--border-subtle)" }}>
+          <h2 className="text-lg font-bold flex items-center gap-2">
+            <Cloud className="w-5 h-5" style={{ color: "var(--accent-text)" }} />
+            <span>অ্যাকাউন্ট ও ক্লাউড প্রগ্রেস সিঙ্ক (Firebase)</span>
+          </h2>
+          {user && (
+            <span
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded text-xs font-semibold"
+              style={{
+                backgroundColor:
+                  syncStatus === "error" ? "var(--highlight-bg)" : "var(--answer-bg)",
+                color:
+                  syncStatus === "error" ? "var(--highlight-text)" : "var(--answer-text)",
+              }}
+            >
+              {syncStatus === "saving" ? (
+                <Loader2 className="w-3.5 h-3.5 animate-spin" />
+              ) : syncStatus === "error" ? (
+                <CloudOff className="w-3.5 h-3.5" />
+              ) : (
+                <Cloud className="w-3.5 h-3.5" />
+              )}
+              <span>
+                {syncStatus === "saving"
+                  ? "সিঙ্ক হচ্ছে..."
+                  : syncStatus === "error"
+                  ? "সিঙ্ক সমস্যা"
+                  : "ক্লাউড সিঙ্কড"}
+              </span>
+            </span>
+          )}
+        </div>
+
+        {authLoading ? (
+          <div className="text-sm py-2" style={{ color: "var(--text-muted)" }}>
+            অ্যাকাউন্ট তথ্য লোড হচ্ছে...
+          </div>
+        ) : user ? (
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-center gap-3.5 min-w-0">
+              {user.photoURL && !imgError ? (
+                <img
+                  src={user.photoURL}
+                  alt={user.displayName || "ব্যবহারকারী"}
+                  referrerPolicy="no-referrer"
+                  onError={() => setImgError(true)}
+                  className="w-12 h-12 rounded-full object-cover border shrink-0"
+                  style={{ borderColor: "var(--border-strong)" }}
+                />
+              ) : (
+                <div
+                  className="w-12 h-12 rounded-full flex items-center justify-center text-lg font-bold text-white shrink-0"
+                  style={{ backgroundColor: "var(--accent)" }}
+                >
+                  {(user.displayName || user.email || "U").slice(0, 1).toUpperCase()}
+                </div>
+              )}
+              <div className="min-w-0">
+                <div className="font-bold text-base truncate">
+                  {user.displayName || "পড়ালেখা শিক্ষার্থী"}
+                </div>
+                <div className="text-xs truncate" style={{ color: "var(--text-muted)" }}>
+                  {user.email}
+                </div>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              {hasUnsyncedLocalProgress && (
+                <button
+                  type="button"
+                  disabled={syncingLocal}
+                  onClick={handleSyncLocal}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs font-semibold text-white cursor-pointer disabled:opacity-60"
+                  style={{ backgroundColor: "var(--accent)" }}
+                >
+                  {syncingLocal ? (
+                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                  ) : (
+                    <CloudUpload className="w-3.5 h-3.5" />
+                  )}
+                  <span>লোকাল প্রগ্রেস ক্লাউডে সিঙ্ক করুন</span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={handleLogout}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md border text-xs font-semibold cursor-pointer"
+                style={{
+                  backgroundColor: "var(--highlight-bg)",
+                  borderColor: "var(--highlight-border)",
+                  color: "var(--highlight-text)",
+                }}
+              >
+                <LogOut className="w-3.5 h-3.5" />
+                <span>লগআউট</span>
+              </button>
+            </div>
+          </div>
+        ) : (
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="font-bold text-sm">আপনি বর্তমানে গেস্ট মোডে আছেন</div>
+              <p className="text-xs" style={{ color: "var(--text-secondary)" }}>
+                আপনার সাপ্তাহিক টপিক, ব্যাংক মডিউল, মডেল টেস্ট ও সেটিংস ক্লাউডে সংরক্ষণ করতে Google
+                বা ইমেইল দিয়ে লগইন করুন।
+              </p>
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={() => openAuthModal("login")}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs font-semibold text-white cursor-pointer"
+                style={{ backgroundColor: "var(--accent)" }}
+              >
+                <LogIn className="w-3.5 h-3.5" />
+                <span>লগইন করুন</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => openAuthModal("signup")}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md border text-xs font-semibold cursor-pointer"
+                style={{
+                  backgroundColor: "var(--bg-surface-alt)",
+                  borderColor: "var(--border-subtle)",
+                }}
+              >
+                <UserPlus className="w-3.5 h-3.5" />
+                <span>নতুন অ্যাকাউন্ট</span>
+              </button>
+            </div>
+          </div>
+        )}
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-1">
+          {[
+            { label: "সাপ্তাহিক টপিক", value: completedTopics },
+            { label: "সম্পন্ন সপ্তাহ", value: completedWeeks },
+            { label: "ব্যাংক মডিউল", value: completedBankModules },
+            { label: "অ্যানালাইসিস", value: completedAnalysis },
+            { label: "বুকমার্ক", value: bookmarkCount },
+            { label: "মডেল টেস্ট", value: modelTestCount },
+          ].map((item) => (
+            <div
+              key={item.label}
+              className="rounded-md border px-3 py-2 text-center"
+              style={{
+                backgroundColor: "var(--bg-surface-alt)",
+                borderColor: "var(--border-subtle)",
+              }}
+            >
+              <div className="text-base font-bold" style={{ color: "var(--accent-text)" }}>
+                {toBanglaDigits(item.value)}
+              </div>
+              <div className="text-[11px]" style={{ color: "var(--text-muted)" }}>
+                {item.label}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Header */}
       <div
         className="rounded-lg border p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
@@ -152,8 +376,9 @@ function SettingsContent() {
             <span>পড়ার সেটিংস (থিম, ফন্ট, সাইজ ও লেআউট)</span>
           </h1>
           <p className="text-sm mt-1" style={{ color: "var(--text-secondary)" }}>
-            যেকোনো পরিবর্তন সাথে সাথেই পুরো অ্যাপে কার্যকর হবে এবং{" "}
-            <code>data/progress.json</code> ফাইলে সংরক্ষিত থাকবে।
+            {user
+              ? "যেকোনো পরিবর্তন সাথে সাথেই পুরো অ্যাপে কার্যকর হবে এবং আপনার Firebase ক্লাউড অ্যাকাউন্টে সিঙ্ক হবে।"
+              : "যেকোনো পরিবর্তন সাথে সাথেই পুরো অ্যাপে কার্যকর হবে এবং লোকাল স্টোরেজে সংরক্ষিত থাকবে; লগইন করলে ক্লাউডে সিঙ্ক হবে।"}
           </p>
         </div>
 

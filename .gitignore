@@ -29,3 +29,6 @@ next-env.d.ts
 # local tool state & backups
 .claude/
 data/_backup-*
+
+.vercel
+.env*

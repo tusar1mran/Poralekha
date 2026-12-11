@@ -6,7 +6,12 @@ import {
   Noto_Serif_Bengali,
   Tiro_Bangla,
 } from "next/font/google";
+import { AuthModal } from "@/components/AuthModal";
+import { AuthProvider } from "@/components/AuthProvider";
+import { ProgressProvider } from "@/components/ProgressProvider";
 import { getProgress } from "@/lib/data-store";
+import { DEFAULT_PROGRESS } from "@/lib/progress-utils";
+import type { ProgressData } from "@/lib/types";
 import "./globals.css";
 
 const notoSerifBengali = Noto_Serif_Bengali({
@@ -55,17 +60,18 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  let theme = "light";
-  let fontSize = "md";
-  let fontFamily = "noto-serif";
-  let layoutWidth = "comfortable";
+  let initialProgress: ProgressData = DEFAULT_PROGRESS;
+  let theme = DEFAULT_PROGRESS.settings.theme;
+  let fontSize = DEFAULT_PROGRESS.settings.fontSize;
+  let fontFamily = DEFAULT_PROGRESS.settings.fontFamily;
+  let layoutWidth = DEFAULT_PROGRESS.settings.layoutWidth;
 
   try {
-    const progress = await getProgress();
-    theme = progress.settings.theme ?? theme;
-    fontSize = progress.settings.fontSize ?? fontSize;
-    fontFamily = progress.settings.fontFamily ?? fontFamily;
-    layoutWidth = progress.settings.layoutWidth ?? layoutWidth;
+    initialProgress = await getProgress();
+    theme = initialProgress.settings.theme ?? theme;
+    fontSize = initialProgress.settings.fontSize ?? fontSize;
+    fontFamily = initialProgress.settings.fontFamily ?? fontFamily;
+    layoutWidth = initialProgress.settings.layoutWidth ?? layoutWidth;
   } catch {
     // fallback to defaults
   }
@@ -80,7 +86,14 @@ export default async function RootLayout({
       className={`${notoSerifBengali.variable} ${tiroBangla.variable} ${notoSansBengali.variable} ${anekBangla.variable} ${inter.variable}`}
       suppressHydrationWarning
     >
-      <body className="min-h-screen antialiased">{children}</body>
+      <body className="min-h-screen antialiased">
+        <AuthProvider>
+          <ProgressProvider initialGuestProgress={initialProgress}>
+            {children}
+            <AuthModal />
+          </ProgressProvider>
+        </AuthProvider>
+      </body>
     </html>
   );
 }

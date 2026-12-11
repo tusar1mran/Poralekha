@@ -3,6 +3,8 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Award, CheckCircle2, Clock, Play, RotateCcw, XCircle } from "lucide-react";
 import { useAppShell } from "./AppShell";
+import { useAuth } from "./AuthProvider";
+import { useProgress } from "./ProgressProvider";
 import { QuestionCard } from "./QuestionCard";
 import { getSubjectLabel, toBanglaDigits } from "@/lib/format";
 import type {
@@ -33,6 +35,8 @@ export function BankModelTestRunner({
   onAttemptSaved: (attempt: BankModelTestAttempt) => void;
 }) {
   const { settings } = useAppShell();
+  const { user } = useAuth();
+  const { dispatchProgress } = useProgress();
   const [viewMode, setViewMode] = useState<"study" | "exam">("study");
   const [examStarted, setExamStarted] = useState(false);
   const [examSubmitted, setExamSubmitted] = useState(false);
@@ -116,11 +120,7 @@ export function BankModelTestRunner({
 
     setExamSubmitted(true);
     try {
-      await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "saveBankTestAttempt", attempt }),
-      });
+      await dispatchProgress({ action: "saveBankTestAttempt", attempt });
       onAttemptSaved(attempt);
     } catch {
       // keep result visible even if persistence fails
@@ -345,7 +345,9 @@ export function BankModelTestRunner({
                       : " • নেগেটিভ মার্ক বন্ধ ছিল"}
                   </div>
                   <div className="text-xs opacity-80">
-                    ফলাফল progress.json-এ সংরক্ষিত হয়েছে।
+                    {user
+                      ? "ফলাফল আপনার Firebase অ্যাকাউন্টে সংরক্ষিত হয়েছে।"
+                      : "ফলাফল লোকাল স্টোরেজে সংরক্ষিত হয়েছে — লগইন করলে ক্লাউডে সেভ থাকবে।"}
                   </div>
                 </div>
               </div>

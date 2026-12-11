@@ -1,0 +1,6 @@
+.env*
+.claude/
+data/_backup-*
+data/progress.json
+gemini-code-*.json
+New Text Document.txt

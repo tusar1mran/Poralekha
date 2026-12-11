@@ -1,28 +1,33 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, BarChart3, CheckCircle2, Circle } from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
+import { useProgress } from "./ProgressProvider";
 import { toBanglaDigits } from "@/lib/format";
 import type { ProgressData, StudyPlan, WeekSummary } from "@/lib/types";
 
 function DashboardContent({
   studyPlan,
   weekSummaries,
-  initialProgress,
 }: {
   studyPlan: StudyPlan;
   weekSummaries: WeekSummary[];
-  initialProgress: ProgressData;
+  initialProgress?: ProgressData;
 }) {
-  const [progress, setProgress] = useState<ProgressData>(initialProgress);
+  const { progress, dispatchProgress } = useProgress();
   const { settings, showToast } = useAppShell();
 
   const todayKey = new Date().toISOString().slice(0, 10);
   const todayTyping = progress.typingLogs.find((l) => l.date === todayKey);
   const [bnWpm, setBnWpm] = useState<string>(todayTyping?.banglaWpm ? String(todayTyping.banglaWpm) : "");
   const [enWpm, setEnWpm] = useState<string>(todayTyping?.englishWpm ? String(todayTyping.englishWpm) : "");
+
+  useEffect(() => {
+    setBnWpm(todayTyping?.banglaWpm ? String(todayTyping.banglaWpm) : "");
+    setEnWpm(todayTyping?.englishWpm ? String(todayTyping.englishWpm) : "");
+  }, [todayTyping?.banglaWpm, todayTyping?.englishWpm]);
 
   const summaryMap = useMemo(() => {
     const m = new Map<number, WeekSummary>();
@@ -72,34 +77,15 @@ function DashboardContent({
   const toggleTopic = async (topicKey: string) => {
     const current = Boolean(progress.topics[topicKey]?.completed);
     const nextCompleted = !current;
-    const nextEntry = {
-      completed: nextCompleted,
-      completedAt: nextCompleted ? new Date().toISOString() : undefined,
-      autoMarked: false,
-      manuallyUnmarked: !nextCompleted,
-    };
-
-    setProgress((prev) => ({
-      ...prev,
-      topics: { ...prev.topics, [topicKey]: nextEntry },
-    }));
 
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          action: "setTopicStatus",
-          topicKey,
-          completed: nextCompleted,
-          autoMarked: false,
-          manuallyUnmarked: !nextCompleted,
-        }),
+      await dispatchProgress({
+        action: "setTopicStatus",
+        topicKey,
+        completed: nextCompleted,
+        autoMarked: false,
+        manuallyUnmarked: !nextCompleted,
       });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
     } catch {
       showToast("প্রগ্রেস সেভ করতে সমস্যা হয়েছে।");
     }
@@ -109,31 +95,12 @@ function DashboardContent({
     const current = Boolean(progress.weeks[String(weekNumber)]?.completed);
     const nextCompleted = !current;
 
-    setProgress((prev) => ({
-      ...prev,
-      weeks: {
-        ...prev.weeks,
-        [String(weekNumber)]: {
-          completed: nextCompleted,
-          completedAt: nextCompleted ? new Date().toISOString() : undefined,
-        },
-      },
-    }));
-
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          action: "setWeekStatus",
-          week: weekNumber,
-          completed: nextCompleted,
-        }),
+      await dispatchProgress({
+        action: "setWeekStatus",
+        week: weekNumber,
+        completed: nextCompleted,
       });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
     } catch {
       showToast("সপ্তাহের স্ট্যাটাস সেভ করা যায়নি।");
     }
@@ -148,22 +115,9 @@ function DashboardContent({
       englishWpm: enWpm ? Number(enWpm) : undefined,
     };
 
-    setProgress((prev) => {
-      const others = prev.typingLogs.filter((l) => l.date !== todayKey);
-      return { ...prev, typingLogs: [entry, ...others] };
-    });
-
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "logTyping", entry }),
-      });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-        showToast("আজকের টাইপিং অনুশীলন সেভ হয়েছে!");
-      }
+      await dispatchProgress({ action: "logTyping", entry });
+      showToast("আজকের টাইপিং অনুশীলন সেভ হয়েছে!");
     } catch {
       showToast("টাইপিং লগ সেভ করা যায়নি।");
     }

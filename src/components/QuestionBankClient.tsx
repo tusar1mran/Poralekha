@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { Bookmark, Filter, Plus, RotateCcw, Search } from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
+import { useProgress } from "./ProgressProvider";
 import { QuestionCard } from "./QuestionCard";
 import { QuestionEditorModal } from "./QuestionEditorModal";
 import { toBanglaDigits, toEnglishDigits } from "@/lib/format";
@@ -11,14 +12,13 @@ import type { FilterFacets, MCQQuestion, ProgressData, SubjectKey } from "@/lib/
 function QuestionBankContent({
   initialQuestions,
   initialFacets,
-  initialProgress,
 }: {
   initialQuestions: MCQQuestion[];
   initialFacets: FilterFacets;
-  initialProgress: ProgressData;
+  initialProgress?: ProgressData;
 }) {
   const [questions, setQuestions] = useState<MCQQuestion[]>(initialQuestions);
-  const [progress, setProgress] = useState<ProgressData>(initialProgress);
+  const { progress, dispatchProgress } = useProgress();
 
   // Filters
   const [searchText, setSearchText] = useState("");
@@ -31,9 +31,13 @@ function QuestionBankContent({
   const [bookmarkedOnly, setBookmarkedOnly] = useState(false);
   const [includeModelTest, setIncludeModelTest] = useState(true);
   const [mode, setMode] = useState<"guide" | "practice">(
-    initialProgress.settings.showAnswersByDefault ? "guide" : "practice"
+    progress.settings.showAnswersByDefault ? "guide" : "practice"
   );
   const [visibleCount, setVisibleCount] = useState(40);
+
+  useEffect(() => {
+    setMode(progress.settings.showAnswersByDefault ? "guide" : "practice");
+  }, [progress.settings.showAnswersByDefault]);
 
   // Modal state
   const [editorOpen, setEditorOpen] = useState(false);
@@ -144,23 +148,8 @@ function QuestionBankContent({
   };
 
   const handleToggleBookmark = async (questionId: string) => {
-    const exists = progress.bookmarks.includes(questionId);
-    setProgress((prev) => ({
-      ...prev,
-      bookmarks: exists
-        ? prev.bookmarks.filter((id) => id !== questionId)
-        : [...prev.bookmarks, questionId],
-    }));
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "toggleBookmark", questionId }),
-      });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
+      await dispatchProgress({ action: "toggleBookmark", questionId });
     } catch {
       // ignore
     }

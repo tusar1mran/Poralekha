@@ -3,6 +3,8 @@
 import React, { useEffect, useState } from "react";
 import { Award, Clock, Play, RotateCcw, CheckCircle2, XCircle } from "lucide-react";
 import { useAppShell } from "./AppShell";
+import { useAuth } from "./AuthProvider";
+import { useProgress } from "./ProgressProvider";
 import { QuestionCard } from "./QuestionCard";
 import { getSubjectLabel, toBanglaDigits } from "@/lib/format";
 import type { MCQQuestion, ModelTest, ModelTestAttempt, OptionKey } from "@/lib/types";
@@ -29,6 +31,8 @@ export function ModelTestRunner({
   onAttemptSaved: (attempt: ModelTestAttempt) => void;
 }) {
   const { settings } = useAppShell();
+  const { user } = useAuth();
+  const { dispatchProgress } = useProgress();
   const [viewMode, setViewMode] = useState<"study" | "exam">("study");
   const [examStarted, setExamStarted] = useState(false);
   const [examSubmitted, setExamSubmitted] = useState(false);
@@ -87,11 +91,7 @@ export function ModelTestRunner({
     };
     setExamSubmitted(true);
     try {
-      await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "saveModelTestAttempt", attempt }),
-      });
+      await dispatchProgress({ action: "saveModelTestAttempt", attempt });
       onAttemptSaved(attempt);
     } catch {
       // ignore
@@ -274,7 +274,11 @@ export function ModelTestRunner({
                     questions.length -
                       questions.filter((q) => answers[q.id] === q.correctAnswer).length
                   )}
-                  টি (রেজাল্ট progress.json-এ সংরক্ষণ করা হয়েছে)
+                  টি (
+                  {user
+                    ? "ফলাফল আপনার Firebase অ্যাকাউন্টে সংরক্ষিত হয়েছে"
+                    : "রেজাল্ট লোকাল স্টোরেজে সংরক্ষিত হয়েছে — লগইন করলে ক্লাউডে সেভ থাকবে"}
+                  )
                 </div>
               </div>
             </div>

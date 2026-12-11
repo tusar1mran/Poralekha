@@ -9,6 +9,12 @@
       "completed": true
     }
   ],
+  "bankModules": {},
+  "bankChecklist": {},
+  "bankTestAttempts": [],
+  "analysisCompleted": {
+    "an-bn-1": false
+  },
   "settings": {
     "theme": "light",
     "fontSize": "md",
@@ -18,8 +24,5 @@
     "optionColumns": 1,
     "showAnswersByDefault": false,
     "autoMarkAsRead": false
-  },
-  "bankModules": {},
-  "bankChecklist": {},
-  "bankTestAttempts": []
+  }
 }

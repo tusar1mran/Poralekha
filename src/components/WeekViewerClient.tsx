@@ -16,6 +16,7 @@ import {
   Zap,
 } from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
+import { useProgress } from "./ProgressProvider";
 import { LectureNotesRenderer, NotesTableOfContents } from "./LectureNotesRenderer";
 import {
   DEFAULT_MCQ_FILTER,
@@ -43,23 +44,26 @@ import type {
 
 function WeekViewerContent({
   initialWeek,
-  initialProgress,
   studyPlan,
   promptTemplate,
 }: {
   initialWeek: WeekData;
-  initialProgress: ProgressData;
+  initialProgress?: ProgressData;
   studyPlan: StudyPlan;
   promptTemplate: PromptTemplateData;
 }) {
+  const { progress, dispatchProgress } = useProgress();
   const [weekData, setWeekData] = useState<WeekData>(initialWeek);
-  const [progress, setProgress] = useState<ProgressData>(initialProgress);
   const [activeTab, setActiveTab] = useState<string>(
     initialWeek.sections[0]?.key ?? "modelTest"
   );
   const [questionMode, setQuestionMode] = useState<"guide" | "practice">(
-    initialProgress.settings.showAnswersByDefault ? "guide" : "practice"
+    progress.settings.showAnswersByDefault ? "guide" : "practice"
   );
+
+  useEffect(() => {
+    setQuestionMode(progress.settings.showAnswersByDefault ? "guide" : "practice");
+  }, [progress.settings.showAnswersByDefault]);
 
   const [notesMode, setNotesMode] = useState<"full" | "revision">("full");
   const [mcqFilter, setMcqFilter] = useState<McqFilterState>(DEFAULT_MCQ_FILTER);
@@ -93,40 +97,19 @@ function WeekViewerContent({
       completed: boolean,
       options?: { autoMarked?: boolean; manuallyUnmarked?: boolean }
     ) => {
-      setProgress((prev) => ({
-        ...prev,
-        topics: {
-          ...prev.topics,
-          [topicKey]: {
-            completed,
-            completedAt: completed ? new Date().toISOString() : undefined,
-            autoMarked: Boolean(options?.autoMarked),
-            manuallyUnmarked: Boolean(options?.manuallyUnmarked),
-          },
-        },
-      }));
-
       try {
-        const res = await fetch("/api/progress", {
-          method: "PATCH",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            action: "setTopicStatus",
-            topicKey,
-            completed,
-            autoMarked: Boolean(options?.autoMarked),
-            manuallyUnmarked: Boolean(options?.manuallyUnmarked),
-          }),
+        await dispatchProgress({
+          action: "setTopicStatus",
+          topicKey,
+          completed,
+          autoMarked: Boolean(options?.autoMarked),
+          manuallyUnmarked: Boolean(options?.manuallyUnmarked),
         });
-        if (res.ok) {
-          const data = (await res.json()) as { progress: ProgressData };
-          setProgress(data.progress);
-        }
       } catch {
         showToast("প্রগ্রেস সেভ করতে সমস্যা হয়েছে।");
       }
     },
-    [showToast]
+    [dispatchProgress, showToast]
   );
 
   const handleAutoMark = useCallback(
@@ -150,24 +133,8 @@ function WeekViewerContent({
   );
 
   const handleToggleBookmark = async (questionId: string) => {
-    const exists = progress.bookmarks.includes(questionId);
-    setProgress((prev) => ({
-      ...prev,
-      bookmarks: exists
-        ? prev.bookmarks.filter((id) => id !== questionId)
-        : [...prev.bookmarks, questionId],
-    }));
-
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "toggleBookmark", questionId }),
-      });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
+      await dispatchProgress({ action: "toggleBookmark", questionId });
     } catch {
       // ignore
     }
@@ -273,11 +240,7 @@ function WeekViewerContent({
     }
   };
 
-  const handleAttemptSaved = (attempt: ModelTestAttempt) => {
-    setProgress((prev) => ({
-      ...prev,
-      modelTestAttempts: [attempt, ...prev.modelTestAttempts],
-    }));
+  const handleAttemptSaved = (_attempt: ModelTestAttempt) => {
     showToast("মডেল টেস্টের রেজাল্ট সেভ হয়েছে!");
   };
 

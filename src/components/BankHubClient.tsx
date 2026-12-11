@@ -21,6 +21,8 @@ import {
   Timer,
 } from "lucide-react";
 import { AppShell, useAppShell } from "./AppShell";
+import { useAuth } from "./AuthProvider";
+import { useProgress } from "./ProgressProvider";
 import { BankModelTestRunner } from "./BankModelTestRunner";
 import { QuestionCard } from "./QuestionCard";
 import { getSubjectLabel, toBanglaDigits } from "@/lib/format";
@@ -72,15 +74,15 @@ function BankHubContent({
   modules,
   modelTests,
   allQuestions,
-  initialProgress,
 }: {
   overview: BankOverviewData;
   modules: BankModuleSummary[];
   modelTests: BankModelTest[];
   allQuestions: BankMCQQuestion[];
-  initialProgress: ProgressData;
+  initialProgress?: ProgressData;
 }) {
-  const [progress, setProgress] = useState<ProgressData>(initialProgress);
+  const { progress, dispatchProgress } = useProgress();
+  const { user } = useAuth();
   const [activeTab, setActiveTab] = useState<BankHubTab>("modules");
   const [selectedPatternId, setSelectedPatternId] = useState<string>(
     overview.examPatterns[0]?.id ?? "bb-ad"
@@ -94,7 +96,7 @@ function BankHubContent({
   const [selectedSubject, setSelectedSubject] = useState<string>("");
   const [bookmarkedOnly, setBookmarkedOnly] = useState(false);
   const [qMode, setQMode] = useState<"guide" | "practice">(
-    initialProgress.settings.showAnswersByDefault ? "guide" : "practice"
+    progress.settings.showAnswersByDefault ? "guide" : "practice"
   );
   const [visibleCount, setVisibleCount] = useState(30);
 
@@ -103,6 +105,10 @@ function BankHubContent({
   const [glossaryCategory, setGlossaryCategory] = useState("");
 
   const { settings, showToast } = useAppShell();
+
+  React.useEffect(() => {
+    setQMode(progress.settings.showAnswersByDefault ? "guide" : "practice");
+  }, [progress.settings.showAnswersByDefault]);
 
   const moduleStats = useMemo(() => {
     const total = modules.length;
@@ -117,58 +123,23 @@ function BankHubContent({
   const toggleModuleComplete = async (slug: string) => {
     const current = Boolean(progress.bankModules?.[slug]?.completed);
     const nextCompleted = !current;
-    setProgress((prev) => ({
-      ...prev,
-      bankModules: {
-        ...(prev.bankModules ?? {}),
-        [slug]: {
-          completed: nextCompleted,
-          completedAt: nextCompleted ? new Date().toISOString() : undefined,
-          autoMarked: false,
-          manuallyUnmarked: !nextCompleted,
-        },
-      },
-    }));
 
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          action: "setBankModuleStatus",
-          slug,
-          completed: nextCompleted,
-          autoMarked: false,
-          manuallyUnmarked: !nextCompleted,
-        }),
+      await dispatchProgress({
+        action: "setBankModuleStatus",
+        slug,
+        completed: nextCompleted,
+        autoMarked: false,
+        manuallyUnmarked: !nextCompleted,
       });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
     } catch {
       showToast("ব্যাংক মডিউল প্রগ্রেস সেভ করা যায়নি।");
     }
   };
 
   const handleToggleBookmark = async (questionId: string) => {
-    const exists = progress.bookmarks.includes(questionId);
-    setProgress((prev) => ({
-      ...prev,
-      bookmarks: exists
-        ? prev.bookmarks.filter((id) => id !== questionId)
-        : [...prev.bookmarks, questionId],
-    }));
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "toggleBookmark", questionId }),
-      });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
+      await dispatchProgress({ action: "toggleBookmark", questionId });
     } catch {
       // ignore
     }
@@ -177,38 +148,19 @@ function BankHubContent({
   const handleToggleChecklist = async (itemId: string) => {
     const current = Boolean(progress.bankChecklist?.[itemId]);
     const nextCompleted = !current;
-    setProgress((prev) => ({
-      ...prev,
-      bankChecklist: {
-        ...(prev.bankChecklist ?? {}),
-        [itemId]: nextCompleted,
-      },
-    }));
 
     try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          action: "toggleBankChecklist",
-          itemId,
-          completed: nextCompleted,
-        }),
+      await dispatchProgress({
+        action: "toggleBankChecklist",
+        itemId,
+        completed: nextCompleted,
       });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        setProgress(data.progress);
-      }
     } catch {
       showToast("চেকলিস্ট আপডেট সেভ করা যায়নি।");
     }
   };
 
-  const handleAttemptSaved = (attempt: BankModelTestAttempt) => {
-    setProgress((prev) => ({
-      ...prev,
-      bankTestAttempts: [attempt, ...(prev.bankTestAttempts ?? []).slice(0, 49)],
-    }));
+  const handleAttemptSaved = (_attempt: BankModelTestAttempt) => {
     showToast("ব্যাংক মডেল টেস্টের রেজাল্ট সেভ হয়েছে!");
   };
 
@@ -1089,7 +1041,9 @@ function BankHubContent({
                   লিখিত ও ভাইভা প্রস্তুতি চেকলিস্ট
                 </h2>
                 <p className="text-sm" style={{ color: "var(--text-secondary)" }}>
-                  প্রতিটি ধাপ সম্পন্ন হলে টিক দিয়ে রাখুন (অটোমেটিক progress.json-এ সেভ হয়)।
+                  {user
+                    ? "প্রতিটি ধাপ সম্পন্ন হলে টিক দিয়ে রাখুন (অটোমেটিক Firebase ক্লাউডে সেভ হয়)।"
+                    : "প্রতিটি ধাপ সম্পন্ন হলে টিক দিয়ে রাখুন (অটোমেটিক লোকাল স্টোরেজে সেভ হয় — লগইন করলে ক্লাউডে থাকবে)।"}
                 </p>
               </div>
               <span className="text-sm font-bold" style={{ color: "var(--accent-text)" }}>

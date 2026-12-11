@@ -9,10 +9,10 @@ import type {
   StudyPlan,
   SubjectKey,
   TopicAnalysisData,
-  UserSettings,
   WeekData,
   WeekSummary,
 } from "./types";
+import { DEFAULT_PROGRESS, normalizeProgress } from "./progress-utils";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 const WEEKS_DIR = path.join(DATA_DIR, "weeks");
@@ -313,45 +313,10 @@ export async function getAllQuestions(includeModelTest = true): Promise<Aggregat
   };
 }
 
-const DEFAULT_SETTINGS: UserSettings = {
-  theme: "light",
-  fontSize: "md",
-  fontFamily: "noto-serif",
-  layoutWidth: "comfortable",
-  dashboardLayout: "grid",
-  optionColumns: 2,
-  showAnswersByDefault: true,
-  autoMarkAsRead: true,
-};
-
-const DEFAULT_PROGRESS: ProgressData = {
-  topics: {},
-  weeks: {},
-  bookmarks: [],
-  modelTestAttempts: [],
-  typingLogs: [],
-  settings: DEFAULT_SETTINGS,
-  bankModules: {},
-  bankChecklist: {},
-  bankTestAttempts: [],
-  analysisCompleted: {},
-};
-
 export async function getProgress(): Promise<ProgressData> {
   try {
     const data = await readJsonFile<ProgressData>(PROGRESS_PATH);
-    return {
-      ...DEFAULT_PROGRESS,
-      ...data,
-      bankModules: data.bankModules ?? {},
-      bankChecklist: data.bankChecklist ?? {},
-      bankTestAttempts: data.bankTestAttempts ?? [],
-      analysisCompleted: data.analysisCompleted ?? {},
-      settings: {
-        ...DEFAULT_SETTINGS,
-        ...(data.settings ?? {}),
-      },
-    };
+    return normalizeProgress(data);
   } catch {
     return DEFAULT_PROGRESS;
   }

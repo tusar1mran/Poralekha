@@ -1,21 +1,41 @@
 "use client";
 
-import React, { createContext, useCallback, useContext, useEffect, useState } from "react";
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookOpen,
   Check,
+  ChevronDown,
+  Cloud,
+  CloudOff,
+  CloudUpload,
   Database,
   Filter,
   Landmark,
+  Loader2,
+  LogIn,
+  LogOut,
+  MoreHorizontal,
   Moon,
   Settings,
+  SlidersHorizontal,
   Sun,
   Type,
   X,
 } from "lucide-react";
-import type { ProgressData, UserSettings } from "@/lib/types";
+import { useAuth } from "./AuthProvider";
+import { useProgress } from "./ProgressProvider";
+import { toBanglaDigits } from "@/lib/format";
+import { DEFAULT_SETTINGS } from "@/lib/progress-utils";
+import type { UserSettings } from "@/lib/types";
 
 interface ToastItem {
   id: string;
@@ -30,17 +50,6 @@ interface AppContextValue {
   showToast: (message: string, actionLabel?: string, onAction?: () => void) => void;
 }
 
-const DEFAULT_SETTINGS: UserSettings = {
-  theme: "light",
-  fontSize: "md",
-  fontFamily: "noto-serif",
-  layoutWidth: "comfortable",
-  dashboardLayout: "grid",
-  optionColumns: 2,
-  showAnswersByDefault: true,
-  autoMarkAsRead: true,
-};
-
 const AppContext = createContext<AppContextValue>({
   settings: DEFAULT_SETTINGS,
   updateSettings: async () => {},
@@ -53,37 +62,67 @@ export function useAppShell() {
 
 export function AppShell({
   children,
-  initialSettings,
 }: {
   children: React.ReactNode;
   initialSettings?: UserSettings;
 }) {
   const pathname = usePathname();
-  const [settings, setSettings] = useState<UserSettings>(initialSettings ?? DEFAULT_SETTINGS);
+  const { user, loading: authLoading, openAuthModal, logout } = useAuth();
+  const {
+    progress,
+    syncStatus,
+    hasUnsyncedLocalProgress,
+    dispatchProgress,
+    syncLocalProgressToCloud,
+    dismissLocalSyncPrompt,
+  } = useProgress();
+
+  const settings = progress.settings;
   const [toasts, setToasts] = useState<ToastItem[]>([]);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [imgError, setImgError] = useState(false);
+  const [syncingLocal, setSyncingLocal] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const [displayOpen, setDisplayOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement | null>(null);
+  const moreRef = useRef<HTMLDivElement | null>(null);
+  const displayRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    if (initialSettings) {
-      setSettings(initialSettings);
-      return;
-    }
-    fetch("/api/progress", { cache: "no-store" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: { progress?: ProgressData } | null) => {
-        if (data?.progress?.settings) {
-          setSettings(data.progress.settings);
-        }
-      })
-      .catch(() => undefined);
-  }, [initialSettings]);
+    setImgError(false);
+    setMenuOpen(false);
+  }, [user?.uid, user?.photoURL]);
 
+  // Close every header dropdown when navigating to another page.
   useEffect(() => {
-    const html = document.documentElement;
-    html.setAttribute("data-theme", settings.theme);
-    html.setAttribute("data-font-size", settings.fontSize);
-    html.setAttribute("data-font", settings.fontFamily || "noto-serif");
-    html.setAttribute("data-layout", settings.layoutWidth || "comfortable");
-  }, [settings.theme, settings.fontSize, settings.fontFamily, settings.layoutWidth]);
+    setMenuOpen(false);
+    setMoreOpen(false);
+    setDisplayOpen(false);
+  }, [pathname]);
+
+  // One outside-click / Escape handler for the account, "more" and display dropdowns.
+  useEffect(() => {
+    if (!menuOpen && !moreOpen && !displayOpen) return;
+    const onPointerDown = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (menuRef.current && !menuRef.current.contains(target)) setMenuOpen(false);
+      if (moreRef.current && !moreRef.current.contains(target)) setMoreOpen(false);
+      if (displayRef.current && !displayRef.current.contains(target)) setDisplayOpen(false);
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setMenuOpen(false);
+        setMoreOpen(false);
+        setDisplayOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [menuOpen, moreOpen, displayOpen]);
 
   const showToast = useCallback(
     (message: string, actionLabel?: string, onAction?: () => void) => {
@@ -96,24 +135,39 @@ export function AppShell({
     []
   );
 
-  const updateSettings = useCallback(async (patch: Partial<UserSettings>) => {
-    setSettings((prev) => ({ ...prev, ...patch }));
-    try {
-      const res = await fetch("/api/progress", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "updateSettings", settings: patch }),
-      });
-      if (res.ok) {
-        const data = (await res.json()) as { progress: ProgressData };
-        if (data.progress?.settings) {
-          setSettings(data.progress.settings);
-        }
+  const updateSettings = useCallback(
+    async (patch: Partial<UserSettings>) => {
+      try {
+        await dispatchProgress({ action: "updateSettings", settings: patch });
+      } catch {
+        // optimistic update remains in UI
       }
+    },
+    [dispatchProgress]
+  );
+
+  const handleSyncLocalToCloud = async () => {
+    setSyncingLocal(true);
+    try {
+      await syncLocalProgressToCloud();
+      setMenuOpen(false);
+      showToast("লোকাল প্রগ্রেস আপনার ক্লাউড অ্যাকাউন্টে সিঙ্ক হয়েছে!");
     } catch {
-      // keep optimistic UI update
+      showToast("লোকাল প্রগ্রেস সিঙ্ক করা যায়নি। আবার চেষ্টা করুন।");
+    } finally {
+      setSyncingLocal(false);
     }
-  }, []);
+  };
+
+  const handleLogout = async () => {
+    setMenuOpen(false);
+    try {
+      await logout();
+      showToast("সফলভাবে লগআউট হয়েছেন।");
+    } catch {
+      showToast("লগআউট করতে সমস্যা হয়েছে।");
+    }
+  };
 
   const cycleTheme = () => {
     const order: UserSettings["theme"][] = ["light", "sepia", "dark"];
@@ -138,10 +192,29 @@ export function AppShell({
       ? "A+"
       : "A++";
 
+  const completedTopicCount = Object.values(progress.topics).filter((t) => t?.completed).length;
+  const completedBankCount = Object.values(progress.bankModules).filter(
+    (m) => m?.completed
+  ).length;
+  const bookmarkCount = progress.bookmarks.length;
+
+  const displayName = user?.displayName || user?.email?.split("@")[0] || "শিক্ষার্থী";
+  const shortName = displayName.split(" ")[0];
+  const avatarInitial = displayName.slice(0, 1).toUpperCase();
+
+  const syncStatusLabel =
+    syncStatus === "saving"
+      ? "সেভ হচ্ছে..."
+      : syncStatus === "error"
+      ? "সিঙ্ক এরর"
+      : "ক্লাউড সিঙ্কড (Firebase)";
+
   const navLinks = [
     {
       href: "/",
-      label: "ড্যাশবোর্ড (২৪ সপ্তাহ)",
+      label: "ড্যাশবোর্ড",
+      title: "ড্যাশবোর্ড (২৪ সপ্তাহ)",
+      primary: true,
       icon: BookOpen,
       active:
         pathname === "/" ||
@@ -150,29 +223,40 @@ export function AppShell({
     },
     {
       href: "/bank",
-      label: "ব্যাংক প্রস্তুতি",
+      label: "ব্যাংক",
+      title: "ব্যাংক প্রস্তুতি",
+      primary: true,
       icon: Landmark,
       active: pathname.startsWith("/bank"),
     },
     {
       href: "/questions",
-      label: "প্রশ্নব্যাংক ও ফিল্টার",
+      label: "প্রশ্নব্যাংক",
+      title: "প্রশ্নব্যাংক ও ফিল্টার",
+      primary: true,
       icon: Filter,
       active: pathname.startsWith("/questions"),
     },
     {
       href: "/manage",
       label: "ডাটা ও প্রম্পট",
+      title: "ডাটা ও প্রম্পট",
+      primary: false,
       icon: Database,
       active: pathname.startsWith("/manage"),
     },
     {
       href: "/settings",
       label: "সেটিংস",
+      title: "সেটিংস",
+      primary: false,
       icon: Settings,
       active: pathname.startsWith("/settings"),
     },
   ];
+  const primaryLinks = navLinks.filter((item) => item.primary);
+  const moreLinks = navLinks.filter((item) => !item.primary);
+  const moreActive = moreLinks.some((item) => item.active);
 
   return (
     <AppContext.Provider value={{ settings, updateSettings, showToast }}>
@@ -185,7 +269,7 @@ export function AppShell({
           }}
         >
           <div
-            className="mx-auto px-4 sm:px-6 min-h-16 py-2 flex items-center justify-between gap-4"
+            className="mx-auto px-4 sm:px-6 min-h-16 py-2 flex items-center justify-between gap-3"
             style={{ maxWidth: "var(--shell-max-width, 72rem)" }}
           >
             <Link href="/" className="shrink-0 leading-normal">
@@ -197,14 +281,15 @@ export function AppShell({
               </div>
             </Link>
 
-            <nav className="hidden md:flex items-center gap-5">
-              {navLinks.map((item) => {
+            <nav className="hidden md:flex items-center gap-4 lg:gap-5">
+              {primaryLinks.map((item) => {
                 const Icon = item.icon;
                 return (
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="flex items-center gap-1.5 py-2 text-sm border-b-2 transition-colors"
+                    title={item.title}
+                    className="flex items-center gap-1.5 py-2 text-sm border-b-2 transition-colors whitespace-nowrap"
                     style={
                       item.active
                         ? {
@@ -224,59 +309,350 @@ export function AppShell({
                   </Link>
                 );
               })}
+
+              <div className="relative" ref={moreRef}>
+                <button
+                  type="button"
+                  onClick={() => setMoreOpen((prev) => !prev)}
+                  aria-haspopup="menu"
+                  aria-expanded={moreOpen}
+                  className="flex items-center gap-1.5 py-2 text-sm border-b-2 transition-colors whitespace-nowrap cursor-pointer"
+                  style={
+                    moreActive || moreOpen
+                      ? {
+                          borderColor: "var(--accent)",
+                          color: "var(--accent-text)",
+                          fontWeight: 700,
+                        }
+                      : {
+                          borderColor: "transparent",
+                          color: "var(--text-secondary)",
+                          fontWeight: 500,
+                        }
+                  }
+                >
+                  <MoreHorizontal className="w-4 h-4" />
+                  <span>আরও</span>
+                  <ChevronDown className="w-3 h-3 opacity-70" />
+                </button>
+
+                {moreOpen && (
+                  <div
+                    role="menu"
+                    className="absolute left-0 mt-2 w-52 rounded-lg border shadow-lg p-1.5 space-y-0.5 z-50"
+                    style={{
+                      backgroundColor: "var(--bg-elevated)",
+                      borderColor: "var(--border-strong)",
+                      color: "var(--text-primary)",
+                    }}
+                  >
+                    {moreLinks.map((item) => {
+                      const Icon = item.icon;
+                      return (
+                        <Link
+                          key={item.href}
+                          href={item.href}
+                          role="menuitem"
+                          onClick={() => setMoreOpen(false)}
+                          className="flex items-center gap-2 px-2.5 py-2 rounded-md text-sm hover:opacity-80"
+                          style={{
+                            backgroundColor: item.active ? "var(--accent-soft)" : "transparent",
+                            color: item.active ? "var(--accent-text)" : "var(--text-primary)",
+                            fontWeight: item.active ? 700 : 500,
+                          }}
+                        >
+                          <Icon className="w-4 h-4" />
+                          <span>{item.title}</span>
+                        </Link>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
             </nav>
 
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={() => updateSettings({ autoMarkAsRead: !settings.autoMarkAsRead })}
-                title="পড়া শেষ হলে অটো-মার্ক অন/অফ করুন"
-                className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border text-xs font-medium cursor-pointer"
-                style={{
-                  borderColor: settings.autoMarkAsRead ? "var(--accent)" : "var(--border-subtle)",
-                  backgroundColor: settings.autoMarkAsRead
-                    ? "var(--accent-soft)"
-                    : "var(--bg-surface-alt)",
-                  color: settings.autoMarkAsRead ? "var(--accent-text)" : "var(--text-secondary)",
-                }}
-              >
-                <Check className="w-3.5 h-3.5" />
-                <span>অটো-রিড: {settings.autoMarkAsRead ? "চালু" : "বন্ধ"}</span>
-              </button>
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              {/* Display controls: auto-read, font size, theme */}
+              <div className="relative" ref={displayRef}>
+                <button
+                  type="button"
+                  onClick={() => setDisplayOpen((prev) => !prev)}
+                  aria-haspopup="menu"
+                  aria-expanded={displayOpen}
+                  title="ডিসপ্লে সেটিংস (থিম, ফন্ট, অটো-রিড)"
+                  className="inline-flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-md border text-xs font-medium cursor-pointer"
+                  style={{
+                    borderColor: displayOpen ? "var(--accent)" : "var(--border-subtle)",
+                    backgroundColor: displayOpen ? "var(--accent-soft)" : "var(--bg-surface-alt)",
+                    color: "var(--text-primary)",
+                  }}
+                >
+                  <SlidersHorizontal className="w-3.5 h-3.5" />
+                  <span className="hidden sm:inline">ডিসপ্লে</span>
+                  <ChevronDown className="w-3 h-3 opacity-70" />
+                </button>
 
-              <button
-                type="button"
-                onClick={cycleFontSize}
-                title="ফন্টের আকার পরিবর্তন করুন"
-                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md border text-xs font-semibold cursor-pointer"
-                style={{
-                  borderColor: "var(--border-subtle)",
-                  backgroundColor: "var(--bg-surface-alt)",
-                  color: "var(--text-primary)",
-                }}
-              >
-                <Type className="w-3.5 h-3.5" />
-                <span>{fontLabel}</span>
-              </button>
+                {displayOpen && (
+                  <div
+                    role="menu"
+                    className="absolute right-0 mt-2 w-64 rounded-lg border shadow-lg p-2 space-y-1.5 z-50"
+                    style={{
+                      backgroundColor: "var(--bg-elevated)",
+                      borderColor: "var(--border-strong)",
+                      color: "var(--text-primary)",
+                    }}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => updateSettings({ autoMarkAsRead: !settings.autoMarkAsRead })}
+                      title="পড়া শেষ হলে অটো-মার্ক অন/অফ করুন"
+                      className="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-md text-xs font-medium cursor-pointer"
+                      style={{
+                        backgroundColor: settings.autoMarkAsRead
+                          ? "var(--accent-soft)"
+                          : "var(--bg-surface-alt)",
+                        color: settings.autoMarkAsRead
+                          ? "var(--accent-text)"
+                          : "var(--text-secondary)",
+                      }}
+                    >
+                      <span className="inline-flex items-center gap-1.5">
+                        <Check className="w-3.5 h-3.5" />
+                        অটো-রিড
+                      </span>
+                      <span className="font-semibold">{settings.autoMarkAsRead ? "চালু" : "বন্ধ"}</span>
+                    </button>
 
-              <button
-                type="button"
-                onClick={cycleTheme}
-                title="পড়ার থিম পরিবর্তন (কাগজ / সেপিয়া / ডার্ক)"
-                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border text-xs font-medium cursor-pointer"
-                style={{
-                  borderColor: "var(--border-subtle)",
-                  backgroundColor: "var(--bg-surface-alt)",
-                  color: "var(--text-primary)",
-                }}
-              >
-                {settings.theme === "dark" ? (
-                  <Moon className="w-3.5 h-3.5" />
-                ) : (
-                  <Sun className="w-3.5 h-3.5" />
+                    <button
+                      type="button"
+                      onClick={cycleFontSize}
+                      title="ফন্টের আকার পরিবর্তন করুন"
+                      className="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-md text-xs font-medium cursor-pointer"
+                      style={{ backgroundColor: "var(--bg-surface-alt)", color: "var(--text-primary)" }}
+                    >
+                      <span className="inline-flex items-center gap-1.5">
+                        <Type className="w-3.5 h-3.5" />
+                        ফন্টের আকার
+                      </span>
+                      <span className="font-semibold">{fontLabel}</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={cycleTheme}
+                      title="পড়ার থিম পরিবর্তন (কাগজ / সেপিয়া / ডার্ক)"
+                      className="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-md text-xs font-medium cursor-pointer"
+                      style={{ backgroundColor: "var(--bg-surface-alt)", color: "var(--text-primary)" }}
+                    >
+                      <span className="inline-flex items-center gap-1.5">
+                        {settings.theme === "dark" ? (
+                          <Moon className="w-3.5 h-3.5" />
+                        ) : (
+                          <Sun className="w-3.5 h-3.5" />
+                        )}
+                        থিম
+                      </span>
+                      <span className="font-semibold">{themeLabel}</span>
+                    </button>
+                  </div>
                 )}
-                <span>{themeLabel}</span>
-              </button>
+              </div>
+
+
+              {/* Auth Control */}
+              {authLoading ? (
+                <div
+                  className="h-8 w-20 rounded-md border animate-pulse"
+                  style={{
+                    borderColor: "var(--border-subtle)",
+                    backgroundColor: "var(--bg-surface-alt)",
+                  }}
+                />
+              ) : !user ? (
+                <button
+                  type="button"
+                  onClick={() => openAuthModal("login")}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold text-white cursor-pointer"
+                  style={{ backgroundColor: "var(--accent)" }}
+                >
+                  <LogIn className="w-3.5 h-3.5" />
+                  <span>লগইন</span>
+                </button>
+              ) : (
+                <div className="relative" ref={menuRef}>
+                  <button
+                    type="button"
+                    onClick={() => setMenuOpen((prev) => !prev)}
+                    className="inline-flex items-center gap-1.5 pl-1.5 pr-2 py-1 rounded-full border text-xs font-semibold cursor-pointer"
+                    style={{
+                      borderColor: menuOpen ? "var(--accent)" : "var(--border-subtle)",
+                      backgroundColor: menuOpen ? "var(--accent-soft)" : "var(--bg-surface-alt)",
+                      color: "var(--text-primary)",
+                    }}
+                    title={`${displayName} (${syncStatusLabel})`}
+                  >
+                    {user.photoURL && !imgError ? (
+                      <img
+                        src={user.photoURL}
+                        alt={displayName}
+                        referrerPolicy="no-referrer"
+                        onError={() => setImgError(true)}
+                        className="w-6 h-6 rounded-full object-cover shrink-0"
+                      />
+                    ) : (
+                      <span
+                        className="w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-bold text-white shrink-0"
+                        style={{ backgroundColor: "var(--accent)" }}
+                      >
+                        {avatarInitial}
+                      </span>
+                    )}
+
+                    <span className="hidden sm:inline max-w-[90px] truncate">{shortName}</span>
+
+                    {syncStatus === "saving" ? (
+                      <Loader2
+                        className="w-3.5 h-3.5 animate-spin shrink-0"
+                        style={{ color: "var(--accent-text)" }}
+                      />
+                    ) : syncStatus === "error" ? (
+                      <CloudOff
+                        className="w-3.5 h-3.5 shrink-0"
+                        style={{ color: "var(--highlight-text)" }}
+                      />
+                    ) : (
+                      <Cloud
+                        className="w-3.5 h-3.5 shrink-0"
+                        style={{ color: "var(--answer-text)" }}
+                      />
+                    )}
+
+                    <ChevronDown className="w-3 h-3 opacity-70 shrink-0" />
+                  </button>
+
+                  {menuOpen && (
+                    <div
+                      className="absolute right-0 mt-2 w-72 rounded-lg border shadow-lg p-3.5 space-y-3 z-50"
+                      style={{
+                        backgroundColor: "var(--bg-elevated)",
+                        borderColor: "var(--border-strong)",
+                        color: "var(--text-primary)",
+                      }}
+                    >
+                      <div
+                        className="border-b pb-2.5 space-y-1"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        <div className="font-bold text-sm truncate">{displayName}</div>
+                        {user.email && (
+                          <div
+                            className="text-xs truncate"
+                            style={{ color: "var(--text-muted)" }}
+                          >
+                            {user.email}
+                          </div>
+                        )}
+                        <div
+                          className="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2 py-0.5 rounded"
+                          style={{
+                            backgroundColor:
+                              syncStatus === "error"
+                                ? "var(--highlight-bg)"
+                                : "var(--answer-bg)",
+                            color:
+                              syncStatus === "error"
+                                ? "var(--highlight-text)"
+                                : "var(--answer-text)",
+                          }}
+                        >
+                          {syncStatus === "saving" ? (
+                            <Loader2 className="w-3 h-3 animate-spin" />
+                          ) : syncStatus === "error" ? (
+                            <CloudOff className="w-3 h-3" />
+                          ) : (
+                            <Cloud className="w-3 h-3" />
+                          )}
+                          <span>{syncStatusLabel}</span>
+                        </div>
+                      </div>
+
+                      <div
+                        className="grid grid-cols-3 gap-2 rounded-md border p-2 text-center text-xs"
+                        style={{
+                          backgroundColor: "var(--bg-surface-alt)",
+                          borderColor: "var(--border-subtle)",
+                        }}
+                      >
+                        <div>
+                          <div className="font-bold" style={{ color: "var(--accent-text)" }}>
+                            {toBanglaDigits(completedTopicCount)}
+                          </div>
+                          <div className="text-[11px]" style={{ color: "var(--text-muted)" }}>
+                            টপিক
+                          </div>
+                        </div>
+                        <div>
+                          <div className="font-bold" style={{ color: "var(--accent-text)" }}>
+                            {toBanglaDigits(completedBankCount)}
+                          </div>
+                          <div className="text-[11px]" style={{ color: "var(--text-muted)" }}>
+                            ব্যাংক
+                          </div>
+                        </div>
+                        <div>
+                          <div className="font-bold" style={{ color: "var(--accent-text)" }}>
+                            {toBanglaDigits(bookmarkCount)}
+                          </div>
+                          <div className="text-[11px]" style={{ color: "var(--text-muted)" }}>
+                            বুকমার্ক
+                          </div>
+                        </div>
+                      </div>
+
+                      {hasUnsyncedLocalProgress && (
+                        <button
+                          type="button"
+                          disabled={syncingLocal}
+                          onClick={handleSyncLocalToCloud}
+                          className="w-full py-2 px-3 rounded-md text-xs font-semibold text-white flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-60"
+                          style={{ backgroundColor: "var(--accent)" }}
+                        >
+                          {syncingLocal ? (
+                            <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                          ) : (
+                            <CloudUpload className="w-3.5 h-3.5" />
+                          )}
+                          <span>লোকাল প্রগ্রেস ক্লাউডে সিঙ্ক করুন</span>
+                        </button>
+                      )}
+
+                      <div className="space-y-1">
+                        <Link
+                          href="/settings"
+                          onClick={() => setMenuOpen(false)}
+                          className="w-full px-2.5 py-2 rounded-md text-xs font-semibold flex items-center gap-2 hover:opacity-80"
+                          style={{ backgroundColor: "var(--bg-surface-alt)" }}
+                        >
+                          <Settings className="w-3.5 h-3.5" />
+                          <span>সেটিংস ও অ্যাকাউন্ট</span>
+                        </Link>
+                        <button
+                          type="button"
+                          onClick={handleLogout}
+                          className="w-full px-2.5 py-2 rounded-md text-xs font-semibold flex items-center gap-2 cursor-pointer"
+                          style={{
+                            backgroundColor: "var(--highlight-bg)",
+                            color: "var(--highlight-text)",
+                          }}
+                        >
+                          <LogOut className="w-3.5 h-3.5" />
+                          <span>লগআউট</span>
+                        </button>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
           </div>
 
@@ -318,6 +694,50 @@ export function AppShell({
           className="flex-1 w-full mx-auto px-4 sm:px-6 py-6 sm:py-8"
           style={{ maxWidth: "var(--shell-max-width, 72rem)" }}
         >
+          {user && hasUnsyncedLocalProgress && (
+            <div
+              className="no-print mb-5 rounded-lg border px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm"
+              style={{
+                backgroundColor: "var(--accent-soft)",
+                borderColor: "var(--accent)",
+                color: "var(--text-primary)",
+              }}
+            >
+              <div className="flex items-start sm:items-center gap-2.5">
+                <CloudUpload
+                  className="w-4 h-4 shrink-0 mt-0.5 sm:mt-0"
+                  style={{ color: "var(--accent-text)" }}
+                />
+                <span className="text-xs sm:text-sm font-medium">
+                  এই ব্রাউজারে লগইন করার আগের কিছু লোকাল প্রগ্রেস পাওয়া গেছে। আপনার Firebase
+                  অ্যাকাউন্টে যোগ করতে চান?
+                </span>
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  disabled={syncingLocal}
+                  onClick={handleSyncLocalToCloud}
+                  className="px-3 py-1.5 rounded-md text-xs font-semibold text-white cursor-pointer disabled:opacity-60"
+                  style={{ backgroundColor: "var(--accent)" }}
+                >
+                  {syncingLocal ? "সিঙ্ক হচ্ছে..." : "লোকাল প্রগ্রেস ক্লাউডে সিঙ্ক করুন"}
+                </button>
+                <button
+                  type="button"
+                  onClick={dismissLocalSyncPrompt}
+                  className="px-2.5 py-1.5 rounded-md border text-xs font-medium cursor-pointer"
+                  style={{
+                    backgroundColor: "var(--bg-surface)",
+                    borderColor: "var(--border-subtle)",
+                  }}
+                >
+                  বাদ দিন
+                </button>
+              </div>
+            </div>
+          )}
+
           {children}
         </main>
 
