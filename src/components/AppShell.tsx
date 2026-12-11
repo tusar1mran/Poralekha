@@ -373,7 +373,7 @@ export function AppShell({
 
             <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
               {/* Display controls: auto-read, font size, theme */}
-              <div className="relative" ref={displayRef}>
+              <div className="sm:relative" ref={displayRef}>
                 <button
                   type="button"
                   onClick={() => setDisplayOpen((prev) => !prev)}
@@ -395,7 +395,7 @@ export function AppShell({
                 {displayOpen && (
                   <div
                     role="menu"
-                    className="absolute right-0 mt-2 w-64 rounded-lg border shadow-lg p-2 space-y-1.5 z-50"
+                    className="fixed left-3 right-3 top-[4.25rem] sm:absolute sm:left-auto sm:right-0 sm:top-auto sm:mt-2 sm:w-64 rounded-lg border shadow-lg p-2 space-y-1.5 z-50"
                     style={{
                       backgroundColor: "var(--bg-elevated)",
                       borderColor: "var(--border-strong)",
@@ -532,7 +532,7 @@ export function AppShell({
 
                   {menuOpen && (
                     <div
-                      className="absolute right-0 mt-2 w-72 rounded-lg border shadow-lg p-3.5 space-y-3 z-50"
+                      className="absolute right-0 mt-2 w-72 max-w-[calc(100vw-1.5rem)] rounded-lg border shadow-lg p-3.5 space-y-3 z-50"
                       style={{
                         backgroundColor: "var(--bg-elevated)",
                         borderColor: "var(--border-strong)",
