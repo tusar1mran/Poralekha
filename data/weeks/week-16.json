@@ -1373,6 +1373,86 @@
           "examOrg": "অনুশীলনী প্রশ্ন",
           "examCategory": "অনুশীলনী",
           "year": 0
+        },
+        {
+          "id": "w16-bn-r01",
+          "week": 16,
+          "subject": "bangla",
+          "topic": "বাংলা সম্পূর্ণ বই রিভিশন",
+          "question": "'বেমক্কা' শব্দের অর্থ কী?",
+          "options": {
+            "ক": "অসংগত",
+            "খ": "অসতর্ক",
+            "গ": "অসংযত",
+            "ঘ": "অসমর্থ"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'বেমক্কা' অর্থ অসংগত, বেখাপ্পা বা অপ্রত্যাশিত।",
+          "examOrg": "ডাক অধিদপ্তর ইন্সপেক্টর অব পোস্ট অফিসেস সমমান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "শব্দার্থ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A7%87%E0%A6%AE%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%BE-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%95%E0%A7%80-56433"
+        },
+        {
+          "id": "w16-bn-r02",
+          "week": 16,
+          "subject": "bangla",
+          "topic": "বাংলা সম্পূর্ণ বই রিভিশন",
+          "question": "বাংলা কবিতায় ছন্দ প্রধানত কত প্রকার?",
+          "options": {
+            "ক": "২",
+            "খ": "৩",
+            "গ": "৪",
+            "ঘ": "৫"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বাংলা ছন্দ প্রধানত ৩ প্রকার: স্বরবৃত্ত, মাত্রাবৃত্ত ও অক্ষরবৃত্ত।",
+          "examOrg": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয় গাজীপুর উন্নয়ন কর্তৃপক্ষ ইমারত পরিদর্শক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "সাহিত্য",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%9B%E0%A6%A8%E0%A7%8D%E0%A6%A6-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%95%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-56651"
+        },
+        {
+          "id": "w16-bn-r03",
+          "week": 16,
+          "subject": "bangla",
+          "topic": "বাংলা সম্পূর্ণ বই রিভিশন",
+          "question": "শাখামৃগ শব্দের অর্থ",
+          "options": {
+            "ক": "ফড়িং",
+            "খ": "বাঁদর",
+            "গ": "টিকটিকি",
+            "ঘ": "আরশোলা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "শাখামৃগ অর্থ বানর (গাছের শাখায় চলাফেরা করে)।",
+          "examOrg": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয় গাজীপুর উন্নয়ন কর্তৃপক্ষ ইমারত পরিদর্শক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "শব্দার্থ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B6%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%AE%E0%A7%83%E0%A6%97-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5"
+        },
+        {
+          "id": "w16-bn-r04",
+          "week": 16,
+          "subject": "bangla",
+          "topic": "বাংলা সম্পূর্ণ বই রিভিশন",
+          "question": "'কলম' শব্দটি কোন ভাষার?",
+          "options": {
+            "ক": "ফারসি",
+            "খ": "আরবি",
+            "গ": "পর্তুগীজ",
+            "ঘ": "ওলন্দাজ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'কলম' আরবি শব্দ। অন্য আরবি শব্দ: কিতাব, আদালত, উকিল। ফারসি শব্দ: খোদা, কাগজ, দোকান।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "শব্দার্থ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A6%B2%E0%A6%AE-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%E0%A6%B0"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ নিয়োগ পরীক্ষায় বাংলা অংশ থেকে সাধারণত ১০–২০টি প্রশ্ন আসে; সন্ধি, সমাস, বানান, বাগধারা-এক কথায় ও সাহিত্যের ইতিহাস সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -2309,6 +2389,286 @@
           "examCategory": "বিসিএস (BCS)",
           "year": 2026,
           "source": "https://www.prothomalo.com/chakri/chakri-suggestion/tdamfeskva"
+        },
+        {
+          "id": "w16-en-r01",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "The real name of O. Henry was ______ .",
+          "options": {
+            "ক": "William Sydney Porter",
+            "খ": "Walt Whitman",
+            "গ": "Robert Frost",
+            "ঘ": "Henry Wadsworth Longfellow"
+          },
+          "correctAnswer": "ক",
+          "explanation": "O. Henry মার্কিন ছোটগল্পকার; তাঁর আসল নাম William Sydney Porter। বিখ্যাত গল্প: The Gift of the Magi, The Last Leaf।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/the-real-name-of-o-henry-was-26205"
+        },
+        {
+          "id": "w16-en-r02",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "Caesar and Cleopatra was written by.",
+          "options": {
+            "ক": "Shakespeare",
+            "খ": "G. B Shaw",
+            "গ": "Lord Byron",
+            "ঘ": "S.T. Coleridge"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Caesar and Cleopatra' (১৮৯৮) নাটকটি George Bernard Shaw-এর লেখা। Shaw-এর অন্য নাটক: Arms and the Man, Pygmalion, Man and Superman।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/caesar-and-cleopatra-was-written-by"
+        },
+        {
+          "id": "w16-en-r03",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "Which of the following is written by Thomas Hardy?",
+          "options": {
+            "ক": "Pride and Prejudice",
+            "খ": "Vanity Fair",
+            "গ": "Oliver Twist",
+            "ঘ": "The Return of the Native"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'The Return of the Native' টমাস হার্ডির উপন্যাস। Pride and Prejudice – Jane Austen, Vanity Fair – Thackeray, Oliver Twist – Charles Dickens।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/which-of-the-following-is-written-by-thomas-hardy"
+        },
+        {
+          "id": "w16-en-r04",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "The Mountain Lion by Jean Stafford is a ___ .",
+          "options": {
+            "ক": "poem",
+            "খ": "play",
+            "গ": "novel",
+            "ঘ": "short story"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'The Mountain Lion' (১৯৪৭) মার্কিন লেখিকা Jean Stafford এর উপন্যাস।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/the-mountain-lion-by-jean-stafford-is-a"
+        },
+        {
+          "id": "w16-en-r05",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "'Justice delayed is justice denied' was stated by-",
+          "options": {
+            "ক": "Disraeli",
+            "খ": "Gladstone",
+            "গ": "Emerson",
+            "ঘ": "Shakespeare"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Justice delayed is justice denied' উক্তিটি সাধারণত ব্রিটিশ প্রধানমন্ত্রী William Gladstone-এর বলে ধরা হয়।",
+          "examOrg": "ডাক অধিদপ্তর উপজেলা পোস্টমাস্টার",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/justice-delayed-is-justice-denied-was-stated-by-78126"
+        },
+        {
+          "id": "w16-en-r06",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "Choose correct words to complete the sentence: This balm has lessened your pain-",
+          "options": {
+            "ক": "doesn't it?",
+            "খ": "hasn't it?",
+            "গ": "will it?",
+            "ঘ": "won't it?"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Statement affirmative ও auxiliary 'has' হলে tag হবে negative 'hasn't it?'।",
+          "examOrg": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় কম্পিউটার অপারেটর সাঁটলিপিকার উচ্চমান সহকারী",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "Tag Question ও Article",
+          "source": "https://sattacademy.com/mcq/choose-correct-words-to-complete-the-sentence-this-balm-has-lessened-your-pain-63276"
+        },
+        {
+          "id": "w16-en-r07",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "Pride and Prejudice is-",
+          "options": {
+            "ক": "A novel",
+            "খ": "Short story",
+            "গ": "A drama Story",
+            "ঘ": "Poetry"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'Pride and Prejudice' (১৮১৩) Jane Austen এর উপন্যাস।",
+          "examOrg": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর lged ইলেক্ট্রিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/pride-and-prejudice-is-32424"
+        },
+        {
+          "id": "w16-en-r08",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "Who among the following is a revolutionary poet?",
+          "options": {
+            "ক": "John Keats",
+            "খ": "P. B. Shelley",
+            "গ": "S.T. Coleridge",
+            "ঘ": "William Wordsworth"
+          },
+          "correctAnswer": "খ",
+          "explanation": "P. B. Shelley কে বিপ্লবী কবি (revolutionary poet) বলা হয়। বিখ্যাত কবিতা: Ode to the West Wind, Prometheus Unbound।",
+          "examOrg": "৪৯ তম বিশেষ বিসিএস প্রিলিমিনারি টেস্ট শিক্ষা department",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/who-among-the-following-is-a-revolutionary-poet-43711"
+        },
+        {
+          "id": "w16-en-r09",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "Which one of the following is correct?",
+          "options": {
+            "ক": "\"Ode to Autumn\" is an essay by John Keats?",
+            "খ": "\"Waste Land\" is a poem by T.S. Eliot.",
+            "গ": "\"Of Reading\" is a drama by Bertrand Russel.",
+            "ঘ": "Animal Farm\" is an epic by George Orwell."
+          },
+          "correctAnswer": "খ",
+          "explanation": "'The Waste Land' (১৯২২) T. S. Eliot এর কবিতা। Ode to Autumn Keats এর কবিতা, Of Reading প্রবন্ধ, Animal Farm Orwell এর উপন্যাস।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/which-one-of-the-following-is-correct-79008"
+        },
+        {
+          "id": "w16-en-r10",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "'A Tale of Two Cities' is written by-",
+          "options": {
+            "ক": "Charles Dickens",
+            "খ": "Thomas Hardy",
+            "গ": "Jonathan Swift",
+            "ঘ": "George Orwell"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'A Tale of Two Cities' (১৮৫৯) Charles Dickens এর উপন্যাস, পটভূমি ফরাসি বিপ্লব।",
+          "examOrg": "পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ পিজিসিবি লিঃ উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/a-tale-of-two-cities-is-written-by"
+        },
+        {
+          "id": "w16-en-r11",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "Who is known as a novelist?",
+          "options": {
+            "ক": "Thomas Hardy",
+            "খ": "John Milton",
+            "গ": "Alexander Pope",
+            "ঘ": "P.B. Shelley"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Thomas Hardy ঔপন্যাসিক (Tess of the d'Urbervilles, Far from the Madding Crowd)। Milton, Pope ও Shelley মূলত কবি।",
+          "examOrg": "সংসদ সচিবালয় ব্যাক্তিগত কর্মকর্তা নন ক্যাডার",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/who-is-known-as-a-novelist"
+        },
+        {
+          "id": "w16-en-r12",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "The play 'Arms and the Man' is by -",
+          "options": {
+            "ক": "James Joyce",
+            "খ": "Arthur Miller",
+            "গ": "Samuel Beckett",
+            "ঘ": "George Bernard Shaw"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'Arms and the Man' (১৮৯৪) George Bernard Shaw এর নাটক।",
+          "examOrg": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড সহকারী পরিচালক অর্থ",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/the-play-arms-and-the-man-is-by"
+        },
+        {
+          "id": "w16-en-r13",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "The drama 'Man and Superman' written by –",
+          "options": {
+            "ক": "Jane Austen",
+            "খ": "Robert Browning",
+            "গ": "John Milton",
+            "ঘ": "G.B. Shaw"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'Man and Superman' (১৯০৩) George Bernard Shaw এর নাটক।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পূর্বাঞ্চল পোস্টাল অপারেটর",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/the-drama-man-and-superman-written-by"
+        },
+        {
+          "id": "w16-en-r14",
+          "week": 16,
+          "subject": "english",
+          "topic": "ইংরেজি সম্পূর্ণ গ্রামার রিভিশন",
+          "question": "The poem ‘The Love Song of J. Alfred Prufrock’ is written by:",
+          "options": {
+            "ক": "Robert Browning",
+            "খ": "T.S. Eliot",
+            "গ": "Walter Scott",
+            "ঘ": "W. B. Yeats"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'The Love Song of J. Alfred Prufrock' T. S. Eliot এর কবিতা (১৯১৫)।",
+          "examOrg": "ডাক জীবন বীমা পূর্বাঞ্চল ঢাকা পিএলআই একাউন্টেন্ট",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "Literature",
+          "source": "https://sattacademy.com/mcq/the-poem-the-love-song-of-j-alfred-prufrocks-is-written-by"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ নিয়োগ পরীক্ষায় ইংরেজি অংশ থেকে সাধারণত ১০–২০টি প্রশ্ন আসে; Right Form of Verbs, Subject-Verb Agreement, Preposition, Voice, Narration, Synonym-Antonym ও Spelling সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -3183,6 +3543,26 @@
           "examCategory": "বিসিএস (BCS)",
           "year": 2026,
           "source": "https://www.prothomalo.com/chakri/chakri-suggestion/tdamfeskva"
+        },
+        {
+          "id": "w16-ma-r01",
+          "week": 16,
+          "subject": "math",
+          "topic": "গণিতের সব সূত্র ও শর্টকাট রিভিশন",
+          "question": "A={1,2,3}, B={3,5} হলে A ∩ B = ?",
+          "options": {
+            "ক": "{5}",
+            "খ": "{2,3}",
+            "গ": "{3}",
+            "ঘ": "{1,2,3,5}"
+          },
+          "correctAnswer": "গ",
+          "explanation": "A ∩ B তে উভয় সেটের সাধারণ উপাদান থাকে। A ও B তে সাধারণ উপাদান কেবল 3, তাই A ∩ B = {3}।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "বীজগণিত",
+          "source": "https://sattacademy.com/mcq/a123-b35-%E0%A6%B9%E0%A6%B2%E0%A7%87-ab"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ নিয়োগ পরীক্ষায় গণিত অংশ থেকে সাধারণত ১০–২০টি প্রশ্ন আসে; ল.সা.গু-গ.সা.গু, শতকরা-লাভ ক্ষতি, সুদ, গড়, অনুপাত এবং জ্যামিতি-পরিমিতি থেকে সবচেয়ে বেশি আসে।",
@@ -3897,6 +4277,46 @@
           "examOrg": "অনুশীলনী প্রশ্ন",
           "examCategory": "অনুশীলনী",
           "year": 0
+        },
+        {
+          "id": "w16-gk-r01",
+          "week": 16,
+          "subject": "gk_and_ict",
+          "topic": "সাম্প্রতিক সাধারণ জ্ঞান (বিগত ৬ মাসের কারেন্ট অ্যাফেয়ার্স)",
+          "question": "২০২৪ জাতীয় সংসদ নির্বাচন কতটি সংসদীয় আসনে নির্বাচন অনুষ্ঠিত হয়??",
+          "options": {
+            "ক": "300",
+            "খ": "299",
+            "গ": "350",
+            "ঘ": "298"
+          },
+          "correctAnswer": "খ",
+          "explanation": "৭ জানুয়ারি ২০২৪ এর দ্বাদশ জাতীয় সংসদ নির্বাচনে ২৯৯টি আসনে ভোট হয়। নওগাঁ-২ আসনে এক প্রার্থীর মৃত্যুতে ভোট স্থগিত হয়েছিল।",
+          "examOrg": "ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড dpdc উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "জাতীয় সংসদ",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6%E0%A7%80%E0%A7%9F-%E0%A6%86%E0%A6%B8%E0%A6%A8%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A7%9F"
+        },
+        {
+          "id": "w16-gk-r02",
+          "week": 16,
+          "subject": "gk_and_ict",
+          "topic": "সাম্প্রতিক সাধারণ জ্ঞান (বিগত ৬ মাসের কারেন্ট অ্যাফেয়ার্স)",
+          "question": "১২ ফেব্রুয়ারি ২০২৬ কততম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়?",
+          "options": {
+            "ক": "নবম",
+            "খ": "দশম",
+            "গ": "দ্বাদশ",
+            "ঘ": "ত্রয়োদশ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "১২ ফেব্রুয়ারি ২০২৬ ত্রয়োদশ জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়। একই দিনে জুলাই জাতীয় সনদ বিষয়ে গণভোটও হয়।",
+          "examOrg": "ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড dpdc উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "জাতীয় সংসদ",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AD-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-%E0%A6%95%E0%A6%A4%E0%A6%A4%E0%A6%AE-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A7%9F-82763"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ নিয়োগ পরীক্ষায় সাধারণ জ্ঞান ও আইসিটি অংশ থেকে সাধারণত ১০–২০টি প্রশ্ন আসে, যার মধ্যে সাম্প্রতিক বিষয় (বাজেট, শীর্ষ পদাধিকারী, নোবেল, খেলা) থেকে প্রায়ই ২–৫টি আসে। সংখ্যা, ক্রম ও তারিখভিত্তিক প্রশ্ন বেশি।",

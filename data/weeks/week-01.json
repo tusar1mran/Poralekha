@@ -1002,6 +1002,206 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "ণ-ত্ব ও ষ-ত্ব"
+        },
+        {
+          "id": "w1-bn-r01",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "'হ্ম' যুক্ত বর্ণটি কোন কোন বর্ণের সমন্বয়ে গঠিত?",
+          "options": {
+            "ক": "হ+ম",
+            "খ": "ম+হ",
+            "গ": "ক+ষ",
+            "ঘ": "য+ক"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'হ্ম' = হ্‌ + ম, যেমন: ব্রাহ্মণ, ব্রহ্মা। 'ক্ষ' = ক্‌ + ষ, তাই দুটি গুলিয়ে ফেলবেন না।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "যুক্তবর্ণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B9%E0%A7%8D%E0%A6%AE-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%AC%E0%A7%9F%E0%A7%87-%E0%A6%97%E0%A6%A0%E0%A6%BF%E0%A6%A4"
+        },
+        {
+          "id": "w1-bn-r02",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "'শ্রাবণ শব্দে 'শ' বর্ণের উচ্চারণ কোন ধ্বনির মত?",
+          "options": {
+            "ক": "শ",
+            "খ": "ষ",
+            "গ": "স",
+            "ঘ": "ছ"
+          },
+          "correctAnswer": "গ",
+          "explanation": "শ-এর সঙ্গে র, ল, ঋ, ন যুক্ত হলে শ-এর উচ্চারণ দন্ত্য 'স'-এর মতো হয়। তাই 'শ্রাবণ' শব্দে শ উচ্চারিত হয় স-এর মতো।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "উচ্চারণ স্থান",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AC%E0%A6%A3-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87-%E0%A6%B6-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%A4"
+        },
+        {
+          "id": "w1-bn-r03",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "শ, স, হ কোন শ্রেণির ধ্বনি?",
+          "options": {
+            "ক": "উষ্ম ধ্বনি",
+            "খ": "স্পর্শ ধ্বনি",
+            "গ": "পার্শ্বিক ধ্বনি",
+            "ঘ": "তাড়নজাত ধ্বনি"
+          },
+          "correctAnswer": "ক",
+          "explanation": "শ, ষ, স, হ উচ্চারণের সময় শ্বাস যতক্ষণ খুশি টেনে রাখা যায়, তাই এগুলো উষ্ম ধ্বনি (শিস ধ্বনি)।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "ব্যঞ্জনধ্বনি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B6-%E0%A6%B8-%E0%A6%B9-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BF"
+        },
+        {
+          "id": "w1-bn-r04",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "'ব্যাকরণ' শব্দের সঠিক অর্থ কোনটি?",
+          "options": {
+            "ক": "বিশেষভাবে বিভাজন",
+            "খ": "বিশেষভাবে বিশ্লেষণ",
+            "গ": "বিশেষভাবে বিয়োজন",
+            "ঘ": "বিশেষভাবে সংযোজন"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ব্যাকরণ = বি + আ + √কৃ + অন। এর অর্থ বিশেষভাবে বিশ্লেষণ।",
+          "examOrg": "সিভিল সার্জনের কার্যালয় ফেনী স্বাস্থ্য সহকারী",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "ধ্বনি ও বর্ণের পরিচয়",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%A3-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-25266"
+        },
+        {
+          "id": "w1-bn-r05",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "বাংলা ভাষায় মোট বর্ণ কয়টি?",
+          "options": {
+            "ক": "১৯",
+            "খ": "২৯",
+            "গ": "৫০",
+            "ঘ": "৪৭"
+          },
+          "correctAnswer": "গ",
+          "explanation": "বাংলা বর্ণমালায় মোট ৫০টি বর্ণ: ১১টি স্বরবর্ণ ও ৩৯টি ব্যঞ্জনবর্ণ।",
+          "examOrg": "বাংলাদেশ রেলওয়ে ট্রেড এ্যাপ্রেন্টিস",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2026,
+          "subtopic": "ধ্বনি ও বর্ণের পরিচয়",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%8B%E0%A6%9F-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%95%E0%A7%9F%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w1-bn-r06",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "দন্ত-মূলীয় ব্যঞ্জনধ্বনি কোনটি?",
+          "options": {
+            "ক": "ধ",
+            "খ": "ফ",
+            "গ": "জ",
+            "ঘ": "স"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "স, র, ল, ন দন্তমূলীয় ধ্বনি; জিভের ডগা দাঁতের গোড়া (দন্তমূল) স্পর্শ করে উচ্চারিত হয়।",
+          "examOrg": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় কম্পিউটার অপারেটর সাঁটলিপিকার উচ্চমান সহকারী",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "উচ্চারণ স্থান",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A6%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%A8%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w1-bn-r07",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "যে রীতিতে 'স্নান' শব্দটি 'সিনান' শব্দে পরিণত হয়, তার নাম কী?",
+          "options": {
+            "ক": "অভিশ্রুতি",
+            "খ": "অভিকর্ষ",
+            "গ": "বিপ্রকর্ষ",
+            "ঘ": "স্বরাগম"
+          },
+          "correctAnswer": "গ",
+          "explanation": "যুক্ত ব্যঞ্জনের মাঝে স্বরধ্বনি এসে উচ্চারণ সহজ হলে তাকে বিপ্রকর্ষ বা স্বরভক্তি বলে। যেমন: স্নান > সিনান, রত্ন > রতন।",
+          "examOrg": "ডাক অধিদপ্তর ইন্সপেক্টর অব পোস্ট অফিসেস সমমান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "ধ্বনি ও বর্ণের পরিচয়",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AF%E0%A7%87-%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%A8-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A3%E0%A6%A4-%E0%A6%B9%E0%A7%9F-%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE"
+        },
+        {
+          "id": "w1-bn-r08",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "নিচের কোন বর্ণটি জিহ্বামূল থেকে উচ্চারিত হয় না?",
+          "options": {
+            "ক": "ক",
+            "খ": "ঘ",
+            "গ": "ম",
+            "ঘ": "ঙ"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ক, খ, গ, ঘ, ঙ কণ্ঠ্য বা জিহ্বামূলীয় ধ্বনি। ম ওষ্ঠ্য ধ্বনি, দুই ঠোঁট মিলে উচ্চারিত হয়।",
+          "examOrg": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয় গাজীপুর উন্নয়ন কর্তৃপক্ষ ইমারত পরিদর্শক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "উচ্চারণ স্থান",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%9F%E0%A6%BF-%E0%A6%9C%E0%A6%BF%E0%A6%B9%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AE%E0%A7%82%E0%A6%B2-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A7%9F-%E0%A6%A8%E0%A6%BE"
+        },
+        {
+          "id": "w1-bn-r09",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "কোন্ দুটি অঘোষ ধ্বনি?",
+          "options": {
+            "ক": "চ, ছ",
+            "খ": "ঙ , ট",
+            "গ": "ব, ভ",
+            "ঘ": "দ, ধ"
+          },
+          "correctAnswer": "ক",
+          "explanation": "বর্গের প্রথম ও দ্বিতীয় বর্ণ অঘোষ (চ, ছ; ক, খ)। তৃতীয়, চতুর্থ ও পঞ্চম বর্ণ ঘোষ।",
+          "examOrg": "সামরিক ভূমি ও ক্যান্টনমেন্ট অধিদপ্তর জুনিয়র শিক্ষক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "ব্যঞ্জনধ্বনি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8D-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%85%E0%A6%98%E0%A7%8B%E0%A6%B7-%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BF"
+        },
+        {
+          "id": "w1-bn-r10",
+          "week": 1,
+          "subject": "bangla",
+          "topic": "বিগত ৫ বছরের প্রশ্ন বিশ্লেষণ, ধ্বনি ও বর্ণ",
+          "question": "'জ্ঞ' যুক্তবর্ণ কিভাবে গঠিত?",
+          "options": {
+            "ক": "ঙ+গ",
+            "খ": "গ+ঙ",
+            "গ": "জ+ঙ",
+            "ঘ": "জ+ঞ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'জ্ঞ' = জ + ঞ, যেমন: জ্ঞান, বিজ্ঞান। 'ঞ্জ' = ঞ + জ।",
+          "examOrg": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক নিয়োগ পরীক্ষা2026",
+          "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
+          "year": 2026,
+          "subtopic": "যুক্তবর্ণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%9C%E0%A7%8D%E0%A6%9E-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%95%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%97%E0%A6%A0%E0%A6%BF%E0%A6%A4-84086"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ধ্বনি ও বর্ণ থেকে সাধারণত ২–৪টি প্রশ্ন আসে। মৌলিক স্বরধ্বনির সংখ্যা, ঘোষ-অঘোষ ও অল্পপ্রাণ-মহাপ্রাণ ধ্বনি, উচ্চারণ স্থান এবং যুক্তবর্ণের বিশ্লেষণ সবচেয়ে বেশি পুনরাবৃত্তি হয়।",
@@ -1776,6 +1976,266 @@
           "year": 2025,
           "subtopic": "Adjective ও Article",
           "source": "https://sattacademy.com/all-mcq/parts-of-speech"
+        },
+        {
+          "id": "w1-en-r01",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "'Go there at once' is an _____ sentence.",
+          "options": {
+            "ক": "Imperative",
+            "খ": "Optative",
+            "গ": "Exclamatory",
+            "ঘ": "Interrogative"
+          },
+          "correctAnswer": "ক",
+          "explanation": "আদেশ, অনুরোধ বা উপদেশ বোঝালে Imperative sentence হয়। 'Go there at once' একটি আদেশ।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "Sentence (অর্থভেদে)",
+          "source": "https://sattacademy.com/mcq/go-there-at-once-is-an-sentence"
+        },
+        {
+          "id": "w1-en-r02",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "The verb of the word 'strong' is _____",
+          "options": {
+            "ক": "strengthen",
+            "খ": "strengh",
+            "গ": "strength",
+            "ঘ": "strong"
+          },
+          "correctAnswer": "ক",
+          "explanation": "strong (adjective) → strength (noun) → strengthen (verb)। -en যোগে verb হয়।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "Word Formation",
+          "source": "https://sattacademy.com/mcq/the-verb-of-the-word-strong-is"
+        },
+        {
+          "id": "w1-en-r03",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "Write the noun of 'choose'.",
+          "options": {
+            "ক": "chosen",
+            "খ": "choosing",
+            "গ": "choice",
+            "ঘ": "chosened"
+          },
+          "correctAnswer": "গ",
+          "explanation": "choose (verb) এর noun হলো choice। chosen হলো past participle।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "Word Formation",
+          "source": "https://sattacademy.com/mcq/write-the-noun-of-choose"
+        },
+        {
+          "id": "w1-en-r04",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "Parts of speech কত প্রকার?",
+          "options": {
+            "ক": "৫ প্রকার",
+            "খ": "৭ প্রকার",
+            "গ": "৮ প্রকার",
+            "ঘ": "১০ প্রকার"
+          },
+          "correctAnswer": "গ",
+          "explanation": "প্রচলিত ব্যাকরণে Parts of Speech ৮ প্রকার: Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction ও Interjection।",
+          "examOrg": "বিমান বাংলাদেশ এয়ারলাইন্স ট্রাফিক হেলপার ক্যাজুয়াল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Word Class",
+          "source": "https://sattacademy.com/mcq/parts-of-speech-%E0%A6%95%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-93983"
+        },
+        {
+          "id": "w1-en-r05",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "Which parts of speech is 'book'?",
+          "options": {
+            "ক": "Noun",
+            "খ": "Adjective",
+            "গ": "Verb",
+            "ঘ": "Pronoun"
+          },
+          "correctAnswer": "ক",
+          "explanation": "book একটি বস্তুর নাম, তাই Noun। তবে 'to book a ticket' বাক্যে এটি verb।",
+          "examOrg": "বিমান বাংলাদেশ এয়ারলাইন্স ট্রাফিক হেলপার ক্যাজুয়াল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Noun",
+          "source": "https://sattacademy.com/mcq/which-parts-of-speech-is-book"
+        },
+        {
+          "id": "w1-en-r06",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "নিচের কোনটি verb?",
+          "options": {
+            "ক": "Law",
+            "খ": "Accept",
+            "গ": "Blood",
+            "ঘ": "Angry"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Accept (গ্রহণ করা) একটি verb। Law ও Blood noun, Angry adjective।",
+          "examOrg": "বিমান বাংলাদেশ এয়ারলাইন্স ট্রাফিক হেলপার ক্যাজুয়াল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Word Class",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-verb"
+        },
+        {
+          "id": "w1-en-r07",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "Examinations are frightening.\" Here 'Frightening' is",
+          "options": {
+            "ক": "Verb",
+            "খ": "Adverb",
+            "গ": "Adjective",
+            "ঘ": "Noun"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'frightening' এখানে noun 'Examinations' এর গুণ বা অবস্থা প্রকাশ করছে (be verb এর পরে), তাই adjective।",
+          "examOrg": "ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড dpdc উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Adjective ও Article",
+          "source": "https://sattacademy.com/mcq/examinations-are-frightening-here-frightening-is"
+        },
+        {
+          "id": "w1-en-r08",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "'Water the plants.' The word 'water' is used as-",
+          "options": {
+            "ক": "Noun",
+            "খ": "Pronoun",
+            "গ": "Verb",
+            "ঘ": "Adverb"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'Water the plants' বাক্যে water অর্থ পানি দেওয়া, কাজ বোঝাচ্ছে বলে verb।",
+          "examOrg": "ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড সেকশন ইঞ্জিনিয়ার",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Word Class",
+          "source": "https://sattacademy.com/mcq/water-the-plants-the-word-water-is-used-as"
+        },
+        {
+          "id": "w1-en-r09",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "'Mutton' is a/an _____ noun.",
+          "options": {
+            "ক": "common",
+            "খ": "collective",
+            "গ": "proper",
+            "ঘ": "material"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "যে বস্তু মাপা যায় কিন্তু গোনা যায় না এমন উপাদান বা পদার্থের নাম material noun: mutton, gold, water।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "Noun",
+          "source": "https://sattacademy.com/mcq/mutton-is-aan-noun"
+        },
+        {
+          "id": "w1-en-r10",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "'How charming the sight is!'- is an example of _____ sentence.",
+          "options": {
+            "ক": "operative",
+            "খ": "assertive",
+            "গ": "exclamatory",
+            "ঘ": "interrogative"
+          },
+          "correctAnswer": "গ",
+          "explanation": "How বা What দিয়ে শুরু করে বিস্ময় বা আবেগ প্রকাশ করলে exclamatory sentence হয়।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Sentence (অর্থভেদে)",
+          "source": "https://sattacademy.com/mcq/how-charming-the-sight-is-is-an-example-of-sentence"
+        },
+        {
+          "id": "w1-en-r11",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "কোনটি Common Noun?",
+          "options": {
+            "ক": "Starve",
+            "খ": "Human",
+            "গ": "Bright",
+            "ঘ": "Roguery"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Human (মানুষ) জাতিবাচক বা common noun। Starve verb, Bright adjective, Roguery abstract noun।",
+          "examOrg": "সিভিল সার্জনের কার্যালয় ব্রাহ্মণবাড়িয়া স্বাস্থ্য সহকারী",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "Noun",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-common-noun-96049"
+        },
+        {
+          "id": "w1-en-r12",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "What is the verb of the word \"danger\"?",
+          "options": {
+            "ক": "Dangerous",
+            "খ": "Danger",
+            "গ": "Dangerously",
+            "ঘ": "Endanger"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "danger (noun) এর আগে en যোগ করে verb endanger হয়। dangerous adjective, dangerously adverb।",
+          "examOrg": "সিভিল সার্জনের কার্যালয় ব্রাহ্মণবাড়িয়া স্বাস্থ্য সহকারী",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "Word Formation",
+          "source": "https://sattacademy.com/mcq/what-is-the-verb-of-the-word-danger"
+        },
+        {
+          "id": "w1-en-r13",
+          "week": 1,
+          "subject": "english",
+          "topic": "Parts of Speech, Sentence",
+          "question": "নীচের কোনটি Adverb?",
+          "options": {
+            "ক": "sincerely",
+            "খ": "ocean",
+            "গ": "honest",
+            "ঘ": "but"
+          },
+          "correctAnswer": "ক",
+          "explanation": "sincerely (আন্তরিকভাবে) adverb, adjective sincere এর সাথে -ly যোগে গঠিত। honest adjective, ocean noun, but conjunction।",
+          "examOrg": "বাংলাদেশ নৌবাহিনী অদক্ষ শ্রমিক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Word Class",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A7%80%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-adverb"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষার ইংরেজি অংশে Parts of Speech ও Sentence থেকে সাধারণত ২–৪টি প্রশ্ন আসে। Word Class নির্ণয়, Noun-এর প্রকার, Appropriate Preposition এবং Sentence Transformation বেশি পুনরাবৃত্ত হয়।",
@@ -2535,6 +2995,186 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "ল.সা.গু-গ.সা.গু প্রয়োগ"
+        },
+        {
+          "id": "w1-ma-r01",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "৫ মিলিয়নে কত লক্ষ?",
+          "options": {
+            "ক": "পাঁচ",
+            "খ": "দশ",
+            "গ": "বিশ",
+            "ঘ": "পঞ্চাশ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "১ মিলিয়ন = ১০ লক্ষ। তাই ৫ মিলিয়ন = ৫০ লক্ষ।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "মৌলিক সংখ্যা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AB-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%A4-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7"
+        },
+        {
+          "id": "w1-ma-r02",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "২ এবং ৩২ এর মধ্যে মৌলিক সংখ্যা কয়টি?",
+          "options": {
+            "ক": "১১টি",
+            "খ": "৯টি",
+            "গ": "৮টি",
+            "ঘ": "১০টি"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "২ ও ৩২ এর মধ্যে মৌলিক সংখ্যা: ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯, ৩১ = ১০টি। ১ থেকে ১০০ পর্যন্ত মোট মৌলিক সংখ্যা ২৫টি।",
+          "examOrg": "কর্মসংস্থান ব্যাংক ডাটা এন্ট্রি অপারেটর 18 08 2023",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "মৌলিক সংখ্যা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A8-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A7%A9%E0%A7%A8-%E0%A6%8F%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%95%E0%A7%9F%E0%A6%9F%E0%A6%BF-54456"
+        },
+        {
+          "id": "w1-ma-r03",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "সংখ্যারেখার বামদিকের সংখ্যাগুলোকে কি বলে?",
+          "options": {
+            "ক": "শূণ্য রাশি",
+            "খ": "পরম মান সংখ্যা",
+            "গ": "ঋণাত্মক সংখ্যা",
+            "ঘ": "ধনাত্মক সংখ্যা"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সংখ্যারেখায় শূন্যের বাম দিকের সংখ্যাগুলো ঋণাত্মক এবং ডান দিকের সংখ্যাগুলো ধনাত্মক।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "মৌলিক সংখ্যা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%AE%E0%A6%A6%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%B2%E0%A7%87"
+        },
+        {
+          "id": "w1-ma-r04",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "নীচের কোন সংখ্যাটি ৫ দ্বারা বিভাজ্য?",
+          "options": {
+            "ক": "৮২৬",
+            "খ": "২২২৫",
+            "গ": "৪৩২৪",
+            "ঘ": "৬২০৮"
+          },
+          "correctAnswer": "খ",
+          "explanation": "কোনো সংখ্যার একক স্থানের অঙ্ক ০ বা ৫ হলে সংখ্যাটি ৫ দ্বারা বিভাজ্য। ২২২৫ এর শেষ অঙ্ক ৫।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "বিভাজ্যতা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A7%80%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A7%AB-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF"
+        },
+        {
+          "id": "w1-ma-r05",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "১ থেকে ৩০ পর্যন্ত মৌলিক সংখ্যা আছে কতটি?",
+          "options": {
+            "ক": "১১টি",
+            "খ": "৮টি",
+            "গ": "১০টি",
+            "ঘ": "৯টি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১ থেকে ৩০ পর্যন্ত মৌলিক সংখ্যা: ২, ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯ = ১০টি।",
+          "examOrg": "বাংলাদেশ সুপ্রীম কোর্ট অফিস সহকারী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "মৌলিক সংখ্যা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%86%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w1-ma-r06",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "পাঁচ অংকের ক্ষুদ্রতম সংখ্যা হতে চার অংকের বৃহত্তম সংখ্যার বিয়োগফল কত?",
+          "options": {
+            "ক": "৯০",
+            "খ": "১০",
+            "গ": "৫",
+            "ঘ": "১"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "পাঁচ অঙ্কের ক্ষুদ্রতম সংখ্যা ১০০০০, চার অঙ্কের বৃহত্তম ৯৯৯৯। বিয়োগফল ১।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "মৌলিক সংখ্যা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%85%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%AE-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%85%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%83%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%AE-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A6%AB%E0%A6%B2-%E0%A6%95%E0%A6%A4-50586"
+        },
+        {
+          "id": "w1-ma-r07",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "১ হতে ৯৭ পর্যন্ত কতটি মৌলিক সংখ্যা আছে?",
+          "options": {
+            "ক": "১১টি",
+            "খ": "২৪টি",
+            "গ": "২৫টি",
+            "ঘ": "২২টি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১ থেকে ১০০ পর্যন্ত মৌলিক সংখ্যা ২৫টি; ৯৭ হলো ১০০ এর নিচে সবচেয়ে বড় মৌলিক সংখ্যা, তাই ১ থেকে ৯৭ পর্যন্তও ২৫টি।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "মৌলিক সংখ্যা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A7%AF%E0%A7%AD-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BF-%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%86%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "id": "w1-ma-r08",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "দু'টি সংখ্যার গ.সা.গু ১৫। একটি সংখ্যা ১০৫। সংখ্যা দু'টির ল.সা.গু ৪২০। অপর সংখ্যাটি কত?",
+          "options": {
+            "ক": "৫৫",
+            "খ": "৬০",
+            "গ": "৬২",
+            "ঘ": "৬৫"
+          },
+          "correctAnswer": "খ",
+          "explanation": "দুই সংখ্যার গুণফল = গ.সা.গু × ল.সা.গু। অপর সংখ্যা = (১৫ × ৪২০) ÷ ১০৫ = ৬০।",
+          "examOrg": "বাংলাদেশ রেলওয়ে বুকিং সহকারী",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2024,
+          "subtopic": "ল.সা.গু-গ.সা.গু সূত্র",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A7%81-%E0%A7%A7%E0%A7%AB-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A7%A7%E0%A7%A6%E0%A7%AB-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%B2%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A7%81-%E0%A7%AA%E0%A7%A8%E0%A7%A6-%E0%A6%85%E0%A6%AA%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w1-ma-r09",
+          "week": 1,
+          "subject": "math",
+          "topic": "সংখ্যা, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
+          "question": "৫ থেকে ১১ পর্যন্ত মৌলিক সংখ্যাগুলোর গুণফল কত?",
+          "options": {
+            "ক": "৩৭৫",
+            "খ": "৩৬৫",
+            "গ": "৩৯৫",
+            "ঘ": "৩৮৫"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "৫ থেকে ১১ পর্যন্ত মৌলিক সংখ্যা ৫, ৭, ১১। গুণফল = ৩৮৫।",
+          "examOrg": "অর্থ মন্ত্রণালয় অফিস সহায়ক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "মৌলিক সংখ্যা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AB-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A7%E0%A7%A7-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A6%AB%E0%A6%B2-%E0%A6%95%E0%A6%A4"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় এই অধ্যায় থেকে সাধারণত ২–৩টি প্রশ্ন আসে। ল.সা.গু-গ.সা.গু-এর প্রয়োগ (ঘণ্টা বাজা, ভাগশেষ) ও মৌলিক সংখ্যার গণনা সবচেয়ে বেশি পুনরাবৃত্ত হয়।",

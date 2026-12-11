@@ -681,6 +681,66 @@
           "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
           "year": 2020,
           "subtopic": "বানান শুদ্ধি"
+        },
+        {
+          "id": "w2-bn-r01",
+          "week": 2,
+          "subject": "bangla",
+          "topic": "ণ-ত্ব ও ষ-ত্ব বিধান, বানান শুদ্ধি",
+          "question": "'ণ-ত্ব' বিধি সাধারণত কোন শব্দে প্রযোজ্য?",
+          "options": {
+            "ক": "দেশি",
+            "খ": "বিদেশি",
+            "গ": "তদ্ভব",
+            "ঘ": "তৎসম"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "ণত্ব ও ষত্ব বিধান কেবল তৎসম (সংস্কৃত) শব্দে প্রযোজ্য। দেশি, বিদেশি বা তদ্ভব শব্দে মূর্ধন্য ণ হয় না, যেমন: কোরান, ইরান।",
+          "examOrg": "বাংলাদেশ পানি উন্নয়ন বোর্ড bwdb উপসহকারী প্রকৌশলীশাখা কর্মকর্তা পুরপ্রাক্কলনিক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "ণ-ত্ব বিধান",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A3%E0%A6%A4%E0%A7%8D%E0%A6%AC-%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A6%A4-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A7%8B%E0%A6%9C%E0%A7%8D%E0%A6%AF-11568"
+        },
+        {
+          "id": "w2-bn-r02",
+          "week": 2,
+          "subject": "bangla",
+          "topic": "ণ-ত্ব ও ষ-ত্ব বিধান, বানান শুদ্ধি",
+          "question": "বাংলা একাডেমী কত সালে প্রমিত বানানের নিয়ম প্রণয়ন করে?",
+          "options": {
+            "ক": "১৯৯১ সালে",
+            "খ": "১৯৯২ সালে",
+            "গ": "১৯৯৩ সালে",
+            "ঘ": "১৯৯৪ সালে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বাংলা একাডেমি ১৯৯২ সালে 'প্রমিত বাংলা বানানের নিয়ম' প্রণয়ন করে; পরে তা কয়েক দফা সংশোধিত হয়।",
+          "examOrg": "ডিজিএফআই নিরাপত্তা পরিদর্শক এসআই",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "বানান শুদ্ধি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A7%80-%E0%A6%95%E0%A6%A4-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%AE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%9F%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87"
+        },
+        {
+          "id": "w2-bn-r03",
+          "week": 2,
+          "subject": "bangla",
+          "topic": "ণ-ত্ব ও ষ-ত্ব বিধান, বানান শুদ্ধি",
+          "question": "শুদ্ধ বানানটি চিহ্নিত করুন?",
+          "options": {
+            "ক": "মুর্ধন্য",
+            "খ": "মুর্ধণ্য",
+            "গ": "মূর্ধন্য",
+            "ঘ": "মূর্ধণ্য"
+          },
+          "correctAnswer": "গ",
+          "explanation": "শুদ্ধ বানান 'মূর্ধন্য' (মূর্ধা + য)। মূর্ধা শব্দে দীর্ঘ ঊ, এবং দন্ত্য ন।",
+          "examOrg": "পিএসসি সহকারী জরিপ কর্মকর্তা",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "বানান শুদ্ধি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B6%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%9A%E0%A6%BF%E0%A6%B9%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A7%81%E0%A6%A8-25062"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ণ-ত্ব, ষ-ত্ব ও বানান শুদ্ধি থেকে সাধারণত ২–৩টি প্রশ্ন আসে। শুদ্ধ বানান নির্বাচন (ই-কার/ঈ-কার, উ-কার/ঊ-কার) এবং স্বভাবতই ণ/ষ-যুক্ত শব্দ সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -1426,6 +1486,166 @@
           "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
           "year": 2020,
           "subtopic": "Article"
+        },
+        {
+          "id": "w2-en-r01",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "What is the feminine gender of 'Sheep'?",
+          "options": {
+            "ক": "more",
+            "খ": "ewe",
+            "গ": "doe",
+            "ঘ": "cow"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Sheep (ram) এর feminine হলো ewe। Doe হলো buck (হরিণ/খরগোশ) এর feminine।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Gender",
+          "source": "https://sattacademy.com/mcq/what-is-the-feminine-gender-of-sheep"
+        },
+        {
+          "id": "w2-en-r02",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "Singular of 'Appendices' is .........",
+          "options": {
+            "ক": "Appendic",
+            "খ": "Appendix",
+            "গ": "Appendice",
+            "ঘ": "Appendict"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Appendix এর plural appendices বা appendixes। তাই appendices এর singular appendix।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "Number",
+          "source": "https://sattacademy.com/mcq/singular-of-appendices-is"
+        },
+        {
+          "id": "w2-en-r03",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "This is …….. unique opportunity. (Choose the correct article)",
+          "options": {
+            "ক": "an",
+            "খ": "a",
+            "গ": "No article",
+            "ঘ": "the"
+          },
+          "correctAnswer": "খ",
+          "explanation": "unique শব্দের উচ্চারণ 'ইউ' (consonant sound) দিয়ে শুরু, তাই a বসে: a unique opportunity।",
+          "examOrg": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয় গাজীপুর উন্নয়ন কর্তৃপক্ষ ইমারত পরিদর্শক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "Article",
+          "source": "https://sattacademy.com/mcq/this-is-unique-opportunity-choose-the-correct-article"
+        },
+        {
+          "id": "w2-en-r04",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "___ Sandwip is a big island. শূন্যস্থানে কী বসবে?",
+          "options": {
+            "ক": "The",
+            "খ": "a",
+            "গ": "an",
+            "ঘ": "No article"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Proper noun (Sandwip) এর আগে সাধারণত কোনো article বসে না।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় পোস্টম্যানমেইল গার্ডস্ট্যাম্প",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "Article",
+          "source": "https://sattacademy.com/mcq/sandwip-is-a-big-island-%E0%A6%B6%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%B8%E0%A6%AC%E0%A7%87"
+        },
+        {
+          "id": "w2-en-r05",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "Which word is plural?",
+          "options": {
+            "ক": "crisis",
+            "খ": "criteria",
+            "গ": "datum",
+            "ঘ": "syllabus"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Criterion এর plural criteria। Crisis, datum ও syllabus singular; এদের plural crises, data, syllabi।",
+          "examOrg": "মিলিটারি ইঞ্জিনিয়ার সার্ভিসেস বিভিন্ন পদ",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Number",
+          "source": "https://sattacademy.com/mcq/which-word-is-plural-71496"
+        },
+        {
+          "id": "w2-en-r06",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "I met ________ one eyed man.",
+          "options": {
+            "ক": "a",
+            "খ": "an",
+            "গ": "the",
+            "ঘ": "none"
+          },
+          "correctAnswer": "ক",
+          "explanation": "one শব্দের উচ্চারণ 'ওয়ান' (consonant sound), তাই an নয়, a বসে: a one-eyed man।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টাল অপারেটরমেইল অপারেটরটেকনিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "Article",
+          "source": "https://sattacademy.com/mcq/i-met-one-eyed-man"
+        },
+        {
+          "id": "w2-en-r07",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "নিচের কোনটি Common Gender?",
+          "options": {
+            "ক": "baby",
+            "খ": "girl",
+            "গ": "boy",
+            "ঘ": "man"
+          },
+          "correctAnswer": "ক",
+          "explanation": "যে noun দিয়ে পুরুষ বা স্ত্রী দুটোই বোঝায় তা common gender: baby, child, student।",
+          "examOrg": "গণগ্রন্থাগার অধিদপ্তর সংস্কৃতি বিষয়ক মন্ত্রণালয় বুকসর্টার",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2026,
+          "subtopic": "Gender",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-common-gender"
+        },
+        {
+          "id": "w2-en-r08",
+          "week": 2,
+          "subject": "english",
+          "topic": "Number, Gender, Article",
+          "question": "নিচের কোনটি Feminine Gender?",
+          "options": {
+            "ক": "deer",
+            "খ": "fox",
+            "গ": "vixen",
+            "ঘ": "man"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Vixen হলো fox এর feminine। Deer এর feminine doe।",
+          "examOrg": "বাংলাদেশ নৌবাহিনী অদক্ষ শ্রমিক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Gender",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-feminine-gender"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় Number, Gender ও Article থেকে সাধারণত ২–৩টি প্রশ্ন আসে। Irregular Plural, Gender-এর জোড়া এবং a/an/the বসানো সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -2144,6 +2364,106 @@
           "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
           "year": 2019,
           "subtopic": "বর্গ ও বর্গমূল"
+        },
+        {
+          "id": "w2-ma-r01",
+          "week": 2,
+          "subject": "math",
+          "topic": "ভগ্নাংশ, দশমিক ও বর্গমূল",
+          "question": "একটি ভগ্নাংশের লব ও হর প্রত্যেকটির সাথে ১ যোগ করলে ভগ্নাংশটি ৪/৫ হবে। আবার লব ও হরের প্রত্যেকটি থেকে ৫ বিয়োগ করলে ভগ্নাংশটি ১/২ হবে। ভগ্নাংশটি নির্ণয় করুন।",
+          "options": {
+            "ক": "৭/৯",
+            "খ": "৩/৪",
+            "গ": "৭/১০",
+            "ঘ": "৫/৮"
+          },
+          "correctAnswer": "ক",
+          "explanation": "ভগ্নাংশ x/y হলে 5(x+1) = 4(y+1) এবং 2(x−5) = y−5, অর্থাৎ y = 2x−5। বসিয়ে 5x+5 = 8x−16 → x = ৭, y = ৯। ভগ্নাংশ ৭/৯।",
+          "examOrg": "বাংলাদেশ রেলওয়ে সহকারী স্টেশন মাস্টার",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "ভগ্নাংশ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A6%AC-%E0%A6%93-%E0%A6%B9%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A5%E0%A7%87-%E0%A7%A7-%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%9F%E0%A6%BF-%E0%A7%AA%E0%A7%AB-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B2%E0%A6%AC-%E0%A6%93-%E0%A6%B9%E0%A6%B0"
+        },
+        {
+          "id": "w2-ma-r02",
+          "week": 2,
+          "subject": "math",
+          "topic": "ভগ্নাংশ, দশমিক ও বর্গমূল",
+          "question": "ভগ্নাংশগুলোর মধ্যে কোন ভগ্নাংশযুগল সমতুলা?",
+          "options": {
+            "ক": "৭/১০, ৩/১০",
+            "খ": "৩/১০, ১৪/২০",
+            "গ": "৭/১০, ১৪/২০",
+            "ঘ": "৩/১০, ৯/২০"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১৪/২০ কে ২ দিয়ে লঘিষ্ঠ করলে ৭/১০ হয়, তাই ৭/১০ ও ১৪/২০ সমতুল ভগ্নাংশ।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "ভগ্নাংশ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%AF%E0%A7%81%E0%A6%97%E0%A6%B2-%E0%A6%B8%E0%A6%AE%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%BE"
+        },
+        {
+          "id": "w2-ma-r03",
+          "week": 2,
+          "subject": "math",
+          "topic": "ভগ্নাংশ, দশমিক ও বর্গমূল",
+          "question": "যে ভগ্নাংশের হর ও লব উভয়ই পূর্ণসংখ্যা তাকে কী বলে?",
+          "options": {
+            "ক": "জটিল ভগ্নাংশ",
+            "খ": "সরল ভগ্নাংশ",
+            "গ": "মিশ্র ভগ্নাংশ",
+            "ঘ": "প্রকৃত ভগ্নাংশ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "যে ভগ্নাংশের লব ও হর উভয়ই পূর্ণসংখ্যা (যেমন ৩/৫), পাঠ্যবইয়ে তাকে সরল ভগ্নাংশ বলা হয়। লব বা হরে ভগ্নাংশ থাকলে জটিল ভগ্নাংশ।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "ভগ্নাংশ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AF%E0%A7%87-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%B0-%E0%A6%93-%E0%A6%B2%E0%A6%AC-%E0%A6%89%E0%A6%AD%E0%A7%9F%E0%A6%87-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%80-%E0%A6%AC%E0%A6%B2%E0%A7%87"
+        },
+        {
+          "id": "w2-ma-r04",
+          "week": 2,
+          "subject": "math",
+          "topic": "ভগ্নাংশ, দশমিক ও বর্গমূল",
+          "question": "০ . ১ × ০ . ১ × ০ . ১ × ০ . ১ = ?",
+          "options": {
+            "ক": "০.০০১",
+            "খ": "০.০০০১",
+            "গ": ".০০১০",
+            "ঘ": "১.০০১"
+          },
+          "correctAnswer": "খ",
+          "explanation": "দশমিকের পর মোট ৪ ঘর: ০.১ × ০.১ × ০.১ × ০.১ = ০.০০০১।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "দশমিক",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A6%E0%A7%A7%E0%A7%A6%E0%A7%A7%E0%A7%A6%E0%A7%A7%E0%A7%A6%E0%A7%A7"
+        },
+        {
+          "id": "w2-ma-r05",
+          "week": 2,
+          "subject": "math",
+          "topic": "ভগ্নাংশ, দশমিক ও বর্গমূল",
+          "question": "একটি বাঁশের ০.১৫ অংশ কাদায় ও ০.৬৫ অংশ পানিতে আছে। যদি পানির উপরে বাঁশটির দৈর্ঘ্য ৪ মিটার হয়, তাহলে সম্পূর্ণ বাঁশটির দৈর্ঘ্য কত?",
+          "options": {
+            "ক": "২০ মিটার",
+            "খ": "২২ মিটার",
+            "গ": "১৮ মিটার",
+            "ঘ": "২৬ মিটার"
+          },
+          "correctAnswer": "ক",
+          "explanation": "পানির ওপরে আছে ১ − (০.১৫ + ০.৬৫) = ০.২০ অংশ = ৪ মিটার। পুরো বাঁশ = ৪ ÷ ০.২ = ২০ মিটার।",
+          "examOrg": "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "দশমিক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%A6%E0%A7%A7%E0%A7%AB-%E0%A6%85%E0%A6%82%E0%A6%B6-%E0%A6%95%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A7%9F-%E0%A6%93-%E0%A7%A6%E0%A7%AC%E0%A7%AB-%E0%A6%85%E0%A6%82%E0%A6%B6-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%9B%E0%A7%87-%E0%A6%AF%E0%A6%A6%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%B6%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%A6%E0%A7%88%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A7%8D%E0%A6%AF-%E0%A7%AA--63231"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ভগ্নাংশ, দশমিক ও বর্গমূল থেকে সাধারণত ২–৩টি প্রশ্ন আসে। দশমিকের গুণ-ভাগ, বর্গমূল (দশমিকসহ) এবং পূর্ণবর্গ চেনা সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -2752,6 +3072,166 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "মুঘল ও নবাবি আমল"
+        },
+        {
+          "id": "w2-gk-r01",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "ইদ্রাকপুর কেল্লা বাংলাদেশের কোন জেলায় অবস্থিত?",
+          "options": {
+            "ক": "নোয়াখালী",
+            "খ": "নারায়ণগঞ্জ",
+            "গ": "ঢাকা",
+            "ঘ": "মুন্সীগঞ্জ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "ইদ্রাকপুর কেল্লা মুন্সীগঞ্জ শহরে অবস্থিত। মুঘল সুবাদার মীর জুমলা ১৬৬০ সালের দিকে মগ ও পর্তুগিজ জলদস্যু ঠেকাতে এটি নির্মাণ করান।",
+          "examOrg": "bsmmu পিজি সিনিয়র স্টাফ নার্স",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "মুঘল ও নবাবি আমল",
+          "source": "https://sattacademy.com/mcq/%E0%A6%87%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4"
+        },
+        {
+          "id": "w2-gk-r02",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "বাংলার প্রাচীনতম জনপদ কোনটি?",
+          "options": {
+            "ক": "সোনারগাঁও",
+            "খ": "বিক্রমপুর",
+            "গ": "পুণ্ড্র",
+            "ঘ": "সুবর্ণচর"
+          },
+          "correctAnswer": "গ",
+          "explanation": "পুণ্ড্র বাংলার প্রাচীনতম জনপদ। এর রাজধানী পুণ্ড্রনগর, বর্তমান বগুড়ার মহাস্থানগড়।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন সরকারি কর্মচারী হাসপাতাল মেডিকেল অফিসার ৯ম গ্রেড",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "প্রাচীন জনপদ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9A%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%AE-%E0%A6%9C%E0%A6%A8%E0%A6%AA%E0%A6%A6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w2-gk-r03",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "কোন গ্রন্থে বাংলার প্রাচীন বয়নশিল্পের উল্লেখ পাওয়া যাবে?",
+          "options": {
+            "ক": "রামচরিত",
+            "খ": "কৌটিল্যের অর্থশাস্ত্র",
+            "গ": "আর্য শ্রীমূলকল্প",
+            "ঘ": "চর্যাপদ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "কৌটিল্যের 'অর্থশাস্ত্র' গ্রন্থে বঙ্গ ও পুণ্ড্রের সূক্ষ্ম বস্ত্র (দুকূল, পত্রোর্ণ) উল্লেখ আছে।",
+          "examOrg": "ডাক অধিদপ্তর ইন্সপেক্টর অব পোস্ট অফিসেস সমমান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "প্রাচীন জনপদ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A5%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9A%E0%A7%80%E0%A6%A8-%E0%A6%AC%E0%A7%9F%E0%A6%A8%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A7%87%E0%A6%96-%E0%A6%AA%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%AF%E0%A6%BE%E0%A6%AC%E0%A7%87"
+        },
+        {
+          "id": "w2-gk-r04",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "ভারত বর্ষে 'ঘোড়ার ডাক' প্রচলন করেন কে?",
+          "options": {
+            "ক": "আকবর",
+            "খ": "শেরশাহ",
+            "গ": "পাল গোপাল",
+            "ঘ": "জহির উদ্দীন বাবর"
+          },
+          "correctAnswer": "খ",
+          "explanation": "শেরশাহ ঘোড়ার ডাক প্রবর্তন করেন। তিনি সোনারগাঁও থেকে সিন্ধু পর্যন্ত গ্র্যান্ড ট্রাংক রোড নির্মাণ করান।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "সুলতানি আমল",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%98%E0%A7%8B%E0%A7%9C%E0%A6%BE%E0%A6%B0-%E0%A6%A1%E0%A6%BE%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9A%E0%A6%B2%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%95%E0%A7%87"
+        },
+        {
+          "id": "w2-gk-r05",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "'উয়ারী বটেশ্বর' কী?",
+          "options": {
+            "ক": "প্রাচীন জনপদ",
+            "খ": "প্রাচীন মন্দির",
+            "গ": "প্রাচীন গ্রন্থ",
+            "ঘ": "প্রাচীন বৃক্ষ"
+          },
+          "correctAnswer": "ক",
+          "explanation": "নরসিংদীর উয়ারী-বটেশ্বর প্রায় আড়াই হাজার বছরের পুরোনো দুর্গ-নগর ও বাণিজ্যকেন্দ্রের প্রত্নস্থল।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "প্রাচীন জনপদ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%89%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AC%E0%A6%9F%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%95%E0%A7%80"
+        },
+        {
+          "id": "w2-gk-r06",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "ইবনে বতুতার কোন গ্রন্থে বাংলার অপূর্ব সৌন্দর্যের বর্ণনা রয়েছে?",
+          "options": {
+            "ক": "কিতাবুল হিন্দ",
+            "খ": "কিতাবুল রেহালা",
+            "গ": "রিয়াজ উজ সালাতিন",
+            "ঘ": "তারিখ-ই-ফিরোজশাহী"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ইবনে বতুতা ১৩৪৬ সালে বাংলায় আসেন। তাঁর ভ্রমণগ্রন্থ 'কিতাবুল রেহলা'য় বাংলাকে 'ধনসম্পদে পূর্ণ নরক' বলেও বর্ণনা আছে।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "সুলতানি আমল",
+          "source": "https://sattacademy.com/mcq/%E0%A6%87%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A5%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%85%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AC-%E0%A6%B8%E0%A7%8C%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%A8%E0%A6%BE-%E0%A6%B0%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "id": "w2-gk-r07",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "'সেন্ট্রাল ন্যাশনাল মোহামেডান অ্যাসোসিয়েশন'-এর প্রতিষ্ঠাতা কে ছিলেন?",
+          "options": {
+            "ক": "সৈয়দ আহমেদ খান",
+            "খ": "নবাব আব্দুল লতিফ",
+            "গ": "নবাব সৈয়দ শামসুল",
+            "ঘ": "সৈয়দ আমীর আলী"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "সৈয়দ আমীর আলী ১৮৭৭ সালে 'সেন্ট্রাল ন্যাশনাল মোহামেডান অ্যাসোসিয়েশন' প্রতিষ্ঠা করেন।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "ব্রিটিশ আমল",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BE%E0%A6%A8-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A7%8B%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A6%8F%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A4%E0%A6%BE-%E0%A6%95%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8"
+        },
+        {
+          "id": "w2-gk-r08",
+          "week": 2,
+          "subject": "gk_and_ict",
+          "topic": "প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস",
+          "question": "'The Indian Mussalmans'-এর লেখক কে?",
+          "options": {
+            "ক": "ডব্লিউ. ডব্লিউ. হান্টার",
+            "খ": "জেমস টেইলর",
+            "গ": "এইচ. রিসলি",
+            "ঘ": "আলেকজান্ডার পোপ"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'The Indian Musalmans' (১৮৭১) গ্রন্থের লেখক উইলিয়াম উইলসন হান্টার।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "ব্রিটিশ আমল",
+          "source": "https://sattacademy.com/mcq/the-indian-mussalmans%E0%A6%8F%E0%A6%B0-%E0%A6%B2%E0%A7%87%E0%A6%96%E0%A6%95-%E0%A6%95%E0%A7%87"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় প্রাচীন ও মধ্যযুগের বাংলার ইতিহাস থেকে সাধারণত ১–২টি প্রশ্ন আসে। জনপদ, শশাঙ্ক-পাল-সেন, সুলতানি আমলের উপাধি ও তারিখ এবং পলাশীর যুদ্ধ সবচেয়ে বেশি পুনরাবৃত্ত হয়।",

@@ -1039,6 +1039,66 @@
               "a": "Complimentary close"
             }
           ]
+        },
+        {
+          "id": "w14-en-ad1",
+          "type": "heading",
+          "content": "Punctuation ও Reading Comprehension (লিখিত ও MCQ উভয়ের জন্য)"
+        },
+        {
+          "id": "w14-en-ad2",
+          "type": "table",
+          "title": "Punctuation-এর মূল নিয়ম",
+          "headers": [
+            "চিহ্ন",
+            "ব্যবহার",
+            "উদাহরণ"
+          ],
+          "rows": [
+            [
+              "Comma (,)",
+              "তালিকা, appositive, introductory phrase আলাদা করে",
+              "Rahim, the captain of the team, scored a goal."
+            ],
+            [
+              "Semicolon (;)",
+              "দুটি সম্পর্কিত পূর্ণ বাক্য জোড়ে; however/therefore-এর আগে",
+              "I wanted to go; however, it was raining."
+            ],
+            [
+              "Colon (:)",
+              "তালিকা বা ব্যাখ্যা শুরুর আগে",
+              "She bought three things: a pen, a book and a bag."
+            ],
+            [
+              "Apostrophe (')",
+              "মালিকানা ও সংক্ষেপ",
+              "It's a nice day. / The boys' books (একাধিক ছেলে)"
+            ],
+            [
+              "Quotation marks",
+              "সরাসরি উক্তি",
+              "He said, \"I will come tomorrow.\""
+            ]
+          ]
+        },
+        {
+          "id": "w14-en-ad3",
+          "type": "callout",
+          "variant": "trap",
+          "title": "ফাঁদ: its বনাম it's",
+          "content": "'its' মালিকানা (the dog wagged its tail); 'it's' = it is / it has। 'its'' বলে কিছু নেই।"
+        },
+        {
+          "id": "w14-en-ad4",
+          "type": "bullets",
+          "title": "Reading Comprehension-এর কৌশল",
+          "items": [
+            "আগে প্রশ্নগুলো পড়ুন, তারপর অনুচ্ছেদ পড়ুন; উত্তরের জন্য শুধু অনুচ্ছেদের তথ্য ব্যবহার করুন।",
+            "Main idea প্রশ্নে প্রথম ও শেষ বাক্যে বেশি নজর দিন।",
+            "'NOT mentioned/true' প্রশ্নে প্রতিটি অপশন অনুচ্ছেদের সঙ্গে মিলিয়ে বাদ দিন; নিজের বাইরের জ্ঞান ব্যবহার করবেন না।",
+            "চরমভাবাপন্ন শব্দ (always, never, only) থাকা অপশন সাধারণত ভুল হয়।"
+          ]
         }
       ],
       "mcqs": [
@@ -1345,6 +1405,158 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "৩. চিঠির অংশ ও Linking words"
+        },
+        {
+          "id": "w14-english-ad01",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Which sentence is correctly punctuated?",
+          "options": {
+            "ক": "Its a nice day.",
+            "খ": "It's' a nice day.",
+            "গ": "It's a nice day.",
+            "ঘ": "Its' a nice day."
+          },
+          "correctAnswer": "গ",
+          "explanation": "'It's' = 'It is'; apostrophe goes between t and s.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Punctuation"
+        },
+        {
+          "id": "w14-english-ad02",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Which sentence is correct?",
+          "options": {
+            "ক": "I wanted to go; however, it was raining.",
+            "খ": "I wanted to go however; it was raining.",
+            "গ": "I wanted to go, however, it was raining.",
+            "ঘ": "I wanted, to go however it was raining."
+          },
+          "correctAnswer": "ক",
+          "explanation": "A semicolon joins two full sentences; a comma alone would be a comma splice.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Punctuation"
+        },
+        {
+          "id": "w14-english-ad03",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Which is the correct phrase for 'the books of more than one boy'?",
+          "options": {
+            "ক": "the boy's books",
+            "খ": "the boys books",
+            "গ": "the boys's books",
+            "ঘ": "the boys' books"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "For a plural noun ending in -s, only an apostrophe is added: boys'.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Punctuation"
+        },
+        {
+          "id": "w14-english-ad04",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Which sentence uses the colon correctly?",
+          "options": {
+            "ক": "She bought three things: a pen, a book and a bag.",
+            "খ": "She bought three: things a pen, a book and a bag.",
+            "গ": "She: bought three things a pen, a book and a bag.",
+            "ঘ": "She bought: three things a pen, a book and a bag."
+          },
+          "correctAnswer": "ক",
+          "explanation": "A colon follows a complete clause and introduces the list.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Punctuation"
+        },
+        {
+          "id": "w14-english-ad05",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Choose the correctly punctuated sentence.",
+          "options": {
+            "ক": "Rahim the captain of the team, scored a goal.",
+            "খ": "Rahim the captain, of the team scored a goal.",
+            "গ": "Rahim, the captain of the team, scored a goal.",
+            "ঘ": "Rahim, the captain of the team scored a goal."
+          },
+          "correctAnswer": "গ",
+          "explanation": "A non-essential appositive is set off by a pair of commas.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Punctuation"
+        },
+        {
+          "id": "w14-english-ad06",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Choose the correct direct speech.",
+          "options": {
+            "ক": "He said, \"I will come tomorrow.\"",
+            "খ": "He said, I will come tomorrow.",
+            "গ": "He said \"I will come tomorrow\".,",
+            "ঘ": "He said: I will come tomorrow\"."
+          },
+          "correctAnswer": "ক",
+          "explanation": "Use a comma before the quotation and place the full stop inside the closing quotation mark.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Punctuation"
+        },
+        {
+          "id": "w14-english-ad07",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Read: 'Reading is to the mind what exercise is to the body. Regular reading sharpens memory, expands vocabulary and improves concentration.' What is the main idea?",
+          "options": {
+            "ক": "Vocabulary is easy to learn",
+            "খ": "Reading benefits the mind",
+            "গ": "Exercise is harmful",
+            "ঘ": "Concentration cannot be improved"
+          },
+          "correctAnswer": "খ",
+          "explanation": "The passage compares reading with exercise and lists its mental benefits.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Comprehension"
+        },
+        {
+          "id": "w14-english-ad08",
+          "week": 14,
+          "subject": "english",
+          "topic": "Paragraph & Letter/Application",
+          "question": "Based on the same passage, which benefit is NOT mentioned?",
+          "options": {
+            "ক": "Reading cures diseases",
+            "খ": "Expands vocabulary",
+            "গ": "Sharpens memory",
+            "ঘ": "Improves concentration"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Only memory, vocabulary and concentration are mentioned; curing diseases is not.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Comprehension"
         }
       ],
       "examTrend": "ইংরেজিতে Paragraph ও Letter/Application লিখিত পরীক্ষায় ১–২টি প্রশ্ন আসে; MCQ-তে ২–৩টি (Subscription, Topic sentence, Linking words) আসে।",
@@ -1357,7 +1569,8 @@
         "However = বৈপরীত্য; Moreover = যোগ; Therefore = ফল।",
         "CC = Carbon Copy; PS = Postscript।",
         "Formal letter-এ Subject লিখতেই হবে।",
-        "Application: ভদ্র ভাষা; ব্যক্তিগত রসিকতা বর্জন।"
+        "Application: ভদ্র ভাষা; ব্যক্তিগত রসিকতা বর্জন।",
+        "Semicolon দুটি পূর্ণ বাক্য জোড়ে; its = মালিকানা, it's = it is; Comprehension-এ বাইরের জ্ঞান নয়, অনুচ্ছেদই প্রমাণ।"
       ],
       "references": [
         "নবম-দশম শ্রেণি: English Grammar and Composition (NCTB)",
@@ -1698,6 +1911,33 @@
               "a": "১০০০"
             }
           ]
+        },
+        {
+          "id": "w14-ma-ad1",
+          "type": "heading",
+          "content": "পরিসংখ্যান ও সম্ভাব্যতা (প্রাথমিক)"
+        },
+        {
+          "id": "w14-ma-ad2",
+          "type": "bullets",
+          "title": "কেন্দ্রীয় প্রবণতার পরিমাপ",
+          "items": [
+            "গড় (Mean) = সব সংখ্যার যোগফল ÷ সংখ্যা।",
+            "মধ্যক (Median): সংখ্যাগুলো ছোট থেকে বড় সাজিয়ে মাঝেরটি; সংখ্যা জোড় হলে মাঝের দুটির গড়।",
+            "প্রচুরক (Mode): যে মান সবচেয়ে বেশিবার আসে।",
+            "সম্পর্ক (প্রায়): প্রচুরক = ৩ × মধ্যক − ২ × গড়।",
+            "প্রতিটি সংখ্যার সঙ্গে একই সংখ্যা যোগ করলে গড়ও সেই সংখ্যা বাড়ে।"
+          ]
+        },
+        {
+          "id": "w14-ma-ad3",
+          "type": "bullets",
+          "title": "সম্ভাব্যতা",
+          "items": [
+            "সম্ভাব্যতা = অনুকূল ঘটনার সংখ্যা ÷ মোট সম্ভাব্য ঘটনার সংখ্যা; মান সর্বদা ০ থেকে ১-এর মধ্যে।",
+            "একটি ছক্কায় ১–৬; একটি মুদ্রায় ২টি ফল; দুটি মুদ্রায় ৪টি ফল (HH, HT, TH, TT)।",
+            "P(ঘটনা ঘটবে না) = ১ − P(ঘটনা ঘটবে)।"
+          ]
         }
       ],
       "mcqs": [
@@ -2004,6 +2244,457 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "৩. একক, শতকরা পরিবর্তন ও রাস্তা"
+        },
+        {
+          "id": "w14-math-ad01",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "৩, ৭, ৫, ৯, ১ সংখ্যাগুলোর মধ্যক কত?",
+          "options": {
+            "ক": "৫",
+            "খ": "৭",
+            "গ": "৯",
+            "ঘ": "৩"
+          },
+          "correctAnswer": "ক",
+          "explanation": "সাজালে ১, ৩, ৫, ৭, ৯; মাঝেরটি ৫।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মধ্যক"
+        },
+        {
+          "id": "w14-math-ad02",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "২, ৪, ৬, ৮, ১০ এর গড় কত?",
+          "options": {
+            "ক": "৫",
+            "খ": "৮",
+            "গ": "৬",
+            "ঘ": "৭"
+          },
+          "correctAnswer": "গ",
+          "explanation": "যোগফল ৩০ ÷ ৫ = ৬।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "গড়"
+        },
+        {
+          "id": "w14-math-ad03",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "২, ৩, ৩, ৪, ৫, ৩, ৬ সংখ্যাগুলোর প্রচুরক কত?",
+          "options": {
+            "ক": "৪",
+            "খ": "২",
+            "গ": "৩",
+            "ঘ": "৫"
+          },
+          "correctAnswer": "গ",
+          "explanation": "৩ সংখ্যাটি তিনবার এসেছে, সবচেয়ে বেশি।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "প্রচুরক"
+        },
+        {
+          "id": "w14-math-ad04",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "৪, ৮, ২, ৬ সংখ্যাগুলোর মধ্যক কত?",
+          "options": {
+            "ক": "৬",
+            "খ": "৪.৫",
+            "গ": "৪",
+            "ঘ": "৫"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "সাজালে ২, ৪, ৬, ৮; মাঝের দুটির গড় = (৪ + ৬)/২ = ৫।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মধ্যক"
+        },
+        {
+          "id": "w14-math-ad05",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি ছক্কা একবার নিক্ষেপ করলে ৪-এর চেয়ে বড় সংখ্যা আসার সম্ভাবনা কত?",
+          "options": {
+            "ক": "১/৩",
+            "খ": "১/৬",
+            "গ": "২/৩",
+            "ঘ": "১/২"
+          },
+          "correctAnswer": "ক",
+          "explanation": "অনুকূল ফল ৫ ও ৬, মোট ৬টি; সম্ভাবনা ২/৬ = ১/৩।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সম্ভাব্যতা"
+        },
+        {
+          "id": "w14-math-ad06",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "দুটি মুদ্রা একসঙ্গে নিক্ষেপ করলে কমপক্ষে একটি Head আসার সম্ভাবনা কত?",
+          "options": {
+            "ক": "১/২",
+            "খ": "১/৪",
+            "গ": "৩/৪",
+            "ঘ": "২/৩"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মোট ৪টি ফল; শুধু TT বাদ। ৩/৪।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সম্ভাব্যতা"
+        },
+        {
+          "id": "w14-math-ad07",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি থলিতে ৩টি লাল ও ২টি নীল বল আছে। না দেখে একটি তুললে লাল হওয়ার সম্ভাবনা কত?",
+          "options": {
+            "ক": "৩/২",
+            "খ": "১/২",
+            "গ": "২/৫",
+            "ঘ": "৩/৫"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "অনুকূল ৩, মোট ৫; সম্ভাবনা ৩/৫।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সম্ভাব্যতা"
+        },
+        {
+          "id": "w14-math-ad08",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "১০টি সংখ্যার গড় ২০। প্রতিটি সংখ্যার সঙ্গে ৫ যোগ করলে নতুন গড় কত?",
+          "options": {
+            "ক": "২০",
+            "খ": "২৬",
+            "গ": "২৫",
+            "ঘ": "৩০"
+          },
+          "correctAnswer": "গ",
+          "explanation": "প্রতিটিতে ৫ বাড়লে গড়ও ৫ বাড়ে; ২৫।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "গড়"
+        },
+        {
+          "id": "w14-math-ad09",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "কোনো তথ্যের মধ্যক ২০ ও গড় ২২ হলে প্রায় প্রচুরক কত?",
+          "options": {
+            "ক": "১৬",
+            "খ": "২০",
+            "গ": "১৮",
+            "ঘ": "২৪"
+          },
+          "correctAnswer": "ক",
+          "explanation": "প্রচুরক = ৩ × ২০ − ২ × ২২ = ৬০ − ৪৪ = ১৬।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সম্পর্ক"
+        },
+        {
+          "id": "w14-ma-r01",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি বর্গের বাহুর দৈর্ঘ্য ‍দ্বিগুণ হলে তার ক্ষেত্রফল কত গুণ বৃদ্ধি পাবে?",
+          "options": {
+            "ক": "২",
+            "খ": "৪",
+            "গ": "৮",
+            "ঘ": "৬"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বাহু a হলে ক্ষেত্রফল a²। বাহু 2a হলে ক্ষেত্রফল 4a², অর্থাৎ ক্ষেত্রফল ৪ গুণ হয় (বৃদ্ধি পায় ৩ গুণ বা ৩০০%)।",
+          "examOrg": "কর্মসংস্থান ব্যাংক সহকারী অফিসার সাধারণ ক্যাশ",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "১. ক্ষেত্রফল (ত্রিভুজ, বৃত্ত)",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%A6%E0%A7%88%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A7%8D%E0%A6%AF-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-%E0%A6%95%E0%A6%A4-%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A6%AC%E0%A7%87"
+        },
+        {
+          "id": "w14-ma-r02",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "P(A) = 1/3, P(B) = 3/4, A ও B স্বাধীন হলে P(A∪B) এর মান কত?",
+          "options": {
+            "ক": "3/4",
+            "খ": "1/3",
+            "গ": "5/6",
+            "ঘ": "এর কোনটিই নয়"
+          },
+          "correctAnswer": "গ",
+          "explanation": "স্বাধীন ঘটনায় P(A∩B) = P(A)×P(B) = 1/3 × 3/4 = 1/4। P(A∪B) = 1/3 + 3/4 − 1/4 = 5/6।",
+          "examOrg": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড ফোরম্যান কারিগরী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "সম্ভাব্যতা",
+          "source": "https://sattacademy.com/mcq/pa13%C2%A0pb34-a-%E0%A6%93-b-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8-%E0%A6%B9%E0%A6%B2%E0%A7%87-paub-%E0%A6%8F%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w14-ma-r03",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "২, ৩, ৪, ৭, ১১, ১৩, ১৫ ও ১৯ এ সংখ্যা গুলোর median কত?",
+          "options": {
+            "ক": "৭",
+            "খ": "১১",
+            "গ": "৯",
+            "ঘ": "১৩"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সংখ্যা ৮টি (জোড়), তাই মধ্যক = মাঝের দুটি সংখ্যা ৭ ও ১১ এর গড় = ৯।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর মেডিকেল টেকনোলজিস্ট",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "মধ্যক",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A8-%E0%A7%A9-%E0%A7%AA-%E0%A7%AD-%E0%A7%A7%E0%A7%A7-%E0%A7%A7%E0%A7%A9-%E0%A7%A7%E0%A7%AB-%E0%A6%93-%E0%A7%A7%E0%A7%AF-%E0%A6%8F-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-median-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w14-ma-r04",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি আয়তক্ষেত্রের দৈর্ঘ্য প্রস্থের ৩ গুণ। আয়তক্ষেত্রটির ক্ষেত্রফল ৩০০ বর্গ মিটার হলে তার পরিসীমা কত?",
+          "options": {
+            "ক": "৭০ মিটার",
+            "খ": "৭৫ মিটার",
+            "গ": "৮০ মিটার",
+            "ঘ": "৯০ মিটার"
+          },
+          "correctAnswer": "গ",
+          "explanation": "প্রস্থ x হলে দৈর্ঘ্য 3x, 3x² = 300, x = 10। দৈর্ঘ্য 30, পরিসীমা = 2(30 + 10) = 80 মিটার।",
+          "examOrg": "বাংলাদেশ রেলওয়ে ট্রেড এ্যাপ্রেন্টিস",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2026,
+          "subtopic": "১. ক্ষেত্রফল (ত্রিভুজ, বৃত্ত)",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%86%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%88%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%87%E0%A6%B0-%E0%A7%A9-%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-%E0%A7%A9%E0%A7%A6%E0%A7%A6-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%97-%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BE-24909"
+        },
+        {
+          "id": "w14-ma-r05",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি বালতিতে ৪টি লাল, ৫টি সবুজ ও ৬টি নীল কলম আছে। ঐ বালতিতে হতে একটি কলম নেয়া হলে সেটি সবুজ হবার সম্ভাবনা কত?",
+          "options": {
+            "ক": "1/5",
+            "খ": "6/15",
+            "গ": "1/3",
+            "ঘ": "4/15"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মোট কলম ৪ + ৫ + ৬ = ১৫টি, সবুজ ৫টি। সম্ভাবনা = ৫/১৫ = ১/৩।",
+          "examOrg": "ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড dpdc উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "সম্ভাব্যতা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A7%AA%E0%A6%9F%E0%A6%BF-%E0%A6%B2%E0%A6%BE%E0%A6%B2-%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C-%E0%A6%93-%E0%A7%AC%E0%A6%9F%E0%A6%BF-%E0%A6%A8%E0%A7%80%E0%A6%B2-%E0%A6%95%E0%A6%B2%E0%A6%AE-%E0%A6%86%E0%A6%9B%E0%A7%87-%E0%A6%90-%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%B2%E0%A6%AE-%E0%A6%A8%E0%A7%87%E0%A7%9F%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%87-"
+        },
+        {
+          "id": "w14-ma-r06",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "বৃত্তের ক্ষেত্রফল 18π হলে এর পরিধি কত?",
+          "options": {
+            "ক": "5√2 π",
+            "খ": "6√2 π",
+            "গ": "8π",
+            "ঘ": "5√3 π"
+          },
+          "correctAnswer": "খ",
+          "explanation": "πr² = 18π → r = √18 = 3√2। পরিধি = 2πr = 6√2 π।",
+          "examOrg": "ডাক অধিদপ্তর ইন্সপেক্টর অব পোস্ট অফিসেস সমমান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "১. ক্ষেত্রফল (ত্রিভুজ, বৃত্ত)",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-18-%C2%A0%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w14-ma-r07",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি বর্গ ক্ষেত্রের ক্ষেত্রফল ৪০০ বর্গমিটার হলে এর পরিসীমা কত?",
+          "options": {
+            "ক": "৮০ মি.",
+            "খ": "৯০ মি.",
+            "গ": "১০০ মি.",
+            "ঘ": "১২০ মি."
+          },
+          "correctAnswer": "ক",
+          "explanation": "বাহু = √৪০০ = ২০ মিটার। পরিসীমা = ৪ × ২০ = ৮০ মিটার।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "১. ক্ষেত্রফল (ত্রিভুজ, বৃত্ত)",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%97-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-%E0%A7%AA%E0%A7%A6%E0%A7%A6-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w14-ma-r08",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "১ মেট্রিক টন = কত কিলোগ্রাম?",
+          "options": {
+            "ক": "১০ কিলোগ্রাম",
+            "খ": "১০০ কিলোগ্রাম",
+            "গ": "১০০০ কিলোগ্রাম",
+            "ঘ": "১০০০০ কিলোগ্রাম"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১ মেট্রিক টন = ১০০০ কিলোগ্রাম।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "৩. একক, শতকরা পরিবর্তন ও রাস্তা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%AE%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%9F%E0%A6%A8-%E0%A6%95%E0%A6%A4-%E0%A6%95%E0%A6%BF%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-22975"
+        },
+        {
+          "id": "w14-ma-r09",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "১ কেজি = কত পাউন্ড?",
+          "options": {
+            "ক": "৩ পাউন্ড",
+            "খ": "২.২০৫ পাউন্ড",
+            "গ": "৫.০৫ পাউন্ড",
+            "ঘ": "৩.২৭ পাউন্ড"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১ কিলোগ্রাম ≈ ২.২০৫ পাউন্ড। ১ পাউন্ড ≈ ০.৪৫৪ কিলোগ্রাম।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "৩. একক, শতকরা পরিবর্তন ও রাস্তা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%95%E0%A6%A4-%E0%A6%AA%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A1"
+        },
+        {
+          "id": "w14-ma-r10",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি বর্গাকার বাগানের ক্ষেত্রফল ১ হেক্টর হলে বাগানটির পরিসীমা কত মিটার?",
+          "options": {
+            "ক": "২০০",
+            "খ": "৩০০",
+            "গ": "৪০০",
+            "ঘ": "৫০০"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১ হেক্টর = ১০,০০০ বর্গমিটার। বাহু = ১০০ মিটার, পরিসীমা = ৪০০ মিটার।",
+          "examOrg": "পরিবেশ অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "৩. একক, শতকরা পরিবর্তন ও রাস্তা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-%E0%A7%A7-%E0%A6%B9%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE-%E0%A6%95%E0%A6%A4-%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0"
+        },
+        {
+          "id": "w14-ma-r11",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "বৃত্তের ব্যাসার্ধ দ্বিগুণ করলে ক্ষেত্রফল কতগুণ বৃদ্ধি পায়?",
+          "options": {
+            "ক": "১ গুণ",
+            "খ": "২ গুণ",
+            "গ": "৩ গুণ",
+            "ঘ": "৪ গুণ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "ক্ষেত্রফল πr²। r দ্বিগুণ হলে π(2r)² = 4πr², অর্থাৎ ক্ষেত্রফল ৪ গুণ হয়।",
+          "examOrg": "পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ পিজিসিবি লিঃ উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "১. ক্ষেত্রফল (ত্রিভুজ, বৃত্ত)",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A7-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-%E0%A6%95%E0%A6%A4%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A7%9F"
+        },
+        {
+          "id": "w14-ma-r12",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "একটি সমবাহু ত্রিভুজের একটি বাহু ১৬ মিটার হলে ত্রিভুজের ক্ষেত্রফল কত?",
+          "options": {
+            "ক": "৬৪ ব:মি:",
+            "খ": "১৬ ব:মি:",
+            "গ": "৬৪√৩ ব:মি:",
+            "ঘ": "৩২ ব:মি:"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সমবাহু ত্রিভুজের ক্ষেত্রফল = (√3/4) × a² = (√3/4) × ২৫৬ = ৬৪√৩ বর্গমিটার।",
+          "examOrg": "সিভিল সার্জনের কার্যালয় কক্সবাজার স্বাস্থ্য সহকারী",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "১. ক্ষেত্রফল (ত্রিভুজ, বৃত্ত)",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%81-%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%81%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%81-%E0%A7%A7%E0%A7%AC-%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%81%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w14-ma-r13",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "C.G.S. পদ্ধতিতে দৈর্ঘ্যের একক কি?",
+          "options": {
+            "ক": "ডেকামিটার",
+            "খ": "মিটার",
+            "গ": "ডেসিমিটার",
+            "ঘ": "সেন্টিমিটার"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "C.G.S. পদ্ধতিতে দৈর্ঘ্যের একক সেন্টিমিটার, ভরের গ্রাম এবং সময়ের সেকেন্ড।",
+          "examOrg": "অর্থ মন্ত্রণালয় অফিস সহায়ক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "৩. একক, শতকরা পরিবর্তন ও রাস্তা",
+          "source": "https://sattacademy.com/mcq/cgs-%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A7%88%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%95-%E0%A6%95%E0%A6%BF"
+        },
+        {
+          "id": "w14-ma-r14",
+          "week": 14,
+          "subject": "math",
+          "topic": "পরিমিতি (ক্ষেত্রফল ও আয়তন)",
+          "question": "পাড়ের বিস্তারসহ একটি পুকুরের ক্ষেত্রফল ৩০৩৬ বর্গ মিটার এবং পাড়ছাড়া শুধু পুকুরটির ক্ষেত্রফল ২৪০০ বর্গ মিটার। যদি পাড়ের বিস্তারসহ পুকুরটির দৈর্ঘ্য ৬৬ মিটার এবং পাড়ের বিস্তার ৩ মিটার হয়, তবে পুকুরটির প্রস্থ কত মিটার?",
+          "options": {
+            "ক": "৪০ মিটার",
+            "খ": "৮০ মিটার",
+            "গ": "২০ মিটার",
+            "ঘ": "৪৬ মিটার"
+          },
+          "correctAnswer": "ক",
+          "explanation": "পাড়সহ প্রস্থ = ৩০৩৬ ÷ ৬৬ = ৪৬ মিটার। দুই পাশে ৩ মিটার করে পাড় বাদ দিলে পুকুরের প্রস্থ = ৪৬ − ৬ = ৪০ মিটার (দৈর্ঘ্য ৬০, ক্ষেত্রফল ২৪০০ মিলে যায়)।",
+          "examOrg": "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "৩. একক, শতকরা পরিবর্তন ও রাস্তা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%81%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%B2-%E0%A7%A9%E0%A7%A6%E0%A7%A9%E0%A7%AC-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%97-%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%A7%E0%A7%81-%E0%A6%AA%E0%A7%81%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%9F%E0%A6%BF%E0%A6%B0"
         }
       ],
       "examTrend": "পরিমিতি থেকে সাধারণত ২–৪টি প্রশ্ন আসে; ত্রিভুজের ক্ষেত্রফল, বৃত্ত ও বেলন, শতকরা পরিবর্তন এবং রাস্তা-সংক্রান্ত অঙ্ক সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -2016,7 +2707,8 @@
         "১ ঘনমিটার = ১০০০ লিটার।",
         "১ কাঠা = ৭২০ বর্গফুট; ২০ কাঠা = ১ বিঘা।",
         "শতকরা পরিবর্তন: a + b + ab/১০০।",
-        "ভেতরের রাস্তা ২x(L+W−২x); বাইরে ২x(L+W+২x)।"
+        "ভেতরের রাস্তা ২x(L+W−২x); বাইরে ২x(L+W+২x)।",
+        "মধ্যক = সাজানো সংখ্যার মাঝেরটি; প্রচুরক = সবচেয়ে বেশিবার আসা মান; সম্ভাব্যতা = অনুকূল ÷ মোট।"
       ],
       "references": [
         "নবম-দশম শ্রেণি: সাধারণ গণিত (NCTB) — পরিমিতি",
@@ -2607,6 +3299,166 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "২. নোবেল পুরস্কার"
+        },
+        {
+          "id": "w14-gk-r01",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "নানকিং চুক্তি কোন দেশের মধ্যে হয়েছিল?",
+          "options": {
+            "ক": "ভারত-চীন",
+            "খ": "ব্রিটেন-চীন",
+            "গ": "চীন-জাপান",
+            "ঘ": "রাশিয়া-চীন"
+          },
+          "correctAnswer": "খ",
+          "explanation": "প্রথম আফিম যুদ্ধের পর ১৮৪২ সালে ব্রিটেন ও চীনের মধ্যে নানকিং চুক্তি হয়। এর মাধ্যমে হংকং ব্রিটেনের হাতে যায়।",
+          "examOrg": "বাংলাদেশ সুপ্রীম কোর্ট অফিস সহকারী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "১. বিপ্লব, যুদ্ধ ও চুক্তি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2"
+        },
+        {
+          "id": "w14-gk-r02",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "২০২৫ সালের সাহিত্যে নোবেল বিজয়ী কোন দেশের লেখক?",
+          "options": {
+            "ক": "হাঙ্গেরি",
+            "খ": "সার্বিয়া",
+            "গ": "ক্রোয়েশিয়া",
+            "ঘ": "রোমানিয়া"
+          },
+          "correctAnswer": "ক",
+          "explanation": "২০২৫ সালে সাহিত্যে নোবেল পান হাঙ্গেরির লেখক লাসলো ক্রাসনাহোরকাই।",
+          "examOrg": "বাংলাদেশ সুপ্রীম কোর্ট অফিস সহকারী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "২. নোবেল পুরস্কার",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%A8%E0%A7%8B%E0%A6%AC%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F%E0%A7%80-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A7%87%E0%A6%96%E0%A6%95"
+        },
+        {
+          "id": "w14-gk-r03",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "জলবায়ু সংক্রান্ত \"প্যারিস চুক্তি” হতে সম্প্রতি কোন দেশ নিজেদের প্রত্যাহার করেছে?",
+          "options": {
+            "ক": "ফ্রান্স",
+            "খ": "যুক্তরাজা",
+            "গ": "যুক্তরাষ্ট্র",
+            "ঘ": "জার্মানি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ট্রাম্প ২০ জানুয়ারি ২০২৫ প্যারিস জলবায়ু চুক্তি থেকে সরে যাওয়ার আদেশে সই করেন (প্রথম মেয়াদেও ২০২০ সালে সরে গিয়েছিল)।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "১. বিপ্লব, যুদ্ধ ও চুক্তি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "id": "w14-gk-r04",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "ইংল্যান্ডের শিল্প বিপ্লবের ফলে ভারতীয় উপমহাদেশের কোন শিল্প ধবংস হয়?",
+          "options": {
+            "ক": "চিত্রশিল্প",
+            "খ": "বস্ত্রশিল্প",
+            "গ": "পাটশিল্প",
+            "ঘ": "রংশিল্প"
+          },
+          "correctAnswer": "খ",
+          "explanation": "শিল্পবিপ্লবের পর ইংল্যান্ডের কারখানার সস্তা কাপড় বাজার দখল করায় বাংলার তাঁত ও মসলিনসহ বস্ত্রশিল্প ধ্বংস হয়।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "১. বিপ্লব, যুদ্ধ ও চুক্তি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%87%E0%A6%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%89%E0%A6%AA%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%A7%E0%A6%AC%E0%A6%82%E0%A6%B8-%E0%A6%B9%E0%A7%9F"
+        },
+        {
+          "id": "w14-gk-r05",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "'আব্রাহাম চুক্তি' কী সম্পর্কিত?",
+          "options": {
+            "ক": "ভারত ও পাকিস্তানের মধ্যে পারমাণবিক অস্ত্র নিরস্ত্রীকরণ",
+            "খ": "আফ্রিকায় বাণিজ্য উদারীকরণ",
+            "গ": "ইসরায়েল ও কিছু আরব দেশের মধ্যে কূটনৈতিক সম্পর্ক স্থাপন",
+            "ঘ": "জলবায়ু পরিবর্তনের বিরুদ্ধে লড়াইয়ে উন্নত দেশগুলোর প্রতিশ্রুতি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "২০২০ সালে যুক্তরাষ্ট্রের মধ্যস্থতায় ইসরায়েলের সঙ্গে সংযুক্ত আরব আমিরাত, বাহরাইন, পরে মরক্কো ও সুদান সম্পর্ক স্বাভাবিক করে। এটি আব্রাহাম চুক্তি।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "১. বিপ্লব, যুদ্ধ ও চুক্তি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%AE-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%80-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4"
+        },
+        {
+          "id": "w14-gk-r06",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "'গ্লোবাল সাউথ' শব্দটি দ্বারা সাধারণত কী বোঝানো হয়?",
+          "options": {
+            "ক": "শুধুমাত্র দক্ষিণ গোলার্ধের দেশগুলো",
+            "খ": "এশিয়া, আফ্রিকা এবং ল্যাটিন আমেরিকার নিম্ন ও মধ্যম আয়ের দেশগুলো",
+            "গ": "নিরক্ষরেখার দক্ষিণে উন্নয়নশীল দেশগুলো",
+            "ঘ": "জোট নিরপেক্ষ দেশগুলো"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'গ্লোবাল সাউথ' দিয়ে মূলত এশিয়া, আফ্রিকা ও লাতিন আমেরিকার নিম্ন ও মধ্যম আয়ের দেশগুলোকে বোঝায়; এটি ভৌগোলিক নয়, অর্থনৈতিক-রাজনৈতিক ধারণা।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "১. বিপ্লব, যুদ্ধ ও চুক্তি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%97%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B2-%E0%A6%B8%E0%A6%BE%E0%A6%89%E0%A6%A5-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A6%9F%E0%A6%BF-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A6%A4-%E0%A6%95%E0%A7%80-%E0%A6%AC%E0%A7%8B%E0%A6%9D%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%B9%E0%A7%9F"
+        },
+        {
+          "id": "w14-gk-r07",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "'জায়োনিজম' রাজনৈতিক আন্দোলনে রূপান্তরিত করেছিলেন কে এবং কখন?",
+          "options": {
+            "ক": "ড. থিওডর হার্জেল, ১৮৯৬",
+            "খ": "ড. চেইম ওয়েইজম্যান, ১৯১৪",
+            "গ": "লর্ড বেলফোর, ১৯৪৮",
+            "ঘ": "ডির হেনরি, ম্যাকমোহন, ১৯১৫"
+          },
+          "correctAnswer": "ক",
+          "explanation": "থিওডর হার্জেল ১৮৯৬ সালে 'Der Judenstaat' লিখে এবং ১৮৯৭ সালে প্রথম জায়নবাদী কংগ্রেস ডেকে জায়নবাদকে রাজনৈতিক আন্দোলনে রূপ দেন।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "১. বিপ্লব, যুদ্ধ ও চুক্তি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A7%8B%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A6%AE-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%95%E0%A7%87-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%95%E0%A6%96%E0%A6%A8"
+        },
+        {
+          "id": "w14-gk-r08",
+          "week": 14,
+          "subject": "gk_and_ict",
+          "topic": "বিশ্ব ইতিহাস, যুদ্ধ, চুক্তি ও নোবেল পুরস্কার",
+          "question": "কোন দেশ থেকে আরব বসন্তের সূচনা হয়?",
+          "options": {
+            "ক": "মিশর",
+            "খ": "তিউনিশিয়া",
+            "গ": "সিরিয়া",
+            "ঘ": "লিবিয়া"
+          },
+          "correctAnswer": "খ",
+          "explanation": "২০১০ সালের ডিসেম্বরে তিউনিশিয়ায় মোহাম্মদ বোয়াজিজির আত্মাহুতির পর আরব বসন্তের সূচনা হয়।",
+          "examOrg": "ডিজিএফআই নিরাপত্তা পরিদর্শক এসআই",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "১. বিপ্লব, যুদ্ধ ও চুক্তি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A6%AC-%E0%A6%AC%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%B9%E0%A7%9F"
         }
       ],
       "examTrend": "সাধারণ জ্ঞানে বিশ্ব ইতিহাস ও নোবেল পুরস্কার থেকে সাধারণত ২–৩টি প্রশ্ন আসে; সর্বশেষ বিজয়ী (শান্তি, সাহিত্য, অর্থনীতি), বিপ্লব-যুদ্ধের সাল এবং বাঙালি নোবেলজয়ী সবচেয়ে বেশি পুনরাবৃত্ত হয়।",

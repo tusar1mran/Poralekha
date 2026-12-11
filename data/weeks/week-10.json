@@ -771,6 +771,166 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "বিপরীতার্থক শব্দ"
+        },
+        {
+          "id": "w10-bn-r01",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "'বসুমতী' শব্দের অর্থ-",
+          "options": {
+            "ক": "ধরিত্রী",
+            "খ": "ফুল",
+            "গ": "গিরি",
+            "ঘ": "কানন"
+          },
+          "correctAnswer": "ক",
+          "explanation": "বসুমতী অর্থ পৃথিবী। পৃথিবীর অন্য সমার্থক শব্দ: ধরিত্রী, ধরা, বসুধা, মেদিনী।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন সরকারি কর্মচারী হাসপাতাল মেডিকেল অফিসার ৯ম গ্রেড",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "সমার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%B8%E0%A7%81%E0%A6%AE%E0%A6%A4%E0%A7%80-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5-10817"
+        },
+        {
+          "id": "w10-bn-r02",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "পৃথিবীর সমার্থক শব্দ কোনটি?",
+          "options": {
+            "ক": "অচল",
+            "খ": "অদ্রি",
+            "গ": "ভূধর",
+            "ঘ": "অবনী"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "অবনী অর্থ পৃথিবী। অচল, অদ্রি ও ভূধর হলো পর্বতের সমার্থক।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন সরকারি কর্মচারী হাসপাতাল মেডিকেল অফিসার ৯ম গ্রেড",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "সমার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%BF%E0%A6%AC%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-11728"
+        },
+        {
+          "id": "w10-bn-r03",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "কোনটি পাহাড় শব্দের সমার্থক শব্দ নয়?",
+          "options": {
+            "ক": "পর্বত",
+            "খ": "শৈল",
+            "গ": "গিরি",
+            "ঘ": "ধরণী"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "ধরণী অর্থ পৃথিবী। পর্বত, শৈল ও গিরি পাহাড়ের সমার্থক।",
+          "examOrg": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর lged ইলেক্ট্রিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "সমার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%A8%E0%A6%AF%E0%A6%BC-59497"
+        },
+        {
+          "id": "w10-bn-r04",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "'সংশয়' এর বিপরীতার্থক শব্দ কোনটি?",
+          "options": {
+            "ক": "প্রত্যয়",
+            "খ": "নির্ভয়",
+            "গ": "বিস্ময়",
+            "ঘ": "দ্বিধা"
+          },
+          "correctAnswer": "ক",
+          "explanation": "সংশয় অর্থ সন্দেহ; এর বিপরীত প্রত্যয় (বিশ্বাস, নিশ্চয়তা)।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "বিপরীতার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%9F-%E0%A6%8F%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-43322"
+        },
+        {
+          "id": "w10-bn-r05",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "কাঁচা শব্দের বিপরীত শব্দ কোনটি?",
+          "options": {
+            "ক": "অপরিপক্ক",
+            "খ": "গুণ",
+            "গ": "পুণ্য",
+            "ঘ": "পাকা"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "কাঁচা এর বিপরীত পাকা।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "বিপরীতার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%BE-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%A4-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-82129"
+        },
+        {
+          "id": "w10-bn-r06",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "কোনটি গাছের সমার্থক শব্দ নয়?",
+          "options": {
+            "ক": "বিটপী",
+            "খ": "তরু",
+            "গ": "বৃক্ষ",
+            "ঘ": "অদ্রি"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "অদ্রি অর্থ পর্বত। বিটপী, তরু, বৃক্ষ গাছের সমার্থক।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "সমার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%97%E0%A6%BE%E0%A6%9B%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%A8%E0%A7%9F"
+        },
+        {
+          "id": "w10-bn-r07",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "'নদী' এর সমার্থক শব্দ নয় কোনটি?",
+          "options": {
+            "ক": "শৈবলিনী",
+            "খ": "ভামিনী",
+            "গ": "কূলবতী",
+            "ঘ": "প্রবাহিনী"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ভামিনী অর্থ রাগী বা কোপনা নারী। শৈবলিনী, কূলবতী, প্রবাহিনী নদীর সমার্থক।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "সমার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%A6%E0%A7%80-%E0%A6%8F%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%A8%E0%A7%9F-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w10-bn-r08",
+          "week": 10,
+          "subject": "bangla",
+          "topic": "সমার্থক ও বিপরীতার্থক শব্দ",
+          "question": "কোনটি সুন্দরের সমার্থক নয়-",
+          "options": {
+            "ক": "সুচারু",
+            "খ": "সুকান্ত",
+            "গ": "শোভন",
+            "ঘ": "সুবর্ণ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "সুবর্ণ অর্থ সোনা। সুচারু, সুকান্ত, শোভন সুন্দরের সমার্থক।",
+          "examOrg": "বাংলাদেশ রেলওয়ে বুকিং সহকারী",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2024,
+          "subtopic": "সমার্থক শব্দ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95-%E0%A6%A8%E0%A7%9F"
         }
       ],
       "examTrend": "১১–২০তম গ্রেড, প্রাথমিক ও বিসিএস প্রিলিমিনারিতে প্রতিশব্দ ও বিপরীত শব্দ মিলিয়ে সাধারণত ২–৪টি প্রশ্ন থাকে (পরীক্ষাভেদে সংখ্যা বদলায়)। সূর্য, চন্দ্র, পৃথিবী, অগ্নি, নদী, মেঘ, সমুদ্র ও জটিল তৎসম বিপরীত শব্দ (অর্বাচীন, উত্তমর্ণ, ঐহিক) বারবার আসে।",
@@ -1586,6 +1746,106 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "Latin Phrases"
+        },
+        {
+          "id": "w10-en-r01",
+          "week": 10,
+          "subject": "english",
+          "topic": "Phrases & Idioms",
+          "question": "While living in abject poverty, the artist had to ___ a lot of suffering.",
+          "options": {
+            "ক": "see through",
+            "খ": "put on",
+            "গ": "put up with",
+            "ঘ": "underwent"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'put up with' অর্থ সহ্য করা। দারিদ্র্যে থাকা শিল্পীকে অনেক কষ্ট সহ্য করতে হয়েছিল।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Idioms E–Z",
+          "source": "https://sattacademy.com/mcq/while-living-in-abject-poverty-the-artist-had-to-a-lot-of-suffering"
+        },
+        {
+          "id": "w10-en-r02",
+          "week": 10,
+          "subject": "english",
+          "topic": "Phrases & Idioms",
+          "question": "Pass away means নিচের কোনটি?",
+          "options": {
+            "ক": "disappear",
+            "খ": "die",
+            "গ": "erase",
+            "ঘ": "fall"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Pass away অর্থ মারা যাওয়া (die), মৃত্যুর ভদ্র প্রকাশ।",
+          "examOrg": "মন্ত্রিপরিষদ বিভাগ অফিস সহায়ক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2026,
+          "subtopic": "Idioms E–Z",
+          "source": "https://sattacademy.com/mcq/pass-away-means-%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w10-en-r03",
+          "week": 10,
+          "subject": "english",
+          "topic": "Phrases & Idioms",
+          "question": "Cul-de-sac এর অর্থ কী?",
+          "options": {
+            "ক": "selection",
+            "খ": "dead end",
+            "গ": "error",
+            "ঘ": "bubble"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Cul-de-sac (ফরাসি) অর্থ কানা গলি বা dead end, যে রাস্তার এক মাথা বন্ধ।",
+          "examOrg": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড ফোরম্যান কারিগরী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Latin Phrases",
+          "source": "https://sattacademy.com/mcq/culdesac-%E0%A6%8F%E0%A6%B0-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%95%E0%A7%80"
+        },
+        {
+          "id": "w10-en-r04",
+          "week": 10,
+          "subject": "english",
+          "topic": "Phrases & Idioms",
+          "question": "The meaning of 'Crying need' is-",
+          "options": {
+            "ক": "Useful",
+            "খ": "Very favorite",
+            "গ": "Urgent need",
+            "ঘ": "Valuable"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Crying need অর্থ জরুরি প্রয়োজন (urgent need)।",
+          "examOrg": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় কম্পিউটার অপারেটর সাঁটলিপিকার উচ্চমান সহকারী",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "Idioms A–D",
+          "source": "https://sattacademy.com/mcq/the-meaning-of-crying-need-is"
+        },
+        {
+          "id": "w10-en-r05",
+          "week": 10,
+          "subject": "english",
+          "topic": "Phrases & Idioms",
+          "question": "What does the idiom \"burn the midnight oil\" mean?",
+          "options": {
+            "ক": "Go to bed early",
+            "খ": "Relax in the evening",
+            "গ": "Work late at night",
+            "ঘ": "Waste time"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Burn the midnight oil অর্থ গভীর রাত পর্যন্ত পড়াশোনা বা কাজ করা।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Idioms A–D",
+          "source": "https://sattacademy.com/mcq/what-does-the-idiom-burn-the-midnight-oil-mean-82134"
         }
       ],
       "examTrend": "১১–২০তম গ্রেড ও বিসিএস প্রিলিমিনারির ইংরেজি অংশে Idioms & Phrases থেকে সাধারণত ২–৩টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। White elephant, Hold water, Out and out, Sine die, Bolt from the blue ধরনের idiom ও Latin phrase বারবার আসে।",
@@ -2216,6 +2476,126 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "ভাগশেষ উপপাদ্য ও সমীকরণ"
+        },
+        {
+          "id": "w10-ma-r01",
+          "week": 10,
+          "subject": "math",
+          "topic": "উৎপাদকে বিশ্লেষণ ও সমীকরণ",
+          "question": "সমীকরণে কমপক্ষে কয়টি অজ্ঞাত বীজগণিতীয় প্রতীক থাকে?",
+          "options": {
+            "ক": "দুটি",
+            "খ": "তিনটি",
+            "গ": "একটি",
+            "ঘ": "চারটি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সমীকরণে অন্তত একটি অজ্ঞাত রাশি (চলক) থাকতে হয়, যেমন x + 5 = 9।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "ভাগশেষ উপপাদ্য ও সমীকরণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%AE%E0%A7%80%E0%A6%95%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%95%E0%A6%AE%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%95%E0%A7%9F%E0%A6%9F%E0%A6%BF-%E0%A6%85%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A4-%E0%A6%AC%E0%A7%80%E0%A6%9C%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%95-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%87"
+        },
+        {
+          "id": "w10-ma-r02",
+          "week": 10,
+          "subject": "math",
+          "topic": "উৎপাদকে বিশ্লেষণ ও সমীকরণ",
+          "question": "কোন সংখ্যার চারগুণের সাথে ৫ যোগ করলে যোগফল ৩৭ হবে?",
+          "options": {
+            "ক": "৮",
+            "খ": "৬",
+            "গ": "৪",
+            "ঘ": "২"
+          },
+          "correctAnswer": "ক",
+          "explanation": "4x + 5 = 37 → 4x = 32 → x = ৮।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "ভাগশেষ উপপাদ্য ও সমীকরণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A5%E0%A7%87-%E0%A7%AB-%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%AB%E0%A6%B2-%E0%A7%A9%E0%A7%AD-%E0%A6%B9%E0%A6%AC%E0%A7%87"
+        },
+        {
+          "id": "w10-ma-r03",
+          "week": 10,
+          "subject": "math",
+          "topic": "উৎপাদকে বিশ্লেষণ ও সমীকরণ",
+          "question": "৪০ ফুট লম্বা একটি বাঁশ এমনভাবে কেটে দু'ভাগ করা হলো যেন ছোট অংশ বড় অংশের দুই তৃতীয়াংশ হয়, ছোট অংশের দৈর্ঘ্য কত ফুট?",
+          "options": {
+            "ক": "৬",
+            "খ": "৮",
+            "গ": "১২",
+            "ঘ": "১৬"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বড় অংশ x হলে ছোট অংশ 2x/3। x + 2x/3 = 40 → x = 24, ছোট অংশ ১৬ ফুট।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "ভাগশেষ উপপাদ্য ও সমীকরণ",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AA%E0%A7%A6-%E0%A6%AB%E0%A7%81%E0%A6%9F-%E0%A6%B2%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%B6-%E0%A6%8F%E0%A6%AE%E0%A6%A8%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%AF%E0%A7%87%E0%A6%A8-%E0%A6%9B%E0%A7%8B%E0%A6%9F-%E0%A6%85%E0%A6%82%E0%A6%B6-%E0%A6%AC%E0%A7%9C-%E0%A6%85%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%80%E0%A7%9F"
+        },
+        {
+          "id": "w10-ma-r04",
+          "week": 10,
+          "subject": "math",
+          "topic": "উৎপাদকে বিশ্লেষণ ও সমীকরণ",
+          "question": "শিক্ষাসফরে যাওয়ার জন্য ৫৭০০ টাকায় একটি বাস ভাড়া করা হলো এবং শর্ত হলো যে, প্রত্যেক শিক্ষার্থী সমান ভাড়া বহন করবে। ৫ জন শিক্ষার্থী না যাওয়ায় মাথাপিছু ভাড়া ৩ টাকা বৃদ্ধি পেল। বাসে কতজন শিক্ষার্থী ছিল?",
+          "options": {
+            "ক": "৯০ জন",
+            "খ": "৯৫ জন",
+            "গ": "১০০ জন",
+            "ঘ": "১০৫ জন"
+          },
+          "correctAnswer": "খ",
+          "explanation": "মোট শিক্ষার্থী n হলে 5700/(n−5) − 5700/n = 3 → n² − 5n − 9500 = 0 → n = 100। ৫ জন না যাওয়ায় বাসে ছিল ৯৫ জন।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "ভাগশেষ উপপাদ্য ও সমীকরণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B8%E0%A6%AB%E0%A6%B0%E0%A7%87-%E0%A6%AF%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A7%AB%E0%A7%AD%E0%A7%A6%E0%A7%A6-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%AD%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%B6%E0%A6%B0%E0%A7%8D%E0%A6%A4-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%AF%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%95"
+        },
+        {
+          "id": "w10-ma-r05",
+          "week": 10,
+          "subject": "math",
+          "topic": "উৎপাদকে বিশ্লেষণ ও সমীকরণ",
+          "question": "কোন সংখ্যার দ্বিগুণের সাথে সংখ্যাটির এক তৃতীয়াংশ যোগ করলে যোগফল ৪৯ হয়। সংখ্যাটি কত?",
+          "options": {
+            "ক": "১৬",
+            "খ": "২৬",
+            "গ": "২০",
+            "ঘ": "২১"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "2x + x/3 = 49 → 7x/3 = 49 → x = 21।",
+          "examOrg": "পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ পিজিসিবি লিঃ উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "ভাগশেষ উপপাদ্য ও সমীকরণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A5%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%8F%E0%A6%95-%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%80%E0%A7%9F%E0%A6%BE%E0%A6%82%E0%A6%B6-%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%AB%E0%A6%B2-%E0%A7%AA%E0%A7%AF-%E0%A6%B9%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%95"
+        },
+        {
+          "id": "w10-ma-r06",
+          "week": 10,
+          "subject": "math",
+          "topic": "উৎপাদকে বিশ্লেষণ ও সমীকরণ",
+          "question": "একটি সংখ্যার তিনগুণের সাথে দ্বিগুণ যোগ করলে ৯০ হয়। সংখ্যাটি কত?",
+          "options": {
+            "ক": "১৫",
+            "খ": "১৩",
+            "গ": "১৮",
+            "ঘ": "১৭"
+          },
+          "correctAnswer": "গ",
+          "explanation": "3x + 2x = 90 → 5x = 90 → x = 18।",
+          "examOrg": "সমাজসেবা অধিদপ্তর ফিল্ড সুপারভাইজার",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "ভাগশেষ উপপাদ্য ও সমীকরণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A5%E0%A7%87-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A7%AF%E0%A7%A6-%E0%A6%B9%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%A4-57228"
         }
       ],
       "examTrend": "১১–২০তম গ্রেড ও প্রাথমিক শিক্ষক নিয়োগের গণিত অংশে বীজগণিত থেকে সাধারণত ২–৪টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। মধ্যপদ ভাঙা, a³ ± b³, x + 1/x ধরনের মান নির্ণয়, ভাগশেষ উপপাদ্য ও দ্বিঘাত সমীকরণের মূল সবচেয়ে বেশি আসে।",
@@ -3032,6 +3412,46 @@
           "examCategory": "প্রাথমিক শিক্ষক নিয়োগ",
           "year": 2022,
           "subtopic": "ওশেনিয়া"
+        },
+        {
+          "id": "w10-gk-r01",
+          "week": 10,
+          "subject": "gk_and_ict",
+          "topic": "আমেরিকা, আফ্রিকা ও ওশেনিয়া মহাদেশ",
+          "question": "অস্ট্রেলিয়ার রাজধানী কোনটি?",
+          "options": {
+            "ক": "ব্রিসবেন",
+            "খ": "মেলবোর্ন",
+            "গ": "সিডনী",
+            "ঘ": "কোনটিই নয়"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "অস্ট্রেলিয়ার রাজধানী ক্যানবেরা। সিডনি বৃহত্তম শহর, কিন্তু রাজধানী নয়। তাই সঠিক উত্তর 'কোনটিই নয়'।",
+          "examOrg": "bsmmu পিজি সিনিয়র স্টাফ নার্স",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ওশেনিয়া",
+          "source": "https://sattacademy.com/mcq/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w10-gk-r02",
+          "week": 10,
+          "subject": "gk_and_ict",
+          "topic": "আমেরিকা, আফ্রিকা ও ওশেনিয়া মহাদেশ",
+          "question": "বিশ্বে জ্বালানি তেল উৎপাদনে শীর্ষ দেশ কোনটি?",
+          "options": {
+            "ক": "যুক্তরাষ্ট্র",
+            "খ": "যুক্তরাজ্য",
+            "গ": "সৌদি আরব",
+            "ঘ": "ইরান"
+          },
+          "correctAnswer": "ক",
+          "explanation": "২০১৮ সাল থেকে যুক্তরাষ্ট্র বিশ্বের শীর্ষ অপরিশোধিত তেল উৎপাদনকারী দেশ (EIA)। সৌদি আরব ও রাশিয়া এর পরে।",
+          "examOrg": "পায়রা বন্দর কর্তৃপক্ষ অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "আমেরিকা মহাদেশ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9C%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A4%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-98220"
         }
       ],
       "examTrend": "সাধারণ জ্ঞানের আন্তর্জাতিক অংশে মহাদেশ, রাজধানী, মুদ্রা, নদ-নদী ও সীমারেখা থেকে সাধারণত ২–৩টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। রাজধানী-ধাঁধা (ব্রাসিলিয়া, ক্যানবেরা, অটোয়া, ওয়েলিংটন), খাল ও আফ্রিকান ইউনিয়ন বারবার আসে।",

@@ -806,6 +806,166 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "শরৎচন্দ্র"
+        },
+        {
+          "id": "w12-bn-r01",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্য নয়?",
+          "options": {
+            "ক": "মানসী",
+            "খ": "সোনারতরী",
+            "গ": "গীতাঞ্জলি",
+            "ঘ": "শেষের কবিতা"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'শেষের কবিতা' (১৯২৯) রবীন্দ্রনাথের উপন্যাস, কাব্য নয়। মানসী, সোনার তরী ও গীতাঞ্জলি তাঁর কাব্যগ্রন্থ।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "রবীন্দ্রনাথ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BE%E0%A6%A5-%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A7%9F-53312"
+        },
+        {
+          "id": "w12-bn-r02",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "'জীবন-বন্দনা' কবিতা কে রচনা করেন?",
+          "options": {
+            "ক": "জসীমউদ্‌দীন",
+            "খ": "সুফিয়া কামাল",
+            "গ": "বেগম রোকেয়া",
+            "ঘ": "কাজী নজরুল ইসলাম"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'জীবন-বন্দনা' কবিতাটি কাজী নজরুল ইসলামের 'সন্ধ্যা' কাব্যগ্রন্থের অন্তর্ভুক্ত। এতে শ্রমজীবী মানুষের জয়গান করা হয়েছে।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "নজরুল",
+          "source": "https://sattacademy.com/mcq/%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%95%E0%A7%87-%E0%A6%B0%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%A8"
+        },
+        {
+          "id": "w12-bn-r03",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "'সঞ্চয়িতা' কার কাব্য সংকলন?",
+          "options": {
+            "ক": "জসীমউদ্দীন",
+            "খ": "সুধীন্দ্রনাথ দত্ত",
+            "গ": "রবীন্দ্রনাথ ঠাকুর",
+            "ঘ": "কাজী নজরুল ইসলাম"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'সঞ্চয়িতা' রবীন্দ্রনাথ ঠাকুরের কাব্য সংকলন (১৯৩১)। নজরুলের কবিতার সংকলন 'সঞ্চিতা'।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন বিদ্যুৎ জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয় ইলেকট্রিক ইন",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "রবীন্দ্রনাথ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%9F%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%8D%E0%A6%AF-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%B2%E0%A6%A8-10244"
+        },
+        {
+          "id": "w12-bn-r04",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "রবীন্দ্রনাথ রচিত 'কাবুলীওয়ালা' গল্পে কাবুলীওয়ালার নিজ দেশ কোনটি?",
+          "options": {
+            "ক": "কাশ্মীর",
+            "খ": "তিব্বত",
+            "গ": "আফগানিস্তান",
+            "ঘ": "উজবেকিস্তান"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'কাবুলিওয়ালা' গল্পের রহমত আফগানিস্তানের কাবুলের লোক। গল্পের শিশুচরিত্র মিনি।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর মেডিকেল টেকনোলজিস্ট",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "রবীন্দ্রনাথ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BE%E0%A6%A5-%E0%A6%B0%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%81%E0%A6%B2%E0%A7%80%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%BE-%E0%A6%97%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%81%E0%A6%B2%E0%A7%80%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C-%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w12-bn-r05",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "’পথের দাবী’ উপন্যাসের রচয়িতা?",
+          "options": {
+            "ক": "বিভূতিভূষণ বন্দোপাধ্যায়",
+            "খ": "শরৎচন্দ্র চট্রোপাধ্যায়",
+            "গ": "কাজী ইমদাদুল হক",
+            "ঘ": "বঙ্কিমচন্দ্র চট্রোপাধ্যায়"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'পথের দাবী' (১৯২৬) শরৎচন্দ্র চট্টোপাধ্যায়ের রাজনৈতিক উপন্যাস; ব্রিটিশ সরকার এটি বাজেয়াপ্ত করে। প্রধান চরিত্র সব্যসাচী।",
+          "examOrg": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর lged ইলেক্ট্রিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "শরৎচন্দ্র",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AA%E0%A6%A5%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A7%80-%E0%A6%89%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%9A%E0%A7%9F%E0%A6%BF%E0%A6%A4%E0%A6%BE-49057"
+        },
+        {
+          "id": "w12-bn-r06",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "কবি নজরুল ইসলামের সম্পাদনায় প্রকাশিত ধূমকেতু পত্রিকা প্রথম প্রকাশিত হয়",
+          "options": {
+            "ক": "১৯১৯ সালে",
+            "খ": "১৯২০ সালে",
+            "গ": "১৯২১ সালে",
+            "ঘ": "১৯২২ সালে"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "নজরুলের সম্পাদনায় অর্ধসাপ্তাহিক 'ধূমকেতু' ১৯২২ সালের ১১ আগস্ট প্রকাশিত হয়। এতে 'আনন্দময়ীর আগমনে' কবিতার জন্য তিনি কারাবন্দী হন।",
+          "examOrg": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয় গাজীপুর উন্নয়ন কর্তৃপক্ষ ইমারত পরিদর্শক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "নজরুল",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A6%AC%E0%A6%BF-%E0%A6%A8%E0%A6%9C%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%A4-%E0%A6%A7%E0%A7%82%E0%A6%AE%E0%A6%95%E0%A7%87%E0%A6%A4%E0%A7%81-%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A7%9F"
+        },
+        {
+          "id": "w12-bn-r07",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "'আমি জাহান্নামের আগুনে বসিয়া হাসি পুষ্পের হাসি।' -চরণটি কোন কবিতার?",
+          "options": {
+            "ক": "ধূমকেতু",
+            "খ": "ইঁদুর",
+            "গ": "শিক্ষা",
+            "ঘ": "বিদ্রোহী"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "চরণটি নজরুলের 'বিদ্রোহী' কবিতার, যা 'অগ্নিবীণা' (১৯২২) কাব্যগ্রন্থের অন্তর্ভুক্ত।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "নজরুল",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%AE%E0%A6%BF-%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF-%E0%A6%9A%E0%A6%B0%E0%A6%A3%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%B0-94013"
+        },
+        {
+          "id": "w12-bn-r08",
+          "week": 12,
+          "subject": "bangla",
+          "topic": "আধুনিক যুগ (রবীন্দ্রনাথ, নজরুল, বঙ্কিম, শরৎ)",
+          "question": "কোনটি শরৎ সাহিত্যের চরিত্র নয়?",
+          "options": {
+            "ক": "অভয়া",
+            "খ": "সুরবালা",
+            "গ": "রাজলক্ষ্মী",
+            "ঘ": "সাবিত্রী"
+          },
+          "correctAnswer": "খ",
+          "explanation": "সুরবালা রবীন্দ্রনাথের 'একরাত্রি' গল্পের চরিত্র। অভয়া ও রাজলক্ষ্মী 'শ্রীকান্ত' এবং সাবিত্রী 'চরিত্রহীন' উপন্যাসের চরিত্র।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "শরৎচন্দ্র",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B6%E0%A6%B0%E0%A7%8E-%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%A8%E0%A7%9F-23749"
         }
       ],
       "examTrend": "বিসিএস ও ১১–২০তম গ্রেডের বাংলা সাহিত্য অংশে এই চার সাহিত্যিক থেকে সাধারণত ২–৪টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। রচনা ও প্রকাশসাল, উপাধি, ছদ্মনাম, পত্রিকা, বাজেয়াপ্ত গ্রন্থ ও 'প্রথম' সংক্রান্ত তথ্য সবচেয়ে বেশি আসে।",
@@ -1514,6 +1674,106 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "One Word Substitution"
+        },
+        {
+          "id": "w12-en-r01",
+          "week": 12,
+          "subject": "english",
+          "topic": "Spelling & One Word Substitution",
+          "question": "সঠিক ইংরেজি বানান কোনটি?",
+          "options": {
+            "ক": "Lieftant",
+            "খ": "Lieutenant",
+            "গ": "Leftenant",
+            "ঘ": "Leaftunant"
+          },
+          "correctAnswer": "খ",
+          "explanation": "সঠিক বানান Lieutenant (লেফটেন্যান্ট)।",
+          "examOrg": "বাংলাদেশ রেলওয়ে ট্রেড এ্যাপ্রেন্টিস",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2026,
+          "subtopic": "Spelling",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95-%E0%A6%87%E0%A6%82%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w12-en-r02",
+          "week": 12,
+          "subject": "english",
+          "topic": "Spelling & One Word Substitution",
+          "question": "Identify the word which is spelt incorrectly?",
+          "options": {
+            "ক": "consciencious",
+            "খ": "perseverance",
+            "গ": "convalescence",
+            "ঘ": "maintenance"
+          },
+          "correctAnswer": "ক",
+          "explanation": "সঠিক বানান conscientious। বাকি তিনটি (perseverance, convalescence, maintenance) শুদ্ধ।",
+          "examOrg": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর lged ইলেক্ট্রিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Spelling",
+          "source": "https://sattacademy.com/mcq/identify-the-word-which-is-spelt-incorrectly-43320"
+        },
+        {
+          "id": "w12-en-r03",
+          "week": 12,
+          "subject": "english",
+          "topic": "Spelling & One Word Substitution",
+          "question": "'Misanthropist' means.",
+          "options": {
+            "ক": "one who flirts with ladies",
+            "খ": "a person of narrow mind",
+            "গ": "a hater of mankind",
+            "ঘ": "who believes that God is everywhere."
+          },
+          "correctAnswer": "গ",
+          "explanation": "Misanthropist (misanthrope) অর্থ মানববিদ্বেষী। Philanthropist এর বিপরীত।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "One Word Substitution",
+          "source": "https://sattacademy.com/mcq/misanthropist-means-49978"
+        },
+        {
+          "id": "w12-en-r04",
+          "week": 12,
+          "subject": "english",
+          "topic": "Spelling & One Word Substitution",
+          "question": "Choose the correctly spelled word:",
+          "options": {
+            "ক": "Fluorescent",
+            "খ": "Flurescent",
+            "গ": "Flourecent",
+            "ঘ": "Flourescint"
+          },
+          "correctAnswer": "ক",
+          "explanation": "সঠিক বানান Fluorescent (প্রতিপ্রভ)।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন গণপূর্ত অধিদপ্তর উপসহকারী প্রকৌশলী ইএম ১০ম গ্রেড",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "Spelling",
+          "source": "https://sattacademy.com/mcq/choose-the-correctly-spelled-word-12594"
+        },
+        {
+          "id": "w12-en-r05",
+          "week": 12,
+          "subject": "english",
+          "topic": "Spelling & One Word Substitution",
+          "question": "Paediatric relates to the treatment of –",
+          "options": {
+            "ক": "adult",
+            "খ": "children",
+            "গ": "old people",
+            "ঘ": "women"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Paediatrics শিশুদের চিকিৎসা সংক্রান্ত শাস্ত্র। বৃদ্ধদের চিকিৎসা Geriatrics।",
+          "examOrg": "সিভিল সার্জনের কার্যালয় ব্রাহ্মণবাড়িয়া স্বাস্থ্য সহকারী",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "One Word Substitution",
+          "source": "https://sattacademy.com/mcq/paediatric-relates-to-the-treatment-of-88405"
         }
       ],
       "examTrend": "১১–২০তম গ্রেড ও বিসিএসের ইংরেজি অংশে Spelling ও One Word Substitution মিলিয়ে সাধারণত ২–৪টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। Accommodation, Bureaucracy, Maintenance, Privilege এবং Panacea, Extempore, Misanthrope, Posthumous ধরনের শব্দ বারবার আসে।",
@@ -1978,6 +2238,74 @@
               "a": "৬°"
             }
           ]
+        },
+        {
+          "id": "w12-ma-ad1",
+          "type": "heading",
+          "content": "ত্রিকোণমিতির প্রাথমিক ধারণা (সমকোণী ত্রিভুজ)"
+        },
+        {
+          "id": "w12-ma-ad2",
+          "type": "paragraph",
+          "title": "সংজ্ঞা",
+          "content": "সমকোণী ত্রিভুজে θ কোণের জন্য sinθ = লম্ব/অতিভুজ, cosθ = ভূমি/অতিভুজ, tanθ = লম্ব/ভূমি। cosecθ, secθ, cotθ যথাক্রমে sinθ, cosθ, tanθ-এর অন্যোন্যক।"
+        },
+        {
+          "id": "w12-ma-ad3",
+          "type": "table",
+          "title": "বিশেষ কোণের মান (মুখস্থ)",
+          "headers": [
+            "কোণ",
+            "sin",
+            "cos",
+            "tan"
+          ],
+          "rows": [
+            [
+              "০°",
+              "০",
+              "১",
+              "০"
+            ],
+            [
+              "৩০°",
+              "১/২",
+              "√৩/২",
+              "১/√৩"
+            ],
+            [
+              "৪৫°",
+              "১/√২",
+              "১/√২",
+              "১"
+            ],
+            [
+              "৬০°",
+              "√৩/২",
+              "১/২",
+              "√৩"
+            ],
+            [
+              "৯০°",
+              "১",
+              "০",
+              "অসংজ্ঞায়িত"
+            ]
+          ]
+        },
+        {
+          "id": "w12-ma-ad4",
+          "type": "callout",
+          "variant": "rule",
+          "title": "অভেদ",
+          "content": "sin²θ + cos²θ = ১; ১ + tan²θ = sec²θ; ১ + cot²θ = cosec²θ; sin(৯০° − θ) = cosθ।"
+        },
+        {
+          "id": "w12-ma-ad5",
+          "type": "callout",
+          "variant": "mnemonic",
+          "title": "sin-এর মান মনে রাখার ছক",
+          "content": "০°, ৩০°, ৪৫°, ৬০°, ৯০° এ sin-এর মান √০/২, √১/২, √২/২, √৩/২, √৪/২; cos-এর মান উল্টো ক্রমে।"
         }
       ],
       "mcqs": [
@@ -2265,6 +2593,378 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "বহুভুজ ও ঘড়ির কোণ"
+        },
+        {
+          "id": "w12-math-ad01",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "sin ৩০° এর মান কত?",
+          "options": {
+            "ক": "√৩/২",
+            "খ": "১/২",
+            "গ": "১/√২",
+            "ঘ": "১"
+          },
+          "correctAnswer": "খ",
+          "explanation": "sin ৩০° = ১/২।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মান নির্ণয়"
+        },
+        {
+          "id": "w12-math-ad02",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "sin ৬০° এর মান কত?",
+          "options": {
+            "ক": "√৩/২",
+            "খ": "১/২",
+            "গ": "১/√২",
+            "ঘ": "১"
+          },
+          "correctAnswer": "ক",
+          "explanation": "sin ৬০° = √৩/২।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মান নির্ণয়"
+        },
+        {
+          "id": "w12-math-ad03",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "tan ৪৫° এর মান কত?",
+          "options": {
+            "ক": "০",
+            "খ": "√৩",
+            "গ": "১/√৩",
+            "ঘ": "১"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "৪৫° কোণে লম্ব ও ভূমি সমান; তাই tan ৪৫° = ১।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মান নির্ণয়"
+        },
+        {
+          "id": "w12-math-ad04",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "sin²৩০° + cos²৩০° এর মান কত?",
+          "options": {
+            "ক": "১",
+            "খ": "০",
+            "গ": "২",
+            "ঘ": "১/২"
+          },
+          "correctAnswer": "ক",
+          "explanation": "sin²θ + cos²θ = ১ যেকোনো θ-এর জন্য।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "অভেদ"
+        },
+        {
+          "id": "w12-math-ad05",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "θ সূক্ষ্মকোণ এবং sinθ = ৩/৫ হলে cosθ কত?",
+          "options": {
+            "ক": "৩/৪",
+            "খ": "৪/৫",
+            "গ": "৫/৪",
+            "ঘ": "২/৫"
+          },
+          "correctAnswer": "খ",
+          "explanation": "cos²θ = ১ − ৯/২৫ = ১৬/২৫; cosθ = ৪/৫ (সূক্ষ্মকোণে ধনাত্মক)।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "অনুপাত"
+        },
+        {
+          "id": "w12-math-ad06",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "tan ৬০° × tan ৩০° এর মান কত?",
+          "options": {
+            "ক": "√৩",
+            "খ": "০",
+            "গ": "৩",
+            "ঘ": "১"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "√৩ × (১/√৩) = ১।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মান নির্ণয়"
+        },
+        {
+          "id": "w12-math-ad07",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "cosec ৩০° এর মান কত?",
+          "options": {
+            "ক": "২/√৩",
+            "খ": "√২",
+            "গ": "২",
+            "ঘ": "১/২"
+          },
+          "correctAnswer": "গ",
+          "explanation": "cosec ৩০° = ১/sin ৩০° = ১/(১/২) = ২।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মান নির্ণয়"
+        },
+        {
+          "id": "w12-math-ad08",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "২ sin ৩০° cos ৬০° এর মান কত?",
+          "options": {
+            "ক": "১/৪",
+            "খ": "১",
+            "গ": "√৩/২",
+            "ঘ": "১/২"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "২ × (১/২) × (১/২) = ১/২।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মান নির্ণয়"
+        },
+        {
+          "id": "w12-ma-r01",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "দুটি বিন্দুর মধ্য দিয়ে একটি এবং কেবলমাত্র একটি কী আঁকা যায়?",
+          "options": {
+            "ক": "সরল রেখা",
+            "খ": "বক্র রেখা",
+            "গ": "সমরেখ বিন্দু",
+            "ঘ": "প্রান্ত বিন্দু"
+          },
+          "correctAnswer": "ক",
+          "explanation": "দুটি ভিন্ন বিন্দুর মধ্য দিয়ে একটি এবং কেবল একটি সরলরেখা আঁকা যায়, এটি জ্যামিতির স্বীকার্য।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "কোণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%95%E0%A7%87%E0%A6%AC%E0%A6%B2%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%80-%E0%A6%86%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%AF%E0%A6%BE%E0%A7%9F"
+        },
+        {
+          "id": "w12-ma-r02",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "সমবাহু ত্রিভুজের একটি বাহকে উভয় দিকে বর্ধিত করলে উৎপন্ন কোণদ্বয়ের বিয়োগফল কত?",
+          "options": {
+            "ক": "০°",
+            "খ": "১২০°",
+            "গ": "১৮০°",
+            "ঘ": "২৪০°"
+          },
+          "correctAnswer": "ক",
+          "explanation": "সমবাহু ত্রিভুজের প্রতিটি কোণ ৬০°। বাহু দুই দিকে বাড়ালে দুই পাশের বহিঃস্থ কোণ দুটোই ১৮০° − ৬০° = ১২০°, তাই বিয়োগফল ০°।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন সংস্কৃতি বিষয়ক মন্ত্রণালয় প্রটোকল অফিসার",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2026,
+          "subtopic": "ত্রিভুজ ও পিথাগোরাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%AE%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%81-%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%81%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87-%E0%A6%89%E0%A6%AD%E0%A7%9F-%E0%A6%A6%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%A8-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A6%AB%E0%A6%B2-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w12-ma-r03",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "রেখার প্রান্তবিন্দু কয়টি?",
+          "options": {
+            "ক": "১ টি",
+            "খ": "২ টি",
+            "গ": "৩ টি",
+            "ঘ": "প্রান্তবিন্দু নেই"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "রেখা দুই দিকে অসীম পর্যন্ত বিস্তৃত, তাই এর কোনো প্রান্তবিন্দু নেই। রেখাংশের প্রান্তবিন্দু ২টি, রশ্মির ১টি।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর মেডিকেল টেকনোলজিস্ট",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "কোণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81-%E0%A6%95%E0%A7%9F%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w12-ma-r04",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "একটি সমদ্বিবাহু ত্রিভুজের শীর্ষকোণ 50°। এর ভূমি বর্ধিত করলে যে কোণ উৎপন্ন হয় তার মান –",
+          "options": {
+            "ক": "130°",
+            "খ": "120°",
+            "গ": "115°",
+            "ঘ": "100°"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ভূমি-সংলগ্ন কোণ দুটি = (১৮০° − ৫০°)/২ = ৬৫°। ভূমি বাড়ালে বহিঃস্থ কোণ = ১৮০° − ৬৫° = ১১৫°।",
+          "examOrg": "ডাক অধিদপ্তর ইন্সপেক্টর অব পোস্ট অফিসেস সমমান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "ত্রিভুজ ও পিথাগোরাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%81-%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%81%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A7%8B%E0%A6%A3-50-%E0%A6%8F%E0%A6%B0-%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AF%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A3-%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%A8-%E0%A6%B9%E0%A7%9F-%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AE"
+        },
+        {
+          "id": "w12-ma-r05",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "দুইটি সরল রেখা পরস্পর ছেদ করলে ছেদবিন্দুতে কয়টি কোণ উৎপন্ন করবে?",
+          "options": {
+            "ক": "৪",
+            "খ": "৩",
+            "গ": "৫",
+            "ঘ": "৬"
+          },
+          "correctAnswer": "ক",
+          "explanation": "দুটি সরলরেখা ছেদ করলে ছেদবিন্দুতে ৪টি কোণ হয়; বিপ্রতীপ কোণগুলো পরস্পর সমান।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "কোণ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A6%E0%A7%81%E0%A6%87%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%B0%E0%A6%B2-%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B0-%E0%A6%9B%E0%A7%87%E0%A6%A6-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%9B%E0%A7%87%E0%A6%A6%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%9F%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A3-%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87"
+        },
+        {
+          "id": "w12-ma-r06",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "৮০ ডিগ্রি কোণের সম্পূরক কোণ কত?",
+          "options": {
+            "ক": "১০ ডিগ্রি",
+            "খ": "৯০ ডিগ্রি",
+            "গ": "১০০ ডিগ্রি",
+            "ঘ": "১৮০ ডিগ্রি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "দুটি কোণের যোগফল ১৮০° হলে তারা সম্পূরক। ৮০° এর সম্পূরক = ১৮০° − ৮০° = ১০০°।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "কোণ",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AE%E0%A7%A6-%E0%A6%A1%E0%A6%BF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A6%95-%E0%A6%95%E0%A7%8B%E0%A6%A3-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w12-ma-r07",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "২টা ১৫ মিনিটের সময় ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যবর্তী কোণ কত ডিগ্রি?",
+          "options": {
+            "ক": "২০ ডিগ্রি",
+            "খ": "২২ ডিগ্রি",
+            "গ": "২২½ ডিগ্রি",
+            "ঘ": "২০½ ডিগ্রি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "কোণ =",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "বহুভুজ ও ঘড়ির কোণ",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A8%E0%A6%9F%E0%A6%BE-%E0%A7%A7%E0%A7%AB-%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%9F%E0%A6%BE-%E0%A6%93-%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%80-%E0%A6%95%E0%A7%8B%E0%A6%A3-%E0%A6%95%E0%A6%A4-%E0%A6%A1%E0%A6%BF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%80"
+        },
+        {
+          "id": "w12-ma-r08",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "দু'জন ব্যাক্তি ১টি নির্দিষ্ট বিন্দু হতে যাত্রা শুরু করে ১ম জন সোজা পূর্বে ও ৪ কি.মি. গেল, ২য় ব্যাক্তি সোজা উত্তরে ৩কি.মি গেল। বর্তমানে তাদের মধ্যবর্তী দূরত্ব কত?",
+          "options": {
+            "ক": "৭ কি.মি.",
+            "খ": "২৫ কি. মি.",
+            "গ": "৫ কি.মি.",
+            "ঘ": "৮ কি.মি."
+          },
+          "correctAnswer": "গ",
+          "explanation": "পূর্ব ও উত্তর দিক পরস্পর লম্ব। দূরত্ব = √(৪² + ৩²) = √২৫ = ৫ কি.মি.।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ত্রিভুজ ও পিথাগোরাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A6%E0%A7%81%E0%A6%9C%E0%A6%A8-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A7%A7%E0%A6%9F%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A7%A7%E0%A6%AE-%E0%A6%9C%E0%A6%A8-%E0%A6%B8%E0%A7%8B%E0%A6%9C%E0%A6%BE-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%93-%E0%A7%AA-%E0%A6%95%E0%A6%BF%E0%A6%AE"
+        },
+        {
+          "id": "w12-ma-r09",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "সমকোণী ত্রিভুজের একটি সূক্ষ্মকোণ ৬০ ডিগ্রি হলে অপর সূক্ষ্মকোণটি কত?",
+          "options": {
+            "ক": "৪০ ডিগ্রি",
+            "খ": "৫০ ডিগ্রি",
+            "গ": "৩০ ডিগ্রি",
+            "ঘ": "৬০ ডিগ্রি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সমকোণী ত্রিভুজে দুই সূক্ষ্মকোণের যোগফল ৯০°। একটি ৬০° হলে অপরটি ৩০°।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "ত্রিভুজ ও পিথাগোরাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%AE%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A7%80-%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%81%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%A4-%E0%A7%A7%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A3-%E0%A7%AC%E0%A7%A6-%E0%A6%A1%E0%A6%BF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%85%E0%A6%AA%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w12-ma-r10",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "একটি সমদ্বিবাহু সমকোণী ত্রিভুজের সমান বাহুর দৈর্ঘ্য ৫ মিটার হলে অতিভুজের দৈর্ঘ্য কত?",
+          "options": {
+            "ক": "√২ মিটার",
+            "খ": "২√২ মিটার",
+            "গ": "১০ মিটার",
+            "ঘ": "৫√২ মিটার"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "সমদ্বিবাহু সমকোণী ত্রিভুজে সমান বাহু দুটি ৫ মিটার। অতিভুজ = √(৫² + ৫²) = ৫√২ মিটার।",
+          "examOrg": "বাংলাদেশ রেলওয়ে বুকিং সহকারী",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2024,
+          "subtopic": "ত্রিভুজ ও পিথাগোরাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%81-%E0%A6%B8%E0%A6%AE%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A7%80-%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%81%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%A6%E0%A7%88%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A7%8D%E0%A6%AF-%E0%A7%AB-%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%81%E0%A6%9C%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%AD%E0%A7%81"
+        },
+        {
+          "id": "w12-ma-r11",
+          "week": 12,
+          "subject": "math",
+          "topic": "জ্যামিতি: রেখা, কোণ ও ত্রিভুজ",
+          "question": "৯০° কোণের সম্পূরক কোণ কত ডিগ্রি?",
+          "options": {
+            "ক": "২৭০°",
+            "খ": "০°",
+            "গ": "৯০°",
+            "ঘ": "১৮০°"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সম্পূরক কোণের যোগফল ১৮০°। ৯০° এর সম্পূরক = ১৮০° − ৯০° = ৯০°।",
+          "examOrg": "বাংলাদেশ নৌবাহিনী অদক্ষ শ্রমিক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "কোণ",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AF%E0%A7%A6-%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A6%95-%E0%A6%95%E0%A7%8B%E0%A6%A3-%E0%A6%95%E0%A6%A4-%E0%A6%A1%E0%A6%BF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%80"
         }
       ],
       "examTrend": "১১–২০তম গ্রেড ও প্রাথমিক শিক্ষক নিয়োগের গণিতে জ্যামিতি থেকে সাধারণত ২–৪টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। পূরক-সম্পূরক কোণ, ত্রিভুজের কোণ ও পিথাগোরাস, বহুভুজের কোণ এবং ঘড়ির কাঁটার কোণ সবচেয়ে বেশি আসে।",
@@ -2278,7 +2978,8 @@
         "n-ভুজের কোণের সমষ্টি (n − ২) × ১৮০°; সুষম বহিঃস্থ কোণ ৩৬০°/n।",
         "ষড়ভুজের অন্তঃস্থ কোণ ১২০°, পঞ্চভুজের ১০৮°, অষ্টভুজের ১৩৫°।",
         "কর্ণসংখ্যা = n(n − ৩)/২।",
-        "ঘড়ির কোণ = |৩০H − ৫.৫M|; ১৮০°-এর বেশি হলে ৩৬০° থেকে বিয়োগ।"
+        "ঘড়ির কোণ = |৩০H − ৫.৫M|; ১৮০°-এর বেশি হলে ৩৬০° থেকে বিয়োগ।",
+        "sin৩০° = ১/২; sin৪৫° = cos৪৫° = ১/√২; sin৬০° = √৩/২; sin²θ + cos²θ = ১।"
       ],
       "references": [
         "নবম-দশম শ্রেণি: গণিত (NCTB) — জ্যামিতি অধ্যায়",

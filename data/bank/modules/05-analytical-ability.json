@@ -443,6 +443,26 @@
       "examOrg": "ব্যাংক অনুশীলনী",
       "examCategory": "ব্যাংক প্রস্তুতি",
       "year": 0
+    },
+    {
+      "id": "bank-m5-r01",
+      "week": 0,
+      "subject": "analytical",
+      "topic": "Odd One Out",
+      "question": "Which one is odd?",
+      "options": {
+        "ক": "bench",
+        "খ": "chair",
+        "গ": "cloth",
+        "ঘ": "table"
+      },
+      "correctAnswer": "গ",
+      "explanation": "bench, chair, table হলো আসবাবপত্র; cloth (কাপড়) আসবাব নয়। তাই এটি আলাদা।",
+      "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 2024,
+      "subtopic": "Odd One Out",
+      "source": "https://sattacademy.com/mcq/which-one-is-odd"
     }
   ]
 }

@@ -738,6 +738,146 @@
           "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
           "year": 2019,
           "subtopic": "বিভক্তি ও সম্বন্ধ পদ"
+        },
+        {
+          "id": "w6-bn-r01",
+          "week": 6,
+          "subject": "bangla",
+          "topic": "কারক ও বিভক্তি",
+          "question": "করণ কারকে শূণ্য বিভক্তির উদাহরণ কোনটি সঠিক?",
+          "options": {
+            "ক": "ছাত্ররা বল খেলে",
+            "খ": "ডাক্তার ডাক",
+            "গ": "হামিদ বই পড়ে",
+            "ঘ": "বৃষ্টি পড়ে"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'ছাত্ররা বল খেলে' বাক্যে 'বল' দিয়ে খেলা হয়, তাই বল করণ কারক এবং কোনো বিভক্তি নেই (শূন্য বিভক্তি)।",
+          "examOrg": "bsmmu পিজি সিনিয়র স্টাফ নার্স",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "করণ ও সম্প্রদান কারক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%B6%E0%A7%82%E0%A6%A3%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A6%BE%E0%A6%B9%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95"
+        },
+        {
+          "id": "w6-bn-r02",
+          "week": 6,
+          "subject": "bangla",
+          "topic": "কারক ও বিভক্তি",
+          "question": "‘ফুলে ফুলে ঘর ভরেছে’- এখানে ‘ফুলে ফুলে’ কোন কারকে কোন বিভক্তি?",
+          "options": {
+            "ক": "কর্মে ৭মী",
+            "খ": "করণে ৭মী",
+            "গ": "অপাদানে ৭মী",
+            "ঘ": "অধিকরণে ৭মী"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ফুল দিয়ে ঘর ভরানো হয়েছে, তাই 'ফুলে ফুলে' করণ কারক; 'এ' বিভক্তি যুক্ত বলে করণে ৭মী।",
+          "examOrg": "বাংলাদেশ রেলওয়ে ট্রেন এক্সামিনার",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2026,
+          "subtopic": "করণ ও সম্প্রদান কারক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AB%E0%A7%81%E0%A6%B2%E0%A7%87-%E0%A6%AB%E0%A7%81%E0%A6%B2%E0%A7%87-%E0%A6%98%E0%A6%B0-%E0%A6%AD%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AB%E0%A7%81%E0%A6%B2%E0%A7%87-%E0%A6%AB%E0%A7%81%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF"
+        },
+        {
+          "id": "w6-bn-r03",
+          "week": 6,
+          "subject": "bangla",
+          "topic": "কারক ও বিভক্তি",
+          "question": "'তিনি' চোখে দেখেন না; - চোখে কোন কারক?",
+          "options": {
+            "ক": "অধিকরণ",
+            "খ": "সম্প্রদান",
+            "গ": "অপাদান",
+            "ঘ": "করণ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "চোখ দিয়ে দেখা হয়, তাই 'চোখে' করণ কারক (করণে ৭মী)।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় পোস্টম্যানমেইল গার্ডস্ট্যাম্প",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "করণ ও সম্প্রদান কারক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF-%E0%A6%9A%E0%A7%8B%E0%A6%96%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87%E0%A6%A8-%E0%A6%A8%E0%A6%BE-%E0%A6%9A%E0%A7%8B%E0%A6%96%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%95"
+        },
+        {
+          "id": "w6-bn-r04",
+          "week": 6,
+          "subject": "bangla",
+          "topic": "কারক ও বিভক্তি",
+          "question": "”জগতে কীর্তিমান হও সাধনায়”- বাক্যে সাধনায় শব্দটি কোন কারকে কোন বিভক্তি?",
+          "options": {
+            "ক": "কর্তায় ৭মী",
+            "খ": "কর্মে ২য়",
+            "গ": "অধিকরণে ৭মী",
+            "ঘ": "করণে ৭মী"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "সাধনা দ্বারা কীর্তিমান হওয়া যায়, তাই 'সাধনায়' করণ কারক; 'য়' (এ) বিভক্তি বলে করণে ৭মী।",
+          "examOrg": "জাতীয় গৃহায়ন কর্তৃপক্ষ সাবএসিস্ট্যান্ট ইঞ্জিনিয়ার সিভিল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "করণ ও সম্প্রদান কারক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%9C%E0%A6%97%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B9%E0%A6%93-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%A8%E0%A6%BE%E0%A7%9F%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF"
+        },
+        {
+          "id": "w6-bn-r05",
+          "week": 6,
+          "subject": "bangla",
+          "topic": "কারক ও বিভক্তি",
+          "question": "আলোয় আঁধার দূর হয়। এই বাক্যে 'আলোয়' পদটি কোন কারকের উদাহরণ?",
+          "options": {
+            "ক": "অপাদান",
+            "খ": "করণ",
+            "গ": "সম্প্রদান",
+            "ঘ": "অধিকরণ"
+          },
+          "correctAnswer": "খ",
+          "explanation": "আলো দ্বারা আঁধার দূর হয়, তাই 'আলোয়' করণ কারক।",
+          "examOrg": "মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা অধিদপ্তর হিসাব সহকারী",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "করণ ও সম্প্রদান কারক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A7%9F-%E0%A6%86%E0%A6%81%E0%A6%A7%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%82%E0%A6%B0-%E0%A6%B9%E0%A7%9F-%E0%A6%8F%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%87%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%A6%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A6%BE%E0%A6%B9%E0%A6%B0%E0%A6%A3"
+        },
+        {
+          "id": "w6-bn-r06",
+          "week": 6,
+          "subject": "bangla",
+          "topic": "কারক ও বিভক্তি",
+          "question": "কোনটি করণ কারকে শূন্য বিভক্তির উদাহরণ?",
+          "options": {
+            "ক": "কালির দাগ সহজে ওঠে না",
+            "খ": "বুদ্ধি খাটিয়ে কাজ কর",
+            "গ": "দুধ থেকে দই হয়",
+            "ঘ": "এ বৎসর খুব বন্যা হয়েছে"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বুদ্ধি দিয়ে কাজ করা হয়, তাই 'বুদ্ধি' করণ কারক এবং কোনো বিভক্তি নেই, অর্থাৎ শূন্য বিভক্তি।",
+          "examOrg": "সিজিএ কম্পিউটার মুদ্রাক্ষরিক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2022,
+          "subtopic": "করণ ও সম্প্রদান কারক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%B6%E0%A7%82%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A6%BE%E0%A6%B9%E0%A6%B0%E0%A6%A3"
+        },
+        {
+          "id": "w6-bn-r07",
+          "week": 6,
+          "subject": "bangla",
+          "topic": "কারক ও বিভক্তি",
+          "question": "আমি ঢাকা যাব। কোন কারক?",
+          "options": {
+            "ক": "কর্মে ষষ্ঠী",
+            "খ": "অধিকরণে সপ্তমী",
+            "গ": "অধিকরণে শূন্য",
+            "ঘ": "করণে সপ্তমী"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'ঢাকা' স্থান নির্দেশ করে, তাই অধিকরণ কারক; কোনো বিভক্তি নেই বলে অধিকরণে শূন্য বিভক্তি।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "অপাদান ও অধিকরণ কারক",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%AE%E0%A6%BF-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AF%E0%A6%BE%E0%A6%AC-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%95"
         }
       ],
       "examTrend": "কারক ও বিভক্তি থেকে বাংলা অংশে সাধারণত ১–২টি প্রশ্ন আসে। কর্ম ও সম্প্রদানের পার্থক্য, অপাদান ও অধিকরণ এবং একই বিভক্তি ভিন্ন কারকে (সপ্তমী) সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -1571,6 +1711,126 @@
           "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
           "year": 2023,
           "subtopic": "Zero Preposition ও Confusing Pairs"
+        },
+        {
+          "id": "w6-en-r01",
+          "week": 6,
+          "subject": "english",
+          "topic": "Preposition ও Appropriate Preposition",
+          "question": "He died __ cancer.",
+          "options": {
+            "ক": "off",
+            "খ": "by",
+            "গ": "with",
+            "ঘ": "of"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "রোগে মারা গেলে die of (die of cancer); কোনো কারণের ফলে মারা গেলে die from (die from overwork)।",
+          "examOrg": "বন অধিদপ্তর বন প্রহরী",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "Appropriate Preposition",
+          "source": "https://sattacademy.com/mcq/he-died-cancer-68815"
+        },
+        {
+          "id": "w6-en-r02",
+          "week": 6,
+          "subject": "english",
+          "topic": "Preposition ও Appropriate Preposition",
+          "question": "You should abide _____ the rules.",
+          "options": {
+            "ক": "from",
+            "খ": "of",
+            "গ": "for",
+            "ঘ": "by"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "abide by অর্থ মেনে চলা: You should abide by the rules।",
+          "examOrg": "ntrca সুপার দাখিল মাদ্রাসা",
+          "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
+          "year": 2026,
+          "subtopic": "Appropriate Preposition",
+          "source": "https://sattacademy.com/mcq/you-should-abide-the-rules-91544"
+        },
+        {
+          "id": "w6-en-r03",
+          "week": 6,
+          "subject": "english",
+          "topic": "Preposition ও Appropriate Preposition",
+          "question": "His offer is acceptable _____ us",
+          "options": {
+            "ক": "by",
+            "খ": "at",
+            "গ": "for",
+            "ঘ": "to"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "acceptable to (কারও কাছে গ্রহণযোগ্য): His offer is acceptable to us।",
+          "examOrg": "ডিজিএফআই নিরাপত্তা পরিদর্শক এসআই",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Appropriate Preposition",
+          "source": "https://sattacademy.com/mcq/his-offer-is-acceptable-us"
+        },
+        {
+          "id": "w6-en-r04",
+          "week": 6,
+          "subject": "english",
+          "topic": "Preposition ও Appropriate Preposition",
+          "question": "He accused the man...... stealing",
+          "options": {
+            "ক": "for",
+            "খ": "of",
+            "গ": "to",
+            "ঘ": "with"
+          },
+          "correctAnswer": "খ",
+          "explanation": "accuse someone of something: He accused the man of stealing। charge এর সাথে with বসে।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন বিভিন্ন মন্ত্রণালয় উপসহকারী প্রকৌশলী",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2026,
+          "subtopic": "Appropriate Preposition",
+          "source": "https://sattacademy.com/mcq/he-accused-the-man-stealing-62546"
+        },
+        {
+          "id": "w6-en-r05",
+          "week": 6,
+          "subject": "english",
+          "topic": "Preposition ও Appropriate Preposition",
+          "question": "Many young people died ______ the nation?",
+          "options": {
+            "ক": "of",
+            "খ": "for",
+            "গ": "in",
+            "ঘ": "by"
+          },
+          "correctAnswer": "খ",
+          "explanation": "কোনো উদ্দেশ্যে বা কারও জন্য প্রাণ দেওয়া বোঝাতে die for: died for the nation।",
+          "examOrg": "অর্থ মন্ত্রণালয় অফিস সহায়ক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "Appropriate Preposition",
+          "source": "https://sattacademy.com/mcq/many-young-people-died-the-nation"
+        },
+        {
+          "id": "w6-en-r06",
+          "week": 6,
+          "subject": "english",
+          "topic": "Preposition ও Appropriate Preposition",
+          "question": "I put the camera _____ a tripod so I can take a steady picture.",
+          "options": {
+            "ক": "by",
+            "খ": "above",
+            "গ": "in",
+            "ঘ": "on"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "কোনো কিছুর ওপরে স্পর্শ করে রাখা বোঝাতে on: put the camera on a tripod।",
+          "examOrg": "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Preposition-এর পরিচয় ও Time-Place",
+          "source": "https://sattacademy.com/mcq/i-put-the-camera-a-tripod-so-i-can-take-a-steady-picture"
         }
       ],
       "examTrend": "Preposition ও Appropriate Preposition থেকে ইংরেজি অংশে সাধারণত ২–৪টি প্রশ্ন আসে। die of/from, prefer to, consist of, good at/weak in এবং Zero Preposition নিয়ম সবচেয়ে বেশি আসে।",
@@ -2205,6 +2465,26 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "আসলের গুণিতক ও সময়/হার নির্ণয়"
+        },
+        {
+          "id": "w6-ma-r01",
+          "week": 6,
+          "subject": "math",
+          "topic": "সরল ও চক্রবৃদ্ধি মুনাফা",
+          "question": "৫% হার সুদে ২০ বছরে সুদে আসলে ৫০,০০০ টাকা হলে মূলধন কত?",
+          "options": {
+            "ক": "২০,০০০ টাকা",
+            "খ": "২৫,০০০ টাকা",
+            "গ": "৩০,০০০ টাকা",
+            "ঘ": "৩৫,০০০ টাকা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "২০ বছরে ৫% হারে মুনাফা = ১০০%, অর্থাৎ সুদাসল আসলের ২ গুণ। আসল = ৫০,০০০ ÷ ২ = ২৫,০০০ টাকা।",
+          "examOrg": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড ফোরম্যান কারিগরী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "সরল মুনাফা",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%A6%E0%A7%87-%E0%A7%A8%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%81%E0%A6%A6%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%B2%E0%A7%87-%E0%A7%AB%E0%A7%A6%E0%A7%A6%E0%A7%A6%E0%A7%A6-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A6%A7%E0%A6%A8-%E0%A6%95%E0%A6%A4"
         }
       ],
       "examTrend": "মুনাফা থেকে গণিত অংশে সাধারণত ১–২টি প্রশ্ন আসে। সরল মুনাফার মৌলিক সূত্র, 'কত বছরে দ্বিগুণ/তিনগুণ', ২ বছরের চক্রবৃদ্ধি এবং সরল-চক্রবৃদ্ধি পার্থক্য সবচেয়ে বেশি আসে।",
@@ -3106,6 +3386,66 @@
           "examCategory": "বাংলাদেশ রেলওয়ে",
           "year": 2022,
           "subtopic": "সংশোধনী"
+        },
+        {
+          "id": "w6-gk-r01",
+          "week": 6,
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশের সংবিধান (মূল অনুচ্ছেদ ও সংশোধনী)",
+          "question": "গণপ্রজাতন্ত্রী বাংলাদেশের মনোগ্রামে কতটি তারকা চিহ্ন রয়েছে?",
+          "options": {
+            "ক": "৩টি",
+            "খ": "২টি",
+            "গ": "৪টি",
+            "ঘ": "৫টি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশের জাতীয় প্রতীক ও সরকারি মনোগ্রামে ৪টি তারকা আছে। এগুলো সংবিধানের চার মূলনীতির প্রতীক।",
+          "examOrg": "বাংলাদেশ রেলওয়ে ট্রেন কন্ট্রোলার",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2026,
+          "subtopic": "প্রণয়ন ও কাঠামো",
+          "source": "https://sattacademy.com/mcq/%E0%A6%97%E0%A6%A3%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A8%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BF-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%BF%E0%A6%B9%E0%A7%8D%E0%A6%A8-%E0%A6%B0%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "id": "w6-gk-r02",
+          "week": 6,
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশের সংবিধান (মূল অনুচ্ছেদ ও সংশোধনী)",
+          "question": "বাংলাদেশ সুপ্রীম কোর্ট দিবস কত তারিখে পালিত হয়?",
+          "options": {
+            "ক": "১ নভেম্বর",
+            "খ": "৪ নভেম্বর",
+            "গ": "১৮ ডিসেম্বর",
+            "ঘ": "১ জানুয়ারি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১৯৭২ সালের ১৮ ডিসেম্বর বাংলাদেশ সুপ্রিম কোর্টের যাত্রা শুরু হয়; তাই ১৮ ডিসেম্বর সুপ্রিম কোর্ট দিবস।",
+          "examOrg": "বাংলাদেশ সুপ্রীম কোর্ট অফিস সহকারী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "প্রণয়ন ও কাঠামো",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A7%81%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%AE-%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%95%E0%A6%A4-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A7%9F"
+        },
+        {
+          "id": "w6-gk-r03",
+          "week": 6,
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশের সংবিধান (মূল অনুচ্ছেদ ও সংশোধনী)",
+          "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের কোন্ অনুচ্ছেদে সংবিধান সংশোধনের বিধান রয়েছে?",
+          "options": {
+            "ক": "৯৩",
+            "খ": "১০৬",
+            "গ": "১৪২",
+            "ঘ": "১৫০"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সংবিধানের ১৪২ অনুচ্ছেদে সংশোধনের বিধান আছে। সংশোধনী বিল পাসে সংসদের মোট সদস্যের দুই-তৃতীয়াংশের ভোট লাগে।",
+          "examOrg": "যুব উন্নয়ন অধিদপ্তর সহকারী উপজেলা যুব উন্নয়ন কর্মকর্তা",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "সংশোধনী",
+          "source": "https://sattacademy.com/mcq/%E0%A6%97%E0%A6%A3%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8D-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A6%B0%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87"
         }
       ],
       "examTrend": "বাংলাদেশ বিষয়াবলিতে সংবিধান থেকে সাধারণত ২–৪টি প্রশ্ন আসে; অনুচ্ছেদ-সংখ্যা, মৌলিক অধিকার বনাম মূলনীতি, সংশোধনী ও সংরক্ষিত নারী আসন সবচেয়ে বেশি আসে।",

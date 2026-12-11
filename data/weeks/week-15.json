@@ -1043,6 +1043,49 @@
               "a": "না; scarcely ... when/before"
             }
           ]
+        },
+        {
+          "id": "w15-en-ad1",
+          "type": "heading",
+          "content": "Completing Sentences ও Cloze Test"
+        },
+        {
+          "id": "w15-en-ad2",
+          "type": "bullets",
+          "title": "কৌশল",
+          "items": [
+            "Clue word দেখুন: although/but/however = বৈপরীত্য; because/so/therefore = কারণ-ফল।",
+            "Fixed pattern মুখস্থ: Hardly ... when; No sooner ... than; Neither ... nor; The more ... the more; too ... to; so ... that।",
+            "Collocation: pay attention, make a decision, take place, do homework, give advice।",
+            "Neither ... nor / Either ... or-এ ক্রিয়া নিকটতম কর্তার সঙ্গে মিলে।"
+          ]
+        },
+        {
+          "id": "w15-en-ad3",
+          "type": "table",
+          "title": "বহুল আসা সংযোগকারী জুটি",
+          "headers": [
+            "Pattern",
+            "উদাহরণ"
+          ],
+          "rows": [
+            [
+              "Hardly/Scarcely ... when",
+              "Hardly had he reached the station when the train left."
+            ],
+            [
+              "No sooner ... than",
+              "No sooner did the teacher enter than the students stood up."
+            ],
+            [
+              "too + adj + to",
+              "She was too tired to walk."
+            ],
+            [
+              "The + comparative ... the + comparative",
+              "The more you practise, the better you become."
+            ]
+          ]
         }
       ],
       "mcqs": [
@@ -1349,6 +1392,259 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "৩. Tense, Conjunction ও Lest"
+        },
+        {
+          "id": "w15-english-ad01",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "He worked very hard; ___, he failed the exam.",
+          "options": {
+            "ক": "nevertheless",
+            "খ": "because",
+            "গ": "therefore",
+            "ঘ": "moreover"
+          },
+          "correctAnswer": "ক",
+          "explanation": "The result contrasts with the effort, so a contrast connector (nevertheless) is needed.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Completing Sentences"
+        },
+        {
+          "id": "w15-english-ad02",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "She was ___ tired to walk any further.",
+          "options": {
+            "ক": "so much",
+            "খ": "very much",
+            "গ": "too",
+            "ঘ": "enough"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'too + adjective + to-infinitive' shows a negative result.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Completing Sentences"
+        },
+        {
+          "id": "w15-english-ad03",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "Hardly had he reached the station ___ the train left.",
+          "options": {
+            "ক": "as",
+            "খ": "than",
+            "গ": "while",
+            "ঘ": "when"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'Hardly ... when' is the fixed pattern; 'No sooner ... than' is its pair.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Completing Sentences"
+        },
+        {
+          "id": "w15-english-ad04",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "No sooner did the teacher enter the room ___ the students stood up.",
+          "options": {
+            "ক": "when",
+            "খ": "than",
+            "গ": "then",
+            "ঘ": "that"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'No sooner ... than' is the fixed pattern.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Completing Sentences"
+        },
+        {
+          "id": "w15-english-ad05",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "Please ___ attention to the instructions.",
+          "options": {
+            "ক": "pay",
+            "খ": "do",
+            "গ": "make",
+            "ঘ": "take"
+          },
+          "correctAnswer": "ক",
+          "explanation": "The standard collocation is 'pay attention'.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Collocation"
+        },
+        {
+          "id": "w15-english-ad06",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "Neither the manager nor the employees ___ present.",
+          "options": {
+            "ক": "was",
+            "খ": "has been",
+            "গ": "were",
+            "ঘ": "is"
+          },
+          "correctAnswer": "গ",
+          "explanation": "The verb agrees with the nearer subject 'employees' (plural).",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Agreement"
+        },
+        {
+          "id": "w15-english-ad07",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "The more you practise, ___ you become.",
+          "options": {
+            "ক": "the best",
+            "খ": "more good",
+            "গ": "the better",
+            "ঘ": "better"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'The + comparative ... the + comparative' structure.",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "Comparative"
+        },
+        {
+          "id": "w15-en-r01",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "No sooner had she got the question paper ____ she started to answer.",
+          "options": {
+            "ক": "then",
+            "খ": "after",
+            "গ": "as",
+            "ঘ": "than"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'No sooner ... than' একটি নির্দিষ্ট জোড়া (correlative)। No sooner had she got the paper than she started to answer।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Completing Sentences",
+          "source": "https://sattacademy.com/mcq/no-sooner-had-she-got-the-question-paper-she-started-to-answer"
+        },
+        {
+          "id": "w15-en-r02",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "____ to the market?",
+          "options": {
+            "ক": "Who went you",
+            "খ": "With whom did you go",
+            "গ": "With whom you went",
+            "ঘ": "With who you went"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Wh-question-এ preposition সামনে এলে 'whom' বসে এবং auxiliary 'did' subject-এর আগে বসে: With whom did you go to the market?",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Completing Sentences",
+          "source": "https://sattacademy.com/mcq/to-the-market"
+        },
+        {
+          "id": "w15-en-r03",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "I love to read books and _____ .",
+          "options": {
+            "ক": "playing cricket",
+            "খ": "cricket",
+            "গ": "to play cricket",
+            "ঘ": "play cricket"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Parallel structure: to read books and (to) play cricket। 'to' একবার বসলে পরেরটায় বাদ দেওয়া যায়।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Completing Sentences",
+          "source": "https://sattacademy.com/mcq/i-love-to-read-books-and"
+        },
+        {
+          "id": "w15-en-r04",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "Could you tell me ______",
+          "options": {
+            "ক": "where is he",
+            "খ": "where was he?",
+            "গ": "where he is?",
+            "ঘ": "where did he?"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Embedded question-এ (Could you tell me ...) প্রশ্নের গঠন থাকে না, subject আগে verb পরে বসে: where he is।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "Completing Sentences",
+          "source": "https://sattacademy.com/mcq/could-you-tell-me-86916"
+        },
+        {
+          "id": "w15-en-r05",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "The team is _____ eleven players.",
+          "options": {
+            "ক": "made of",
+            "খ": "made up of",
+            "গ": "made up",
+            "ঘ": "made"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'be made up of' অর্থ কোনো কিছু দিয়ে গঠিত হওয়া। The team is made up of eleven players।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "Collocation",
+          "source": "https://sattacademy.com/mcq/the-team-is-eleven-players-80143"
+        },
+        {
+          "id": "w15-en-r06",
+          "week": 15,
+          "subject": "english",
+          "topic": "Correction & Pinpoint Error",
+          "question": "I haven't read the book _____ you mentioned.",
+          "options": {
+            "ক": "what",
+            "খ": "that",
+            "গ": "who",
+            "ঘ": "whom"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বস্তু (the book) নির্দেশ করতে defining relative clause-এ that বা which বসে। who/whom ব্যক্তির জন্য।",
+          "examOrg": "অর্থ মন্ত্রণালয় অফিস সহায়ক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "Completing Sentences",
+          "source": "https://sattacademy.com/mcq/i-havent-read-the-book-you-mentioned"
         }
       ],
       "examTrend": "ইংরেজিতে Correction/Pinpoint Error থেকে ২–৪টি প্রশ্ন আসে; Preposition, Subject-Verb Agreement, Latin adjective (prefer, senior) ও No sooner/Hardly সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -1361,7 +1657,8 @@
         "No sooner ... than; Hardly ... when।",
         "Lest ... should; not বসে না।",
         "It is high time + V2।",
-        "Between you and me।"
+        "Between you and me।",
+        "Hardly ... when; No sooner ... than; too ... to; The more ... the better; Neither ... nor → নিকটতম কর্তা।"
       ],
       "references": [
         "নবম-দশম শ্রেণি: English Grammar and Composition (NCTB)",
@@ -2465,6 +2762,69 @@
               "a": "অক্সালিক"
             }
           ]
+        },
+        {
+          "id": "w15-gk-ad1",
+          "type": "heading",
+          "content": "সৌরজগৎ ও মানবদেহ: স্থায়ী তথ্য"
+        },
+        {
+          "id": "w15-gk-ad2",
+          "type": "bullets",
+          "title": "সৌরজগৎ",
+          "items": [
+            "সূর্য সৌরজগতের কেন্দ্রীয় নক্ষত্র; সূর্যের আলো পৃথিবীতে পৌঁছাতে প্রায় ৮ মিনিট ২০ সেকেন্ড লাগে।",
+            "গ্রহ ৮টি: বুধ, শুক্র, পৃথিবী, মঙ্গল, বৃহস্পতি, শনি, ইউরেনাস, নেপচুন। প্লুটো ২০০৬ সালে বামন গ্রহ ঘোষিত।",
+            "সূর্যের নিকটতম গ্রহ বুধ; বৃহত্তম গ্রহ বৃহস্পতি; উষ্ণতম গ্রহ শুক্র; লাল গ্রহ মঙ্গল; বলয়বিশিষ্ট গ্রহ শনি।",
+            "চাঁদে অভিকর্ষ পৃথিবীর প্রায় ১/৬ অংশ; হ্যালির ধূমকেতু প্রায় ৭৬ বছর পরপর দেখা যায়।"
+          ]
+        },
+        {
+          "id": "w15-gk-ad3",
+          "type": "table",
+          "title": "মানবদেহের স্মরণীয় তথ্য",
+          "headers": [
+            "বিষয়",
+            "তথ্য"
+          ],
+          "rows": [
+            [
+              "প্রাপ্তবয়স্কের হাড়",
+              "২০৬টি (জন্মের সময় প্রায় ৩০০টি)"
+            ],
+            [
+              "দীর্ঘতম হাড়",
+              "ফিমার (উরুর হাড়)"
+            ],
+            [
+              "ক্ষুদ্রতম হাড়",
+              "স্টেপিস (কানে)"
+            ],
+            [
+              "বৃহত্তম অঙ্গ",
+              "ত্বক"
+            ],
+            [
+              "বৃহত্তম গ্রন্থি",
+              "যকৃৎ (লিভার)"
+            ],
+            [
+              "স্বাভাবিক দেহ তাপমাত্রা",
+              "৩৭° সেলসিয়াস (৯৮.৬° ফারেনহাইট)"
+            ],
+            [
+              "স্বাভাবিক রক্তচাপ",
+              "১২০/৮০ mmHg"
+            ],
+            [
+              "লোহিত রক্তকণিকার আয়ু",
+              "প্রায় ১২০ দিন"
+            ],
+            [
+              "প্রাপ্তবয়স্কের স্থায়ী দাঁত",
+              "৩২টি"
+            ]
+          ]
         }
       ],
       "mcqs": [
@@ -2771,6 +3131,378 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "৪. পদার্থ ও গ্যাস"
+        },
+        {
+          "id": "w15-gk_and_ict-ad01",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "সৌরজগতের বৃহত্তম গ্রহ কোনটি?",
+          "options": {
+            "ক": "পৃথিবী",
+            "খ": "শনি",
+            "গ": "নেপচুন",
+            "ঘ": "বৃহস্পতি"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বৃহস্পতি আকারে বৃহত্তম গ্রহ।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সৌরজগৎ"
+        },
+        {
+          "id": "w15-gk_and_ict-ad02",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "সূর্যের নিকটতম গ্রহ কোনটি?",
+          "options": {
+            "ক": "শুক্র",
+            "খ": "মঙ্গল",
+            "গ": "বুধ",
+            "ঘ": "পৃথিবী"
+          },
+          "correctAnswer": "গ",
+          "explanation": "বুধ সূর্যের সবচেয়ে কাছের গ্রহ।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সৌরজগৎ"
+        },
+        {
+          "id": "w15-gk_and_ict-ad03",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "সৌরজগতের উষ্ণতম গ্রহ কোনটি?",
+          "options": {
+            "ক": "শুক্র",
+            "খ": "মঙ্গল",
+            "গ": "বুধ",
+            "ঘ": "বৃহস্পতি"
+          },
+          "correctAnswer": "ক",
+          "explanation": "ঘন কার্বন ডাই-অক্সাইড বায়ুমণ্ডলের গ্রিনহাউস প্রভাবে শুক্র উষ্ণতম।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সৌরজগৎ"
+        },
+        {
+          "id": "w15-gk_and_ict-ad04",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "২০০৬ সালে আন্তর্জাতিক জ্যোতির্বিজ্ঞান সংস্থা (IAU) কোন বস্তুটিকে বামন গ্রহ ঘোষণা করে?",
+          "options": {
+            "ক": "ইউরেনাস",
+            "খ": "চাঁদ",
+            "গ": "টাইটান",
+            "ঘ": "প্লুটো"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "প্লুটো ২০০৬ সালে গ্রহের মর্যাদা হারিয়ে বামন গ্রহ হয়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "সৌরজগৎ"
+        },
+        {
+          "id": "w15-gk_and_ict-ad05",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "প্রাপ্তবয়স্ক মানুষের দেহে হাড়ের সংখ্যা কত?",
+          "options": {
+            "ক": "৩০০টি",
+            "খ": "২৩০টি",
+            "গ": "২০৬টি",
+            "ঘ": "২০৮টি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "জন্মের সময় প্রায় ৩০০টি হাড় থাকে, যা জুড়ে গিয়ে প্রাপ্তবয়সে ২০৬টি হয়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মানবদেহ"
+        },
+        {
+          "id": "w15-gk_and_ict-ad06",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "মানবদেহের বৃহত্তম গ্রন্থি কোনটি?",
+          "options": {
+            "ক": "যকৃৎ",
+            "খ": "প্লীহা",
+            "গ": "অগ্ন্যাশয়",
+            "ঘ": "থাইরয়েড"
+          },
+          "correctAnswer": "ক",
+          "explanation": "যকৃৎ বা লিভার সবচেয়ে বড় গ্রন্থি।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মানবদেহ"
+        },
+        {
+          "id": "w15-gk_and_ict-ad07",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "মানবদেহের ক্ষুদ্রতম হাড় কোনটি?",
+          "options": {
+            "ক": "ফিমার",
+            "খ": "স্টেপিস",
+            "গ": "টিবিয়া",
+            "ঘ": "হিউমেরাস"
+          },
+          "correctAnswer": "খ",
+          "explanation": "কানের ভেতরের স্টেপিস সবচেয়ে ছোট হাড়।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মানবদেহ"
+        },
+        {
+          "id": "w15-gk_and_ict-ad08",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "লোহিত রক্তকণিকার আয়ু প্রায় কত দিন?",
+          "options": {
+            "ক": "২৪০ দিন",
+            "খ": "১২০ দিন",
+            "গ": "২০ দিন",
+            "ঘ": "৬০ দিন"
+          },
+          "correctAnswer": "খ",
+          "explanation": "লোহিত রক্তকণিকা সাধারণত প্রায় ১২০ দিন বাঁচে।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "মানবদেহ"
+        },
+        {
+          "id": "w15-gk-r01",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "সমুদ্রের গভীরতা মাপক যন্ত্রের নাম কী?",
+          "options": {
+            "ক": "হাইড্রোমিটার",
+            "খ": "ফ্যাদোমিটার",
+            "গ": "ব্যারোমিটার",
+            "ঘ": "স্ফিগমাম্যোমিটার"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ফ্যাদোমিটার দিয়ে সমুদ্রের গভীরতা মাপা হয়। হাইড্রোমিটার তরলের আপেক্ষিক গুরুত্ব, ব্যারোমিটার বায়ুচাপ এবং স্ফিগমোম্যানোমিটার রক্তচাপ মাপে।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "৩. যন্ত্রপাতি ও মানবদেহ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0%E0%A6%A4%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AA%E0%A6%95-%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A7%80"
+        },
+        {
+          "id": "w15-gk-r02",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "কোন কোম্পানি বঙ্গভ্যাক্স টিকা উদ্ভাবন করেছে?",
+          "options": {
+            "ক": "বেক্সিমকো",
+            "খ": "স্কয়ার",
+            "গ": "অপসোনিন",
+            "ঘ": "গ্লোব বায়োটেক"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলাদেশি প্রতিষ্ঠান গ্লোব বায়োটেক লিমিটেড কোভিড-১৯ এর টিকা 'বঙ্গভ্যাক্স' উদ্ভাবন করে।",
+          "examOrg": "বাংলাদেশ রেলওয়ে সহকারী স্টেশন মাস্টার",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "২. রোগ ও জীবাণু",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A7%8B%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B8-%E0%A6%9F%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "id": "w15-gk-r03",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "220 ভোল্ট 440 ওয়াটের একটি বৈদ্যুতিক বাতির ভিতর দিয়ে কী পরিমাণ কারেন্ট প্রবাহিত হবে?",
+          "options": {
+            "ক": "0.5 amp",
+            "খ": "1 amp",
+            "গ": "2 amp",
+            "ঘ": "4 amp"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ক্ষমতা P = VI, তাই I = P/V = 440/220 = 2 অ্যাম্পিয়ার।",
+          "examOrg": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড ফোরম্যান কারিগরী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "৪. পদার্থ ও গ্যাস",
+          "source": "https://sattacademy.com/mcq/220-%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A7%8D%E0%A6%9F-440-%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%88%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A7%80-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4-%E0%A6%B9"
+        },
+        {
+          "id": "w15-gk-r04",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "কোভিড-১৯ শব্দটি সম্পর্কে কোন তথ্যটি সঠিক?",
+          "options": {
+            "ক": "CO-carbon monoxide",
+            "খ": "VI very important",
+            "গ": "D-Disease",
+            "ঘ": "19- সিরিজের ১৯ নং virus"
+          },
+          "correctAnswer": "গ",
+          "explanation": "COVID-19 এর পূর্ণরূপ: CO = Corona, VI = Virus, D = Disease, 19 = ২০১৯ সালে শনাক্ত।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর মেডিকেল টেকনোলজিস্ট",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "২. রোগ ও জীবাণু",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%AD%E0%A6%BF%E0%A6%A1%E0%A7%A7%E0%A7%AF-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95"
+        },
+        {
+          "id": "w15-gk-r05",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "ইলেকট্রন প্রবাহের হারকে বলে-",
+          "options": {
+            "ক": "কারেন্ট",
+            "খ": "ভোল্টেজ",
+            "গ": "রেজিস্ট্যান্স",
+            "ঘ": "কন্ডাকট্যান্স"
+          },
+          "correctAnswer": "ক",
+          "explanation": "পরিবাহীর মধ্য দিয়ে ইলেকট্রন বা আধান প্রবাহের হারকে তড়িৎ প্রবাহ (কারেন্ট) বলে। একক অ্যাম্পিয়ার।",
+          "examOrg": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর lged ইলেক্ট্রিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "৪. পদার্থ ও গ্যাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%B2%E0%A7%87-42603"
+        },
+        {
+          "id": "w15-gk-r06",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "সেমিকন্ডাক্টর জাতীয় পদার্থ হলো-",
+          "options": {
+            "ক": "রাবার",
+            "খ": "কপার",
+            "গ": "সিলিকন",
+            "ঘ": "দস্তা"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সিলিকন ও জার্মেনিয়াম অর্ধপরিবাহী (সেমিকন্ডাক্টর)। রাবার অপরিবাহী, কপার ও দস্তা পরিবাহী।",
+          "examOrg": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর lged ইলেক্ট্রিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "৪. পদার্থ ও গ্যাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%B9%E0%A6%B2%E0%A7%8B-54093"
+        },
+        {
+          "id": "w15-gk-r07",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "আমাদের দেশের বাসা বাড়িতে বৈদ্যুতিক লাইনের বিভব পার্থক্য কত?",
+          "options": {
+            "ক": "230 V",
+            "খ": "150 V",
+            "গ": "220 V",
+            "ঘ": "120 V"
+          },
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশে বাসাবাড়ির বিদ্যুৎ লাইনের বিভব পার্থক্য ২২০ ভোল্ট এবং কম্পাঙ্ক ৫০ হার্জ।",
+          "examOrg": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর lged ইলেক্ট্রিশিয়ান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "৪. পদার্থ ও গ্যাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%88%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%AC-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%A4-93881"
+        },
+        {
+          "id": "w15-gk-r08",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "সামুদ্রিক মাছের চর্বিতে কী থাকে?",
+          "options": {
+            "ক": "ল্যাকটোজ",
+            "খ": "ইউরিক এসিড",
+            "গ": "ওমেগা-৩",
+            "ঘ": "বিটাকারোটিন"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সামুদ্রিক মাছের তেলে ওমেগা-৩ ফ্যাটি অ্যাসিড থাকে, যা হৃদরোগের ঝুঁকি কমায়।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেলের কার্যালয় উত্তরাঞ্চল রাজশাহী রানারঅফিস",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "১. ভিটামিন ও খনিজ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%AE%E0%A6%BE%E0%A6%9B%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%80-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%87-72919"
+        },
+        {
+          "id": "w15-gk-r09",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "কোন ধাতুটি সবচেয়ে বেশি বিদ্যুৎ পরিবাহী?",
+          "options": {
+            "ক": "লোহা",
+            "খ": "তামা",
+            "গ": "রূপা",
+            "ঘ": "অ্যালুমিনিয়াম"
+          },
+          "correctAnswer": "গ",
+          "explanation": "রুপা সবচেয়ে ভালো বিদ্যুৎ পরিবাহী, তারপর তামা। দাম কম বলে বৈদ্যুতিক তারে তামা ব্যবহার হয়।",
+          "examOrg": "বাংলাদেশ সরকারী কর্ম কমিশন গণপূর্ত অধিদপ্তর উপসহকারী প্রকৌশলী ইএম ১০ম গ্রেড",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "৪. পদার্থ ও গ্যাস",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A7%E0%A6%BE%E0%A6%A4%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AC%E0%A6%9A%E0%A7%87%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%80-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%80"
+        },
+        {
+          "id": "w15-gk-r10",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "সংক্রামক রোগ কোনটি?",
+          "options": {
+            "ক": "ডায়াবেটিস",
+            "খ": "উচ্চ রক্তচাপ",
+            "গ": "গলগণ্ড",
+            "ঘ": "এইডস"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "এইডস HIV ভাইরাসঘটিত সংক্রামক রোগ। ডায়াবেটিস ও উচ্চ রক্তচাপ অসংক্রামক এবং গলগণ্ড আয়োডিনের অভাবজনিত রোগ।",
+          "examOrg": "সিভিল সার্জনের কার্যালয় ব্রাহ্মণবাড়িয়া স্বাস্থ্য সহকারী",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "২. রোগ ও জীবাণু",
+          "source": "https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%95-%E0%A6%B0%E0%A7%8B%E0%A6%97-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-80853"
+        },
+        {
+          "id": "w15-gk-r11",
+          "week": 15,
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান (দৈনন্দিন বিজ্ঞান, ভিটামিন, রোগ)",
+          "question": "মানবদেহের সবচেয়ে বড় অস্থি কোনটি?",
+          "options": {
+            "ক": "ফিমার",
+            "খ": "টিবিয়া",
+            "গ": "স্টেপস",
+            "ঘ": "ফিবুলা"
+          },
+          "correctAnswer": "ক",
+          "explanation": "মানবদেহের দীর্ঘতম ও সবচেয়ে বড় অস্থি ফিমার (ঊর্বস্থি)। সবচেয়ে ছোট অস্থি স্টেপিস (কানে)।",
+          "examOrg": "সিভিল সার্জনের কার্যালয় ব্রাহ্মণবাড়িয়া স্বাস্থ্য সহকারী",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2025,
+          "subtopic": "মানবদেহ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A6%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AC%E0%A6%9A%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%AC%E0%A6%A1%E0%A6%BC-%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-90518"
         }
       ],
       "examTrend": "সাধারণ বিজ্ঞান থেকে সাধারণত ৩–৫টি প্রশ্ন আসে; ভিটামিন-অভাবজনিত রোগ, জীবাণু ও রোগ, পরিমাপক যন্ত্র এবং মানবদেহের তথ্য সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -2784,7 +3516,8 @@
         "ল্যাকটোমিটার = দুধের বিশুদ্ধতা।",
         "ইনসুলিন = অগ্ন্যাশয়; ডায়াবেটিসের হরমোন।",
         "আয়োডিন = গলগণ্ড; লোহা = রক্তস্বল্পতা।",
-        "O- সর্বজনীন দাতা; AB+ সর্বজনীন গ্রহীতা।"
+        "O- সর্বজনীন দাতা; AB+ সর্বজনীন গ্রহীতা।",
+        "গ্রহ ৮টি; বুধ নিকটতম, বৃহস্পতি বৃহত্তম, শুক্র উষ্ণতম; হাড় ২০৬টি; ত্বক বৃহত্তম অঙ্গ; যকৃৎ বৃহত্তম গ্রন্থি।"
       ],
       "references": [
         "নবম-দশম শ্রেণি: বিজ্ঞান (NCTB)",

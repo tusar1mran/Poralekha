@@ -715,6 +715,66 @@
           "examCategory": "বিসিএস (BCS)",
           "year": 2019,
           "subtopic": "নিপাতনে সিদ্ধ"
+        },
+        {
+          "id": "w3-bn-r01",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "আশাতীত' এর সন্ধি-বিচ্ছেদ কোনটি",
+          "options": {
+            "ক": "আশা+অতিত",
+            "খ": "আশা+অতীত",
+            "গ": "আশ+অতিত",
+            "ঘ": "আশ+অতীত"
+          },
+          "correctAnswer": "খ",
+          "explanation": "আ + অ = আ, তাই আশা + অতীত = আশাতীত।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "স্বরসন্ধি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%B6%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%A4-%E0%A6%8F%E0%A6%B0-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w3-bn-r02",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'মনীষা' শব্দের সন্ধি বিচ্ছেদ-",
+          "options": {
+            "ক": "মনস্+ঈষা",
+            "খ": "মনঃ+ঈষা",
+            "গ": "মন+ঈষা",
+            "ঘ": "মনো+ঈষা"
+          },
+          "correctAnswer": "ক",
+          "explanation": "মনস্ + ঈষা = মনীষা, এটি নিপাতনে সিদ্ধ বিসর্গ সন্ধি। একইভাবে মনস্ + তাপ = মনস্তাপ।",
+          "examOrg": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড সহকারী স্টোর কিপার",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "ব্যঞ্জনসন্ধি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AE%E0%A6%A8%E0%A7%80%E0%A6%B7%E0%A6%BE-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6"
+        },
+        {
+          "id": "w3-bn-r03",
+          "week": 3,
+          "subject": "bangla",
+          "topic": "সন্ধি (স্বরসন্ধি ও ব্যঞ্জনসন্ধি)",
+          "question": "'কারাগার' এর সন্ধি-বিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "কারা+গার",
+            "খ": "কার + আগার",
+            "গ": "কারা + আগার",
+            "ঘ": "কোনটিই নয়"
+          },
+          "correctAnswer": "গ",
+          "explanation": "আ + আ = আ, তাই কারা + আগার = কারাগার। একইভাবে বিদ্যা + আলয় = বিদ্যালয়।",
+          "examOrg": "বাংলাদেশ নৌবাহিনী অদক্ষ শ্রমিক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "স্বরসন্ধি",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0-%E0%A6%8F%E0%A6%B0-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় সন্ধি থেকে সাধারণত ১–২টি প্রশ্ন আসে এবং প্রায় সবই সন্ধি-বিচ্ছেদ। স্বরসন্ধির সূত্র, নিপাতনে সিদ্ধ শব্দ এবং ব্যঞ্জনসন্ধির উচ্চারণ-ভিত্তিক সূত্র সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -1330,6 +1390,86 @@
           "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
           "year": 2022,
           "subtopic": "Tense চেনা ও ব্যবহার"
+        },
+        {
+          "id": "w3-en-r01",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "I wish I _____go travelling around the world.",
+          "options": {
+            "ক": "can",
+            "খ": "shall",
+            "গ": "will",
+            "ঘ": "could"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "wish দিয়ে বর্তমানের অপূর্ণ ইচ্ছা বোঝাতে past form ব্যবহৃত হয়। তাই can এর past could বসবে।",
+          "examOrg": "বাংলাদেশ রেলওয়ে সহকারী স্টেশন মাস্টার",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2022,
+          "subtopic": "Conditional ও Wish",
+          "source": "https://sattacademy.com/mcq/i-wish-i-go-travelling-around-the-world"
+        },
+        {
+          "id": "w3-en-r02",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "He has been sick since last week.- এটা কোন 'Tense' এর উদাহরণ?",
+          "options": {
+            "ক": "Present Indefinite Tense",
+            "খ": "Past Tense",
+            "গ": "Present Perfect Tense",
+            "ঘ": "Present Perfect Continuous Tense"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'has been sick' = has/have + been (main verb হিসেবে) + adjective, এখানে verb-এর ing রূপ নেই। তাই এটি Present Perfect Tense। Sattacademy-তে উত্তর Present Perfect Continuous দেওয়া আছে, যা ভুল।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "Tense চেনা ও ব্যবহার",
+          "source": "https://sattacademy.com/mcq/he-has-been-sick-since-last-weck-%E0%A6%8F%E0%A6%9F%E0%A6%BE-%E0%A6%95%E0%A7%8B%E0%A6%A8-tense-%E0%A6%8F%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A6%BE%E0%A6%B9%E0%A6%B0%E0%A6%A3"
+        },
+        {
+          "id": "w3-en-r03",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "I wish you... the problem.",
+          "options": {
+            "ক": "have solve",
+            "খ": "shall solve",
+            "গ": "could solve",
+            "ঘ": "can solve"
+          },
+          "correctAnswer": "গ",
+          "explanation": "wish দিয়ে বর্তমানের অবাস্তব ইচ্ছায় past form বসে: I wish you could solve the problem।",
+          "examOrg": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় কম্পিউটার অপারেটর সাঁটলিপিকার উচ্চমান সহকারী",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "Conditional ও Wish",
+          "source": "https://sattacademy.com/mcq/i-wish-you-the-problem"
+        },
+        {
+          "id": "w3-en-r04",
+          "week": 3,
+          "subject": "english",
+          "topic": "Tense ও Sequence of Tense",
+          "question": "He said nothing _____ a long time.",
+          "options": {
+            "ক": "during",
+            "খ": "since",
+            "গ": "for",
+            "ঘ": "after"
+          },
+          "correctAnswer": "গ",
+          "explanation": "সময়ের ব্যাপ্তি (a long time, two hours) বোঝাতে for, নির্দিষ্ট শুরুর সময় বোঝাতে since।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Since ও For",
+          "source": "https://sattacademy.com/mcq/he-said-nothing-a-long-time-23847"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষার ইংরেজি অংশে Tense ও Sequence of Tense থেকে সাধারণত ২–৪টি প্রশ্ন আসে। Since/For, As if/Wish, No sooner/Hardly, Universal Truth এবং Before/After সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -1999,6 +2139,146 @@
           "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
           "year": 2020,
           "subtopic": "গড়"
+        },
+        {
+          "id": "w3-ma-r01",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "৮ কেজি চালের দাম ১৬৮ টাকা হলে ৫ কেজি চালের দাম কত?",
+          "options": {
+            "ক": "১৫০ টাকা",
+            "খ": "১০৫ টাকা",
+            "গ": "১১০ টাকা",
+            "ঘ": "১২৫ টাকা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১ কেজির দাম = ১৬৮ ÷ ৮ = ২১ টাকা। ৫ কেজির দাম = ২১ × ৫ = ১০৫ টাকা।",
+          "examOrg": "বস্ত্র অধিদপ্তর অফিস সহায়ক",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "ঐকিক নিয়ম",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AE-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A7%A7%E0%A7%AC%E0%A7%AE-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A7%AB-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "id": "w3-ma-r02",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "একটি সংখ্যা ৬৫০ থেকে যত বড় ৮২০ থেকে তত ছোট। সংখ্যাটি কত?",
+          "options": {
+            "ক": "৭৩০",
+            "খ": "৭৩৫",
+            "গ": "৮০০",
+            "ঘ": "৭৮০"
+          },
+          "correctAnswer": "খ",
+          "explanation": "সংখ্যাটি দুই সংখ্যার ঠিক মাঝখানে, তাই সংখ্যাটি (৬৫০ + ৮২০) ÷ ২ = ৭৩৫।",
+          "examOrg": "বাংলাদেশ সুপ্রীম কোর্ট অফিস সহকারী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A7%AC%E0%A7%AB%E0%A7%A6-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AF%E0%A6%A4-%E0%A6%AC%E0%A7%9C-%E0%A7%AE%E0%A7%A8%E0%A7%A6-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%A4-%E0%A6%9B%E0%A7%8B%E0%A6%9F-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%A4-85398"
+        },
+        {
+          "id": "w3-ma-r03",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "৫টি সংখ্যার গড় ৪০। যদি আরও ২টি সংখ্যা যাদের গড় ২১, সংখ্যাগুলোর সাথে যোগ করা যায় তবে ৭টি সংখ্যার গড় কত হবে?",
+          "options": {
+            "ক": "৮.৭",
+            "খ": "৩০.১",
+            "গ": "৩৪.৫৭",
+            "ঘ": "কোনটিই নয়"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মোট = ৫ × ৪০ + ২ × ২১ = ২৪২। গড় = ২৪২ ÷ ৭ ≈ ৩৪.৫৭।",
+          "examOrg": "ডাক অধিদপ্তর ইন্সপেক্টর অব পোস্ট অফিসেস সমমান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%9C-%E0%A7%AA%E0%A7%A6-%E0%A6%AF%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A7%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AF%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%9C-%E0%A7%A8%E0%A7%A7-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A5%E0%A7%87-%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AF%E0%A6%BE%E0%A7%9F-%E0%A6%A4%E0%A6%AC"
+        },
+        {
+          "id": "w3-ma-r04",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "একজন ব্যবসায়ী প্রতিদিন ২০ কে.জি. ৪০০ গ্রাম ডাল বিক্রয় করলে, মাসে কী পরিমাণ ডাল বিক্রয় করতে পারেন?",
+          "options": {
+            "ক": "৬১২ কে.জি.",
+            "খ": "৬১০ কে.জি.",
+            "গ": "৬২২ কে.জি.",
+            "ঘ": "৬০৮ কে.জি."
+          },
+          "correctAnswer": "ক",
+          "explanation": "প্রতিদিন ২০.৪ কেজি, ৩০ দিনে ২০.৪ × ৩০ = ৬১২ কেজি।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "ঐকিক নিয়ম",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A7%A8%E0%A7%A6-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A7%AA%E0%A7%A6%E0%A7%A6-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%A1%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%95%E0%A7%80-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%A1%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D"
+        },
+        {
+          "id": "w3-ma-r05",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "১ থেকে ৪৯ পর্যন্ত সংখ্যাগুলোর গড় কত?",
+          "options": {
+            "ক": "২৪",
+            "খ": "২৫",
+            "গ": "৩০",
+            "ঘ": "২২"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ক্রমিক সংখ্যার গড় = (প্রথম + শেষ) ÷ ২ = (১ + ৪৯) ÷ ২ = ২৫।",
+          "examOrg": "ভূমি মন্ত্রণালয় অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2026,
+          "subtopic": "গড়",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%AA%E0%A7%AF-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%97%E0%A6%A1%E0%A6%BC-%E0%A6%95%E0%A6%A4-34063"
+        },
+        {
+          "id": "w3-ma-r06",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "প্রতি কেজি চালের মূল্য ৩২ টাকা এবং প্রতি কেজি গমের মূল্য ১১ টাকা হলে ১৬০ কেজি গমের মূল্যে কত কেজি চাল কেনা যাবে?",
+          "options": {
+            "ক": "৬০ কেজি",
+            "খ": "৫৫ কেজি",
+            "গ": "৪৭ কেজি",
+            "ঘ": "৬২ কেজি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "১৬০ কেজি গমের দাম = ১৬০ × ১১ = ১৭৬০ টাকা। এতে চাল পাওয়া যাবে ১৭৬০ ÷ ৩২ = ৫৫ কেজি।",
+          "examOrg": "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "ঐকিক নিয়ম",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF-%E0%A7%A9%E0%A7%A8-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%97%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF-%E0%A7%A7%E0%A7%A7-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A7%A7%E0%A7%AC%E0%A7%A6-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%97%E0%A6%AE"
+        },
+        {
+          "id": "w3-ma-r07",
+          "week": 3,
+          "subject": "math",
+          "topic": "ঐকিক নিয়ম ও গড়",
+          "question": "একজন গোয়ালা দুধের ব্যবসার উদ্দেশ্যে বাজার থেকে দুইটি ড্রাম কিনলেন। বাড়িতে গিয়ে তিনি ড্রাম দুইটিতে যথাক্রমে ৮৬৮ লিটার ও ৯৮০ লিটার দুধ রাখলেন। ১ লিটার দুধের দাম ৩৫ টাকা হলে দুইটি ড্রামের দুধ কিনতে কত টাকা লাগবে?",
+          "options": {
+            "ক": "৬৪,৬৮০ টাকা",
+            "খ": "৫০,৫০০ টাকা",
+            "গ": "৬০,৩০০ টাকা",
+            "ঘ": "৭০,২০০ টাকা"
+          },
+          "correctAnswer": "ক",
+          "explanation": "মোট দুধ = ৮৬৮ + ৯৮০ = ১৮৪৮ লিটার। দাম = ১৮৪৮ × ৩৫ = ৬৪,৬৮০ টাকা।",
+          "examOrg": "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "ঐকিক নিয়ম",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%B2%E0%A6%BE-%E0%A6%A6%E0%A7%81%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87%E0%A6%9F%E0%A6%BF-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A4%E0%A6%BF"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ঐকিক নিয়ম, সময় ও কাজ এবং গড় থেকে সাধারণত ২–৪টি প্রশ্ন আসে। গড়ের (বয়স, ক্রমিক সংখ্যা, সংখ্যা বাদ/যোগ) প্রশ্ন সবচেয়ে বেশি পুনরাবৃত্ত হয়।",
@@ -2654,6 +2934,46 @@
           "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
           "year": 2023,
           "subtopic": "১৯৭০-এর নির্বাচন"
+        },
+        {
+          "id": "w3-gk-r01",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "ভাষা শহীদদের মধ্যে ঢাকা বিশ্ববিদ্যালয়ের ছাত্র ছিলেন -",
+          "options": {
+            "ক": "সালাম",
+            "খ": "বরকত",
+            "গ": "রফিক",
+            "ঘ": "শফিউর"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ভাষাশহীদ আবুল বরকত ঢাকা বিশ্ববিদ্যালয়ের রাষ্ট্রবিজ্ঞান বিভাগের এমএ শেষ বর্ষের ছাত্র ছিলেন।",
+          "examOrg": "দি সিকিউরিটি প্রিন্টিং করপোরেশন বাংলাদেশ লি অফিসার",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "ভাষা আন্দোলন",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE-%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8"
+        },
+        {
+          "id": "w3-gk-r02",
+          "week": 3,
+          "subject": "gk_and_ict",
+          "topic": "১৯৪৭–১৯৭০ (ভাষা আন্দোলন থেকে নির্বাচন)",
+          "question": "জাতির পিতা শেখ মুজিবুর রহমানকে বঙ্গবন্ধু উপাধি দেয়া হয়-",
+          "options": {
+            "ক": "১৯ মার্চ, ১৯৬৯",
+            "খ": "২১ ফেব্রুয়ারি, ১৯৫২",
+            "গ": "১৬ ডিসেম্বর, ১৯৭১",
+            "ঘ": "২৩ ফেব্রুয়ারি, ১৯৬৯"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "২৩ ফেব্রুয়ারি ১৯৬৯ রেসকোর্স ময়দানে সংবর্ধনা সভায় তোফায়েল আহমেদ শেখ মুজিবুর রহমানকে 'বঙ্গবন্ধু' উপাধি দেন।",
+          "examOrg": "সমন্বিত ১০ ব্যাংক ও আর্থিক প্রতিষ্ঠান অফিসার জেনারেল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "আগরতলা মামলা ও গণঅভ্যুত্থান",
+          "source": "https://sattacademy.com/mcq/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%A7%E0%A6%BF-%E0%A6%A6%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%B9%E0%A6%AF%E0%A6%BC"
         }
       ],
       "examTrend": "গ্রেড ১১–২০ পরীক্ষায় ১৯৪৭–১৯৭০ সালের ইতিহাস থেকে সাধারণত ১–৩টি প্রশ্ন আসে। ভাষা আন্দোলনের তারিখ ও ব্যক্তি, যুক্তফ্রন্ট, ছয় দফা এবং ১৯৬৯-এর গণঅভ্যুত্থান সবচেয়ে বেশি পুনরাবৃত্ত হয়।",

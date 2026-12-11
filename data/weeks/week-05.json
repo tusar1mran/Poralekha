@@ -832,6 +832,66 @@
           "examCategory": "বিসিএস (BCS)",
           "year": 2021,
           "subtopic": "তদ্ধিত প্রত্যয়"
+        },
+        {
+          "id": "w5-bn-r01",
+          "week": 5,
+          "subject": "bangla",
+          "topic": "উপসর্গ, প্রত্যয় ও প্রকৃতি",
+          "question": "উপসর্গ ব্যাকরণের কোন অংশের আলোচ্য বিষয়?",
+          "options": {
+            "ক": "ধ্বনিতত্ত্ব",
+            "খ": "রূপতত্ত্ব",
+            "গ": "বাক্যতত্ত্ব",
+            "ঘ": "পদক্রম"
+          },
+          "correctAnswer": "খ",
+          "explanation": "উপসর্গ, প্রত্যয়, শব্দ ও পদ রূপতত্ত্বের আলোচ্য বিষয়। ধ্বনিতত্ত্বে ধ্বনি, বর্ণ, সন্ধি, ণত্ব-ষত্ব আলোচিত হয়।",
+          "examOrg": "কোল পাওয়ার জেনারেশন কোম্পানী বাংলাদেশ লিমিটেড cpgcbl উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "উপসর্গ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%97-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%85%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%B7%E0%A7%9F"
+        },
+        {
+          "id": "w5-bn-r02",
+          "week": 5,
+          "subject": "bangla",
+          "topic": "উপসর্গ, প্রত্যয় ও প্রকৃতি",
+          "question": "কোনটি সাধিত শব্দ নয়?",
+          "options": {
+            "ক": "পানসা",
+            "খ": "ফুলেল",
+            "গ": "গোলাপ",
+            "ঘ": "হাতল"
+          },
+          "correctAnswer": "গ",
+          "explanation": "যে শব্দ ভাঙা যায় না সেটি মৌলিক শব্দ; গোলাপ, নাক, হাত মৌলিক। পানসা, ফুলেল, হাতল প্রত্যয় যোগে গঠিত সাধিত শব্দ।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "প্রকৃতি ও কৃৎ প্রত্যয়",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BF%E0%A6%A4-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%A8%E0%A7%9F-17670"
+        },
+        {
+          "id": "w5-bn-r03",
+          "week": 5,
+          "subject": "bangla",
+          "topic": "উপসর্গ, প্রত্যয় ও প্রকৃতি",
+          "question": "'ইক' প্রত্যয় যুক্ত শব্দ কোনটি?",
+          "options": {
+            "ক": "অরণ্য",
+            "খ": "বৈদিক",
+            "গ": "জগন্ময়",
+            "ঘ": "নাশক"
+          },
+          "correctAnswer": "খ",
+          "explanation": "বেদ + ইক = বৈদিক (তদ্ধিত প্রত্যয়, আদিস্বরের বৃদ্ধি হয়)। নাশক কৃৎ প্রত্যয় (অক), জগন্ময় ময়ট।",
+          "examOrg": "বাংলাদেশ রেলওয়ে বুকিং সহকারী",
+          "examCategory": "বাংলাদেশ রেলওয়ে",
+          "year": 2024,
+          "subtopic": "তদ্ধিত প্রত্যয়",
+          "source": "https://sattacademy.com/mcq/%E0%A6%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
         }
       ],
       "examTrend": "উপসর্গ ও প্রত্যয় থেকে বাংলা ব্যাকরণে সাধারণত ১–২টি প্রশ্ন আসে। উপসর্গের সংখ্যা, ভাষা-ভিত্তিক শ্রেণিবিভাগ এবং কৃৎ-তদ্ধিতের সাধারণ উদাহরণ সবচেয়ে বেশি আসে।",
@@ -1559,6 +1619,146 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "বিশেষ ব্যতিক্রম ও Relative Pronoun"
+        },
+        {
+          "id": "w5-en-r01",
+          "week": 5,
+          "subject": "english",
+          "topic": "Subject-Verb Agreement",
+          "question": "The girl as well as her friends _____ this place.",
+          "options": {
+            "ক": "have visited already",
+            "খ": "has already visited",
+            "গ": "has already visit",
+            "ঘ": "is already visiting"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'as well as' দিয়ে যুক্ত হলে verb প্রথম subject অনুযায়ী বসে। প্রথম subject 'The girl' singular, তাই has already visited।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Connector ও Proximity Rule",
+          "source": "https://sattacademy.com/mcq/the-girl-as-well-as-her-friends-this-place"
+        },
+        {
+          "id": "w5-en-r02",
+          "week": 5,
+          "subject": "english",
+          "topic": "Subject-Verb Agreement",
+          "question": "One of the arguments she offered _____.",
+          "options": {
+            "ক": "were convinced",
+            "খ": "are convincing",
+            "গ": "was convincing",
+            "ঘ": "is convinced"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'One of + plural noun' এর subject হলো 'One', তাই verb singular: One of the arguments she offered was convincing।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "বিশেষ ব্যতিক্রম ও Relative Pronoun",
+          "source": "https://sattacademy.com/mcq/one-of-the-arguments-she-offered"
+        },
+        {
+          "id": "w5-en-r03",
+          "week": 5,
+          "subject": "english",
+          "topic": "Subject-Verb Agreement",
+          "question": "Which of the following sentences is correct?",
+          "options": {
+            "ক": "One of my friends are a lawyer",
+            "খ": "One of my friends is a lawyer",
+            "গ": "One of my friend is a lawyer",
+            "ঘ": "One of my friends are lawyers"
+          },
+          "correctAnswer": "খ",
+          "explanation": "One of + plural noun + singular verb: One of my friends is a lawyer।",
+          "examOrg": "ঢাকা ইলেকট্রিক সাপ্লাই কোম্পানী ডেসকো লিমিটেড সাবস্টেশন অ্যাসিসটেন্ট",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "বিশেষ ব্যতিক্রম ও Relative Pronoun",
+          "source": "https://sattacademy.com/mcq/which-of-the-following-sentences-is-correct-67443"
+        },
+        {
+          "id": "w5-en-r04",
+          "week": 5,
+          "subject": "english",
+          "topic": "Subject-Verb Agreement",
+          "question": "Three fourths of the work ____ finished.",
+          "options": {
+            "ক": "have been",
+            "খ": "had",
+            "গ": "has been",
+            "ঘ": "were"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Fraction (three fourths) এর পর of + uncountable/singular noun থাকলে verb singular হয়। work singular, তাই has been।",
+          "examOrg": "ভূমি মন্ত্রণালয় অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2026,
+          "subtopic": "বিশেষ ব্যতিক্রম ও Relative Pronoun",
+          "source": "https://sattacademy.com/mcq/three-fourths-of-the-work-finished"
+        },
+        {
+          "id": "w5-en-r05",
+          "week": 5,
+          "subject": "english",
+          "topic": "Subject-Verb Agreement",
+          "question": "At least one of the students ___ full marks every time.",
+          "options": {
+            "ক": "get",
+            "খ": "are getting",
+            "গ": "gets",
+            "ঘ": "have got"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'At least one of the students' এর মূল subject 'one', তাই singular verb gets এবং every time থাকায় present indefinite।",
+          "examOrg": "বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ এটিএম এরোড্রাম কর্মকর্তা এটিএমঃএটিসিও সিএনএস প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2023,
+          "subtopic": "বিশেষ ব্যতিক্রম ও Relative Pronoun",
+          "source": "https://sattacademy.com/mcq/at-least-one-of-the-students-full-marks-every-time"
+        },
+        {
+          "id": "w5-en-r06",
+          "week": 5,
+          "subject": "english",
+          "topic": "Subject-Verb Agreement",
+          "question": "Neither Rini nor Simi ____ qualified for the job.",
+          "options": {
+            "ক": "are",
+            "খ": "is",
+            "গ": "were",
+            "ঘ": "had"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Neither ... nor এর ক্ষেত্রে verb নিকটবর্তী subject অনুযায়ী বসে। Simi singular, তাই is।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "Connector ও Proximity Rule",
+          "source": "https://sattacademy.com/mcq/neither-rini-nor-simi-qualified-for-the-job"
+        },
+        {
+          "id": "w5-en-r07",
+          "week": 5,
+          "subject": "english",
+          "topic": "Subject-Verb Agreement",
+          "question": "Slow and steady ____ the race. (Fill in the gap)",
+          "options": {
+            "ক": "win",
+            "খ": "wins",
+            "গ": "has won",
+            "ঘ": "won"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Slow and steady' একটিমাত্র ধারণা প্রকাশ করে, তাই singular verb: Slow and steady wins the race।",
+          "examOrg": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন অফিস সহায়ক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "বিশেষ ব্যতিক্রম ও Relative Pronoun",
+          "source": "https://sattacademy.com/mcq/slow-and-steady-the-race-fill-in-the-gap"
         }
       ],
       "examTrend": "Subject-Verb Agreement থেকে ইংরেজি অংশে সাধারণত ১–৩টি প্রশ্ন আসে। One of, number of/a number of, Neither-nor, along with এবং Singular হিসেবে ব্যবহৃত Noun (Physics, news) সবচেয়ে বেশি আসে।",
@@ -2209,6 +2409,106 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "সংখ্যা-সম্পর্ক ও সমান মূল্যে লাভ-ক্ষতি"
+        },
+        {
+          "id": "w5-ma-r01",
+          "week": 5,
+          "subject": "math",
+          "topic": "লাভ-ক্ষতি (Profit & Loss)",
+          "question": "১০০ টাকায় ১০টি ডিম কিনে ১০০ টাকায় ৮টি ডিম বিক্রয় করলে শতকরা কত লাভ হবে?",
+          "options": {
+            "ক": "২০%",
+            "খ": "২৫%",
+            "গ": "১৬%",
+            "ঘ": "২৮%"
+          },
+          "correctAnswer": "খ",
+          "explanation": "প্রতি ডিমের ক্রয়মূল্য ১০ টাকা, বিক্রয়মূল্য ১২.৫ টাকা। লাভ ২.৫ টাকা, অর্থাৎ (২.৫/১০) × ১০০ = ২৫%।",
+          "examOrg": "বাংলাদেশ সুপ্রীম কোর্ট অফিস সহকারী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "লাভ-ক্ষতির হার ও ক্রয়-বিক্রয়মূল্য",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A7%E0%A7%A6%E0%A7%A6-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A7%A7%E0%A7%A6%E0%A6%9F%E0%A6%BF-%E0%A6%A1%E0%A6%BF%E0%A6%AE-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A7%A7%E0%A7%A6%E0%A7%A6-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A7%AE%E0%A6%9F%E0%A6%BF-%E0%A6%A1%E0%A6%BF%E0%A6%AE-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%95%E0%A6%A4-%E0%A6%B2%E0%A6%BE%E0%A6%AD-%E0%A6%B9%E0%A6%AC%E0%A7%87-95075"
+        },
+        {
+          "id": "w5-ma-r02",
+          "week": 5,
+          "subject": "math",
+          "topic": "লাভ-ক্ষতি (Profit & Loss)",
+          "question": "ক্রয়মূল্য বিক্রয়মূল্যের দ্বিগুণ হলে শতকরা লাভ বা ক্ষতির পরিমাণ কত?",
+          "options": {
+            "ক": "ক্ষতি ৫০%",
+            "খ": "ক্ষতি ১০০%",
+            "গ": "লাভ ২৫%",
+            "ঘ": "লাভ ৫০%"
+          },
+          "correctAnswer": "ক",
+          "explanation": "বিক্রয়মূল্য ১০০ হলে ক্রয়মূল্য ২০০। ক্ষতি ১০০, শতকরা ক্ষতি = (১০০/২০০) × ১০০ = ৫০%।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "লাভ-ক্ষতির হার ও ক্রয়-বিক্রয়মূল্য",
+          "source": "https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A7%81%E0%A6%A3-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%B2%E0%A6%BE%E0%A6%AD-%E0%A6%AC%E0%A6%BE-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%95%E0%A6%A4-11490"
+        },
+        {
+          "id": "w5-ma-r03",
+          "week": 5,
+          "subject": "math",
+          "topic": "লাভ-ক্ষতি (Profit & Loss)",
+          "question": "১ ডজন ডিমের বিক্রয়মূল্য ১৫ টি ডিমের ক্রয়মূল্যের সমান হলে শতকরা কত লাভ বা ক্ষতি হবে?",
+          "options": {
+            "ক": "১০%",
+            "খ": "২০%",
+            "গ": "২৫%",
+            "ঘ": "১৬%"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১২টির বিক্রয়মূল্য = ১৫টির ক্রয়মূল্য। প্রতি ১২টিতে লাভ ৩টির ক্রয়মূল্য, লাভ = (৩/১২) × ১০০ = ২৫%।",
+          "examOrg": "বাংলাদেশ ডাক বিভাগ পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "সংখ্যা-সম্পর্ক ও সমান মূল্যে লাভ-ক্ষতি",
+          "source": "https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%A1%E0%A6%9C%E0%A6%A8-%E0%A6%A1%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF-%E0%A7%A7%E0%A7%AB-%E0%A6%9F%E0%A6%BF-%E0%A6%A1%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%95%E0%A6%A4-%E0%A6%B2%E0%A6%BE%E0%A6%AD-%E0%A6%AC%E0%A6%BE-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9"
+        },
+        {
+          "id": "w5-ma-r04",
+          "week": 5,
+          "subject": "math",
+          "topic": "লাভ-ক্ষতি (Profit & Loss)",
+          "question": "৫৬টি কলা ৩৩৬ টাকায় কিনে ৪২টি কলা ২৫২ টাকায় বিক্রি করলে শতকরা কত লাভ বা ক্ষতি হবে?",
+          "options": {
+            "ক": "ক্ষতি ৫%",
+            "খ": "কোন লাভ বা ক্ষতি হবে না",
+            "গ": "লাভ ১০%",
+            "ঘ": "ক্ষতি ১০%"
+          },
+          "correctAnswer": "খ",
+          "explanation": "প্রতিটির ক্রয়মূল্য ৩৩৬ ÷ ৫৬ = ৬ টাকা, বিক্রয়মূল্য ২৫২ ÷ ৪২ = ৬ টাকা। তাই লাভ বা ক্ষতি নেই।",
+          "examOrg": "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "লাভ-ক্ষতির হার ও ক্রয়-বিক্রয়মূল্য",
+          "source": "https://sattacademy.com/mcq/%E0%A7%AB%E0%A7%AC%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%B2%E0%A6%BE-%E0%A7%A9%E0%A7%A9%E0%A7%AC-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A7%AA%E0%A7%A8%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%B2%E0%A6%BE-%E0%A7%A8%E0%A7%AB%E0%A7%A8-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%95%E0%A6%A4-%E0%A6%B2%E0%A6%BE%E0%A6%AD-%E0%A6%AC%E0%A6%BE-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A6%AC%E0%A7%87"
+        },
+        {
+          "id": "w5-ma-r05",
+          "week": 5,
+          "subject": "math",
+          "topic": "লাভ-ক্ষতি (Profit & Loss)",
+          "question": "একটি জিনিস ৬০ টাকা বিক্রি করলে ২০% লাভ হয়। জিনিসটির ক্রয়মূল্য কত?",
+          "options": {
+            "ক": "৪০ টাকা",
+            "খ": "৫০ টাকা",
+            "গ": "৬০ টাকা",
+            "ঘ": "৮০ টাকা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ক্রয়মূল্য = বিক্রয়মূল্য × ১০০/(১০০ + লাভ%) = ৬০ × ১০০/১২০ = ৫০ টাকা।",
+          "examOrg": "বাংলাদেশ নৌবাহিনী অদক্ষ শ্রমিক",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "লাভ-ক্ষতির হার ও ক্রয়-বিক্রয়মূল্য",
+          "source": "https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%B8-%E0%A7%AC%E0%A7%A6-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A7%A8%E0%A7%A6-%E0%A6%B2%E0%A6%BE%E0%A6%AD-%E0%A6%B9%E0%A7%9F-%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%A4-83479"
         }
       ],
       "examTrend": "লাভ-ক্ষতি থেকে গণিত অংশে সাধারণত ১–২টি প্রশ্ন আসে। শতকরা লাভ-ক্ষতি নির্ণয়, সমান দামে লাভ ও ক্ষতি, টাকায় সংখ্যার অঙ্ক এবং ছাড় সবচেয়ে বেশি আসে।",
@@ -3048,6 +3348,86 @@
           "examCategory": "শিক্ষক নিবন্ধন (NTRCA)",
           "year": 2022,
           "subtopic": "মুজিবনগর সরকার ও আন্তর্জাতিক ভূমিকা"
+        },
+        {
+          "id": "w5-gk-r01",
+          "week": 5,
+          "subject": "gk_and_ict",
+          "topic": "মহান মুক্তিযুদ্ধ ও স্বাধীনতা (বিস্তারিত)",
+          "question": "মুক্তিযুদ্ধে প্রথম শত্রুমুক্ত জেলা হলো-",
+          "options": {
+            "ক": "কুমিল্লা",
+            "খ": "পঞ্চগড়",
+            "গ": "যশোর",
+            "ঘ": "টাঙ্গাইল"
+          },
+          "correctAnswer": "গ",
+          "explanation": "৬ ডিসেম্বর ১৯৭১ যশোর প্রথম শত্রুমুক্ত জেলা হয়। একই দিন ভারত বাংলাদেশকে স্বীকৃতি দেয়।",
+          "examOrg": "পোস্টমাস্টার জেনারেল এর কার্যালয় উত্তরাঞ্চল রাজশাহী পোস্টম্যান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2026,
+          "subtopic": "কালপঞ্জি ও ঘটনাপ্রবাহ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%B6%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B"
+        },
+        {
+          "id": "w5-gk-r02",
+          "week": 5,
+          "subject": "gk_and_ict",
+          "topic": "মহান মুক্তিযুদ্ধ ও স্বাধীনতা (বিস্তারিত)",
+          "question": "বীরশ্রেষ্ঠদের মধ্যে সর্বশেষ শহীন হন",
+          "options": {
+            "ক": "মোস্তফা কামাল",
+            "খ": "মতিউর রহমান",
+            "গ": "মহিউদ্দীন জাহাঙ্গীর",
+            "ঘ": "মুন্সি আবদুর রউফ"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ক্যাপ্টেন মহিউদ্দীন জাহাঙ্গীর ১৪ ডিসেম্বর ১৯৭১ চাঁপাইনবাবগঞ্জে শহীদ হন। তিনি বীরশ্রেষ্ঠদের মধ্যে সর্বশেষ শহীদ।",
+          "examOrg": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয় গাজীপুর উন্নয়ন কর্তৃপক্ষ ইমারত পরিদর্শক",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2025,
+          "subtopic": "সেক্টর, বাহিনী ও বীরশ্রেষ্ঠ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A7%80%E0%A6%B0%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B6%E0%A7%87%E0%A6%B7-%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A8-%E0%A6%B9%E0%A6%A8"
+        },
+        {
+          "id": "w5-gk-r03",
+          "week": 5,
+          "subject": "gk_and_ict",
+          "topic": "মহান মুক্তিযুদ্ধ ও স্বাধীনতা (বিস্তারিত)",
+          "question": "জর্জ হ্যারিসনকে 'কনসার্ট ফর বাংলাদেশ' আয়োজনের জন্য কে অনুরোধ করেছিলেন এবং এটি কোথায় অনুষ্ঠিত হয়েছিল?",
+          "options": {
+            "ক": "ওস্তাদ আকবর আলী খান, ওয়াশিংটন ডিসি",
+            "খ": "পণ্ডিত রবি শংকর, নিউইয়র্ক",
+            "গ": "এলভিস প্রেসলি, নিউইয়র্ক",
+            "ঘ": "ইন্দিরা গান্ধী, ওয়াশিংটন ডিসি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "পণ্ডিত রবিশংকরের অনুরোধে জর্জ হ্যারিসন ১ আগস্ট ১৯৭১ নিউইয়র্কের ম্যাডিসন স্কয়ার গার্ডেনে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "মুজিবনগর সরকার ও আন্তর্জাতিক ভূমিকা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%9C%E0%A6%B0%E0%A7%8D%E0%A6%9C-%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%AB%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A7%9F%E0%A7%8B%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B0%E0%A7%8B%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%8F%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A5%E0%A6%BE"
+        },
+        {
+          "id": "w5-gk-r04",
+          "week": 5,
+          "subject": "gk_and_ict",
+          "topic": "মহান মুক্তিযুদ্ধ ও স্বাধীনতা (বিস্তারিত)",
+          "question": "বাংলাদেশকে স্বীকৃতিদানকারী প্রথম আফ্রিকান দেশ কোনটি",
+          "options": {
+            "ক": "সেনেগাল",
+            "খ": "মিসর",
+            "গ": "নাইজেরিয়া",
+            "ঘ": "সুদান"
+          },
+          "correctAnswer": "ক",
+          "explanation": "আফ্রিকার দেশগুলোর মধ্যে সেনেগাল প্রথম বাংলাদেশকে স্বীকৃতি দেয় (১ ফেব্রুয়ারি ১৯৭২)।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "মুজিবনগর সরকার ও আন্তর্জাতিক ভূমিকা",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%86%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-87503"
         }
       ],
       "examTrend": "বাংলাদেশ বিষয়াবলিতে মুক্তিযুদ্ধ থেকে সাধারণত ৩–৫টি প্রশ্ন আসে; মুজিবনগর সরকার, সেক্টর কমান্ডার, বীরশ্রেষ্ঠ ও গুরুত্বপূর্ণ তারিখ সবচেয়ে বেশি আসে।",

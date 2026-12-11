@@ -728,6 +728,46 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "মধ্যযুগ"
+        },
+        {
+          "id": "w11-bn-r01",
+          "week": 11,
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্যের প্রাচীন ও মধ্যযুগ",
+          "question": "'মর্সিয়া' কি?",
+          "options": {
+            "ক": "আনন্দ গীতি",
+            "খ": "লোক গীতি",
+            "গ": "শোক গীতি",
+            "ঘ": "লালন গীতি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মর্সিয়া আরবি শব্দ, অর্থ শোকগীতি। কারবালার বিষাদময় কাহিনি নিয়ে রচিত; প্রথম মর্সিয়া কাব্য শেখ ফয়জুল্লাহর 'জয়নবের চৌতিশা'।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "মধ্যযুগ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%95%E0%A6%BF-37052"
+        },
+        {
+          "id": "w11-bn-r02",
+          "week": 11,
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্যের প্রাচীন ও মধ্যযুগ",
+          "question": "\"আমার সন্তান যেন থাকে দুধে ভাতে\" কার প্রার্থনা?",
+          "options": {
+            "ক": "বকুল মাঝি",
+            "খ": "চাঁদ সওদাগর",
+            "গ": "কুবের পাটনি",
+            "ঘ": "ঈশ্বরী পাটনি"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'আমার সন্তান যেন থাকে দুধে ভাতে' ভারতচন্দ্রের 'অন্নদামঙ্গল' কাব্যে ঈশ্বরী পাটনির প্রার্থনা।",
+          "examOrg": "ডিজিএফআই নিরাপত্তা পরিদর্শক এসআই",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "মধ্যযুগ",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%AF%E0%A7%87%E0%A6%A8-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%A7%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A6%BE-18843"
         }
       ],
       "examTrend": "বিসিএস ও ১১–২০তম গ্রেডের বাংলা সাহিত্য অংশে প্রাচীন ও মধ্যযুগ থেকে সাধারণত ২–৪টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। চর্যাপদ (আবিষ্কার, আদি কবি, সর্বাধিক পদ), শ্রীকৃষ্ণকীর্তন, মঙ্গলকাব্য ও আরাকান রাজসভার কবিরা সবচেয়ে বেশি আসে।",
@@ -1416,6 +1456,186 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "Antonyms"
+        },
+        {
+          "id": "w11-en-r01",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "The synonym of the word 'doleful is _____.",
+          "options": {
+            "ক": "playful",
+            "খ": "cheerful",
+            "গ": "mournful",
+            "ঘ": "deceitful"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Doleful অর্থ দুঃখপূর্ণ, তাই synonym mournful। Cheerful এর বিপরীত।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Synonyms",
+          "source": "https://sattacademy.com/mcq/the-synonym-of-the-word-doleful-is"
+        },
+        {
+          "id": "w11-en-r02",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "The antonym of the word 'Sanguine' is ____.",
+          "options": {
+            "ক": "hopeful",
+            "খ": "sarcastic",
+            "গ": "angry",
+            "ঘ": "pessimistic"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Sanguine অর্থ আশাবাদী। তাই antonym pessimistic (নিরাশাবাদী)।",
+          "examOrg": "৪৭তম বিসিএস প্রিলিমিনারি",
+          "examCategory": "বিসিএস (BCS)",
+          "year": 2025,
+          "subtopic": "Antonyms",
+          "source": "https://sattacademy.com/mcq/the-antonym-of-the-word-sanguine-is"
+        },
+        {
+          "id": "w11-en-r03",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "What is the synonym of ‘Jovial’?",
+          "options": {
+            "ক": "Jolly",
+            "খ": "Gay",
+            "গ": "Jealous",
+            "ঘ": "Happy"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Jovial অর্থ হাসিখুশি, আমুদে। নিকটতম synonym হলো Jolly।",
+          "examOrg": "ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড সেকশন ইঞ্জিনিয়ার",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Synonyms",
+          "source": "https://sattacademy.com/mcq/what-is-the-synonym-of-jovial"
+        },
+        {
+          "id": "w11-en-r04",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "Which is the synonym of 'Valiant\"?",
+          "options": {
+            "ক": "active",
+            "খ": "overcome",
+            "গ": "brave",
+            "ঘ": "ingenious"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Valiant অর্থ সাহসী, তাই synonym brave।",
+          "examOrg": "বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড ফোরম্যান কারিগরী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Synonyms",
+          "source": "https://sattacademy.com/mcq/which-is-the-synonym-of-valiant-89785"
+        },
+        {
+          "id": "w11-en-r05",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "The antonym of ‘recession’-",
+          "options": {
+            "ক": "inflation",
+            "খ": "deflation",
+            "গ": "jubilant",
+            "ঘ": "boom"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Recession অর্থ অর্থনৈতিক মন্দা। এর বিপরীত boom (তেজিভাব)।",
+          "examOrg": "স্বাস্থ্য অধিদপ্তর মেডিকেল টেকনোলজিস্ট",
+          "examCategory": "স্বাস্থ্য অধিদপ্তর",
+          "year": 2023,
+          "subtopic": "Antonyms",
+          "source": "https://sattacademy.com/mcq/the-antonym-of-recession"
+        },
+        {
+          "id": "w11-en-r06",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "Synonym of the word 'Obsolete'-",
+          "options": {
+            "ক": "Useful",
+            "খ": "Outdated",
+            "গ": "Modern",
+            "ঘ": "Logical"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Obsolete অর্থ অপ্রচলিত, তাই synonym outdated।",
+          "examOrg": "বাংলাদেশ সুপ্রীম কোর্ট অফিস সহকারী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Synonyms",
+          "source": "https://sattacademy.com/mcq/synonym-of-the-word-obsolete"
+        },
+        {
+          "id": "w11-en-r07",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "Buccaneer শব্দটির সঠিক synonym কোনটি?",
+          "options": {
+            "ক": "Bachelor",
+            "খ": "Presenter",
+            "গ": "Pirate",
+            "ঘ": "Butcher"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Buccaneer অর্থ জলদস্যু, তাই synonym pirate।",
+          "examOrg": "বাংলাদেশ পরমাণু শক্তি কমিশন সাবঅ্যাসিসটেন্ট ইঞ্জিনিয়ার ইলেক্ট্রিক্যাল",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2026,
+          "subtopic": "Synonyms",
+          "source": "https://sattacademy.com/mcq/buccaneer-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95-synonym-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-72040"
+        },
+        {
+          "id": "w11-en-r08",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "Antonym of Jocund is",
+          "options": {
+            "ক": "Eager",
+            "খ": "Covert",
+            "গ": "Melancholy",
+            "ঘ": "Genuine"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Jocund অর্থ আনন্দোচ্ছল, এর বিপরীত melancholy (বিষণ্ণ)।",
+          "examOrg": "ডিজিএফআই নিরাপত্তা পরিদর্শক এসআই",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2025,
+          "subtopic": "Antonyms",
+          "source": "https://sattacademy.com/mcq/antonym-of-jocund-is"
+        },
+        {
+          "id": "w11-en-r09",
+          "week": 11,
+          "subject": "english",
+          "topic": "Synonym & Antonym (বিগত সালের)",
+          "question": "Find the odd word",
+          "options": {
+            "ক": "Penny-pinching",
+            "খ": "Tightfisted",
+            "গ": "Generous",
+            "ঘ": "Miserly"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Penny-pinching, tightfisted ও miserly সবগুলোর অর্থ কৃপণ। Generous (উদার) এদের বিপরীত, তাই এটি আলাদা।",
+          "examOrg": "বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বেজা উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "Synonyms",
+          "source": "https://sattacademy.com/mcq/find-the-odd-word-11648"
         }
       ],
       "examTrend": "১১–২০তম গ্রেড ও বিসিএস প্রিলিমিনারির ইংরেজি অংশে Synonym ও Antonym মিলিয়ে সাধারণত ২–৪টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। একই শব্দ (Benevolent, Candid, Ephemeral, Frugal, Obsolete) বিভিন্ন পরীক্ষায় ফিরে আসে।",
@@ -1886,6 +2106,34 @@
               "a": "[n(n + 1)/2]²"
             }
           ]
+        },
+        {
+          "id": "w11-ma-ad1",
+          "type": "heading",
+          "content": "জ্যামিতিক ধারা (Geometric Progression)"
+        },
+        {
+          "id": "w11-ma-ad2",
+          "type": "bullets",
+          "title": "মূল সূত্র",
+          "items": [
+            "প্রথম পদ a, সাধারণ অনুপাত r হলে n-তম পদ = a·rⁿ⁻¹।",
+            "r > ১ হলে প্রথম n পদের সমষ্টি = a(rⁿ − ১)/(r − ১); r < ১ হলে = a(১ − rⁿ)/(১ − r)।",
+            "অসীম ধারার সমষ্টি (শুধু |r| < ১ হলে) = a/(১ − r)।",
+            "দুটি সংখ্যা x ও y-এর গুণোত্তর গড় (Geometric Mean) = √(xy)।",
+            "সমান্তর ধারায় 'পার্থক্য' সমান; জ্যামিতিক ধারায় 'অনুপাত' সমান—এই পার্থক্যটি প্রশ্নে প্রায়ই ফাঁদ হিসেবে আসে।"
+          ]
+        },
+        {
+          "id": "w11-ma-ad3",
+          "type": "example",
+          "title": "উদাহরণ",
+          "content": "২, ৬, ১৮, ... ধারার ষষ্ঠ পদ কত?",
+          "items": [
+            "a = ২, r = ৬/২ = ৩",
+            "ষষ্ঠ পদ = ২ × ৩⁵ = ২ × ২৪৩"
+          ],
+          "answer": "৪৮৬"
         }
       ],
       "mcqs": [
@@ -2177,6 +2425,179 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "সমান্তর ও গুণোত্তর ধারা"
+        },
+        {
+          "id": "w11-math-ad01",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "৩, ৬, ১২, ২৪, ... ধারার ৮ম পদ কত?",
+          "options": {
+            "ক": "৭৬৮",
+            "খ": "৩৮৪",
+            "গ": "৪৮০",
+            "ঘ": "১৯২"
+          },
+          "correctAnswer": "খ",
+          "explanation": "a = ৩, r = ২; ৮ম পদ = ৩ × ২⁷ = ৩৮৪।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "জ্যামিতিক ধারা"
+        },
+        {
+          "id": "w11-math-ad02",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "১ + ২ + ৪ + ৮ + ১৬ + ৩২ ধারার সমষ্টি কত?",
+          "options": {
+            "ক": "৩১",
+            "খ": "৬৪",
+            "গ": "৬২",
+            "ঘ": "৬৩"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "১ × (২⁶ − ১)/(২ − ১) = ৬৩।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "জ্যামিতিক ধারা"
+        },
+        {
+          "id": "w11-math-ad03",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "৮ + ৪ + ২ + ১ + ... অসীম ধারার সমষ্টি কত?",
+          "options": {
+            "ক": "১৫",
+            "খ": "৩২",
+            "গ": "২৪",
+            "ঘ": "১৬"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "a = ৮, r = ১/২; সমষ্টি = ৮/(১ − ১/২) = ১৬।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "অসীম ধারা"
+        },
+        {
+          "id": "w11-math-ad04",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "একটি জ্যামিতিক ধারার ৩য় পদ ১২ এবং ৬ষ্ঠ পদ ৯৬ হলে সাধারণ অনুপাত কত?",
+          "options": {
+            "ক": "৪",
+            "খ": "৩",
+            "গ": "২",
+            "ঘ": "৮"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ar⁵/ar² = r³ = ৯৬/১২ = ৮; r = ২।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "জ্যামিতিক ধারা"
+        },
+        {
+          "id": "w11-math-ad05",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "প্রথম পদ ৫ এবং সাধারণ অনুপাত ১/২ হলে অসীম ধারার সমষ্টি কত?",
+          "options": {
+            "ক": "৫",
+            "খ": "১০",
+            "গ": "২০",
+            "ঘ": "১৫"
+          },
+          "correctAnswer": "খ",
+          "explanation": "৫/(১ − ১/২) = ১০।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "অসীম ধারা"
+        },
+        {
+          "id": "w11-math-ad06",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "৪ ও ১৬-এর গুণোত্তর গড় কত?",
+          "options": {
+            "ক": "৮",
+            "খ": "১২",
+            "গ": "৬৪",
+            "ঘ": "১০"
+          },
+          "correctAnswer": "ক",
+          "explanation": "√(৪ × ১৬) = √৬৪ = ৮।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "গুণোত্তর গড়"
+        },
+        {
+          "id": "w11-math-ad07",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "২ − ৬ + ১৮ − ৫৪ + ... ধারার প্রথম ৪ পদের সমষ্টি কত?",
+          "options": {
+            "ক": "−৫৪",
+            "খ": "৩২",
+            "গ": "৪০",
+            "ঘ": "−৪০"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "২ − ৬ + ১৮ − ৫৪ = −৪০ (r = −৩)।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "জ্যামিতিক ধারা"
+        },
+        {
+          "id": "w11-ma-r01",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "1,5,9,.. .....ধারাটির 59 তম পদ কোনটি?",
+          "options": {
+            "ক": "233",
+            "খ": "99",
+            "গ": "160",
+            "ঘ": "80"
+          },
+          "correctAnswer": "ক",
+          "explanation": "প্রথম পদ a = 1, সাধারণ অন্তর d = 4। n-তম পদ = a + (n − 1)d = 1 + 58 × 4 = 233।",
+          "examOrg": "ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লিমিটেড dpdc উপ সহকারী প্রকৌশলী",
+          "examCategory": "অন্যান্য সরকারি চাকরি",
+          "year": 2024,
+          "subtopic": "সমান্তর ও গুণোত্তর ধারা",
+          "source": "https://sattacademy.com/mcq/159-%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%B0-59-%E0%A6%A4%E0%A6%AE-%E0%A6%AA%E0%A6%A5-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "id": "w11-ma-r02",
+          "week": 11,
+          "subject": "math",
+          "topic": "সূচক, লগারিদম ও ধারা",
+          "question": "log₂16 = ?",
+          "options": {
+            "ক": "7",
+            "খ": "8",
+            "গ": "4",
+            "ঘ": "2"
+          },
+          "correctAnswer": "গ",
+          "explanation": "2⁴ = 16, তাই log₂16 = 4। Sattacademy-তে উত্তর ৮ দেখানো আছে, যা ভুল।",
+          "examOrg": "ডাক অধিদপ্তর ইন্সপেক্টর অব পোস্ট অফিসেস সমমান",
+          "examCategory": "এলজিইডি ও অন্যান্য অধিদপ্তর",
+          "year": 2024,
+          "subtopic": "লগারিদম",
+          "source": "https://sattacademy.com/mcq/log2-16"
         }
       ],
       "examTrend": "১১–২০তম গ্রেড ও প্রাথমিক শিক্ষক নিয়োগের গণিতে সূচক, লগারিদম ও ধারা মিলিয়ে সাধারণত ২–৪টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। সূচকের সমীকরণ, লগের মান নির্ণয়, সমান্তর ধারার পদসংখ্যা/সমষ্টি ও অসীম গুণোত্তর ধারা বারবার আসে।",
@@ -2190,7 +2611,8 @@
         "পদসংখ্যা n = (l − a)/d + 1।",
         "গুণোত্তর ধারা: n-তম পদ arⁿ⁻¹; অসীম সমষ্টি a/(1 − r), |r| < 1।",
         "১ + ২ + … + n = n(n + 1)/2; প্রথম n বিজোড়ের সমষ্টি n²।",
-        "১² + … + n² = n(n + 1)(2n + 1)/6; ১³ + … + n³ = [n(n + 1)/2]²।"
+        "১² + … + n² = n(n + 1)(2n + 1)/6; ১³ + … + n³ = [n(n + 1)/2]²।",
+        "জ্যামিতিক ধারা: n-তম পদ = a·rⁿ⁻¹; অসীম সমষ্টি = a/(১−r), শর্ত |r|<১।"
       ],
       "references": [
         "নবম-দশম শ্রেণি: গণিত (NCTB) — সূচক ও লগারিদম, ধারা",
@@ -2692,6 +3114,99 @@
               "a": "রোম"
             }
           ]
+        },
+        {
+          "id": "w11-gk-ad1",
+          "type": "heading",
+          "content": "টেকসই উন্নয়ন অভীষ্ট (SDG) ও এলডিসি মানদণ্ড"
+        },
+        {
+          "id": "w11-gk-ad2",
+          "type": "bullets",
+          "title": "SDG মূল তথ্য",
+          "items": [
+            "২০১৫ সালের সেপ্টেম্বরে জাতিসংঘ 'এজেন্ডা ২০৩০'-এর অংশ হিসেবে ১৭টি SDG গ্রহণ করে; লক্ষ্য বছর ২০৩০।",
+            "এর আগের MDG (সহস্রাব্দ উন্নয়ন লক্ষ্য) ছিল ৮টি, মেয়াদ ২০০০–২০১৫।",
+            "২০২৫ সালের Sustainable Development Report (SDSN)-এ বাংলাদেশের অবস্থান ১১৪তম (স্কোর ৬৩.৯)।"
+          ]
+        },
+        {
+          "id": "w11-gk-ad3",
+          "type": "table",
+          "title": "১৭টি SDG-এর তালিকা",
+          "headers": [
+            "নং",
+            "লক্ষ্য",
+            "নং",
+            "লক্ষ্য"
+          ],
+          "rows": [
+            [
+              "১",
+              "দারিদ্র্যমুক্তি",
+              "১০",
+              "অসমতা হ্রাস"
+            ],
+            [
+              "২",
+              "ক্ষুধামুক্তি",
+              "১১",
+              "টেকসই নগর ও জনপদ"
+            ],
+            [
+              "৩",
+              "সুস্বাস্থ্য ও কল্যাণ",
+              "১২",
+              "দায়িত্বশীল ভোগ ও উৎপাদন"
+            ],
+            [
+              "৪",
+              "গুণগত শিক্ষা",
+              "১৩",
+              "জলবায়ু কার্যক্রম"
+            ],
+            [
+              "৫",
+              "লিঙ্গ সমতা",
+              "১৪",
+              "জলজ জীবন"
+            ],
+            [
+              "৬",
+              "নিরাপদ পানি ও স্যানিটেশন",
+              "১৫",
+              "স্থলজ জীবন"
+            ],
+            [
+              "৭",
+              "সাশ্রয়ী ও পরিচ্ছন্ন জ্বালানি",
+              "১৬",
+              "শান্তি, ন্যায়বিচার ও শক্তিশালী প্রতিষ্ঠান"
+            ],
+            [
+              "৮",
+              "শোভন কাজ ও অর্থনৈতিক প্রবৃদ্ধি",
+              "১৭",
+              "অভীষ্ট অর্জনে অংশীদারিত্ব"
+            ],
+            [
+              "৯",
+              "শিল্প, উদ্ভাবন ও অবকাঠামো",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "w11-gk-ad4",
+          "type": "bullets",
+          "title": "এলডিসি উত্তরণের তিন মানদণ্ড",
+          "items": [
+            "মাথাপিছু মোট জাতীয় আয় (GNI per capita)",
+            "মানবসম্পদ সূচক (Human Assets Index—HAI)",
+            "অর্থনৈতিক ভঙ্গুরতা সূচক (Economic Vulnerability Index—EVI)",
+            "বাংলাদেশের এলডিসি থেকে উত্তরণের নির্ধারিত তারিখ ২৪ নভেম্বর ২০২৬ (জাতিসংঘ)।"
+          ]
         }
       ],
       "mcqs": [
@@ -2981,6 +3496,179 @@
           "examCategory": "অনুশীলনী",
           "year": 0,
           "subtopic": "বিশেষায়িত সংস্থা ও সদর দপ্তর"
+        },
+        {
+          "id": "w11-gk_and_ict-ad01",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "টেকসই উন্নয়ন অভীষ্ট (SDG) কয়টি?",
+          "options": {
+            "ক": "১২টি",
+            "খ": "১৭টি",
+            "গ": "২০টি",
+            "ঘ": "৮টি"
+          },
+          "correctAnswer": "খ",
+          "explanation": "জাতিসংঘ ২০১৫ সালে ১৭টি SDG গ্রহণ করে।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "SDG"
+        },
+        {
+          "id": "w11-gk_and_ict-ad02",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "SDG কত সালের মধ্যে অর্জনের লক্ষ্য নির্ধারিত?",
+          "options": {
+            "ক": "২০৩০",
+            "খ": "২০২০",
+            "গ": "২০৪১",
+            "ঘ": "২০২৫"
+          },
+          "correctAnswer": "ক",
+          "explanation": "SDG-এর মেয়াদ ২০১৬–২০৩০।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "SDG"
+        },
+        {
+          "id": "w11-gk_and_ict-ad03",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "সহস্রাব্দ উন্নয়ন লক্ষ্য (MDG) কয়টি ছিল?",
+          "options": {
+            "ক": "১০টি",
+            "খ": "১৭টি",
+            "গ": "৮টি",
+            "ঘ": "৫টি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "MDG-এর মেয়াদ ২০০০–২০১৫, লক্ষ্য ছিল ৮টি।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "MDG"
+        },
+        {
+          "id": "w11-gk_and_ict-ad04",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "SDG-১৩ কোনটি?",
+          "options": {
+            "ক": "জলজ জীবন",
+            "খ": "লিঙ্গ সমতা",
+            "গ": "জলবায়ু কার্যক্রম",
+            "ঘ": "ক্ষুধামুক্তি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "SDG-১৩ জলবায়ু পরিবর্তন মোকাবিলার জরুরি পদক্ষেপ (Climate Action)।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "SDG"
+        },
+        {
+          "id": "w11-gk_and_ict-ad05",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "SDG-৫ কোনটি?",
+          "options": {
+            "ক": "অসমতা হ্রাস",
+            "খ": "শান্তি ও ন্যায়বিচার",
+            "গ": "গুণগত শিক্ষা",
+            "ঘ": "লিঙ্গ সমতা"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "SDG-৫ = Gender Equality।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "SDG"
+        },
+        {
+          "id": "w11-gk_and_ict-ad06",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "SDG-১৬ কোন বিষয় নিয়ে?",
+          "options": {
+            "ক": "শান্তি, ন্যায়বিচার ও শক্তিশালী প্রতিষ্ঠান",
+            "খ": "দায়িত্বশীল ভোগ",
+            "গ": "পরিচ্ছন্ন জ্বালানি",
+            "ঘ": "নিরাপদ পানি"
+          },
+          "correctAnswer": "ক",
+          "explanation": "SDG-১৬ = Peace, Justice and Strong Institutions।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "SDG"
+        },
+        {
+          "id": "w11-gk_and_ict-ad07",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "এলডিসি থেকে উত্তরণের মানদণ্ডের তিনটি সূচকের মধ্যে কোনটি অন্তর্ভুক্ত নয়?",
+          "options": {
+            "ক": "মাথাপিছু মোট জাতীয় আয় (GNI)",
+            "খ": "অর্থনৈতিক ভঙ্গুরতা সূচক (EVI)",
+            "গ": "মাথাপিছু জিডিপি প্রবৃদ্ধির হার",
+            "ঘ": "মানবসম্পদ সূচক (HAI)"
+          },
+          "correctAnswer": "গ",
+          "explanation": "মানদণ্ড তিনটি: GNI per capita, HAI ও EVI।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "এলডিসি"
+        },
+        {
+          "id": "w11-gk_and_ict-ad08",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "২০২৫ সালের Sustainable Development Report-এ বাংলাদেশের SDG সূচকে অবস্থান কত?",
+          "options": {
+            "ক": "১৪০তম",
+            "খ": "৭৪তম",
+            "গ": "১১৪তম",
+            "ঘ": "৯৯তম"
+          },
+          "correctAnswer": "গ",
+          "explanation": "প্রতিবেদনে বাংলাদেশ ১১৪তম (স্কোর ৬৩.৯); ভারত ৯৯তম এবং পাকিস্তান ১৪০তম।",
+          "examOrg": "অনুশীলনী প্রশ্ন",
+          "examCategory": "অনুশীলনী",
+          "year": 0,
+          "subtopic": "SDG",
+          "source": "https://dashboards.sdgindex.org/rankings"
+        },
+        {
+          "id": "w11-gk-r01",
+          "week": 11,
+          "subject": "gk_and_ict",
+          "topic": "জাতিসংঘ ও এর অঙ্গসংগঠনসমূহ",
+          "question": "আন্তর্জাতিক অভিবাসী দিবস কবে?",
+          "options": {
+            "ক": "১৮ ডিসেম্বর",
+            "খ": "৩০ ডিসেম্বর",
+            "গ": "৫ জুন",
+            "ঘ": "১৫ জুন"
+          },
+          "correctAnswer": "ক",
+          "explanation": "আন্তর্জাতিক অভিবাসী দিবস ১৮ ডিসেম্বর। ১৯৯০ সালের এই দিনে জাতিসংঘ অভিবাসী শ্রমিকদের অধিকার সনদ গ্রহণ করে।",
+          "examOrg": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় কম্পিউটার অপারেটর সাঁটলিপিকার উচ্চমান সহকারী",
+          "examCategory": "মন্ত্রণালয় (অর্থ/স্বরাষ্ট্র/জনপ্রশাসন/পররাষ্ট্র)",
+          "year": 2023,
+          "subtopic": "বিশেষায়িত সংস্থা ও সদর দপ্তর",
+          "source": "https://sattacademy.com/mcq/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%95%E0%A6%AC%E0%A7%87"
         }
       ],
       "examTrend": "সাধারণ জ্ঞানের আন্তর্জাতিক অংশে জাতিসংঘ ও তার সংস্থা থেকে সাধারণত ২–৩টি প্রশ্ন আসে (পরীক্ষাভেদে সংখ্যা বদলায়)। সদর দপ্তর, নিরাপত্তা পরিষদের গঠন, বাংলাদেশের সদস্যপদ ও মহাসচিব সবচেয়ে বেশি আসে।",
@@ -2994,7 +3682,8 @@
         "UNESCO প্যারিস; WHO, ILO, UNHCR, WIPO জেনেভা; FAO, WFP, IFAD রোম।",
         "IAEA ও UNIDO ভিয়েনা; UNEP নাইরোবি; IMF ও বিশ্বব্যাংক ওয়াশিংটন।",
         "বিশ্বব্যাংক গ্রুপ: IBRD, IDA, IFC, MIGA, ICSID — IMF ও IFAD এর অংশ নয়।",
-        "ICJ ≠ ICC; ICC জাতিসংঘের অঙ্গ নয়।"
+        "ICJ ≠ ICC; ICC জাতিসংঘের অঙ্গ নয়।",
+        "SDG = ১৭টি, ২০১৫ সালে গৃহীত, লক্ষ্য ২০৩০; MDG = ৮টি (২০০০–২০১৫); SDG-১৩ = জলবায়ু কার্যক্রম; SDG-৫ = লিঙ্গ সমতা।"
       ],
       "references": [
         "নবম-দশম শ্রেণি: বাংলাদেশ ও বিশ্বপরিচয় (NCTB) — আন্তর্জাতিক সংগঠন অংশ",

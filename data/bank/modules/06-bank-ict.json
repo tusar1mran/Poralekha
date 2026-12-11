@@ -25,13 +25,48 @@
         "উদাহরণ / ডিভাইস / প্রোটোকল"
       ],
       "rows": [
-        ["7", "Application Layer", "Data", "HTTP, HTTPS, SMTP, FTP, DNS"],
-        ["6", "Presentation Layer", "Data", "Encryption (SSL/TLS), Compression, JPEG"],
-        ["5", "Session Layer", "Data", "Session establishment & termination"],
-        ["4", "Transport Layer", "Segment", "TCP (reliable), UDP (fast), Port numbers"],
-        ["3", "Network Layer", "Packet", "IP, ICMP, Router (Logical addressing)"],
-        ["2", "Data Link Layer", "Frame", "MAC Address, Switch, Bridge"],
-        ["1", "Physical Layer", "Bit", "Cables, Hub, Repeater, RJ-45"]
+        [
+          "7",
+          "Application Layer",
+          "Data",
+          "HTTP, HTTPS, SMTP, FTP, DNS"
+        ],
+        [
+          "6",
+          "Presentation Layer",
+          "Data",
+          "Encryption (SSL/TLS), Compression, JPEG"
+        ],
+        [
+          "5",
+          "Session Layer",
+          "Data",
+          "Session establishment & termination"
+        ],
+        [
+          "4",
+          "Transport Layer",
+          "Segment",
+          "TCP (reliable), UDP (fast), Port numbers"
+        ],
+        [
+          "3",
+          "Network Layer",
+          "Packet",
+          "IP, ICMP, Router (Logical addressing)"
+        ],
+        [
+          "2",
+          "Data Link Layer",
+          "Frame",
+          "MAC Address, Switch, Bridge"
+        ],
+        [
+          "1",
+          "Physical Layer",
+          "Bit",
+          "Cables, Hub, Repeater, RJ-45"
+        ]
       ]
     },
     {
@@ -84,12 +119,30 @@
       "type": "qa",
       "title": "সাইবার নিরাপত্তা ও ডিজিটাল ব্যাংকিং — তথ্যকণিকা",
       "pairs": [
-        { "q": "ভুয়া ইমেইল বা লিংকের মাধ্যমে পাসওয়ার্ড/OTP চুরি কী?", "a": "Phishing" },
-        { "q": "ফাইল এনক্রিপ্ট করে মুক্তিপণ দাবি করা ম্যালওয়্যার কী?", "a": "Ransomware" },
-        { "q": "HTTPS-এ নিরাপদ এনক্রিপশন প্রোটোকল কোনটি?", "a": "TLS / SSL (Port 443)" },
-        { "q": "কেন্দ্রীয় সার্ভারে ব্যাংকের সব শাখা যুক্ত সফটওয়্যার কী?", "a": "Core Banking Solution (CBS)" },
-        { "q": "২-স্তরের নিরাপত্তা যাচাই প্রক্রিয়া কী?", "a": "Two-Factor Authentication (2FA)" },
-        { "q": "মেমোরির গতির সঠিক ক্রম (দ্রুত থেকে ধীর)?", "a": "Register > Cache > RAM > SSD/HDD" }
+        {
+          "q": "ভুয়া ইমেইল বা লিংকের মাধ্যমে পাসওয়ার্ড/OTP চুরি কী?",
+          "a": "Phishing"
+        },
+        {
+          "q": "ফাইল এনক্রিপ্ট করে মুক্তিপণ দাবি করা ম্যালওয়্যার কী?",
+          "a": "Ransomware"
+        },
+        {
+          "q": "HTTPS-এ নিরাপদ এনক্রিপশন প্রোটোকল কোনটি?",
+          "a": "TLS / SSL (Port 443)"
+        },
+        {
+          "q": "কেন্দ্রীয় সার্ভারে ব্যাংকের সব শাখা যুক্ত সফটওয়্যার কী?",
+          "a": "Core Banking Solution (CBS)"
+        },
+        {
+          "q": "২-স্তরের নিরাপত্তা যাচাই প্রক্রিয়া কী?",
+          "a": "Two-Factor Authentication (2FA)"
+        },
+        {
+          "q": "মেমোরির গতির সঠিক ক্রম (দ্রুত থেকে ধীর)?",
+          "a": "Register > Cache > RAM > SSD/HDD"
+        }
       ]
     }
   ],
@@ -483,6 +536,26 @@
       "examOrg": "ব্যাংক অনুশীলনী",
       "examCategory": "ব্যাংক প্রস্তুতি",
       "year": 0
+    },
+    {
+      "id": "bank-m6-r01",
+      "week": 0,
+      "subject": "bank_ict",
+      "topic": "DBMS",
+      "question": "ডাটাবেজের ভিত্তি কোনটি?",
+      "options": {
+        "ক": "রেকর্ড",
+        "খ": "টেবিল",
+        "গ": "ইনডেক্স",
+        "ঘ": "ফিল্ড"
+      },
+      "correctAnswer": "খ",
+      "explanation": "রিলেশনাল ডেটাবেজের ভিত্তি টেবিল। টেবিলের সারি রেকর্ড এবং কলাম ফিল্ড।",
+      "examOrg": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয় কম্পিউটার অপারেটর সাঁটলিপিকার উচ্চমান সহকারী",
+      "examCategory": "ব্যাংক প্রস্তুতি",
+      "year": 2023,
+      "subtopic": "DBMS",
+      "source": "https://sattacademy.com/mcq/%E0%A6%A1%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
     }
   ]
 }

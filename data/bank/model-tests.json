@@ -15,7 +15,12 @@
           "subject": "bank_bangla",
           "topic": "বাংলা ব্যাকরণ",
           "question": "'ইতি + আদি = ইত্যাদি' কোন সন্ধির উদাহরণ?",
-          "options": { "ক": "গুণ সন্ধি", "খ": "বৃদ্ধি সন্ধি", "গ": "যণ সন্ধি (স্বরসন্ধি)", "ঘ": "ব্যঞ্জন সন্ধি" },
+          "options": {
+            "ক": "গুণ সন্ধি",
+            "খ": "বৃদ্ধি সন্ধি",
+            "গ": "যণ সন্ধি (স্বরসন্ধি)",
+            "ঘ": "ব্যঞ্জন সন্ধি"
+          },
           "correctAnswer": "গ",
           "explanation": "ই/ঈ-এর পর ভিন্ন স্বর থাকলে 'য' ফলা হয় (ইতি + আদি = ইত্যাদি); এটি স্বরসন্ধির যণ সূত্রের উদাহরণ।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -28,7 +33,12 @@
           "subject": "bank_bangla",
           "topic": "সমাস",
           "question": "'সিংহাসন' (সিংহ চিহ্নিত আসন) কোন সমাসের উদাহরণ?",
-          "options": { "ক": "দ্বন্দ্ব সমাস", "খ": "মধ্যপদলোপী কর্মধারয়", "গ": "তৎপুরুষ সমাস", "ঘ": "অব্যয়ীভাব সমাস" },
+          "options": {
+            "ক": "দ্বন্দ্ব সমাস",
+            "খ": "মধ্যপদলোপী কর্মধারয়",
+            "গ": "তৎপুরুষ সমাস",
+            "ঘ": "অব্যয়ীভাব সমাস"
+          },
           "correctAnswer": "খ",
           "explanation": "ব্যাসবাক্যের মধ্যপদ ('চিহ্নিত') লোপ পেয়ে 'সিংহাসন' গঠিত হওয়ায় এটি মধ্যপদলোপী কর্মধারয় সমাস।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -41,7 +51,12 @@
           "subject": "bank_bangla",
           "topic": "বানান শুদ্ধি",
           "question": "নিচের কোন বানানটি শুদ্ধ?",
-          "options": { "ক": "দূর্নীতি", "খ": "দুর্নিতী", "গ": "দুর্নীতি", "ঘ": "দূর্ণীতি" },
+          "options": {
+            "ক": "দূর্নীতি",
+            "খ": "দুর্নিতী",
+            "গ": "দুর্নীতি",
+            "ঘ": "দূর্ণীতি"
+          },
           "correctAnswer": "গ",
           "explanation": "'দুঃ + নীতি = দুর্নীতি'; এখানে হ্রস্ব উ-কার এবং ন-এ দীর্ঘ ঈ-কার হবে।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -54,7 +69,12 @@
           "subject": "bank_bangla",
           "topic": "এক কথায় প্রকাশ",
           "question": "'যে ভবিষ্যৎ না ভেবে কাজ করে'—এক কথায় কী বলে?",
-          "options": { "ক": "অবিমৃশ্যকারী", "খ": "দূরদর্শী", "গ": "অপরিণামদর্শী", "ঘ": "ক ও গ উভয়ই প্রচলিত" },
+          "options": {
+            "ক": "অবিমৃশ্যকারী",
+            "খ": "দূরদর্শী",
+            "গ": "অপরিণামদর্শী",
+            "ঘ": "ক ও গ উভয়ই প্রচলিত"
+          },
           "correctAnswer": "ক",
           "explanation": "প্রামাণ্য বাংলা ব্যাকরণে 'যে ভবিষ্যৎ না ভেবেই কাজ করে' = অবিমৃশ্যকারী।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -67,7 +87,12 @@
           "subject": "bank_bangla",
           "topic": "সাহিত্য",
           "question": "'আগুনের পরশমণি' উপন্যাস ও চলচ্চিত্রের স্রষ্টা কে?",
-          "options": { "ক": "সেলিনা হোসেন", "খ": "হুমায়ূন আহমেদ", "গ": "তারাশঙ্কর বন্দ্যোপাধ্যায়", "ঘ": "আখতারুজ্জামান ইলিয়াস" },
+          "options": {
+            "ক": "সেলিনা হোসেন",
+            "খ": "হুমায়ূন আহমেদ",
+            "গ": "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+            "ঘ": "আখতারুজ্জামান ইলিয়াস"
+          },
           "correctAnswer": "খ",
           "explanation": "মুক্তিযুদ্ধভিত্তিক 'আগুনের পরশমণি' উপন্যাসের রচয়িতা ও চলচ্চিত্র পরিচালক হুমায়ূন আহমেদ।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -80,7 +105,12 @@
           "subject": "bank_english",
           "topic": "Vocabulary",
           "question": "Choose the synonym of 'PRUDENT':",
-          "options": { "ক": "Reckless", "খ": "Judicious", "গ": "Negligent", "ঘ": "Impulsive" },
+          "options": {
+            "ক": "Reckless",
+            "খ": "Judicious",
+            "গ": "Negligent",
+            "ঘ": "Impulsive"
+          },
           "correctAnswer": "খ",
           "explanation": "'Prudent' means wise and careful in judgment; 'Judicious' is its direct synonym.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -93,7 +123,12 @@
           "subject": "bank_english",
           "topic": "Vocabulary",
           "question": "What is the antonym of 'DORMANT'?",
-          "options": { "ক": "Latent", "খ": "Inactive", "গ": "Active", "ঘ": "Sluggish" },
+          "options": {
+            "ক": "Latent",
+            "খ": "Inactive",
+            "গ": "Active",
+            "ঘ": "Sluggish"
+          },
           "correctAnswer": "গ",
           "explanation": "'Dormant' means temporarily inactive or asleep (as in a dormant bank account); 'Active' is its antonym.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -106,7 +141,12 @@
           "subject": "bank_english",
           "topic": "Analogy",
           "question": "AUDITOR : FINANCIAL RECORDS ::",
-          "options": { "ক": "Proofreader : Manuscript", "খ": "Chef : Restaurant", "গ": "Pilot : Airport", "ঘ": "Banker : Currency" },
+          "options": {
+            "ক": "Proofreader : Manuscript",
+            "খ": "Chef : Restaurant",
+            "গ": "Pilot : Airport",
+            "ঘ": "Banker : Currency"
+          },
           "correctAnswer": "ক",
           "explanation": "An auditor examines financial records for accuracy; similarly, a proofreader examines a manuscript for errors.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -119,7 +159,12 @@
           "subject": "bank_english",
           "topic": "Grammar",
           "question": "Neither the branch manager nor the loan officers _____ present at the briefing.",
-          "options": { "ক": "was", "খ": "were", "গ": "is", "ঘ": "has been" },
+          "options": {
+            "ক": "was",
+            "খ": "were",
+            "গ": "is",
+            "ঘ": "has been"
+          },
           "correctAnswer": "খ",
           "explanation": "With 'Neither ... nor', the verb agrees with the nearer subject ('loan officers', plural), so 'were' is correct.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -132,7 +177,12 @@
           "subject": "bank_english",
           "topic": "Preposition",
           "question": "All commercial banks must comply _____ the anti-money laundering directives issued by BFIU.",
-          "options": { "ক": "to", "খ": "with", "গ": "on", "ঘ": "for" },
+          "options": {
+            "ক": "to",
+            "খ": "with",
+            "গ": "on",
+            "ঘ": "for"
+          },
           "correctAnswer": "খ",
           "explanation": "The verb 'comply' always takes the preposition 'with' ('comply with rules/directives').",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -145,7 +195,12 @@
           "subject": "bank_english",
           "topic": "Idioms",
           "question": "What does 'red tape' mean in official administration?",
-          "options": { "ক": "Emergency financial aid", "খ": "Excessive bureaucratic delay and rigid formalities", "গ": "A celebratory ribbon", "ঘ": "Confidential banking code" },
+          "options": {
+            "ক": "Emergency financial aid",
+            "খ": "Excessive bureaucratic delay and rigid formalities",
+            "গ": "A celebratory ribbon",
+            "ঘ": "Confidential banking code"
+          },
           "correctAnswer": "খ",
           "explanation": "'Red tape' refers to excessive official bureaucracy or adherence to formal rules that delays action.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -158,7 +213,12 @@
           "subject": "bank_math",
           "topic": "Profit & Loss",
           "question": "A shopkeeper sells an item at a 10% profit. Had he sold it for Tk. 45 more, he would have gained 15%. What is the cost price of the item?",
-          "options": { "ক": "Tk. 750", "খ": "Tk. 800", "গ": "Tk. 900", "ঘ": "Tk. 950" },
+          "options": {
+            "ক": "Tk. 750",
+            "খ": "Tk. 800",
+            "গ": "Tk. 900",
+            "ঘ": "Tk. 950"
+          },
           "correctAnswer": "গ",
           "explanation": "Difference in profit % = 15% − 10% = 5%. So 5% of CP = 45 ⇒ CP = (45 × 100)/5 = Tk. 900.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -171,7 +231,12 @@
           "subject": "bank_math",
           "topic": "Interest",
           "question": "What sum of money will produce Tk. 1,440 as simple interest in 3 years at 12% per annum?",
-          "options": { "ক": "Tk. 3,600", "খ": "Tk. 4,000", "গ": "Tk. 4,200", "ঘ": "Tk. 4,500" },
+          "options": {
+            "ক": "Tk. 3,600",
+            "খ": "Tk. 4,000",
+            "গ": "Tk. 4,200",
+            "ঘ": "Tk. 4,500"
+          },
           "correctAnswer": "খ",
           "explanation": "P = (I × 100)/(R × T) = (1440 × 100)/(12 × 3) = 144000 / 36 = Tk. 4,000.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -184,7 +249,12 @@
           "subject": "bank_math",
           "topic": "Ratio & Partnership",
           "question": "A and B invest Tk. 30,000 and Tk. 45,000 respectively in a business. Out of a total annual profit of Tk. 25,000, what is B's share?",
-          "options": { "ক": "Tk. 10,000", "খ": "Tk. 12,500", "গ": "Tk. 15,000", "ঘ": "Tk. 17,500" },
+          "options": {
+            "ক": "Tk. 10,000",
+            "খ": "Tk. 12,500",
+            "গ": "Tk. 15,000",
+            "ঘ": "Tk. 17,500"
+          },
           "correctAnswer": "গ",
           "explanation": "Investment ratio A:B = 30,000:45,000 = 2:3. B's share = (3/5) × 25,000 = Tk. 15,000.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -197,7 +267,12 @@
           "subject": "bank_math",
           "topic": "Time & Work",
           "question": "12 officers can process 600 loan files in 10 days. How many officers are needed to process 900 files in 15 days?",
-          "options": { "ক": "10", "খ": "12", "গ": "15", "ঘ": "18" },
+          "options": {
+            "ক": "10",
+            "খ": "12",
+            "গ": "15",
+            "ঘ": "18"
+          },
           "correctAnswer": "খ",
           "explanation": "Using (M1 × D1)/W1 = (M2 × D2)/W2: (12 × 10)/600 = (M2 × 15)/900 ⇒ 1/5 = M2/60 ⇒ M2 = 12.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -210,7 +285,12 @@
           "subject": "bank_math",
           "topic": "Boats & Streams",
           "question": "A boat's speed in still water is 14 km/h and the speed of the stream is 2 km/h. How long will it take to travel 48 km downstream?",
-          "options": { "ক": "2.5 hours", "খ": "3 hours", "গ": "3.5 hours", "ঘ": "4 hours" },
+          "options": {
+            "ক": "2.5 hours",
+            "খ": "3 hours",
+            "গ": "3.5 hours",
+            "ঘ": "4 hours"
+          },
           "correctAnswer": "খ",
           "explanation": "Downstream speed = 14 + 2 = 16 km/h. Time = 48 / 16 = 3 hours.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -223,7 +303,12 @@
           "subject": "bank_math",
           "topic": "Algebra",
           "question": "If 3x − 2y = 12 and x + y = 9, what is the value of x?",
-          "options": { "ক": "4", "খ": "5", "গ": "6", "ঘ": "7" },
+          "options": {
+            "ক": "4",
+            "খ": "5",
+            "গ": "6",
+            "ঘ": "7"
+          },
           "correctAnswer": "গ",
           "explanation": "Multiply second equation by 2: 2x + 2y = 18. Add to first: 5x = 30 ⇒ x = 6.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -236,7 +321,12 @@
           "subject": "bank_math",
           "topic": "Geometry",
           "question": "The radius of a circle is doubled. By what factor does its area increase?",
-          "options": { "ক": "2 times", "খ": "3 times", "গ": "4 times", "ঘ": "8 times" },
+          "options": {
+            "ক": "2 times",
+            "খ": "3 times",
+            "গ": "4 times",
+            "ঘ": "8 times"
+          },
           "correctAnswer": "গ",
           "explanation": "Area = πr². When r becomes 2r, new area = π(2r)² = 4πr², which is 4 times the original.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -249,7 +339,12 @@
           "subject": "banking_economy",
           "topic": "কেন্দ্রীয় ব্যাংক",
           "question": "কোন ব্যাংকটি বাংলাদেশে 'Lender of Last Resort' (শেষ আশ্রয়স্থল) হিসেবে কাজ করে?",
-          "options": { "ক": "সোনালী ব্যাংক পিএলসি", "খ": "বাংলাদেশ ব্যাংক", "গ": "বাংলাদেশ ডেভেলপমেন্ট ব্যাংক", "ঘ": "অগ্রণী ব্যাংক পিএলসি" },
+          "options": {
+            "ক": "সোনালী ব্যাংক পিএলসি",
+            "খ": "বাংলাদেশ ব্যাংক",
+            "গ": "বাংলাদেশ ডেভেলপমেন্ট ব্যাংক",
+            "ঘ": "অগ্রণী ব্যাংক পিএলসি"
+          },
           "correctAnswer": "খ",
           "explanation": "কেন্দ্রীয় ব্যাংক হিসেবে বাংলাদেশ ব্যাংক সংকটকালীন বাণিজ্যিক ব্যাংকগুলোর Lender of Last Resort হিসেবে তারল্য সহায়তা দেয়।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -262,7 +357,12 @@
           "subject": "banking_economy",
           "topic": "পেমেন্ট সিস্টেম",
           "question": "বাংলাদেশ ব্যাংকের পরিচালিত BACH (Bangladesh Automated Clearing House)-এর দুটি মূল অংশ কী কী?",
-          "options": { "ক": "RTGS ও SWIFT", "খ": "BACPS ও BEFTN", "গ": "NPSB ও MFS", "ঘ": "CIB ও KYC" },
+          "options": {
+            "ক": "RTGS ও SWIFT",
+            "খ": "BACPS ও BEFTN",
+            "গ": "NPSB ও MFS",
+            "ঘ": "CIB ও KYC"
+          },
           "correctAnswer": "খ",
           "explanation": "BACH-এর দুটি অংশ হলো BACPS (চেক ক্লিয়ারিং) এবং BEFTN (ইলেকট্রনিক ফান্ড ট্রান্সফার)।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -275,7 +375,12 @@
           "subject": "banking_economy",
           "topic": "মুদ্রানীতি",
           "question": "বাণিজ্যিক ব্যাংকগুলোর অতিরিক্ত তারল্য শোষণ করতে কেন্দ্রীয় ব্যাংক কোন টুলটি ব্যবহার করে?",
-          "options": { "ক": "Reverse Repo / SDF", "খ": "SLR কমানো", "গ": "খোলাবাজারে বন্ড ক্রয়", "ঘ": "CRR শূন্য করা" },
+          "options": {
+            "ক": "Reverse Repo / SDF",
+            "খ": "SLR কমানো",
+            "গ": "খোলাবাজারে বন্ড ক্রয়",
+            "ঘ": "CRR শূন্য করা"
+          },
           "correctAnswer": "ক",
           "explanation": "বাজার থেকে অতিরিক্ত তারল্য তুলে নিতে কেন্দ্রীয় ব্যাংক Reverse Repo (SDF) ব্যবহার করে এবং খোলাবাজারে বন্ড বিক্রি করে।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -288,7 +393,12 @@
           "subject": "banking_economy",
           "topic": "ব্যাংকিং ঝুঁকি",
           "question": "বাংলাদেশে BASEL III অনুযায়ী তফসিলি ব্যাংকগুলোর Conservation Buffer-সহ ন্যূনতম CRAR (মূলধন পর্যাপ্ততা অনুপাত) কত?",
-          "options": { "ক": "৮.৫%", "খ": "১০.০%", "গ": "১২.৫%", "ঘ": "১৫.০%" },
+          "options": {
+            "ক": "৮.৫%",
+            "খ": "১০.০%",
+            "গ": "১২.৫%",
+            "ঘ": "১৫.০%"
+          },
           "correctAnswer": "গ",
           "explanation": "বাংলাদেশ ব্যাংকের নির্দেশনা অনুযায়ী ন্যূনতম CRAR ১০% এবং Capital Conservation Buffer ২.৫% সহ মোট ১২.৫% সংরক্ষণ করতে হয়।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -301,7 +411,12 @@
           "subject": "banking_economy",
           "topic": "আন্তর্জাতিক বাণিজ্য",
           "question": "রপ্তানিকারকের কাছে আমদানিকারকের ব্যাংক কর্তৃক মূল্য পরিশোধের লিখিত নিশ্চয়তাপত্রকে কী বলে?",
-          "options": { "ক": "Bill of Lading", "খ": "Letter of Credit (LC)", "গ": "Promissory Note", "ঘ": "Certificate of Origin" },
+          "options": {
+            "ক": "Bill of Lading",
+            "খ": "Letter of Credit (LC)",
+            "গ": "Promissory Note",
+            "ঘ": "Certificate of Origin"
+          },
           "correctAnswer": "খ",
           "explanation": "Letter of Credit (LC) হলো Issuing Bank-এর লিখিত অঙ্গীকারনামা।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -314,7 +429,12 @@
           "subject": "banking_economy",
           "topic": "ইসলামিক ব্যাংকিং",
           "question": "শরিয়াহভিত্তিক ইসলামিক ব্যাংকিংয়ে মুনাফাভিত্তিক বন্ড বা সার্টিফিকেটকে কী বলে?",
-          "options": { "ক": "ট্রেজারি বিল", "খ": "সুকুক (Sukuk)", "গ": "ডিবেঞ্চার", "ঘ": "প্রাইজবন্ড" },
+          "options": {
+            "ক": "ট্রেজারি বিল",
+            "খ": "সুকুক (Sukuk)",
+            "গ": "ডিবেঞ্চার",
+            "ঘ": "প্রাইজবন্ড"
+          },
           "correctAnswer": "খ",
           "explanation": "ইসলামিক সুদমুক্ত বন্ড বা বিনিয়োগ সার্টিফিকেট 'সুকুক' নামে পরিচিত।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -327,7 +447,12 @@
           "subject": "banking_economy",
           "topic": "অর্থনীতি",
           "question": "Consumer Price Index (CPI) দিয়ে অর্থনীতির কোন সূচকটি পরিমাপ করা হয়?",
-          "options": { "ক": "বেকারত্বের হার", "খ": "মুদ্রাস্ফীতি (Inflation)", "গ": "বৈদেশিক রিজার্ভ", "ঘ": "বিনিময় হার" },
+          "options": {
+            "ক": "বেকারত্বের হার",
+            "খ": "মুদ্রাস্ফীতি (Inflation)",
+            "গ": "বৈদেশিক রিজার্ভ",
+            "ঘ": "বিনিময় হার"
+          },
           "correctAnswer": "খ",
           "explanation": "ভোক্তাদের ব্যবহৃত পণ্যের দামের গড় পরিবর্তন বা মুদ্রাস্ফীতি (Inflation) CPI দিয়ে মাপা হয়।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -340,7 +465,12 @@
           "subject": "bank_ict",
           "topic": "Networking",
           "question": "Which OSI layer converts data into frames and uses MAC addresses?",
-          "options": { "ক": "Physical Layer", "খ": "Data Link Layer", "গ": "Network Layer", "ঘ": "Transport Layer" },
+          "options": {
+            "ক": "Physical Layer",
+            "খ": "Data Link Layer",
+            "গ": "Network Layer",
+            "ঘ": "Transport Layer"
+          },
           "correctAnswer": "খ",
           "explanation": "Data Link Layer (Layer 2) encapsulates packets into frames using MAC addresses.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -353,7 +483,12 @@
           "subject": "bank_ict",
           "topic": "DBMS",
           "question": "In SQL, which clause is used to filter rows returned by a SELECT query based on a condition?",
-          "options": { "ক": "ORDER BY", "খ": "WHERE", "গ": "GROUP BY", "ঘ": "JOIN" },
+          "options": {
+            "ক": "ORDER BY",
+            "খ": "WHERE",
+            "গ": "GROUP BY",
+            "ঘ": "JOIN"
+          },
           "correctAnswer": "খ",
           "explanation": "The WHERE clause filters records before grouping/sorting in SQL.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -366,7 +501,12 @@
           "subject": "bank_ict",
           "topic": "Number System",
           "question": "What is the decimal value of binary (10110)₂?",
-          "options": { "ক": "20", "খ": "22", "গ": "24", "ঘ": "26" },
+          "options": {
+            "ক": "20",
+            "খ": "22",
+            "গ": "24",
+            "ঘ": "26"
+          },
           "correctAnswer": "খ",
           "explanation": "16 + 0 + 4 + 2 + 0 = 22.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -379,7 +519,12 @@
           "subject": "bank_ict",
           "topic": "Cyber Security",
           "question": "Which security layer encrypts data between a customer's browser and an online banking server?",
-          "options": { "ক": "TLS / SSL", "খ": "Telnet", "গ": "ICMP", "ঘ": "ARP" },
+          "options": {
+            "ক": "TLS / SSL",
+            "খ": "Telnet",
+            "গ": "ICMP",
+            "ঘ": "ARP"
+          },
           "correctAnswer": "ক",
           "explanation": "TLS (Transport Layer Security) / SSL encrypts HTTPS web traffic between browser and bank server.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -392,7 +537,12 @@
           "subject": "bank_ict",
           "topic": "Hardware",
           "question": "How many bytes are equal to 1 Kilobyte (binary standard KiB)?",
-          "options": { "ক": "512 bytes", "খ": "1000 bytes", "গ": "1024 bytes", "ঘ": "2048 bytes" },
+          "options": {
+            "ক": "512 bytes",
+            "খ": "1000 bytes",
+            "গ": "1024 bytes",
+            "ঘ": "2048 bytes"
+          },
           "correctAnswer": "গ",
           "explanation": "In computer memory binary addressing, 1 KB (KiB) = 2¹⁰ = 1024 bytes.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -416,7 +566,12 @@
           "subject": "bank_english",
           "topic": "Vocabulary",
           "question": "Which word is closest in meaning to 'CANDID'?",
-          "options": { "ক": "Evasive", "খ": "Forthright", "গ": "Deceptive", "ঘ": "Vague" },
+          "options": {
+            "ক": "Evasive",
+            "খ": "Forthright",
+            "গ": "Deceptive",
+            "ঘ": "Vague"
+          },
           "correctAnswer": "খ",
           "explanation": "'Candid' means truthful and straightforward; 'Forthright' is its synonym.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -429,7 +584,12 @@
           "subject": "bank_english",
           "topic": "Vocabulary",
           "question": "Choose the antonym of 'PROLIFERATE':",
-          "options": { "ক": "Multiply", "খ": "Dwindle", "গ": "Escalate", "ঘ": "Expand" },
+          "options": {
+            "ক": "Multiply",
+            "খ": "Dwindle",
+            "গ": "Escalate",
+            "ঘ": "Expand"
+          },
           "correctAnswer": "খ",
           "explanation": "'Proliferate' means increase rapidly in number; 'Dwindle' (কমে যাওয়া) is its antonym.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -442,7 +602,12 @@
           "subject": "bank_english",
           "topic": "Analogy",
           "question": "COLLATERAL : LOAN ::",
-          "options": { "ক": "Premium : Insurance", "খ": "Guarantee : Risk", "গ": "Security : Debt", "ঘ": "Deposit : Withdrawal" },
+          "options": {
+            "ক": "Premium : Insurance",
+            "খ": "Guarantee : Risk",
+            "গ": "Security : Debt",
+            "ঘ": "Deposit : Withdrawal"
+          },
           "correctAnswer": "গ",
           "explanation": "Collateral serves as security pledged against a loan/debt.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -455,7 +620,12 @@
           "subject": "bank_english",
           "topic": "Grammar",
           "question": "Scarcely had the audit started _____ the discrepancy in the ledger was discovered.",
-          "options": { "ক": "than", "খ": "when", "গ": "then", "ঘ": "until" },
+          "options": {
+            "ক": "than",
+            "খ": "when",
+            "গ": "then",
+            "ঘ": "until"
+          },
           "correctAnswer": "খ",
           "explanation": "'Scarcely ... when' and 'Hardly ... when' are standard correlative pairs.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -468,7 +638,12 @@
           "subject": "bank_english",
           "topic": "Sentence Completion",
           "question": "Because the new policy was both _____ and _____, small entrepreneurs welcomed it immediately.",
-          "options": { "ক": "transparent ... equitable", "খ": "opaque ... burdensome", "গ": "stringent ... punitive", "ঘ": "ambiguous ... erratic" },
+          "options": {
+            "ক": "transparent ... equitable",
+            "খ": "opaque ... burdensome",
+            "গ": "stringent ... punitive",
+            "ঘ": "ambiguous ... erratic"
+          },
           "correctAnswer": "ক",
           "explanation": "Welcoming a policy immediately implies positive qualities like 'transparent' (স্বচ্ছ) and 'equitable' (ন্যায়সংগত).",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -481,7 +656,12 @@
           "subject": "bank_english",
           "topic": "Grammar",
           "question": "It is essential that every financial institution _____ strict KYC protocols.",
-          "options": { "ক": "maintains", "খ": "maintain", "গ": "maintained", "ঘ": "maintaining" },
+          "options": {
+            "ক": "maintains",
+            "খ": "maintain",
+            "গ": "maintained",
+            "ঘ": "maintaining"
+          },
           "correctAnswer": "খ",
           "explanation": "'It is essential that ...' triggers the subjunctive base form ('maintain').",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -494,7 +674,12 @@
           "subject": "bank_math",
           "topic": "Percentage",
           "question": "A bank officer's salary is increased by 20% and then decreased by 20%. What is the net percentage change in salary?",
-          "options": { "ক": "0% (no change)", "খ": "2% decrease", "গ": "4% decrease", "ঘ": "4% increase" },
+          "options": {
+            "ক": "0% (no change)",
+            "খ": "2% decrease",
+            "গ": "4% decrease",
+            "ঘ": "4% increase"
+          },
           "correctAnswer": "গ",
           "explanation": "Net change = +20 − 20 − (20×20)/100 = −4%, i.e., 4% decrease.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -507,7 +692,12 @@
           "subject": "bank_math",
           "topic": "Compound Interest",
           "question": "The difference between CI and SI on Tk. 8,000 for 2 years at 5% per annum is:",
-          "options": { "ক": "Tk. 15", "খ": "Tk. 20", "গ": "Tk. 25", "ঘ": "Tk. 40" },
+          "options": {
+            "ক": "Tk. 15",
+            "খ": "Tk. 20",
+            "গ": "Tk. 25",
+            "ঘ": "Tk. 40"
+          },
           "correctAnswer": "খ",
           "explanation": "Difference = P(R/100)² = 8000 × (5/100)² = 8000 × (1/400) = Tk. 20.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -520,7 +710,12 @@
           "subject": "bank_math",
           "topic": "Trains",
           "question": "Two trains of lengths 120 m and 180 m run in opposite directions at 42 km/h and 30 km/h respectively. How long will they take to cross each other?",
-          "options": { "ক": "12 seconds", "খ": "15 seconds", "গ": "18 seconds", "ঘ": "20 seconds" },
+          "options": {
+            "ক": "12 seconds",
+            "খ": "15 seconds",
+            "গ": "18 seconds",
+            "ঘ": "20 seconds"
+          },
           "correctAnswer": "খ",
           "explanation": "Relative speed = 42 + 30 = 72 km/h = 72 × (5/18) = 20 m/s. Total distance = 120 + 180 = 300 m. Time = 300/20 = 15 s.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -533,7 +728,12 @@
           "subject": "bank_math",
           "topic": "Time & Work",
           "question": "A can do a piece of work in 15 days and B in 20 days. They work together for 4 days, and then A leaves. How many more days will B take to finish the remaining work?",
-          "options": { "ক": "8 days", "খ": "10 days", "গ": "10.67 days", "ঘ": "12 days" },
+          "options": {
+            "ক": "8 days",
+            "খ": "10 days",
+            "গ": "10.67 days",
+            "ঘ": "12 days"
+          },
           "correctAnswer": "গ",
           "explanation": "4 days' combined work = 4 × (1/15 + 1/20) = 4 × (7/60) = 7/15. Remaining = 8/15. B's time = (8/15) × 20 = 32/3 = 10.67 days.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -546,7 +746,12 @@
           "subject": "bank_math",
           "topic": "Probability",
           "question": "A card is drawn at random from a standard deck of 52 cards. What is the probability that it is a King or a Heart?",
-          "options": { "ক": "4/13", "খ": "17/52", "গ": "15/52", "ঘ": "1/4" },
+          "options": {
+            "ক": "4/13",
+            "খ": "17/52",
+            "গ": "15/52",
+            "ঘ": "1/4"
+          },
           "correctAnswer": "ক",
           "explanation": "P(King or Heart) = P(King) + P(Heart) − P(King of Hearts) = 4/52 + 13/52 − 1/52 = 16/52 = 4/13.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -559,7 +764,12 @@
           "subject": "bank_math",
           "topic": "Mensuration",
           "question": "If the area of an equilateral triangle is 16√3 sq. cm, what is its perimeter?",
-          "options": { "ক": "18 cm", "খ": "24 cm", "গ": "30 cm", "ঘ": "36 cm" },
+          "options": {
+            "ক": "18 cm",
+            "খ": "24 cm",
+            "গ": "30 cm",
+            "ঘ": "36 cm"
+          },
           "correctAnswer": "খ",
           "explanation": "(√3/4)a² = 16√3 ⇒ a² = 64 ⇒ a = 8 cm. Perimeter = 3a = 24 cm.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -572,7 +782,12 @@
           "subject": "analytical",
           "topic": "Number Series",
           "question": "Find the missing term: 2, 6, 12, 20, 30, ?",
-          "options": { "ক": "40", "খ": "42", "গ": "44", "ঘ": "46" },
+          "options": {
+            "ক": "40",
+            "খ": "42",
+            "গ": "44",
+            "ঘ": "46"
+          },
           "correctAnswer": "খ",
           "explanation": "Differences are +4, +6, +8, +10, so next is 30 + 12 = 42 (or n(n+1): 6×7 = 42).",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -585,7 +800,12 @@
           "subject": "analytical",
           "topic": "Direction Sense",
           "question": "Rafiq walks 5 km North, turns right and walks 12 km East. What is the shortest distance back to his starting point?",
-          "options": { "ক": "13 km", "খ": "15 km", "গ": "17 km", "ঘ": "7 km" },
+          "options": {
+            "ক": "13 km",
+            "খ": "15 km",
+            "গ": "17 km",
+            "ঘ": "7 km"
+          },
           "correctAnswer": "ক",
           "explanation": "Pythagorean triplet (5, 12, 13): √(5² + 12²) = √169 = 13 km.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -598,7 +818,12 @@
           "subject": "analytical",
           "topic": "Blood Relations",
           "question": "A is B's brother. C is A's mother. D is C's father. How is B related to D?",
-          "options": { "ক": "Son or Daughter", "খ": "Grandson or Granddaughter", "গ": "Nephew", "ঘ": "Cousin" },
+          "options": {
+            "ক": "Son or Daughter",
+            "খ": "Grandson or Granddaughter",
+            "গ": "Nephew",
+            "ঘ": "Cousin"
+          },
           "correctAnswer": "খ",
           "explanation": "C is the mother of both A and B, and D is C's father. Therefore B is D's grandchild (grandson or granddaughter).",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -611,7 +836,12 @@
           "subject": "analytical",
           "topic": "Data Sufficiency",
           "question": "Is positive integer n even? Statement (1): n + 3 is odd. Statement (2): 2n is even.",
-          "options": { "ক": "Statement (1) alone is sufficient", "খ": "Statement (2) alone is sufficient", "গ": "Both together are sufficient", "ঘ": "Neither is sufficient" },
+          "options": {
+            "ক": "Statement (1) alone is sufficient",
+            "খ": "Statement (2) alone is sufficient",
+            "গ": "Both together are sufficient",
+            "ঘ": "Neither is sufficient"
+          },
           "correctAnswer": "ক",
           "explanation": "From (1), if n + 3 is odd, n must be even (sufficient). From (2), 2n is always even for any integer n (not sufficient).",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -624,7 +854,12 @@
           "subject": "analytical",
           "topic": "Syllogism",
           "question": "Statements: No loan is risk-free. Some investments are loans. Which conclusion follows?",
-          "options": { "ক": "No investment is risk-free", "খ": "Some investments are not risk-free", "গ": "All investments are loans", "ঘ": "Some risk-free items are loans" },
+          "options": {
+            "ক": "No investment is risk-free",
+            "খ": "Some investments are not risk-free",
+            "গ": "All investments are loans",
+            "ঘ": "Some risk-free items are loans"
+          },
           "correctAnswer": "খ",
           "explanation": "The investments that are loans cannot be risk-free, so 'Some investments are not risk-free' definitely follows.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -637,7 +872,12 @@
           "subject": "analytical",
           "topic": "Coding-Decoding",
           "question": "If 'RATE' is coded as 'SBUF', how is 'BOND' coded in the same language?",
-          "options": { "ক": "CPOE", "খ": "CPOD", "গ": "ANMC", "ঘ": "DPOF" },
+          "options": {
+            "ক": "CPOE",
+            "খ": "CPOD",
+            "গ": "ANMC",
+            "ঘ": "DPOF"
+          },
           "correctAnswer": "ক",
           "explanation": "Each letter shifts +1 forward: B→C, O→P, N→O, D→E ⇒ CPOE.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -650,7 +890,12 @@
           "subject": "banking_economy",
           "topic": "বাংলাদেশ ব্যাংক",
           "question": "বাংলাদেশ ব্যাংকের প্রথম গভর্নর কে ছিলেন?",
-          "options": { "ক": "ড. আতিউর রহমান", "খ": "এ. এন. এম. হামিদুল্লাহ", "গ": "এ. কে. এন. আহমেদ", "ঘ": "ড. ফরাসউদ্দিন" },
+          "options": {
+            "ক": "ড. আতিউর রহমান",
+            "খ": "এ. এন. এম. হামিদুল্লাহ",
+            "গ": "এ. কে. এন. আহমেদ",
+            "ঘ": "ড. ফরাসউদ্দিন"
+          },
           "correctAnswer": "খ",
           "explanation": "বাংলাদেশ ব্যাংকের প্রথম গভর্নর ছিলেন এ. এন. এম. হামিদুল্লাহ (১৮ জানুয়ারি ১৯৭২ – ১৮ নভেম্বর ১৯৭৪)।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -663,7 +908,12 @@
           "subject": "banking_economy",
           "topic": "মুদ্রানীতি",
           "question": "বাংলাদেশ ব্যাংক বছরে কতবার আনুষ্ঠানিক মুদ্রানীতি বিবৃতি (MPS) ঘোষণা করে?",
-          "options": { "ক": "১ বার (বার্ষিক)", "খ": "২ বার (ষাণ্মাসিক)", "গ": "৪ বার (ত্রৈমাসিক)", "ঘ": "১২ বার (মাসিক)" },
+          "options": {
+            "ক": "১ বার (বার্ষিক)",
+            "খ": "২ বার (ষাণ্মাসিক)",
+            "গ": "৪ বার (ত্রৈমাসিক)",
+            "ঘ": "১২ বার (মাসিক)"
+          },
           "correctAnswer": "খ",
           "explanation": "বাংলাদেশ ব্যাংক বছরে ২ বার (জানুয়ারি–জুন ও জুলাই–ডিসেম্বর) ষাণ্মাসিক মুদ্রানীতি ঘোষণা করে।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -676,7 +926,12 @@
           "subject": "banking_economy",
           "topic": "ব্যাংকিং পরিভাষা",
           "question": "ব্যাংকের গ্রাহক পরিচিতি যাচাইয়ের ডিজিটাল প্রক্রিয়া 'e-KYC'-এর পূর্ণরূপ কী?",
-          "options": { "ক": "Electronic Key Yield Control", "খ": "Electronic Know Your Customer", "গ": "Encrypted Know Your Credit", "ঘ": "Easy Know Your Cash" },
+          "options": {
+            "ক": "Electronic Key Yield Control",
+            "খ": "Electronic Know Your Customer",
+            "গ": "Encrypted Know Your Credit",
+            "ঘ": "Easy Know Your Cash"
+          },
           "correctAnswer": "খ",
           "explanation": "e-KYC = Electronic Know Your Customer, যা NID ও বায়োমেট্রিক তথ্যের মাধ্যমে দ্রুত অ্যাকাউন্ট খুলতে ব্যবহৃত হয়।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -689,7 +944,12 @@
           "subject": "banking_economy",
           "topic": "আন্তর্জাতিক অর্থনীতি",
           "question": "SDR (Special Drawing Rights)-এর মুদ্রা ঝুড়িতে (Currency Basket) মোট কয়টি আন্তর্জাতিক মুদ্রা রয়েছে?",
-          "options": { "ক": "৩টি", "খ": "৪টি", "গ": "৫টি", "ঘ": "৭টি" },
+          "options": {
+            "ক": "৩টি",
+            "খ": "৪টি",
+            "গ": "৫টি",
+            "ঘ": "৭টি"
+          },
           "correctAnswer": "গ",
           "explanation": "IMF-এর SDR ঝুড়িতে ৫টি মুদ্রা রয়েছে: US Dollar, Euro, Chinese Yuan (RMB), Japanese Yen এবং British Pound।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -702,7 +962,12 @@
           "subject": "banking_economy",
           "topic": "ব্যাংকিং আইন",
           "question": "Negotiable Instruments Act, 1881-এর কত নম্বর ধারায় 'চেক' (Cheque)-এর সংজ্ঞা দেওয়া হয়েছে?",
-          "options": { "ক": "Section 4", "খ": "Section 5", "গ": "Section 6", "ঘ": "Section 13" },
+          "options": {
+            "ক": "Section 4",
+            "খ": "Section 5",
+            "গ": "Section 6",
+            "ঘ": "Section 13"
+          },
           "correctAnswer": "গ",
           "explanation": "Section 4 = Promissory Note, Section 5 = Bill of Exchange, Section 6 = Cheque, Section 13 = Negotiable Instrument।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -715,7 +980,12 @@
           "subject": "banking_economy",
           "topic": "ডিজিটাল পেমেন্ট",
           "question": "ব্যাংক, MFS ও PSP-এর মধ্যে আন্তঃসংযোগযোগ্য ডিজিটাল লেনদেন প্ল্যাটফর্মটির নাম কী?",
-          "options": { "ক": "SWIFT", "খ": "BINIMOY", "গ": "BACPS", "ঘ": "CIB" },
+          "options": {
+            "ক": "SWIFT",
+            "খ": "BINIMOY",
+            "গ": "BACPS",
+            "ঘ": "CIB"
+          },
           "correctAnswer": "খ",
           "explanation": "BINIMOY (Interoperable Digital Transaction Platform) ব্যাংক ও MFS প্রতিষ্ঠানগুলোর মধ্যে তাৎক্ষণিক ফান্ড ট্রান্সফারে ব্যবহৃত হয়।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -728,7 +998,12 @@
           "subject": "banking_economy",
           "topic": "নিয়ন্ত্রক সংস্থা",
           "question": "বাংলাদেশে বিমা খাতের নিয়ন্ত্রক সংস্থা কোনটি?",
-          "options": { "ক": "MRA", "খ": "BSEC", "গ": "IDRA", "ঘ": "BIBM" },
+          "options": {
+            "ক": "MRA",
+            "খ": "BSEC",
+            "গ": "IDRA",
+            "ঘ": "BIBM"
+          },
           "correctAnswer": "গ",
           "explanation": "IDRA (Insurance Development and Regulatory Authority) বাংলাদেশের বিমা খাত নিয়ন্ত্রণ করে।",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -741,7 +1016,12 @@
           "subject": "bank_ict",
           "topic": "Networking",
           "question": "Which protocol operates at the Transport Layer and guarantees reliable, ordered delivery of data?",
-          "options": { "ক": "UDP", "খ": "TCP", "গ": "IP", "ঘ": "ICMP" },
+          "options": {
+            "ক": "UDP",
+            "খ": "TCP",
+            "গ": "IP",
+            "ঘ": "ICMP"
+          },
           "correctAnswer": "খ",
           "explanation": "TCP (Transmission Control Protocol) is connection-oriented and guarantees reliable, ordered delivery.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -754,7 +1034,12 @@
           "subject": "bank_ict",
           "topic": "DBMS",
           "question": "Which key links a column in one database table to the Primary Key of another table?",
-          "options": { "ক": "Super Key", "খ": "Foreign Key", "গ": "Candidate Key", "ঘ": "Unique Key" },
+          "options": {
+            "ক": "Super Key",
+            "খ": "Foreign Key",
+            "গ": "Candidate Key",
+            "ঘ": "Unique Key"
+          },
           "correctAnswer": "খ",
           "explanation": "A Foreign Key establishes a relationship between two tables by referencing the Primary Key of another table.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -767,7 +1052,12 @@
           "subject": "bank_ict",
           "topic": "Number System",
           "question": "What is the hexadecimal equivalent of binary (11111010)₂?",
-          "options": { "ক": "EA", "খ": "FA", "গ": "FB", "ঘ": "F9" },
+          "options": {
+            "ক": "EA",
+            "খ": "FA",
+            "গ": "FB",
+            "ঘ": "F9"
+          },
           "correctAnswer": "খ",
           "explanation": "Group 4 bits: 1111 = 15 (F) and 1010 = 10 (A) ⇒ (FA)₁₆.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -780,7 +1070,12 @@
           "subject": "bank_ict",
           "topic": "Security",
           "question": "What does '2FA' stand for in digital banking security?",
-          "options": { "ক": "Two-File Archiving", "খ": "Two-Factor Authentication", "গ": "Two-Firewall Access", "ঘ": "Tokenized Financial Audit" },
+          "options": {
+            "ক": "Two-File Archiving",
+            "খ": "Two-Factor Authentication",
+            "গ": "Two-Firewall Access",
+            "ঘ": "Tokenized Financial Audit"
+          },
           "correctAnswer": "খ",
           "explanation": "Two-Factor Authentication (2FA) requires two distinct forms of verification (such as password + OTP/biometric).",
           "examOrg": "ব্যাংক মডেল টেস্ট",
@@ -793,11 +1088,1486 @@
           "subject": "bank_ict",
           "topic": "Cloud & Storage",
           "question": "Which type of memory is volatile and loses its contents when power is turned off?",
-          "options": { "ক": "ROM", "খ": "SSD", "গ": "RAM", "ঘ": "Flash Drive" },
+          "options": {
+            "ক": "ROM",
+            "খ": "SSD",
+            "গ": "RAM",
+            "ঘ": "Flash Drive"
+          },
           "correctAnswer": "গ",
           "explanation": "RAM (Random Access Memory) is volatile memory; ROM, SSD, and Flash Drives retain data without power.",
           "examOrg": "ব্যাংক মডেল টেস্ট",
           "examCategory": "বাংলাদেশ ব্যাংক AD",
+          "year": 0
+        }
+      ]
+    },
+    {
+      "id": "combined-bank-full-3",
+      "title": "সমন্বিত ব্যাংক (অফিসার জেনারেল) — প্রিলিমিনারি মডেল টেস্ট ৩ (বিষয়ভিত্তিক ৫০ প্রশ্ন)",
+      "examType": "সমন্বিত ব্যাংক (BRC)",
+      "description": "পরীক্ষার বণ্টন অনুসরণ করে বাংলা ১২, ইংরেজি ১২, গণিত ১০, জিকে ও ব্যাংকিং ১০ এবং আইসিটি ৬ প্রশ্নের ৫০ নম্বরের টেস্ট (-০.২৫ নেগেটিভ মার্কিংসহ)। এটি প্রকৃত প্রশ্নপত্র নয়, অনুশীলনের জন্য তৈরি।",
+      "totalMarks": 50,
+      "durationMinutes": 30,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "id": "bank-mt3-q1",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সন্ধি",
+          "question": "'সূর্যোদয়' শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "সূর্যো + দয়",
+            "খ": "সূর + যোদয়",
+            "গ": "সূর্য + উদয়",
+            "ঘ": "সূর্য + ওদয়"
+          },
+          "correctAnswer": "গ",
+          "explanation": "অ + উ = ও (সূর্য + উদয় = সূর্যোদয়)।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q2",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সন্ধি",
+          "question": "'পরীক্ষা' শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "পরি + ইক্ষা",
+            "খ": "পরি + ঈক্ষা",
+            "গ": "পরী + ঈক্ষা",
+            "ঘ": "পরা + ঈক্ষা"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ই + ঈ = ঈ (পরি + ঈক্ষা = পরীক্ষা)।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q3",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সন্ধি",
+          "question": "'উচ্ছ্বাস' শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+          "options": {
+            "ক": "উৎ + শ্বাস",
+            "খ": "উচ + ছ্বাস",
+            "গ": "উৎ + ছ্বাস",
+            "ঘ": "উচ্ + শ্বাস"
+          },
+          "correctAnswer": "ক",
+          "explanation": "উৎ + শ্বাস = উচ্ছ্বাস (ব্যঞ্জনসন্ধি)।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q4",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সমাস",
+          "question": "'রাজপুত্র' কোন সমাস?",
+          "options": {
+            "ক": "দ্বিগু",
+            "খ": "বহুব্রীহি",
+            "গ": "ষষ্ঠী তৎপুরুষ",
+            "ঘ": "দ্বন্দ্ব"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ব্যাসবাক্য: রাজার পুত্র; পূর্বপদের 'র' বিভক্তি লোপ—ষষ্ঠী তৎপুরুষ সমাস।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q5",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সমাস",
+          "question": "'নীলপদ্ম' কোন সমাস?",
+          "options": {
+            "ক": "কর্মধারয়",
+            "খ": "দ্বন্দ্ব",
+            "গ": "বহুব্রীহি",
+            "ঘ": "অব্যয়ীভাব"
+          },
+          "correctAnswer": "ক",
+          "explanation": "নীল যে পদ্ম—বিশেষণ ও বিশেষ্যের সম্পর্ক; তাই কর্মধারয়।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q6",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "বাগধারা",
+          "question": "'আদায় কাঁচকলায়' বাগধারার অর্থ কী?",
+          "options": {
+            "ক": "গভীর বন্ধুত্ব",
+            "খ": "ঘোর শত্রুতা",
+            "গ": "অল্প লাভ",
+            "ঘ": "ফল আদায়"
+          },
+          "correctAnswer": "খ",
+          "explanation": "আদা ও কাঁচকলার মধ্যে সম্পর্ক নেই—এভাবে অর্থ দাঁড়ায় ঘোর শত্রুতা।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q7",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "বাগধারা",
+          "question": "'বক ধার্মিক' বলতে কী বোঝায়?",
+          "options": {
+            "ক": "নির্লোভ",
+            "খ": "অতি ধার্মিক",
+            "গ": "শান্ত স্বভাব",
+            "ঘ": "ভণ্ড"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বক ধ্যানের ভান করে মাছ ধরে; তাই 'বক ধার্মিক' মানে কপট/ভণ্ড।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q8",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সাহিত্য",
+          "question": "'শ্রীকৃষ্ণকীর্তন' কাব্যের রচয়িতা কে?",
+          "options": {
+            "ক": "বড়ু চণ্ডীদাস",
+            "খ": "দ্বিজ চণ্ডীদাস",
+            "গ": "কৃত্তিবাস ওঝা",
+            "ঘ": "মালাধর বসু"
+          },
+          "correctAnswer": "ক",
+          "explanation": "বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ ১৯০৯ সালে এটি আবিষ্কার করেন; রচয়িতা বড়ু চণ্ডীদাস।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q9",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সাহিত্য",
+          "question": "'পথের পাঁচালী' উপন্যাসের লেখক কে?",
+          "options": {
+            "ক": "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+            "খ": "শরৎচন্দ্র চট্টোপাধ্যায়",
+            "গ": "মানিক বন্দ্যোপাধ্যায়",
+            "ঘ": "বিভূতিভূষণ বন্দ্যোপাধ্যায়"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বিভূতিভূষণের 'পথের পাঁচালী' ১৯২৯ সালে প্রকাশিত।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q10",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সাহিত্য",
+          "question": "'পদ্মানদীর মাঝি' কার রচনা?",
+          "options": {
+            "ক": "মানিক বন্দ্যোপাধ্যায়",
+            "খ": "কাজী নজরুল ইসলাম",
+            "গ": "সৈয়দ ওয়ালীউল্লাহ",
+            "ঘ": "বিভূতিভূষণ বন্দ্যোপাধ্যায়"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'পদ্মানদীর মাঝি' ও 'পুতুল নাচের ইতিকথা' মানিক বন্দ্যোপাধ্যায়ের উপন্যাস।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q11",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সাহিত্য",
+          "question": "'রক্তকরবী' কোন ধরনের রচনা?",
+          "options": {
+            "ক": "উপন্যাস",
+            "খ": "প্রবন্ধ",
+            "গ": "কাব্য",
+            "ঘ": "নাটক"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "রবীন্দ্রনাথ ঠাকুরের 'রক্তকরবী' একটি রূপক-সাংকেতিক নাটক।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q12",
+          "week": 0,
+          "subject": "bank_bangla",
+          "topic": "সাহিত্য",
+          "question": "বাংলা ভাষার প্রাচীনতম নিদর্শন কোনটি?",
+          "options": {
+            "ক": "মনসামঙ্গল",
+            "খ": "শ্রীকৃষ্ণকীর্তন",
+            "গ": "চর্যাপদ",
+            "ঘ": "ময়মনসিংহ গীতিকা"
+          },
+          "correctAnswer": "গ",
+          "explanation": "চর্যাপদ বাংলা ভাষার প্রাচীনতম নিদর্শন (প্রাচীন যুগ)।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q13",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Vocabulary",
+          "question": "Choose the synonym of 'AMELIORATE'.",
+          "options": {
+            "ক": "Worsen",
+            "খ": "Delay",
+            "গ": "Improve",
+            "ঘ": "Ignore"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Ameliorate means to make something better.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q14",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Vocabulary",
+          "question": "Choose the antonym of 'FRUGAL'.",
+          "options": {
+            "ক": "Economical",
+            "খ": "Thrifty",
+            "গ": "Extravagant",
+            "ঘ": "Careful"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Frugal means economical; its opposite is extravagant.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q15",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Vocabulary",
+          "question": "Choose the synonym of 'CANDID'.",
+          "options": {
+            "ক": "Shy",
+            "খ": "Frank",
+            "গ": "Hostile",
+            "ঘ": "Secretive"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Candid means open and honest, i.e. frank.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q16",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Vocabulary",
+          "question": "Choose the antonym of 'OPAQUE'.",
+          "options": {
+            "ক": "Transparent",
+            "খ": "Thick",
+            "গ": "Dull",
+            "ঘ": "Dark"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Opaque means not allowing light through; transparent is the opposite.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q17",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Vocabulary",
+          "question": "Choose the synonym of 'MITIGATE'.",
+          "options": {
+            "ক": "Aggravate",
+            "খ": "Provoke",
+            "গ": "Alleviate",
+            "ঘ": "Postpone"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Mitigate means to make less severe, i.e. alleviate.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q18",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Error Detection",
+          "question": "Find the error: 'The number of students (A) / in the class (B) / are increasing (C) / every year. (D)'",
+          "options": {
+            "ক": "D",
+            "খ": "B",
+            "গ": "A",
+            "ঘ": "C"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'The number of' takes a singular verb: 'is increasing'.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q19",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Preposition",
+          "question": "Fill in the blank: 'He is senior ___ me by two years.'",
+          "options": {
+            "ক": "from",
+            "খ": "to",
+            "গ": "than",
+            "ঘ": "over"
+          },
+          "correctAnswer": "খ",
+          "explanation": "'Senior', 'junior', 'superior' and 'inferior' take the preposition 'to'.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q20",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Idioms",
+          "question": "What does the idiom 'to bite the bullet' mean?",
+          "options": {
+            "ক": "To eat quickly",
+            "খ": "To start an argument",
+            "গ": "To face a difficult situation bravely",
+            "ঘ": "To refuse to speak"
+          },
+          "correctAnswer": "গ",
+          "explanation": "'Bite the bullet' means to endure something painful with courage.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q21",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Idioms",
+          "question": "What does 'a blessing in disguise' mean?",
+          "options": {
+            "ক": "A misfortune that turns out to be good",
+            "খ": "A religious ceremony",
+            "গ": "A hidden gift",
+            "ঘ": "A false promise"
+          },
+          "correctAnswer": "ক",
+          "explanation": "It describes something that seems bad at first but brings a benefit later.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q22",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "One Word",
+          "question": "One word for 'a person who loves books':",
+          "options": {
+            "ক": "Philanthropist",
+            "খ": "Pedant",
+            "গ": "Bibliographer",
+            "ঘ": "Bibliophile"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "A bibliophile is a lover of books.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q23",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Grammar",
+          "question": "Fill in the blank: 'If I ___ you, I would accept the offer.'",
+          "options": {
+            "ক": "were",
+            "খ": "had been",
+            "গ": "am",
+            "ঘ": "was"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Second conditional (unreal present) uses 'were' for all subjects.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q24",
+          "week": 0,
+          "subject": "bank_english",
+          "topic": "Spelling",
+          "question": "Choose the correctly spelt word.",
+          "options": {
+            "ক": "Ocurrence",
+            "খ": "Occurrence",
+            "গ": "Occurence",
+            "ঘ": "Occurrance"
+          },
+          "correctAnswer": "খ",
+          "explanation": "The correct spelling has double 'c' and double 'r': occurrence.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q25",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Profit-Loss",
+          "question": "A shopkeeper buys a shirt for Tk 450 and sells it at 20% profit. The selling price is:",
+          "options": {
+            "ক": "Tk 560",
+            "খ": "Tk 550",
+            "গ": "Tk 520",
+            "ঘ": "Tk 540"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "SP = 450 × 1.20 = 540.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q26",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Simple Interest",
+          "question": "What is the simple interest on Tk 5,000 at 8% per annum for 3 years?",
+          "options": {
+            "ক": "Tk 1,500",
+            "খ": "Tk 1,200",
+            "গ": "Tk 1,400",
+            "ঘ": "Tk 1,000"
+          },
+          "correctAnswer": "খ",
+          "explanation": "SI = 5000 × 8 × 3 / 100 = 1,200.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q27",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Compound Interest",
+          "question": "What is the compound interest on Tk 10,000 at 10% per annum for 2 years?",
+          "options": {
+            "ক": "Tk 2,500",
+            "খ": "Tk 2,000",
+            "গ": "Tk 2,100",
+            "ঘ": "Tk 2,200"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Amount = 10000 × 1.1 × 1.1 = 12,100; CI = 2,100.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q28",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Ratio",
+          "question": "Two liquids are mixed in the ratio 3 : 2 to make 50 litres. How many litres is the larger part?",
+          "options": {
+            "ক": "35",
+            "খ": "25",
+            "গ": "20",
+            "ঘ": "30"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "Larger part = 50 × 3/5 = 30 litres.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q29",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Time & Work",
+          "question": "A can finish a job in 12 days and B in 24 days. Working together they finish it in:",
+          "options": {
+            "ক": "10 days",
+            "খ": "8 days",
+            "গ": "9 days",
+            "ঘ": "6 days"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Combined rate = 1/12 + 1/24 = 1/8, so 8 days.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q30",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Speed",
+          "question": "A 120-metre-long train crosses a pole in 6 seconds. Its speed in km/h is:",
+          "options": {
+            "ক": "54",
+            "খ": "72",
+            "গ": "60",
+            "ঘ": "80"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Speed = 120/6 = 20 m/s = 20 × 3.6 = 72 km/h.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q31",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Average",
+          "question": "The average of 5 numbers is 24. If one number, 30, is removed, the average of the remaining four is:",
+          "options": {
+            "ক": "22.5",
+            "খ": "23",
+            "গ": "21",
+            "ঘ": "24"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Total = 120; remaining = 90; average = 90/4 = 22.5.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q32",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Percentage",
+          "question": "If x% of 200 is 56, then x equals:",
+          "options": {
+            "ক": "25",
+            "খ": "32",
+            "গ": "28",
+            "ঘ": "30"
+          },
+          "correctAnswer": "গ",
+          "explanation": "x = 56 / 200 × 100 = 28.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q33",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Boat & Stream",
+          "question": "A boat goes 12 km/h in still water and the stream flows at 3 km/h. Time to travel 45 km downstream is:",
+          "options": {
+            "ক": "4 hours",
+            "খ": "5 hours",
+            "গ": "3 hours",
+            "ঘ": "3.5 hours"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Downstream speed = 15 km/h; time = 45/15 = 3 hours.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q34",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Discount",
+          "question": "The marked price of an item is Tk 800. After a 15% discount, the price is:",
+          "options": {
+            "ক": "Tk 650",
+            "খ": "Tk 720",
+            "গ": "Tk 700",
+            "ঘ": "Tk 680"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "800 × 0.85 = 680.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q35",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ ব্যাংক",
+          "question": "বাংলাদেশ ব্যাংক কোন আদেশের অধীনে প্রতিষ্ঠিত?",
+          "options": {
+            "ক": "বাংলাদেশ ব্যাংক অর্ডার, ১৯৭২ (P.O. No. 127)",
+            "খ": "আর্থিক প্রতিষ্ঠান আইন, ১৯৯৩",
+            "গ": "ব্যাংক কোম্পানি আইন, ১৯৯১",
+            "ঘ": "ব্যাংক আমানত বীমা আইন, ২০০০"
+          },
+          "correctAnswer": "ক",
+          "explanation": "বাংলাদেশ ব্যাংক অর্ডার, ১৯৭২ (প্রেসিডেন্ট'স অর্ডার নং ১২৭) দ্বারা কেন্দ্রীয় ব্যাংক প্রতিষ্ঠিত।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q36",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাণিজ্যিক ব্যাংক",
+          "question": "বাংলাদেশে তফসিলি ব্যাংক পরিচালনা মূলত কোন আইন দ্বারা নিয়ন্ত্রিত হয়?",
+          "options": {
+            "ক": "সঞ্চয়পত্র আইন, ২০১১",
+            "খ": "ব্যাংক কোম্পানি আইন, ১৯৯১",
+            "গ": "কোম্পানি আইন, ১৯৯৪",
+            "ঘ": "নেগোশিয়েবল ইন্সট্রুমেন্টস অ্যাক্ট, ১৮৮১"
+          },
+          "correctAnswer": "খ",
+          "explanation": "ব্যাংক কোম্পানি আইন, ১৯৯১ বাণিজ্যিক ব্যাংকের নিবন্ধন, ব্যবসা ও নিয়ন্ত্রণ নির্ধারণ করে।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q37",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "পেমেন্ট সিস্টেম",
+          "question": "BEFTN-এর পূর্ণরূপ কী?",
+          "options": {
+            "ক": "Bangladesh Easy Funds Transfer Node",
+            "খ": "Bangladesh Electronic Fast Transfer Network",
+            "গ": "Bangladesh Electronic Funds Transfer Network",
+            "ঘ": "Bank Electronic Funds Transaction Network"
+          },
+          "correctAnswer": "গ",
+          "explanation": "BEFTN হলো বাংলাদেশ ব্যাংক পরিচালিত ইলেকট্রনিক ফান্ড ট্রান্সফার নেটওয়ার্ক।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q38",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং পরিভাষা",
+          "question": "KYC-এর পূর্ণরূপ কী?",
+          "options": {
+            "ক": "Key Yield Control",
+            "খ": "Know Your Customer",
+            "গ": "Know Your Credit",
+            "ঘ": "Keep Your Cash"
+          },
+          "correctAnswer": "খ",
+          "explanation": "KYC হলো গ্রাহকের পরিচয় যাচাইয়ের প্রক্রিয়া, যা অর্থপাচার ও জালিয়াতি রোধে সহায়ক।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q39",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "আন্তর্জাতিক বাণিজ্য",
+          "question": "ঋণপত্র (LC)-এর ক্ষেত্রে 'বেনিফিশিয়ারি' কে?",
+          "options": {
+            "ক": "বাংলাদেশ ব্যাংক",
+            "খ": "আমদানিকারক",
+            "গ": "ইস্যুকারী ব্যাংক",
+            "ঘ": "রপ্তানিকারক (বিক্রেতা)"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "LC-এর টাকা পান যিনি, সেই রপ্তানিকারকই বেনিফিশিয়ারি; আমদানিকারক আবেদনকারী (Applicant)।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q40",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং পরিভাষা",
+          "question": "'Nostro Account' বলতে কী বোঝায়?",
+          "options": {
+            "ক": "বিদেশি ব্যাংকের দেশীয় ব্যাংকে রাখা হিসাব",
+            "খ": "সরকারি রাজস্ব হিসাব",
+            "গ": "বিদেশি ব্যাংকে রাখা দেশীয় ব্যাংকের নিজস্ব হিসাব",
+            "ঘ": "প্রবাসীর সঞ্চয়ী হিসাব"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Nostro = 'our account with you'—বিদেশি মুদ্রায় বিদেশি ব্যাংকে রাখা নিজস্ব হিসাব।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q41",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "মুদ্রানীতি",
+          "question": "রেপো (Repo)-তে ব্যাংক কীভাবে তহবিল সংগ্রহ করে?",
+          "options": {
+            "ক": "সিকিউরিটিজ বিক্রি করে ও পরে কিনে নেওয়ার চুক্তিতে কেন্দ্রীয় ব্যাংক থেকে ধার নিয়ে",
+            "খ": "শেয়ার ইস্যু করে",
+            "গ": "সোনা বিক্রি করে চিরতরে",
+            "ঘ": "বিদেশি ঋণ নিয়ে"
+          },
+          "correctAnswer": "ক",
+          "explanation": "Repo = Repurchase Agreement; ব্যাংক সিকিউরিটিজ বন্ধক দিয়ে অল্প মেয়াদে কেন্দ্রীয় ব্যাংক থেকে নগদ নেয়।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q42",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "অর্থপাচার প্রতিরোধ",
+          "question": "BFIU-এর পূর্ণরূপ কী?",
+          "options": {
+            "ক": "Bangladesh Foreign Income Unit",
+            "খ": "Bangladesh Financial Intelligence Unit",
+            "গ": "Bank Fraud Inspection Unit",
+            "ঘ": "Bangladesh Financial Investment Union"
+          },
+          "correctAnswer": "খ",
+          "explanation": "BFIU বাংলাদেশ ব্যাংকের অন্তর্গত, অর্থপাচার ও সন্ত্রাসী অর্থায়ন প্রতিরোধে কাজ করে।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q43",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সঞ্চয়",
+          "question": "সঞ্চয়পত্র বিক্রয়ের দায়িত্বে কোন প্রতিষ্ঠান?",
+          "options": {
+            "ক": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+            "খ": "বাংলাদেশ ব্যাংক (একমাত্র)",
+            "গ": "জাতীয় সঞ্চয় অধিদপ্তর",
+            "ঘ": "সোনালী ব্যাংক"
+          },
+          "correctAnswer": "গ",
+          "explanation": "জাতীয় সঞ্চয় অধিদপ্তর সঞ্চয়পত্র বিক্রয় ও ব্যবস্থাপনা করে।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q44",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "question": "জাতীয় সংগীত 'আমার সোনার বাংলা'-র রচয়িতা কে?",
+          "options": {
+            "ক": "রবীন্দ্রনাথ ঠাকুর",
+            "খ": "জসীমউদ্দীন",
+            "গ": "কাজী নজরুল ইসলাম",
+            "ঘ": "দ্বিজেন্দ্রলাল রায়"
+          },
+          "correctAnswer": "ক",
+          "explanation": "'আমার সোনার বাংলা'-র প্রথম ১০ লাইন বাংলাদেশের জাতীয় সংগীত; রচয়িতা রবীন্দ্রনাথ ঠাকুর।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q45",
+          "week": 0,
+          "subject": "bank_ict",
+          "topic": "Networking",
+          "question": "An IPv4 address consists of how many bits?",
+          "options": {
+            "ক": "128",
+            "খ": "64",
+            "গ": "16",
+            "ঘ": "32"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "IPv4 uses 32-bit addresses; IPv6 uses 128-bit.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q46",
+          "week": 0,
+          "subject": "bank_ict",
+          "topic": "Number System",
+          "question": "The binary number 1101 equals which decimal number?",
+          "options": {
+            "ক": "13",
+            "খ": "11",
+            "গ": "15",
+            "ঘ": "12"
+          },
+          "correctAnswer": "ক",
+          "explanation": "1×8 + 1×4 + 0×2 + 1×1 = 13.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q47",
+          "week": 0,
+          "subject": "bank_ict",
+          "topic": "Memory",
+          "question": "Which of the following is non-volatile memory?",
+          "options": {
+            "ক": "RAM",
+            "খ": "Register",
+            "গ": "ROM",
+            "ঘ": "Cache"
+          },
+          "correctAnswer": "গ",
+          "explanation": "ROM keeps its contents without power; RAM, cache and registers lose data.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q48",
+          "week": 0,
+          "subject": "bank_ict",
+          "topic": "SQL",
+          "question": "Which SQL command removes an entire table (structure and data) from the database?",
+          "options": {
+            "ক": "REMOVE TABLE",
+            "খ": "DROP TABLE",
+            "গ": "TRUNCATE ROW",
+            "ঘ": "DELETE"
+          },
+          "correctAnswer": "খ",
+          "explanation": "DROP TABLE deletes the table definition and all its data; DELETE removes rows only.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q49",
+          "week": 0,
+          "subject": "bank_ict",
+          "topic": "Cyber Security",
+          "question": "A fraudulent email designed to steal a user's banking credentials is called:",
+          "options": {
+            "ক": "Sniffing",
+            "খ": "Spooling",
+            "গ": "Phishing",
+            "ঘ": "Spamming only"
+          },
+          "correctAnswer": "গ",
+          "explanation": "Phishing tricks users into revealing credentials through fake messages or sites.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt3-q50",
+          "week": 0,
+          "subject": "bank_ict",
+          "topic": "Cyber Security",
+          "question": "A firewall is mainly used to:",
+          "options": {
+            "ক": "Filter network traffic according to security rules",
+            "খ": "Back up databases",
+            "গ": "Compress files",
+            "ঘ": "Speed up the internet"
+          },
+          "correctAnswer": "ক",
+          "explanation": "A firewall allows or blocks traffic based on defined security rules.",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        }
+      ]
+    },
+    {
+      "id": "recent-affairs-4",
+      "title": "সাম্প্রতিক ব্যাংকিং, জিকে ও অ্যানালিটিক্যাল — মডেল টেস্ট ৪",
+      "examType": "সমন্বিত ব্যাংক (BRC)",
+      "description": "২০২৬ সালের নীতি সুদহার, ব্যাংক একীভূতকরণ, বাজেট, ব্যাংকিং মৌলিক ধারণা, বাংলাদেশ বিষয়াবলি, অ্যানালিটিক্যাল ও গণিতের ৩০ প্রশ্ন। সাম্প্রতিক প্রশ্নের সূত্র প্রতিটি প্রশ্নে দেওয়া আছে।",
+      "totalMarks": 30,
+      "durationMinutes": 25,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "id": "bank-mt4-q1",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "২০২৬ সালের জুলাইয়ে বাংলাদেশ ব্যাংকের সুদের করিডোর (SDF থেকে SLF) কত?",
+          "options": {
+            "ক": "৭.৫% থেকে ১১%",
+            "খ": "৬.৫% থেকে ১০%",
+            "গ": "৯.৫% থেকে ১১%",
+            "ঘ": "৭.৫% থেকে ১১.৫%"
+          },
+          "correctAnswer": "ক",
+          "explanation": "SDF ৭.৫% এবং SLF ১১% (১১.৫% থেকে কমিয়ে)।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://www.tbsnews.net/economy/banking/bb-cuts-policy-rate-50-basis-points-after-2-years-1502576"
+        },
+        {
+          "id": "bank-mt4-q2",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "জুন ২০২৬-এ বাংলাদেশের পয়েন্ট-টু-পয়েন্ট মূল্যস্ফীতি কত ছিল?",
+          "options": {
+            "ক": "৯.৪২%",
+            "খ": "৭.৫০%",
+            "গ": "৮.৪৮%",
+            "ঘ": "৯.১৬%"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বিবিএস-এর তথ্যে জুন ২০২৬-এ ৯.১৬%; মে ২০২৬-এ ছিল ৯.৪২%।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://www.tbsnews.net/economy/banking/bb-cuts-policy-rate-50-basis-points-after-2-years-1502576"
+        },
+        {
+          "id": "bank-mt4-q3",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "বাংলাদেশ ব্যাংক নীতি সুদহার কমানোর সিদ্ধান্ত কবে নেয়?",
+          "options": {
+            "ক": "৩০ জুলাই ২০২৬",
+            "খ": "১১ জুন ২০২৬",
+            "গ": "৩০ জুন ২০২৬",
+            "ঘ": "২ আগস্ট ২০২৬"
+          },
+          "correctAnswer": "ক",
+          "explanation": "৩০ জুলাই সিদ্ধান্ত হয়; কার্যকর হয় ২ আগস্ট ২০২৬ থেকে।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://www.tbsnews.net/economy/banking/bb-cuts-policy-rate-50-basis-points-after-2-years-1502576"
+        },
+        {
+          "id": "bank-mt4-q4",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "'সম্মিলিত ইসলামী ব্যাংক' গঠনে একীভূত ব্যাংকগুলোর মধ্যে কোনটি অন্তর্ভুক্ত?",
+          "options": {
+            "ক": "ব্যাংক এশিয়া",
+            "খ": "শাহজালাল ইসলামী ব্যাংক",
+            "গ": "গ্লোবাল ইসলামী ব্যাংক",
+            "ঘ": "ডাচ-বাংলা ব্যাংক"
+          },
+          "correctAnswer": "গ",
+          "explanation": "পাঁচ ব্যাংক: এক্সিম, সোশ্যাল ইসলামী, ফার্স্ট সিকিউরিটি ইসলামী, ইউনিয়ন ও গ্লোবাল ইসলামী।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://en.prothomalo.com/business/local/ipap4qzwnf"
+        },
+        {
+          "id": "bank-mt4-q5",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "২০২৬-২৭ অর্থবছরের বাজেট কবে সংসদে উপস্থাপিত হয়?",
+          "options": {
+            "ক": "১১ জুন ২০২৬",
+            "খ": "২৫ মে ২০২৬",
+            "গ": "৩০ জুন ২০২৬",
+            "ঘ": "১ জুলাই ২০২৬"
+          },
+          "correctAnswer": "ক",
+          "explanation": "অর্থমন্ত্রী ১১ জুন ২০২৬ বাজেট উপস্থাপন করেন; পাস হয় ৩০ জুন।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://en.prothomalo.com/bangladesh/oh4b879mho"
+        },
+        {
+          "id": "bank-mt4-q6",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "আমানত সুরক্ষা সংস্কারে সুরক্ষিত আমানতের সীমা কত গুণ বাড়ে?",
+          "options": {
+            "ক": "তিন গুণ",
+            "খ": "একই থাকে",
+            "গ": "পাঁচ গুণ",
+            "ঘ": "দ্বিগুণ"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "১ লাখ টাকা থেকে ২ লাখ টাকা—অর্থাৎ দ্বিগুণ।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://www.tbsnews.net/economy/banking/govt-strengthens-deposit-protection-banking-reforms-rebuild-public-trust-minister"
+        },
+        {
+          "id": "bank-mt4-q7",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "বাংলাদেশ ব্যাংক নীতি সুদহার সর্বশেষ ১০% এ বাড়ায় কবে (২০২৬ সালের কমানোর আগে)?",
+          "options": {
+            "ক": "মার্চ ২০২৬",
+            "খ": "জানুয়ারি ২০২৫",
+            "গ": "জুন ২০২৫",
+            "ঘ": "অক্টোবর ২০২৪"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "অক্টোবর ২০২৪-এ ৯.৫% থেকে ১০% করা হয়; এরপর ২০২৬-এর জুলাইয়ে কমানো হয়।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://www.tbsnews.net/economy/banking/bb-cuts-policy-rate-50-basis-points-after-2-years-1502576"
+        },
+        {
+          "id": "bank-mt4-q8",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "সাম্প্রতিক",
+          "question": "২০২৬-২৭ অর্থবছরের বাজেটের আকার ও প্রবৃদ্ধি লক্ষ্যমাত্রা কোনটি?",
+          "options": {
+            "ক": "৯.৩৮ লাখ কোটি টাকা ও ৭.৫%",
+            "খ": "১০ লাখ কোটি টাকা ও ৫%",
+            "গ": "৮.৬৮ লাখ কোটি টাকা ও ৬.৫%",
+            "ঘ": "৯.৩৮ লাখ কোটি টাকা ও ৬.৫%"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "বাজেট ৯.৩৮ লাখ কোটি টাকা, প্রবৃদ্ধি লক্ষ্য ৬.৫%, মূল্যস্ফীতি লক্ষ্য ৭.৫%।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0,
+          "source": "https://en.prothomalo.com/bangladesh/oh4b879mho"
+        },
+        {
+          "id": "bank-mt4-q9",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং",
+          "question": "বাংলাদেশ ব্যাংকের প্রধান নির্বাহী কে?",
+          "options": {
+            "ক": "গভর্নর",
+            "খ": "ব্যবস্থাপনা পরিচালক",
+            "গ": "চেয়ারম্যান",
+            "ঘ": "অর্থসচিব"
+          },
+          "correctAnswer": "ক",
+          "explanation": "বাংলাদেশ ব্যাংকের প্রধান নির্বাহী গভর্নর।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q10",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং",
+          "question": "RTGS-এর পূর্ণরূপ কী?",
+          "options": {
+            "ক": "Real Time General Savings",
+            "খ": "Regional Transfer Gateway Service",
+            "গ": "Rapid Transfer Gross System",
+            "ঘ": "Real Time Gross Settlement"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "RTGS বড় অঙ্কের লেনদেন রিয়েল-টাইমে নিষ্পত্তির সিস্টেম।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q11",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং",
+          "question": "মুদ্রানীতির কোন হাতিয়ারে ব্যাংকের আমানতের একটি অংশ কেন্দ্রীয় ব্যাংকে জমা রাখতে হয়?",
+          "options": {
+            "ক": "CRR (নগদ জমার অনুপাত)",
+            "খ": "ওপেন মার্কেট অপারেশন",
+            "গ": "রেপো রেট",
+            "ঘ": "ব্যাংক রেট"
+          },
+          "correctAnswer": "ক",
+          "explanation": "CRR-এ ব্যাংককে আমানতের নির্দিষ্ট শতাংশ কেন্দ্রীয় ব্যাংকে নগদ জমা রাখতে হয়।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q12",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং",
+          "question": "বাসেল-III-এর মূল বিষয় কোনটি?",
+          "options": {
+            "ক": "সুদের হার নির্ধারণ",
+            "খ": "শেয়ারবাজারের সূচক",
+            "গ": "মূলধন পর্যাপ্ততা ও তারল্য মানদণ্ড",
+            "ঘ": "মুদ্রার বিনিময় হার"
+          },
+          "correctAnswer": "গ",
+          "explanation": "বাসেল-III ব্যাংকের মূলধন, লিভারেজ ও তারল্য সম্পর্কিত আন্তর্জাতিক মানদণ্ড।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q13",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং",
+          "question": "খেলাপি ঋণ (NPL)-এর অপর নাম কী?",
+          "options": {
+            "ক": "Non-Performing Loan",
+            "খ": "National Payment Layer",
+            "গ": "Net Profit Line",
+            "ঘ": "Non-Paid Liability"
+          },
+          "correctAnswer": "ক",
+          "explanation": "নির্ধারিত সময়ে কিস্তি/সুদ পরিশোধ না হলে ঋণ খেলাপি (Non-Performing Loan) হয়।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q14",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "ব্যাংকিং",
+          "question": "চেকের ক্ষেত্রে 'ড্রয়ি' (Drawee) কে?",
+          "options": {
+            "ক": "যিনি টাকা পাবেন",
+            "খ": "যে ব্যাংকের ওপর চেক কাটা হয়েছে",
+            "গ": "চেক লেখক",
+            "ঘ": "বাংলাদেশ ব্যাংক"
+          },
+          "correctAnswer": "খ",
+          "explanation": "Drawer = চেক লেখক; Drawee = ব্যাংক; Payee = প্রাপক।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q15",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "question": "বাংলাদেশের জাতীয় ফুল কোনটি?",
+          "options": {
+            "ক": "কৃষ্ণচূড়া",
+            "খ": "বেলি",
+            "গ": "গোলাপ",
+            "ঘ": "শাপলা"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "জাতীয় ফুল শাপলা (Water Lily)।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q16",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "question": "বাংলাদেশের জাতীয় পাখি কোনটি?",
+          "options": {
+            "ক": "ঘুঘু",
+            "খ": "শালিক",
+            "গ": "দোয়েল",
+            "ঘ": "কোকিল"
+          },
+          "correctAnswer": "গ",
+          "explanation": "জাতীয় পাখি দোয়েল।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q17",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "question": "বাংলাদেশের জাতীয় মাছ কোনটি?",
+          "options": {
+            "ক": "কাতলা",
+            "খ": "রুই",
+            "গ": "ইলিশ",
+            "ঘ": "পাবদা"
+          },
+          "correctAnswer": "গ",
+          "explanation": "জাতীয় মাছ ইলিশ।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q18",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "question": "বাংলাদেশের দীর্ঘতম অবিচ্ছিন্ন প্রাকৃতিক সমুদ্রসৈকত কোনটি?",
+          "options": {
+            "ক": "কুয়াকাটা",
+            "খ": "পতেঙ্গা",
+            "গ": "কক্সবাজার",
+            "ঘ": "সেন্ট মার্টিন"
+          },
+          "correctAnswer": "গ",
+          "explanation": "কক্সবাজার সমুদ্রসৈকত দীর্ঘতম অবিচ্ছিন্ন প্রাকৃতিক সৈকত হিসেবে পরিচিত।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q19",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "question": "SAARC-এর সচিবালয় কোথায়?",
+          "options": {
+            "ক": "ইসলামাবাদ",
+            "খ": "কলম্বো",
+            "গ": "ঢাকা",
+            "ঘ": "কাঠমান্ডু"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "SAARC-এর সচিবালয় নেপালের রাজধানী কাঠমান্ডুতে।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q20",
+          "week": 0,
+          "subject": "banking_economy",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "question": "মুক্তিযুদ্ধে বাংলাদেশ কয়টি সেক্টরে বিভক্ত ছিল?",
+          "options": {
+            "ক": "৭টি",
+            "খ": "১৩টি",
+            "গ": "৯টি",
+            "ঘ": "১১টি"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "মুক্তিযুদ্ধের সময় ১১টি সেক্টর ছিল।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q21",
+          "week": 0,
+          "subject": "analytical",
+          "topic": "Series",
+          "question": "সিরিজটি পূরণ করুন: 2, 6, 12, 20, 30, ?",
+          "options": {
+            "ক": "44",
+            "খ": "42",
+            "গ": "40",
+            "ঘ": "36"
+          },
+          "correctAnswer": "খ",
+          "explanation": "পার্থক্য ৪, ৬, ৮, ১০, তাই পরেরটি ১২; ৩০ + ১২ = ৪২ (n×(n+1))।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q22",
+          "week": 0,
+          "subject": "analytical",
+          "topic": "Series",
+          "question": "সিরিজটি পূরণ করুন: 3, 9, 27, 81, ?",
+          "options": {
+            "ক": "324",
+            "খ": "162",
+            "গ": "243",
+            "ঘ": "216"
+          },
+          "correctAnswer": "গ",
+          "explanation": "প্রতিটি সংখ্যা আগেরটির ৩ গুণ; ৮১ × ৩ = ২৪৩।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q23",
+          "week": 0,
+          "subject": "analytical",
+          "topic": "Direction",
+          "question": "রহিম ৬ কিমি উত্তরে গিয়ে তারপর ৮ কিমি পূর্বে গেল। শুরুর স্থান থেকে তার সরাসরি দূরত্ব কত?",
+          "options": {
+            "ক": "১২ কিমি",
+            "খ": "২ কিমি",
+            "গ": "১০ কিমি",
+            "ঘ": "১৪ কিমি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "পিথাগোরাস: √(৬² + ৮²) = √১০০ = ১০ কিমি।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q24",
+          "week": 0,
+          "subject": "analytical",
+          "topic": "Blood Relation",
+          "question": "একজন নারী এক পুরুষের দিকে ইঙ্গিত করে বললেন, 'ওর মা আমার মায়ের একমাত্র কন্যা।' নারীটি পুরুষটির কী হন?",
+          "options": {
+            "ক": "দিদিমা",
+            "খ": "খালা",
+            "গ": "বোন",
+            "ঘ": "মা"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "'আমার মায়ের একমাত্র কন্যা' = বক্তা নিজেই; সুতরাং বক্তা পুরুষটির মা।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q25",
+          "week": 0,
+          "subject": "analytical",
+          "topic": "Coding",
+          "question": "যদি CAT = 3120 হয় (C=3, A=1, T=20), তবে DOG = ?",
+          "options": {
+            "ক": "41507",
+            "খ": "4157",
+            "গ": "4167",
+            "ঘ": "3157"
+          },
+          "correctAnswer": "খ",
+          "explanation": "D=4, O=15, G=7; তাই DOG = 4 15 7 = 4157।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q26",
+          "week": 0,
+          "subject": "analytical",
+          "topic": "Syllogism",
+          "question": "সব ব্যাংক আর্থিক প্রতিষ্ঠান। সব আর্থিক প্রতিষ্ঠান নিয়ন্ত্রিত। সিদ্ধান্ত: সব ব্যাংক নিয়ন্ত্রিত—এটি কি যুক্তিসংগত?",
+          "options": {
+            "ক": "হ্যাঁ, সিদ্ধান্তটি অনুসরণ করে",
+            "খ": "কিছু ব্যাংক নিয়ন্ত্রিত নয়",
+            "গ": "না, অনুসরণ করে না",
+            "ঘ": "নির্ণয় করা যায় না"
+          },
+          "correctAnswer": "ক",
+          "explanation": "A ⊂ B এবং B ⊂ C হলে A ⊂ C; তাই সব ব্যাংক নিয়ন্ত্রিত।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q27",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Percentage",
+          "question": "একটি সংখ্যা প্রথমে ২০% বাড়ানো হলো, তারপর ২০% কমানো হলো। মোট পরিবর্তন কত?",
+          "options": {
+            "ক": "অপরিবর্তিত",
+            "খ": "২% হ্রাস",
+            "গ": "৪% হ্রাস",
+            "ঘ": "৪% বৃদ্ধি"
+          },
+          "correctAnswer": "গ",
+          "explanation": "১ × ১.২ × ০.৮ = ০.৯৬; অর্থাৎ ৪% কম।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q28",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Average Speed",
+          "question": "কোনো যাত্রায় সমান দূরত্বের প্রথমার্ধ ৪০ কিমি/ঘণ্টা ও দ্বিতীয়ার্ধ ৬০ কিমি/ঘণ্টা বেগে গেলে গড় বেগ কত?",
+          "options": {
+            "ক": "৪৫ কিমি/ঘণ্টা",
+            "খ": "৫২ কিমি/ঘণ্টা",
+            "গ": "৪৮ কিমি/ঘণ্টা",
+            "ঘ": "৫০ কিমি/ঘণ্টা"
+          },
+          "correctAnswer": "গ",
+          "explanation": "গড় বেগ = 2×40×60/(40+60) = 4800/100 = 48।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q29",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "Geometry",
+          "question": "৭ একক ব্যাসার্ধের বৃত্তের ক্ষেত্রফল কত? (π = 22/7)",
+          "options": {
+            "ক": "১৪৪ বর্গ একক",
+            "খ": "২২০ বর্গ একক",
+            "গ": "৪৪ বর্গ একক",
+            "ঘ": "১৫৪ বর্গ একক"
+          },
+          "correctAnswer": "ঘ",
+          "explanation": "ক্ষেত্রফল = πr² = (22/7) × 49 = 154।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
+          "year": 0
+        },
+        {
+          "id": "bank-mt4-q30",
+          "week": 0,
+          "subject": "bank_math",
+          "topic": "LCM-HCF",
+          "question": "১২ ও ১৮-এর ল.সা.গু. কত?",
+          "options": {
+            "ক": "৩৬",
+            "খ": "৫৪",
+            "গ": "৬",
+            "ঘ": "৭২"
+          },
+          "correctAnswer": "ক",
+          "explanation": "১২ = 2²×3, ১৮ = 2×3²; ল.সা.গু. = 2²×3² = ৩৬।",
+          "examOrg": "ব্যাংক মডেল টেস্ট",
+          "examCategory": "সমন্বিত ব্যাংক",
           "year": 0
         }
       ]
