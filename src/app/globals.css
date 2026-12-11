@@ -202,7 +202,13 @@ select {
 }
 
 html {
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 8.5rem;
+}
+
+@media (min-width: 768px) {
+  html {
+    scroll-padding-top: 5rem;
+  }
 }
 
 /* Smooth custom scrollbar */

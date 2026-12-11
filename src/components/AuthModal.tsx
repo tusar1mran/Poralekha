@@ -184,7 +184,7 @@ export function AuthForm({
           <button
             type="button"
             onClick={() => switchMode("login")}
-            className="py-2 px-3 rounded text-sm font-semibold flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+            className="py-2.5 px-2 sm:px-3 rounded text-[13px] sm:text-sm font-semibold flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors"
             style={
               mode === "login"
                 ? {
@@ -201,7 +201,7 @@ export function AuthForm({
           <button
             type="button"
             onClick={() => switchMode("signup")}
-            className="py-2 px-3 rounded text-sm font-semibold flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+            className="py-2.5 px-2 sm:px-3 rounded text-[13px] sm:text-sm font-semibold flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors"
             style={
               mode === "signup"
                 ? {

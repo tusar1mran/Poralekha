@@ -380,7 +380,7 @@ export function AppShell({
                   aria-haspopup="menu"
                   aria-expanded={displayOpen}
                   title="ডিসপ্লে সেটিংস (থিম, ফন্ট, অটো-রিড)"
-                  className="inline-flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-md border text-xs font-medium cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 min-h-9 min-w-9 px-2 sm:px-2.5 py-1.5 rounded-md border text-xs font-medium cursor-pointer"
                   style={{
                     borderColor: displayOpen ? "var(--accent)" : "var(--border-subtle)",
                     backgroundColor: displayOpen ? "var(--accent-soft)" : "var(--bg-surface-alt)",
@@ -658,7 +658,7 @@ export function AppShell({
 
           {/* Mobile navigation bar */}
           <div
-            className="md:hidden border-t px-2 py-1.5 flex items-center justify-between gap-1 overflow-x-auto whitespace-nowrap"
+            className="md:hidden border-t px-1 grid grid-cols-5"
             style={{ borderColor: "var(--border-subtle)" }}
           >
             {navLinks.map((item) => {
@@ -667,7 +667,8 @@ export function AppShell({
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs border-b-2"
+                  aria-current={item.active ? "page" : undefined}
+                  className="flex flex-col items-center justify-center gap-0.5 min-h-12 px-1 py-1.5 text-[11px] leading-tight border-b-2 min-w-0"
                   style={
                     item.active
                       ? {
@@ -682,8 +683,8 @@ export function AppShell({
                         }
                   }
                 >
-                  <Icon className="w-3.5 h-3.5" />
-                  <span>{item.label.split(" ")[0]}</span>
+                  <Icon className="w-4 h-4 shrink-0" />
+                  <span className="max-w-full truncate">{item.label.split(" ")[0]}</span>
                 </Link>
               );
             })}
@@ -742,7 +743,7 @@ export function AppShell({
         </main>
 
         {/* Toast stack */}
-        <div className="no-print fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0">
+        <div className="no-print fixed bottom-4 sm:bottom-5 left-4 right-4 sm:left-auto sm:right-5 z-50 flex flex-col gap-2 sm:max-w-sm sm:w-full pointer-events-none">
           {toasts.map((toast) => (
             <div
               key={toast.id}

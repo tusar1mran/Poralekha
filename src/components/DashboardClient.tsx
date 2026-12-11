@@ -196,7 +196,7 @@ function DashboardContent({
               <span>{toBanglaDigits(stats.totalMcqs)}টি</span>
               <Link
                 href="/questions"
-                className="text-xs font-semibold hover:underline"
+                className="shrink-0 whitespace-nowrap text-xs font-semibold hover:underline"
                 style={{ color: "var(--accent-text)" }}
               >
                 ফিল্টার করুন →
@@ -447,7 +447,7 @@ function DashboardContent({
                       </span>
                       <Link
                         href={`/week/${weekItem.week}`}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-sm font-semibold text-white"
+                        className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap px-3.5 py-2 rounded-md text-sm font-semibold text-white"
                         style={{ backgroundColor: "var(--accent)" }}
                       >
                         <span>পড়া শুরু করুন</span>

@@ -74,7 +74,7 @@ export function NotesTableOfContents({ notes }: { notes: LectureBlock[] }) {
         <ListChecks className="w-4 h-4" />
         <span>সূচিপত্র</span>
       </div>
-      <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-0.5 text-sm">
+      <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-0 sm:gap-y-0.5 text-sm">
         {headings.map((h) => (
           <li key={h.id}>
             <a
@@ -85,7 +85,7 @@ export function NotesTableOfContents({ notes }: { notes: LectureBlock[] }) {
                   .getElementById(headingAnchor(h.id))
                   ?.scrollIntoView({ behavior: "smooth", block: "start" });
               }}
-              className="hover:underline"
+              className="block py-2 sm:py-0.5 hover:underline"
               style={{ color: "var(--text-secondary)" }}
             >
               {h.content}

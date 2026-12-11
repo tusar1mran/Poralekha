@@ -173,7 +173,7 @@ function ManageContent({
 
         <a
           href="/api/export"
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md text-sm font-semibold text-white shrink-0"
+          className="inline-flex w-full sm:w-auto items-center justify-center gap-2 whitespace-nowrap px-3 sm:px-4 py-2.5 rounded-md text-[13px] sm:text-sm font-semibold text-white shrink-0"
           style={{ backgroundColor: "var(--accent)" }}
         >
           <Download className="w-4 h-4" />
@@ -275,9 +275,9 @@ function ManageContent({
               <span>সপ্তাহ {toBanglaDigits(selectedWeek)}-এর JSON এডিটর ও ইমপোর্ট</span>
             </h2>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <label
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border text-xs font-semibold cursor-pointer"
+                className="inline-flex items-center gap-1.5 whitespace-nowrap px-3 py-2 sm:py-1.5 rounded-md border text-xs font-semibold cursor-pointer"
                 style={{
                   backgroundColor: "var(--bg-surface-alt)",
                   borderColor: "var(--border-subtle)",
@@ -297,7 +297,7 @@ function ManageContent({
                 type="button"
                 disabled={savingJson || loadingJson}
                 onClick={handleSaveWeekJson}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-semibold text-white cursor-pointer disabled:opacity-60"
+                className="inline-flex items-center gap-1.5 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-md text-xs font-semibold text-white cursor-pointer disabled:opacity-60"
                 style={{ backgroundColor: "var(--accent)" }}
               >
                 <Save className="w-3.5 h-3.5" />

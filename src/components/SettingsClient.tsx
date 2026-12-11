@@ -321,7 +321,7 @@ function SettingsContent() {
               <button
                 type="button"
                 onClick={() => openAuthModal("signup")}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md border text-xs font-semibold cursor-pointer"
+                className="inline-flex items-center gap-1.5 whitespace-nowrap px-3.5 py-2 rounded-md border text-xs font-semibold cursor-pointer"
                 style={{
                   backgroundColor: "var(--bg-surface-alt)",
                   borderColor: "var(--border-subtle)",
@@ -385,7 +385,7 @@ function SettingsContent() {
         <button
           type="button"
           onClick={handleReset}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md border text-sm font-semibold shrink-0 cursor-pointer"
+          className="inline-flex items-center gap-1.5 whitespace-nowrap px-3.5 py-2 rounded-md border text-sm font-semibold shrink-0 cursor-pointer"
           style={{
             backgroundColor: "var(--bg-surface-alt)",
             borderColor: "var(--border-subtle)",
@@ -522,8 +522,8 @@ function SettingsContent() {
                   backgroundColor: active ? "var(--accent-soft)" : "var(--bg-surface-alt)",
                 }}
               >
-                <div className="font-bold text-base flex items-center justify-between">
-                  <span>{opt.label}</span>
+                <div className="font-bold text-sm sm:text-base flex items-center justify-between gap-1">
+                  <span className="whitespace-nowrap">{opt.label}</span>
                   {active && <Check className="w-4 h-4" style={{ color: "var(--accent-text)" }} />}
                 </div>
                 <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>
