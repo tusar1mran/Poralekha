@@ -135,7 +135,7 @@ function DashboardContent({
       >
         <div className="space-y-2 border-b pb-4" style={{ borderColor: "var(--border-subtle)" }}>
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="text-sm font-semibold" style={{ color: "var(--accent-text)" }}>
+            <div className="text-xs sm:text-sm font-semibold" style={{ color: "var(--accent-text)" }}>
               বাংলাদেশ সরকারি চাকরি প্রস্তুতি (১১–২০তম গ্রেড) • ৬ মাস / ২৪ সপ্তাহ
             </div>
             <Link
@@ -152,10 +152,10 @@ function DashboardContent({
               <span>Analysis</span>
             </Link>
           </div>
-          <h1 className="text-2xl sm:text-3xl font-bold">
+          <h1 className="text-xl sm:text-3xl font-bold">
             সাপ্তাহিক স্টাডি সূচিপত্র ও কোচিং লেকচার শিট
           </h1>
-          <p className="text-base" style={{ color: "var(--text-secondary)" }}>
+          <p className="text-sm sm:text-base" style={{ color: "var(--text-secondary)" }}>
             প্রতিটি সপ্তাহে বইয়ের মতো গোছানো নোট, বিগত চাকরির ৪০টি MCQ এবং ২০ নম্বরের মডেল টেস্ট রয়েছে।
             পড়া শেষ হলে টপিক অটো-মার্ক হবে এবং চাইলে যেকোনো সময় আনমার্ক বা প্রশ্ন এডিট করা যাবে।
           </p>
@@ -163,36 +163,36 @@ function DashboardContent({
 
         {/* Clean 4-column editorial summary strip */}
         <div
-          className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x border rounded-md"
+          className="grid grid-cols-2 lg:grid-cols-4 border rounded-md overflow-hidden [&>div]:border-b [&>div]:border-r [&>div:nth-child(2n)]:border-r-0 lg:[&>div:nth-child(2n)]:border-r lg:[&>div:last-child]:border-r-0 lg:[&>div]:border-b-0 [&>div:nth-last-child(-n+2)]:border-b-0"
           style={{
             borderColor: "var(--border-subtle)",
             backgroundColor: "var(--bg-surface-alt)",
           }}
         >
-          <div className="p-3.5">
+          <div className="p-3 sm:p-3.5 min-w-0" style={{ borderColor: "var(--border-subtle)" }}>
             <div className="text-xs font-medium" style={{ color: "var(--text-muted)" }}>
               সামগ্রিক অগ্রগতি
             </div>
-            <div className="text-xl font-bold mt-0.5" style={{ color: "var(--accent-text)" }}>
+            <div className="text-lg sm:text-xl font-bold mt-0.5 break-words" style={{ color: "var(--accent-text)" }}>
               {toBanglaDigits(stats.overallPct)}% ({toBanglaDigits(stats.completedTopics)}/
               {toBanglaDigits(stats.totalTopics)} টপিক)
             </div>
           </div>
 
-          <div className="p-3.5" style={{ borderColor: "var(--border-subtle)" }}>
+          <div className="p-3 sm:p-3.5 min-w-0" style={{ borderColor: "var(--border-subtle)" }}>
             <div className="text-xs font-medium" style={{ color: "var(--text-muted)" }}>
               সম্পন্ন সপ্তাহ
             </div>
-            <div className="text-xl font-bold mt-0.5">
+            <div className="text-lg sm:text-xl font-bold mt-0.5 break-words">
               {toBanglaDigits(stats.completedWeeks)} / {toBanglaDigits(stats.totalWeeks)} সপ্তাহ
             </div>
           </div>
 
-          <div className="p-3.5" style={{ borderColor: "var(--border-subtle)" }}>
+          <div className="p-3 sm:p-3.5 min-w-0" style={{ borderColor: "var(--border-subtle)" }}>
             <div className="text-xs font-medium" style={{ color: "var(--text-muted)" }}>
               মোট সংরক্ষিত MCQ
             </div>
-            <div className="text-xl font-bold mt-0.5 flex items-baseline justify-between gap-2">
+            <div className="text-lg sm:text-xl font-bold mt-0.5 flex flex-wrap items-baseline justify-between gap-x-2">
               <span>{toBanglaDigits(stats.totalMcqs)}টি</span>
               <Link
                 href="/questions"
@@ -204,11 +204,11 @@ function DashboardContent({
             </div>
           </div>
 
-          <div className="p-3.5" style={{ borderColor: "var(--border-subtle)" }}>
+          <div className="p-3 sm:p-3.5 min-w-0" style={{ borderColor: "var(--border-subtle)" }}>
             <div className="text-xs font-medium" style={{ color: "var(--text-muted)" }}>
               সর্বশেষ মডেল টেস্ট
             </div>
-            <div className="text-xl font-bold mt-0.5">
+            <div className="text-lg sm:text-xl font-bold mt-0.5 break-words">
               {stats.latestAttempt
                 ? `${toBanglaDigits(stats.latestAttempt.score)}/${toBanglaDigits(
                     stats.latestAttempt.total
@@ -242,22 +242,22 @@ function DashboardContent({
         }}
       >
         <div>
-          <h2 className="font-bold text-base">
+          <h2 className="font-bold text-sm sm:text-base">
             দৈনিক বাধ্যতামূলক টাইপিং অনুশীলন ({toBanglaDigits(studyPlan.daily_mandatory_habit.typing_practice_minutes)} মিনিট)
           </h2>
-          <p className="text-sm" style={{ color: "var(--text-secondary)" }}>
+          <p className="text-xs sm:text-sm" style={{ color: "var(--text-secondary)" }}>
             টার্গেট: বাংলা বিজয় {studyPlan.daily_mandatory_habit.typing_target.bangla_bijoy_wpm} WPM •
             ইংরেজি {studyPlan.daily_mandatory_habit.typing_target.english_wpm} WPM • সাপ্তাহিক রিভিশন ও পরীক্ষা: প্রতি শুক্রবার
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5">
           <input
             type="number"
             placeholder="বাংলা WPM"
             value={bnWpm}
             onChange={(e) => setBnWpm(e.target.value)}
-            className="w-28 rounded-md border px-3 py-1.5 text-sm"
+            className="w-full sm:w-28 min-w-0 rounded-md border px-3 py-1.5 text-sm"
             style={{
               backgroundColor: "var(--bg-surface-alt)",
               borderColor: "var(--border-subtle)",
@@ -268,7 +268,7 @@ function DashboardContent({
             placeholder="English WPM"
             value={enWpm}
             onChange={(e) => setEnWpm(e.target.value)}
-            className="w-32 rounded-md border px-3 py-1.5 text-sm"
+            className="w-full sm:w-32 min-w-0 rounded-md border px-3 py-1.5 text-sm"
             style={{
               backgroundColor: "var(--bg-surface-alt)",
               borderColor: "var(--border-subtle)",
@@ -277,7 +277,7 @@ function DashboardContent({
           <button
             type="button"
             onClick={() => handleSaveTyping(true)}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-sm font-semibold cursor-pointer border"
+            className="col-span-2 sm:col-span-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 sm:py-1.5 rounded-md text-sm font-semibold cursor-pointer border"
             style={
               todayTyping?.completed
                 ? {
@@ -303,7 +303,7 @@ function DashboardContent({
         {studyPlan.study_plan.map((monthBlock) => (
           <section key={monthBlock.month} className="space-y-4">
             <h2
-              className="text-xl font-bold pb-2 border-b-2"
+              className="text-lg sm:text-xl font-bold pb-2 border-b-2"
               style={{
                 borderColor: "var(--border-strong)",
                 color: "var(--accent-text)",
@@ -333,7 +333,7 @@ function DashboardContent({
                 return (
                   <div
                     key={weekItem.week}
-                    className="rounded-lg border p-5 flex flex-col justify-between gap-4"
+                    className="rounded-lg border p-3.5 sm:p-5 flex flex-col justify-between gap-4 min-w-0"
                     style={{
                       backgroundColor: "var(--bg-surface)",
                       borderColor: isWeekComplete
@@ -342,8 +342,8 @@ function DashboardContent({
                     }}
                   >
                     <div className="space-y-3">
-                      <div className="flex items-center justify-between gap-2 pb-2 border-b" style={{ borderColor: "var(--border-subtle)" }}>
-                        <div className="flex flex-wrap items-center gap-2">
+                      <div className="flex items-start justify-between gap-2 pb-2 border-b" style={{ borderColor: "var(--border-subtle)" }}>
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
                           <span
                             className="font-bold text-base"
                             style={{ color: isWeekComplete ? "var(--answer-text)" : "var(--accent-text)" }}
@@ -371,7 +371,7 @@ function DashboardContent({
                           type="button"
                           onClick={() => toggleWeek(weekItem.week)}
                           title="সপ্তাহটি Complete / Unmark করুন"
-                          className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-md border cursor-pointer"
+                          className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-xs font-semibold px-2.5 py-1.5 rounded-md border cursor-pointer"
                           style={
                             isWeekComplete
                               ? {
@@ -403,7 +403,7 @@ function DashboardContent({
                           return (
                             <div
                               key={sec.key}
-                              className="flex items-start gap-2.5 text-base rounded-md px-2.5 py-1.5"
+                              className="flex items-start gap-2 sm:gap-2.5 text-sm sm:text-base rounded-md px-2 sm:px-2.5 py-1.5 min-w-0"
                               style={{
                                 backgroundColor: done ? "var(--answer-bg)" : "var(--bg-surface-alt)",
                               }}
@@ -411,7 +411,7 @@ function DashboardContent({
                               <button
                                 type="button"
                                 onClick={() => toggleTopic(tKey)}
-                                className="mt-1 shrink-0 cursor-pointer"
+                                className="mt-0.5 shrink-0 cursor-pointer p-1 -m-1"
                                 title={done ? "Unmark করুন" : "Mark as complete"}
                                 style={{
                                   color: done ? "var(--answer-text)" : "var(--text-muted)",
@@ -423,7 +423,7 @@ function DashboardContent({
                                   <Circle className="w-4 h-4" />
                                 )}
                               </button>
-                              <div className="flex-1 leading-relaxed">
+                              <div className="flex-1 min-w-0 break-words leading-relaxed">
                                 <span className="font-semibold">{sec.title}: </span>
                                 <span
                                   className={done ? "line-through opacity-75" : ""}
@@ -439,10 +439,10 @@ function DashboardContent({
                     </div>
 
                     <div
-                      className="pt-3 border-t flex items-center justify-between gap-2"
+                      className="pt-3 border-t flex flex-wrap items-center justify-between gap-x-2 gap-y-2"
                       style={{ borderColor: "var(--border-subtle)" }}
                     >
-                      <span className="text-sm" style={{ color: "var(--text-muted)" }}>
+                      <span className="text-xs sm:text-sm" style={{ color: "var(--text-muted)" }}>
                         অগ্রগতি: {toBanglaDigits(doneTopics)} / {toBanglaDigits(sections.length)} টপিক
                       </span>
                       <Link

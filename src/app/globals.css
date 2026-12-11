@@ -24,6 +24,22 @@ html[data-font-size="xl"] {
   font-size: 22px;
 }
 
+/* Phones: scale the root size down so rem-based text and spacing are not oversized */
+@media (max-width: 639px) {
+  html[data-font-size="sm"] {
+    font-size: 14px;
+  }
+  html[data-font-size="md"] {
+    font-size: 15px;
+  }
+  html[data-font-size="lg"] {
+    font-size: 17px;
+  }
+  html[data-font-size="xl"] {
+    font-size: 19px;
+  }
+}
+
 /* Selectable Bangla Font Families */
 :root,
 html[data-font="noto-serif"] {

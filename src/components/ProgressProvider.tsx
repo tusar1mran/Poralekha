@@ -10,7 +10,11 @@ import React, {
   useState,
 } from "react";
 import { useAuth } from "./AuthProvider";
-import { saveCloudProgress, subscribeCloudProgress } from "@/lib/firebase-progress";
+import {
+  saveCloudProgress,
+  subscribeCloudProgress,
+  waitForCloudWrites,
+} from "@/lib/firebase-progress";
 import {
   DEFAULT_PROGRESS,
   applyProgressPatch,
@@ -24,7 +28,7 @@ import type { ProgressData } from "@/lib/types";
 const GUEST_STORAGE_KEY = "poralekha_guest_progress";
 const LOCAL_IMPORTED_PREFIX = "poralekha_local_imported_";
 
-export type SyncStatus = "idle" | "saving" | "saved" | "error" | "local";
+export type SyncStatus = "idle" | "saving" | "saved" | "error" | "local" | "offline";
 
 interface ProgressContextValue {
   progress: ProgressData;
@@ -97,6 +101,8 @@ export function ProgressProvider({
   const pendingWritesRef = useRef<number>(0);
   const initializedCloudUidRef = useRef<string | null>(null);
   const guestHydratedRef = useRef<boolean>(false);
+  // True while changes made offline are still waiting to reach Firestore.
+  const pendingOfflineRef = useRef<boolean>(false);
 
   // Hydrate guest localStorage once on mount
   useEffect(() => {
@@ -167,8 +173,12 @@ export function ProgressProvider({
         if (cloudData !== null) {
           progressRef.current = cloudData;
           setProgress(cloudData);
-          setSyncStatus("saved");
-          setLastSyncedAt(new Date().toISOString());
+          const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+          if (!offline && !meta.hasPendingWrites) {
+            pendingOfflineRef.current = false;
+          }
+          setSyncStatus(offline || pendingOfflineRef.current ? "offline" : "saved");
+          if (!offline) setLastSyncedAt(new Date().toISOString());
           setLoading(false);
           return;
         }
@@ -219,6 +229,12 @@ export function ProgressProvider({
         const writePromise = writeQueueRef.current
           .then(() => saveCloudProgress(uid, next))
           .then(() => {
+            if (typeof navigator !== "undefined" && navigator.onLine === false) {
+              // Stored on this device; Firestore sends it when the connection returns.
+              pendingOfflineRef.current = true;
+              setSyncStatus("offline");
+              return;
+            }
             setSyncStatus("saved");
             setLastSyncedAt(new Date().toISOString());
           })
@@ -253,6 +269,35 @@ export function ProgressProvider({
     },
     [user]
   );
+
+  // When the connection returns, flush changes that were made offline.
+  useEffect(() => {
+    if (!user) return;
+
+    const handleOnline = () => {
+      if (!pendingOfflineRef.current) return;
+      setSyncStatus("saving");
+      waitForCloudWrites()
+        .then(() => {
+          pendingOfflineRef.current = false;
+          setSyncStatus("saved");
+          setLastSyncedAt(new Date().toISOString());
+        })
+        .catch(() => {
+          setSyncStatus("error");
+        });
+    };
+    const handleOffline = () => {
+      setSyncStatus((prev) => (prev === "saving" || prev === "saved" ? "offline" : prev));
+    };
+
+    window.addEventListener("online", handleOnline);
+    window.addEventListener("offline", handleOffline);
+    return () => {
+      window.removeEventListener("online", handleOnline);
+      window.removeEventListener("offline", handleOffline);
+    };
+  }, [user]);
 
   const syncLocalProgressToCloud = useCallback(async () => {
     if (!user) return;

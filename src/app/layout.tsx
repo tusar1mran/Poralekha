@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import {
   Anek_Bangla,
   Inter,
@@ -53,6 +53,26 @@ export const metadata: Metadata = {
   title: "পড়ালেখা | সরকারি চাকরি প্রস্তুতি (১১–২০তম গ্রেড)",
   description:
     "বাংলাদেশের ১১ থেকে ২০তম গ্রেডের সরকারি চাকরির ২৪ সপ্তাহের সাপ্তাহিক লেকচার শিট, MCQ প্রশ্নব্যাংক, প্রগ্রেস ট্র্যাকার এবং মডেল টেস্ট অ্যাপ।",
+  applicationName: "পড়ালেখা",
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  appleWebApp: {
+    capable: true,
+    title: "পড়ালেখা",
+    statusBarStyle: "default",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#1d3557",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default async function RootLayout({

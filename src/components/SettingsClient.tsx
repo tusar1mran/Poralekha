@@ -523,7 +523,7 @@ function SettingsContent() {
                 }}
               >
                 <div className="font-bold text-sm sm:text-base flex items-center justify-between gap-1">
-                  <span className="whitespace-nowrap">{opt.label}</span>
+                  <span className="min-w-0 break-words">{opt.label}</span>
                   {active && <Check className="w-4 h-4" style={{ color: "var(--accent-text)" }} />}
                 </div>
                 <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>

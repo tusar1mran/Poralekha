@@ -7,6 +7,7 @@ import {
   setDoc,
   type Firestore,
   type Unsubscribe,
+  waitForPendingWrites,
 } from "firebase/firestore";
 import { getFirebaseDb } from "./firebase";
 import { normalizeProgress, stripUndefined } from "./progress-utils";
@@ -47,6 +48,21 @@ export async function fetchCloudProgress(uid: string): Promise<ProgressData | nu
   return normalizeProgress(snap.data() as Partial<ProgressData>);
 }
 
+/**
+ * Resolves once every write queued locally (including ones made offline) has been
+ * acknowledged by the server.
+ */
+export async function waitForCloudWrites(): Promise<void> {
+  const db = getFirebaseDb();
+  if (!db) return;
+  await waitForPendingWrites(db);
+}
+
+/**
+ * Saves progress to Firestore. While offline the write is stored in the local Firestore
+ * cache and sent automatically when the connection returns, so the returned promise
+ * resolves immediately instead of waiting for a server acknowledgement.
+ */
 export async function saveCloudProgress(uid: string, progress: ProgressData): Promise<void> {
   const db = getFirebaseDb();
   if (!db) {
@@ -58,6 +74,12 @@ export async function saveCloudProgress(uid: string, progress: ProgressData): Pr
 
   // setDoc only resolves once the server acknowledges the write. If the Firestore
   // database does not exist or the network is down it never settles, so cap the wait.
+  const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+  if (offline) {
+    void setDoc(ref, { ...sanitized, updatedAt: serverTimestamp() }).catch(() => undefined);
+    return;
+  }
+
   let timer: ReturnType<typeof setTimeout> | undefined;
   const timeout = new Promise<never>((_, reject) => {
     timer = setTimeout(

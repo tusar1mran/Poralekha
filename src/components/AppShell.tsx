@@ -33,6 +33,7 @@ import {
 } from "lucide-react";
 import { useAuth } from "./AuthProvider";
 import { useProgress } from "./ProgressProvider";
+import { PwaManager } from "./PwaManager";
 import { toBanglaDigits } from "@/lib/format";
 import { DEFAULT_SETTINGS } from "@/lib/progress-utils";
 import type { UserSettings } from "@/lib/types";
@@ -207,6 +208,8 @@ export function AppShell({
       ? "সেভ হচ্ছে..."
       : syncStatus === "error"
       ? "সিঙ্ক এরর"
+      : syncStatus === "offline"
+      ? "অফলাইন — অনলাইন হলে সিঙ্ক হবে"
       : "ক্লাউড সিঙ্কড (Firebase)";
 
   const navLinks = [
@@ -515,7 +518,7 @@ export function AppShell({
                         className="w-3.5 h-3.5 animate-spin shrink-0"
                         style={{ color: "var(--accent-text)" }}
                       />
-                    ) : syncStatus === "error" ? (
+                    ) : (syncStatus === "error" || syncStatus === "offline") ? (
                       <CloudOff
                         className="w-3.5 h-3.5 shrink-0"
                         style={{ color: "var(--highlight-text)" }}
@@ -556,18 +559,18 @@ export function AppShell({
                           className="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2 py-0.5 rounded"
                           style={{
                             backgroundColor:
-                              syncStatus === "error"
+                              syncStatus === "error" || syncStatus === "offline"
                                 ? "var(--highlight-bg)"
                                 : "var(--answer-bg)",
                             color:
-                              syncStatus === "error"
+                              syncStatus === "error" || syncStatus === "offline"
                                 ? "var(--highlight-text)"
                                 : "var(--answer-text)",
                           }}
                         >
                           {syncStatus === "saving" ? (
                             <Loader2 className="w-3 h-3 animate-spin" />
-                          ) : syncStatus === "error" ? (
+                          ) : (syncStatus === "error" || syncStatus === "offline") ? (
                             <CloudOff className="w-3 h-3" />
                           ) : (
                             <Cloud className="w-3 h-3" />
@@ -690,6 +693,8 @@ export function AppShell({
             })}
           </div>
         </header>
+
+        <PwaManager showToast={showToast} />
 
         <main
           className="flex-1 w-full mx-auto px-4 sm:px-6 py-6 sm:py-8"
