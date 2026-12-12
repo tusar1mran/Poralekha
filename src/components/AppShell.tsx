@@ -750,74 +750,88 @@ export function AppShell({
           {children}
         </main>
 
-        {/* Mobile bottom navigation (app-style tab bar) */}
+        {/* Mobile bottom navigation: Material 3 style navigation bar */}
         <nav
           aria-label="প্রধান নেভিগেশন"
-          className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t"
+          className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 rounded-t-[28px] border-x border-t"
           style={{
             backgroundColor: "var(--bg-surface)",
             borderColor: "var(--border-subtle)",
             paddingBottom: "env(safe-area-inset-bottom)",
-            boxShadow: "0 -4px 16px rgba(0,0,0,0.06)",
+            boxShadow: "0 -4px 20px rgba(0,0,0,0.10)",
           }}
         >
-          <div className="grid grid-cols-5 px-1">
-            {primaryLinks.map((item) => {
-              const Icon = item.icon;
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  aria-current={item.active ? "page" : undefined}
-                  className="relative flex flex-col items-center justify-center gap-0.5 h-14 min-w-0 text-[11px] leading-tight active:scale-95 transition-transform"
-                  style={{
-                    color: item.active ? "var(--accent-text)" : "var(--text-muted)",
-                    fontWeight: item.active ? 700 : 500,
-                  }}
-                >
-                  {item.active && (
+          <div className="grid grid-cols-5 h-16 px-2 pt-1">
+            {[
+              ...primaryLinks.map((item) => ({
+                key: item.href,
+                label: item.label,
+                Icon: item.icon,
+                active: item.active,
+                href: item.href as string | null,
+              })),
+              {
+                key: "more",
+                label: "আরও",
+                Icon: MoreHorizontal,
+                active: moreActive || sheetOpen,
+                href: null as string | null,
+              },
+            ].map(({ key, label, Icon, active, href }) => {
+              const inner = (
+                <>
+                  <span className="relative flex items-center justify-center w-16 h-8">
+                    {/* active indicator pill: grows from the centre */}
                     <span
-                      className="absolute top-0 h-0.5 w-8 rounded-full"
-                      style={{ backgroundColor: "var(--accent)" }}
+                      aria-hidden="true"
+                      className="absolute inset-0 rounded-full transition-all duration-300 ease-out group-active:opacity-100"
+                      style={{
+                        backgroundColor: active ? "var(--accent-soft)" : "var(--border-subtle)",
+                        opacity: active ? 1 : 0,
+                        transform: active ? "scaleX(1)" : "scaleX(0.4)",
+                      }}
                     />
-                  )}
-                  <span
-                    className="flex items-center justify-center w-12 h-6 rounded-full transition-colors"
-                    style={{ backgroundColor: item.active ? "var(--accent-soft)" : "transparent" }}
-                  >
-                    <Icon className="w-5 h-5" strokeWidth={item.active ? 2.4 : 2} />
+                    <Icon
+                      className="relative w-6 h-6 transition-colors duration-200"
+                      strokeWidth={active ? 2.4 : 1.9}
+                      style={{ color: active ? "var(--accent-text)" : "var(--text-secondary)" }}
+                    />
                   </span>
-                  <span className="max-w-full truncate px-0.5">{item.label}</span>
+                  <span
+                    className="mt-1 text-xs leading-none truncate max-w-full px-0.5 transition-colors duration-200"
+                    style={{
+                      color: active ? "var(--accent-text)" : "var(--text-secondary)",
+                      fontWeight: active ? 700 : 500,
+                    }}
+                  >
+                    {label}
+                  </span>
+                </>
+              );
+              const cls =
+                "group flex flex-col items-center justify-center min-w-0 select-none [-webkit-tap-highlight-color:transparent]";
+              return href ? (
+                <Link
+                  key={key}
+                  href={href}
+                  aria-current={active ? "page" : undefined}
+                  className={cls}
+                >
+                  {inner}
                 </Link>
+              ) : (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={() => setSheetOpen((v) => !v)}
+                  aria-expanded={sheetOpen}
+                  aria-label="আরও মেনু"
+                  className={`${cls} cursor-pointer`}
+                >
+                  {inner}
+                </button>
               );
             })}
-            <button
-              type="button"
-              onClick={() => setSheetOpen((v) => !v)}
-              aria-expanded={sheetOpen}
-              aria-label="আরও মেনু"
-              className="relative flex flex-col items-center justify-center gap-0.5 h-14 min-w-0 text-[11px] leading-tight cursor-pointer active:scale-95 transition-transform"
-              style={{
-                color: moreActive || sheetOpen ? "var(--accent-text)" : "var(--text-muted)",
-                fontWeight: moreActive || sheetOpen ? 700 : 500,
-              }}
-            >
-              {moreActive && (
-                <span
-                  className="absolute top-0 h-0.5 w-8 rounded-full"
-                  style={{ backgroundColor: "var(--accent)" }}
-                />
-              )}
-              <span
-                className="flex items-center justify-center w-12 h-6 rounded-full transition-colors"
-                style={{
-                  backgroundColor: moreActive || sheetOpen ? "var(--accent-soft)" : "transparent",
-                }}
-              >
-                <MoreHorizontal className="w-5 h-5" />
-              </span>
-              <span>আরও</span>
-            </button>
           </div>
         </nav>
 
@@ -828,11 +842,12 @@ export function AppShell({
               role="dialog"
               aria-label="আরও"
               onClick={(e) => e.stopPropagation()}
-              className="absolute inset-x-0 bottom-0 rounded-t-2xl border-t p-4 space-y-1"
+              className="absolute inset-x-0 bottom-0 rounded-t-[28px] border-t p-4 space-y-1 shadow-2xl"
               style={{
                 backgroundColor: "var(--bg-surface)",
                 borderColor: "var(--border-subtle)",
                 paddingBottom: "calc(5rem + env(safe-area-inset-bottom))",
+                animation: "sheet-up 0.22s ease-out",
               }}
             >
               <div
@@ -845,7 +860,7 @@ export function AppShell({
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm"
+                    className="flex items-center gap-4 rounded-full px-4 py-3.5 text-sm"
                     style={{
                       backgroundColor: item.active ? "var(--accent-soft)" : "transparent",
                       color: item.active ? "var(--accent-text)" : "var(--text-primary)",
