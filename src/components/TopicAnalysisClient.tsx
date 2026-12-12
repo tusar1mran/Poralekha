@@ -14,7 +14,7 @@ import {
   Sparkles,
   Target,
 } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { useAuth } from "./AuthProvider";
 import { useProgress } from "./ProgressProvider";
 import { toBanglaDigits } from "@/lib/format";
@@ -663,8 +663,8 @@ export function TopicAnalysisClient({
   initialProgress: ProgressData;
 }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <TopicAnalysisContent data={data} initialProgress={initialProgress} />
-    </AppShell>
+    </>
   );
 }

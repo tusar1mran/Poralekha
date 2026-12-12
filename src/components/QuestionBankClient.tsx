@@ -2,10 +2,12 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import { Bookmark, Filter, Plus, RotateCcw, Search } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { useProgress } from "./ProgressProvider";
 import { QuestionCard } from "./QuestionCard";
 import { QuestionEditorModal } from "./QuestionEditorModal";
+import { useAuth } from "./AuthProvider";
+import { deleteQuestion } from "@/lib/content-admin";
 import { toBanglaDigits, toEnglishDigits } from "@/lib/format";
 import type { FilterFacets, MCQQuestion, ProgressData, SubjectKey } from "@/lib/types";
 
@@ -45,6 +47,7 @@ function QuestionBankContent({
   const [editingQuestion, setEditingQuestion] = useState<MCQQuestion | null>(null);
 
   const { showToast } = useAppShell();
+  const { isAdmin } = useAuth();
 
   const availableTopics = useMemo(() => {
     const set = new Set<string>();
@@ -168,11 +171,7 @@ function QuestionBankContent({
   const handleDeleteQuestion = async (q: MCQQuestion) => {
     if (!window.confirm("আপনি কি নিশ্চিতভাবে এই প্রশ্নটি মুছে ফেলতে চান?")) return;
     try {
-      const res = await fetch(
-        `/api/weeks/${q.week}/questions/${encodeURIComponent(q.id)}`,
-        { method: "DELETE" }
-      );
-      if (!res.ok) throw new Error("Delete failed");
+      await deleteQuestion(q);
       setQuestions((prev) => prev.filter((item) => item.id !== q.id));
       showToast("প্রশ্নটি মুছে ফেলা হয়েছে।");
     } catch {
@@ -236,19 +235,21 @@ function QuestionBankContent({
             </button>
           </div>
 
-          <button
-            type="button"
-            onClick={() => {
-              setEditorMode("create");
-              setEditingQuestion(null);
-              setEditorOpen(true);
-            }}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs sm:text-sm font-semibold text-white cursor-pointer"
-            style={{ backgroundColor: "var(--accent)" }}
-          >
-            <Plus className="w-4 h-4" />
-            <span>নতুন প্রশ্ন যোগ করুন</span>
-          </button>
+          {isAdmin && (
+            <button
+              type="button"
+              onClick={() => {
+                setEditorMode("create");
+                setEditingQuestion(null);
+                setEditorOpen(true);
+              }}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs sm:text-sm font-semibold text-white cursor-pointer"
+              style={{ backgroundColor: "var(--accent)" }}
+            >
+              <Plus className="w-4 h-4" />
+              <span>নতুন প্রশ্ন যোগ করুন</span>
+            </button>
+          )}
         </div>
       </div>
 
@@ -602,12 +603,12 @@ export function QuestionBankClient({
   initialProgress: ProgressData;
 }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <QuestionBankContent
         initialQuestions={initialQuestions}
         initialFacets={initialFacets}
         initialProgress={initialProgress}
       />
-    </AppShell>
+    </>
   );
 }

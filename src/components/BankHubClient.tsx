@@ -20,7 +20,7 @@ import {
   Search,
   Timer,
 } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { useAuth } from "./AuthProvider";
 import { useProgress } from "./ProgressProvider";
 import { BankModelTestRunner } from "./BankModelTestRunner";
@@ -1126,7 +1126,7 @@ export function BankHubClient({
   initialProgress: ProgressData;
 }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <BankHubContent
         overview={overview}
         modules={modules}
@@ -1134,6 +1134,6 @@ export function BankHubClient({
         allQuestions={allQuestions}
         initialProgress={initialProgress}
       />
-    </AppShell>
+    </>
   );
 }

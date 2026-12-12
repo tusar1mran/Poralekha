@@ -15,7 +15,7 @@ import {
   RotateCcw,
   Zap,
 } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { useProgress } from "./ProgressProvider";
 import { LectureNotesRenderer, NotesTableOfContents } from "./LectureNotesRenderer";
 import {
@@ -29,6 +29,8 @@ import {
 } from "./SectionStudyAids";
 import { QuestionCard } from "./QuestionCard";
 import { QuestionEditorModal } from "./QuestionEditorModal";
+import { useAuth } from "./AuthProvider";
+import { deleteQuestion } from "@/lib/content-admin";
 import { TopicReadObserver } from "./TopicReadObserver";
 import { ModelTestRunner } from "./ModelTestRunner";
 import { buildLecturePrompt, toBanglaDigits } from "@/lib/format";
@@ -77,6 +79,7 @@ function WeekViewerContent({
   const [createTopic, setCreateTopic] = useState("");
 
   const { showToast } = useAppShell();
+  const { isAdmin } = useAuth();
 
   const sections = weekData.sections ?? [];
   const activeSection = sections.find((s) => s.key === activeTab);
@@ -197,11 +200,7 @@ function WeekViewerContent({
   const handleDeleteQuestion = async (q: MCQQuestion) => {
     if (!window.confirm("আপনি কি নিশ্চিতভাবে এই প্রশ্নটি মুছে ফেলতে চান?")) return;
     try {
-      const res = await fetch(
-        `/api/weeks/${q.week}/questions/${encodeURIComponent(q.id)}`,
-        { method: "DELETE" }
-      );
-      if (!res.ok) throw new Error("Delete failed");
+      await deleteQuestion(q);
       setWeekData((prev) => ({
         ...prev,
         sections: prev.sections.map((sec) => ({
@@ -379,21 +378,23 @@ function WeekViewerContent({
               <span>প্রিন্ট / PDF</span>
             </button>
 
-            <button
-              type="button"
-              onClick={() =>
-                openCreateModal(
-                  activeTab === "modelTest" ? "modelTest" : "section",
-                  activeSection?.key,
-                  activeSection?.topic
-                )
-              }
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-semibold text-white cursor-pointer"
-              style={{ backgroundColor: "var(--accent)" }}
-            >
-              <Plus className="w-3.5 h-3.5" />
-              <span>নতুন প্রশ্ন</span>
-            </button>
+            {isAdmin && (
+              <button
+                type="button"
+                onClick={() =>
+                  openCreateModal(
+                    activeTab === "modelTest" ? "modelTest" : "section",
+                    activeSection?.key,
+                    activeSection?.topic
+                  )
+                }
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-semibold text-white cursor-pointer"
+                style={{ backgroundColor: "var(--accent)" }}
+              >
+                <Plus className="w-3.5 h-3.5" />
+                <span>নতুন প্রশ্ন</span>
+              </button>
+            )}
           </div>
         </div>
 
@@ -592,21 +593,23 @@ function WeekViewerContent({
                   <h3 className="text-xl font-bold">
                     বিগত ও গুরুত্বপূর্ণ MCQ অনুশীলন ({toBanglaDigits(activeSection.mcqs.length)}টি)
                   </h3>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      openCreateModal("section", activeSection.key, activeSection.topic)
-                    }
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border text-xs font-semibold cursor-pointer"
-                    style={{
-                      backgroundColor: "var(--bg-surface-alt)",
-                      borderColor: "var(--border-subtle)",
-                      color: "var(--accent-text)",
-                    }}
-                  >
-                    <Plus className="w-3.5 h-3.5" />
-                    <span>এই টপিকে প্রশ্ন যোগ করুন</span>
-                  </button>
+                  {isAdmin && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        openCreateModal("section", activeSection.key, activeSection.topic)
+                      }
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border text-xs font-semibold cursor-pointer"
+                      style={{
+                        backgroundColor: "var(--bg-surface-alt)",
+                        borderColor: "var(--border-subtle)",
+                        color: "var(--accent-text)",
+                      }}
+                    >
+                      <Plus className="w-3.5 h-3.5" />
+                      <span>এই টপিকে প্রশ্ন যোগ করুন</span>
+                    </button>
+                  )}
                 </div>
 
                 <McqFilterBar
@@ -771,13 +774,13 @@ export function WeekViewerClient({
   promptTemplate: PromptTemplateData;
 }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <WeekViewerContent
         initialWeek={initialWeek}
         initialProgress={initialProgress}
         studyPlan={studyPlan}
         promptTemplate={promptTemplate}
       />
-    </AppShell>
+    </>
   );
 }

@@ -1,8 +1,11 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Bookmark, CheckCircle2, ExternalLink, Eye, Pencil, Sparkles, Trash2, XCircle } from "lucide-react";
+import { Bookmark, CheckCircle2, ExternalLink, Eye, Flag, Pencil, Sparkles, Trash2, XCircle } from "lucide-react";
 import { useAppShell } from "./AppShell";
+import { useAuth } from "./AuthProvider";
+import { ReportQuestionModal } from "./ReportQuestionModal";
+import type { EditableQuestion } from "@/lib/content-admin";
 import { getSubjectBadgeClass, getSubjectLabel, toBanglaDigits } from "@/lib/format";
 import type { AnySubjectKey, MCQQuestion, OptionKey } from "@/lib/types";
 
@@ -50,7 +53,9 @@ export function QuestionCard<
   onDelete?: (question: T) => void;
   showSubjectBadge?: boolean;
 }) {
-  const { settings } = useAppShell();
+  const { settings, showToast } = useAppShell();
+  const { user, isAdmin, openAuthModal } = useAuth();
+  const [reportOpen, setReportOpen] = useState(false);
   const [selected, setSelected] = useState<OptionKey | null>(null);
   const [revealed, setRevealed] = useState(mode === "guide");
 
@@ -122,7 +127,11 @@ export function QuestionCard<
               </span>
             )}
             <span style={{ color: "var(--text-muted)" }}>
-              {question.week > 0 ? `সপ্তাহ ${toBanglaDigits(question.week)}` : "ব্যাংক প্রস্তুতি"}
+              {question.week > 0
+                ? `সপ্তাহ ${toBanglaDigits(question.week)}`
+                : (question as { examSetId?: string }).examSetId
+                  ? "পরীক্ষাভিত্তিক"
+                  : "ব্যাংক প্রস্তুতি"}
               {question.examCategory ? ` • ${question.examCategory}` : ""}
             </span>
           </div>
@@ -158,7 +167,19 @@ export function QuestionCard<
               <Bookmark className="w-4 h-4" fill={isBookmarked ? "currentColor" : "none"} />
             </button>
           )}
-          {onEdit && (
+          {!isAdmin && (
+            <button
+              type="button"
+              onClick={() => (user ? setReportOpen(true) : openAuthModal("login"))}
+              title="প্রশ্নে ভুল থাকলে অ্যাডমিনকে জানান"
+              className="inline-flex items-center gap-1 px-2 py-1.5 rounded-md border text-xs font-medium transition-colors cursor-pointer"
+              style={{ borderColor: "var(--border-subtle)", color: "var(--text-muted)" }}
+            >
+              <Flag className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">রিপোর্ট</span>
+            </button>
+          )}
+          {isAdmin && onEdit && (
             <button
               type="button"
               onClick={() => onEdit(question)}
@@ -174,7 +195,7 @@ export function QuestionCard<
               <span className="hidden sm:inline">এডিট</span>
             </button>
           )}
-          {onDelete && (
+          {isAdmin && onDelete && (
             <button
               type="button"
               onClick={() => onDelete(question)}
@@ -304,6 +325,13 @@ export function QuestionCard<
             </div>
           )}
         </div>
+      )}
+      {reportOpen && (
+        <ReportQuestionModal
+          question={question as unknown as EditableQuestion}
+          onClose={() => setReportOpen(false)}
+          onDone={() => showToast("রিপোর্ট অ্যাডমিনের কাছে পাঠানো হয়েছে। ধন্যবাদ!")}
+        />
       )}
     </article>
   );

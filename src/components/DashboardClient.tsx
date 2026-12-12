@@ -3,7 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, BarChart3, CheckCircle2, Circle } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { useProgress } from "./ProgressProvider";
 import { toBanglaDigits } from "@/lib/format";
 import type { ProgressData, StudyPlan, WeekSummary } from "@/lib/types";
@@ -475,12 +475,12 @@ export function DashboardClient({
   initialProgress: ProgressData;
 }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <DashboardContent
         studyPlan={studyPlan}
         weekSummaries={weekSummaries}
         initialProgress={initialProgress}
       />
-    </AppShell>
+    </>
   );
 }

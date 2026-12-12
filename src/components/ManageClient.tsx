@@ -10,8 +10,9 @@ import {
   Save,
   Upload,
 } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { buildLecturePrompt, toBanglaDigits } from "@/lib/format";
+import { saveWeekDocument } from "@/lib/content-admin";
 import type {
   ProgressData,
   PromptTemplateData,
@@ -118,14 +119,8 @@ function ManageContent({
     setSavingJson(true);
     try {
       const targetWeek = parsed.week || selectedWeek;
-      const res = await fetch(`/api/weeks/${targetWeek}`, {
-        method: "PUT",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...parsed, week: targetWeek }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "সেভ ব্যর্থ হয়েছে");
-      setJsonText(JSON.stringify(data.week, null, 2));
+      const saved = await saveWeekDocument(targetWeek, parsed);
+      setJsonText(JSON.stringify(saved, null, 2));
       showToast(`সপ্তাহ ${toBanglaDigits(targetWeek)}-এর JSON ফাইলে সেভ হয়েছে!`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "সেভ করা যায়নি");
@@ -329,11 +324,9 @@ function ManageContent({
           <div className="flex items-center gap-2 text-xs" style={{ color: "var(--text-muted)" }}>
             <CheckCircle2 className="w-4 h-4 shrink-0" style={{ color: "var(--accent-text)" }} />
             <span>
-              সেভ করলে সরাসরি{" "}
-              <code className="font-mono">
-                data/weeks/week-{String(selectedWeek).padStart(2, "0")}.json
-              </code>{" "}
-              ফাইলটি আপডেট হবে।
+              সেভ করলে সরাসরি Firestore-এর{" "}
+              <code className="font-mono">weeks/{selectedWeek}</code> ডকুমেন্ট আপডেট হবে
+              (শুধু অ্যাডমিন)।
             </span>
           </div>
         </section>
@@ -354,13 +347,13 @@ export function ManageClient({
   initialWeek1: WeekData | null;
 }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <ManageContent
         studyPlan={studyPlan}
         promptTemplate={promptTemplate}
         initialProgress={initialProgress}
         initialWeek1={initialWeek1}
       />
-    </AppShell>
+    </>
   );
 }

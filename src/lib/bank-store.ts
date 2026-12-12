@@ -1,5 +1,3 @@
-import fs from "node:fs/promises";
-import path from "node:path";
 import type {
   BankMCQQuestion,
   BankModelTest,
@@ -7,32 +5,25 @@ import type {
   BankModuleSummary,
   BankOverviewData,
 } from "./types";
+import { COLLECTIONS, CONTENT_DOCS } from "./firestore-codec";
+import { readCollection, readDocument } from "./firestore-server";
 
-const BANK_DIR = path.join(process.cwd(), "data", "bank");
-const MODULES_DIR = path.join(BANK_DIR, "modules");
-const OVERVIEW_PATH = path.join(BANK_DIR, "overview.json");
-const MODEL_TESTS_PATH = path.join(BANK_DIR, "model-tests.json");
-
-async function readJsonFile<T>(filePath: string): Promise<T> {
-  const raw = await fs.readFile(filePath, "utf8");
-  return JSON.parse(raw) as T;
+async function requireContent<T>(id: string): Promise<T> {
+  const data = await readDocument<T>(COLLECTIONS.content, id);
+  if (!data) {
+    throw new Error(
+      `Firestore-এ content/${id} পাওয়া যায়নি। অ্যাডমিন ড্যাশবোর্ড থেকে ডেটা সিড করুন।`
+    );
+  }
+  return data;
 }
 
 export async function getBankOverview(): Promise<BankOverviewData> {
-  return readJsonFile<BankOverviewData>(OVERVIEW_PATH);
+  return requireContent<BankOverviewData>(CONTENT_DOCS.bankOverview);
 }
 
 export async function listBankModules(): Promise<BankModule[]> {
-  let entries: string[] = [];
-  try {
-    entries = await fs.readdir(MODULES_DIR);
-  } catch {
-    return [];
-  }
-  const jsonFiles = entries.filter((f) => /\.json$/i.test(f)).sort();
-  const modules = await Promise.all(
-    jsonFiles.map((f) => readJsonFile<BankModule>(path.join(MODULES_DIR, f)))
-  );
+  const modules = await readCollection<BankModule>(COLLECTIONS.bankModules);
   return modules.sort((a, b) => a.order - b.order);
 }
 
@@ -58,12 +49,11 @@ export async function getBankModule(slug: string): Promise<BankModule | null> {
 }
 
 export async function getBankModelTests(): Promise<BankModelTest[]> {
-  try {
-    const data = await readJsonFile<{ modelTests: BankModelTest[] }>(MODEL_TESTS_PATH);
-    return data.modelTests ?? [];
-  } catch {
-    return [];
-  }
+  const data = await readDocument<{ modelTests: BankModelTest[] }>(
+    COLLECTIONS.content,
+    CONTENT_DOCS.bankModelTests
+  );
+  return data?.modelTests ?? [];
 }
 
 export async function getAllBankQuestions(): Promise<BankMCQQuestion[]> {

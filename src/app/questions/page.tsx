@@ -1,3 +1,4 @@
+import { ExamHubStrip } from "@/components/ExamHubStrip";
 import { QuestionBankClient } from "@/components/QuestionBankClient";
 import { getAllQuestions, getProgress } from "@/lib/data-store";
 
@@ -10,10 +11,13 @@ export default async function QuestionsPage() {
   ]);
 
   return (
-    <QuestionBankClient
-      initialQuestions={aggregated.questions}
-      initialFacets={aggregated.facets}
-      initialProgress={progress}
-    />
+    <div className="space-y-6">
+      <ExamHubStrip />
+      <QuestionBankClient
+        initialQuestions={aggregated.questions}
+        initialFacets={aggregated.facets}
+        initialProgress={progress}
+      />
+    </div>
   );
 }

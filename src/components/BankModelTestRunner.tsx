@@ -8,6 +8,7 @@ import { useProgress } from "./ProgressProvider";
 import { QuestionCard } from "./QuestionCard";
 import { getSubjectLabel, toBanglaDigits } from "@/lib/format";
 import type {
+  BankMCQQuestion,
   BankModelTest,
   BankModelTestAttempt,
   BankSubjectKey,
@@ -27,12 +28,17 @@ export function BankModelTestRunner({
   attempts,
   onToggleBookmark,
   onAttemptSaved,
+  onEditQuestion,
+  onDeleteQuestion,
 }: {
   modelTest: BankModelTest;
   bookmarks: string[];
   attempts: BankModelTestAttempt[];
   onToggleBookmark: (id: string) => void;
   onAttemptSaved: (attempt: BankModelTestAttempt) => void;
+  /** Admin-only controls; QuestionCard hides them for everyone else. */
+  onEditQuestion?: (q: BankMCQQuestion) => void;
+  onDeleteQuestion?: (q: BankMCQQuestion) => void;
 }) {
   const { settings } = useAppShell();
   const { user } = useAuth();
@@ -267,6 +273,8 @@ export function BankModelTestRunner({
               showSubjectBadge
               isBookmarked={bookmarks.includes(q.id)}
               onToggleBookmark={onToggleBookmark}
+              onEdit={onEditQuestion}
+              onDelete={onDeleteQuestion}
             />
           ))}
         </div>

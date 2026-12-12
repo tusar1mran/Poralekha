@@ -13,7 +13,7 @@ import {
   Settings as SettingsIcon,
   UserPlus,
 } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { useAuth } from "./AuthProvider";
 import { useProgress } from "./ProgressProvider";
 import { toBanglaDigits } from "@/lib/format";
@@ -761,8 +761,8 @@ function SettingsContent() {
 
 export function SettingsClient({ initialProgress }: { initialProgress: ProgressData }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <SettingsContent />
-    </AppShell>
+    </>
   );
 }

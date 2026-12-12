@@ -24,6 +24,7 @@ import {
   isFirebaseConfigured,
 } from "@/lib/firebase";
 import { upsertUserProfile } from "@/lib/firebase-progress";
+import { checkIsAdmin } from "@/lib/content-admin";
 
 export type AuthModalTab = "login" | "signup";
 
@@ -31,6 +32,8 @@ interface AuthContextValue {
   user: User | null;
   loading: boolean;
   isConfigured: boolean;
+  /** True when the signed-in user has an entry in the Firestore `admins` collection. */
+  isAdmin: boolean;
   authModalOpen: boolean;
   authModalTab: AuthModalTab;
   openAuthModal: (tab?: AuthModalTab) => void;
@@ -46,6 +49,7 @@ const AuthContext = createContext<AuthContextValue>({
   user: null,
   loading: true,
   isConfigured: false,
+  isAdmin: false,
   authModalOpen: false,
   authModalTab: "login",
   openAuthModal: () => {},
@@ -101,6 +105,7 @@ function mapFirebaseAuthError(error: unknown): string {
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState<boolean>(isFirebaseConfigured);
+  const [isAdmin, setIsAdmin] = useState(false);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [authModalTab, setAuthModalTab] = useState<AuthModalTab>("login");
   const [profileRevision, setProfileRevision] = useState(0);
@@ -122,6 +127,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       setLoading(false);
       if (nextUser) {
         void upsertUserProfile(nextUser).catch(() => undefined);
+        void checkIsAdmin(nextUser.uid).then(setIsAdmin);
+      } else {
+        setIsAdmin(false);
       }
     });
 
@@ -216,6 +224,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       user,
       loading,
       isConfigured: isFirebaseConfigured,
+      isAdmin,
       authModalOpen,
       authModalTab,
       openAuthModal,
@@ -231,6 +240,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     [
       user,
       loading,
+      isAdmin,
       authModalOpen,
       authModalTab,
       profileRevision,

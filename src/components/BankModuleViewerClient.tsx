@@ -13,7 +13,7 @@ import {
   Printer,
   Zap,
 } from "lucide-react";
-import { AppShell, useAppShell } from "./AppShell";
+import { useAppShell } from "./AppShell";
 import { useProgress } from "./ProgressProvider";
 import { LectureNotesRenderer, NotesTableOfContents } from "./LectureNotesRenderer";
 import {
@@ -595,12 +595,12 @@ export function BankModuleViewerClient({
   initialProgress: ProgressData;
 }) {
   return (
-    <AppShell initialSettings={initialProgress.settings}>
+    <>
       <BankModuleViewerContent
         module={module}
         allModules={allModules}
         initialProgress={initialProgress}
       />
-    </AppShell>
+    </>
   );
 }

@@ -1,6 +1,65 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+
+    // Admins are listed in /admins/{uid}. Documents there can only be created from the
+    // Firebase Console (or Admin SDK); clients may only check whether *they* are an admin.
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isAdmin() {
+      return isSignedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    match /admins/{uid} {
+      allow get: if isSignedIn() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    // Study content: public read, admin-only write.
+    match /weeks/{weekId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /bankModules/{slug} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /content/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Exam-wise question bank (exams, their papers, and each paper's questions).
+    match /exams/{examId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /examSets/{setId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /examSetQuestions/{setId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Question reports: any signed-in user can file one (as themselves, status "open");
+    // only admins can list, update or delete. Reporters can read back their own.
+    match /questionReports/{reportId} {
+      allow create: if isSignedIn()
+        && request.resource.data.reporterUid == request.auth.uid
+        && request.resource.data.status == 'open'
+        && request.resource.data.keys().hasOnly([
+          'questionId', 'week', 'moduleSlug', 'questionText', 'reason', 'note',
+          'reporterUid', 'reporterName', 'status', 'createdAt'
+        ])
+        && request.resource.data.note is string && request.resource.data.note.size() <= 1000;
+      allow get: if isSignedIn() && resource.data.reporterUid == request.auth.uid;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Per-user progress and profile.
     match /users/{userId} {
       allow read, write: if request.auth != null && request.auth.uid == userId;
 

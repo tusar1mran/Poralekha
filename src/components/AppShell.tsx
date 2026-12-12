@@ -27,6 +27,7 @@ import {
   MoreHorizontal,
   Moon,
   Settings,
+  ShieldCheck,
   SlidersHorizontal,
   Sun,
   Type,
@@ -69,7 +70,7 @@ export function AppShell({
   initialSettings?: UserSettings;
 }) {
   const pathname = usePathname();
-  const { user, loading: authLoading, openAuthModal, logout } = useAuth();
+  const { user, loading: authLoading, isAdmin, openAuthModal, logout } = useAuth();
   const {
     progress,
     syncStatus,
@@ -86,6 +87,7 @@ export function AppShell({
   const [syncingLocal, setSyncingLocal] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
   const [displayOpen, setDisplayOpen] = useState(false);
+  const [sheetOpen, setSheetOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement | null>(null);
   const moreRef = useRef<HTMLDivElement | null>(null);
   const headerRef = useRef<HTMLElement | null>(null);
@@ -101,6 +103,7 @@ export function AppShell({
     setMenuOpen(false);
     setMoreOpen(false);
     setDisplayOpen(false);
+    setSheetOpen(false);
   }, [pathname]);
 
   // One outside-click / Escape handler for the account, "more" and display dropdowns.
@@ -279,6 +282,16 @@ export function AppShell({
       active: pathname.startsWith("/settings"),
     },
   ];
+  if (isAdmin) {
+    navLinks.push({
+      href: "/admin",
+      label: "অ্যাডমিন",
+      title: "অ্যাডমিন ড্যাশবোর্ড",
+      primary: false,
+      icon: ShieldCheck,
+      active: pathname.startsWith("/admin"),
+    });
+  }
   const primaryLinks = navLinks.filter((item) => item.primary);
   const moreLinks = navLinks.filter((item) => !item.primary);
   const moreActive = moreLinks.some((item) => item.active);
@@ -682,45 +695,12 @@ export function AppShell({
             </div>
           </div>
 
-          {/* Mobile navigation bar */}
-          <div
-            className="md:hidden border-t px-0.5 grid grid-cols-6"
-            style={{ borderColor: "var(--border-subtle)" }}
-          >
-            {navLinks.map((item) => {
-              const Icon = item.icon;
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  aria-current={item.active ? "page" : undefined}
-                  className="flex flex-col items-center justify-center gap-0.5 min-h-12 px-1 py-1.5 text-[11px] leading-tight border-b-2 min-w-0"
-                  style={
-                    item.active
-                      ? {
-                          borderColor: "var(--accent)",
-                          color: "var(--accent-text)",
-                          fontWeight: 700,
-                        }
-                      : {
-                          borderColor: "transparent",
-                          color: "var(--text-secondary)",
-                          fontWeight: 500,
-                        }
-                  }
-                >
-                  <Icon className="w-4 h-4 shrink-0" />
-                  <span className="max-w-full truncate">{item.label.split(" ")[0]}</span>
-                </Link>
-              );
-            })}
-          </div>
         </header>
 
         <PwaManager showToast={showToast} />
 
         <main
-          className="flex-1 w-full mx-auto px-4 sm:px-6 py-6 sm:py-8"
+          className="flex-1 w-full mx-auto px-4 sm:px-6 pt-5 sm:py-8 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-8"
           style={{ maxWidth: "var(--shell-max-width, 72rem)" }}
         >
           {user && hasUnsyncedLocalProgress && (
@@ -770,8 +750,119 @@ export function AppShell({
           {children}
         </main>
 
+        {/* Mobile bottom navigation (app-style tab bar) */}
+        <nav
+          aria-label="প্রধান নেভিগেশন"
+          className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t"
+          style={{
+            backgroundColor: "var(--bg-surface)",
+            borderColor: "var(--border-subtle)",
+            paddingBottom: "env(safe-area-inset-bottom)",
+            boxShadow: "0 -4px 16px rgba(0,0,0,0.06)",
+          }}
+        >
+          <div className="grid grid-cols-5 px-1">
+            {primaryLinks.map((item) => {
+              const Icon = item.icon;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={item.active ? "page" : undefined}
+                  className="relative flex flex-col items-center justify-center gap-0.5 h-14 min-w-0 text-[11px] leading-tight active:scale-95 transition-transform"
+                  style={{
+                    color: item.active ? "var(--accent-text)" : "var(--text-muted)",
+                    fontWeight: item.active ? 700 : 500,
+                  }}
+                >
+                  {item.active && (
+                    <span
+                      className="absolute top-0 h-0.5 w-8 rounded-full"
+                      style={{ backgroundColor: "var(--accent)" }}
+                    />
+                  )}
+                  <span
+                    className="flex items-center justify-center w-12 h-6 rounded-full transition-colors"
+                    style={{ backgroundColor: item.active ? "var(--accent-soft)" : "transparent" }}
+                  >
+                    <Icon className="w-5 h-5" strokeWidth={item.active ? 2.4 : 2} />
+                  </span>
+                  <span className="max-w-full truncate px-0.5">{item.label}</span>
+                </Link>
+              );
+            })}
+            <button
+              type="button"
+              onClick={() => setSheetOpen((v) => !v)}
+              aria-expanded={sheetOpen}
+              aria-label="আরও মেনু"
+              className="relative flex flex-col items-center justify-center gap-0.5 h-14 min-w-0 text-[11px] leading-tight cursor-pointer active:scale-95 transition-transform"
+              style={{
+                color: moreActive || sheetOpen ? "var(--accent-text)" : "var(--text-muted)",
+                fontWeight: moreActive || sheetOpen ? 700 : 500,
+              }}
+            >
+              {moreActive && (
+                <span
+                  className="absolute top-0 h-0.5 w-8 rounded-full"
+                  style={{ backgroundColor: "var(--accent)" }}
+                />
+              )}
+              <span
+                className="flex items-center justify-center w-12 h-6 rounded-full transition-colors"
+                style={{
+                  backgroundColor: moreActive || sheetOpen ? "var(--accent-soft)" : "transparent",
+                }}
+              >
+                <MoreHorizontal className="w-5 h-5" />
+              </span>
+              <span>আরও</span>
+            </button>
+          </div>
+        </nav>
+
+        {sheetOpen && (
+          <div className="no-print md:hidden fixed inset-0 z-[39]" onClick={() => setSheetOpen(false)}>
+            <div className="absolute inset-0 bg-black/40" />
+            <div
+              role="dialog"
+              aria-label="আরও"
+              onClick={(e) => e.stopPropagation()}
+              className="absolute inset-x-0 bottom-0 rounded-t-2xl border-t p-4 space-y-1"
+              style={{
+                backgroundColor: "var(--bg-surface)",
+                borderColor: "var(--border-subtle)",
+                paddingBottom: "calc(5rem + env(safe-area-inset-bottom))",
+              }}
+            >
+              <div
+                className="mx-auto mb-2 h-1 w-10 rounded-full"
+                style={{ backgroundColor: "var(--border-strong)" }}
+              />
+              {moreLinks.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm"
+                    style={{
+                      backgroundColor: item.active ? "var(--accent-soft)" : "transparent",
+                      color: item.active ? "var(--accent-text)" : "var(--text-primary)",
+                      fontWeight: item.active ? 700 : 500,
+                    }}
+                  >
+                    <Icon className="w-5 h-5" />
+                    <span>{item.title}</span>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
         {/* Toast stack */}
-        <div className="no-print fixed bottom-4 sm:bottom-5 left-4 right-4 sm:left-auto sm:right-5 z-50 flex flex-col gap-2 sm:max-w-sm sm:w-full pointer-events-none">
+        <div className="no-print fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] md:bottom-5 left-4 right-4 sm:left-auto sm:right-5 z-50 flex flex-col gap-2 sm:max-w-sm sm:w-full pointer-events-none">
           {toasts.map((toast) => (
             <div
               key={toast.id}

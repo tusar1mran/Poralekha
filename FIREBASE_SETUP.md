@@ -74,3 +74,22 @@ Ei rules confirm kore je prottek logged-in user shudhu nijer `users/{uid}` ebong
 - **Guest Mode (Not Logged In):** Progress browser `localStorage` (`poralekha_guest_progress`) ebong local `/api/progress`-e save hoy.
 - **Logged-In Mode:** Login korle Firestore-er `users/{uid}/study/progress` document-er sathe real-time (`onSnapshot`) sync hoy.
 - **Local-to-Cloud Merge:** Guest obosthay kichu progress thakle, login-er por header/banner/settings theke 1-click **"লোকাল প্রগ্রেস ক্লাউডে সিঙ্ক করুন"** button diye local progress cloud account-e merge kora jay.
+
+---
+
+## Content in Firestore, admin role and question reports
+
+All study content now lives in Firestore and is read from there (the local `data/` JSON files are only the seed source):
+
+| Path | Content |
+| --- | --- |
+| `weeks/{n}` | one document per week (lecture notes, MCQs, model test) |
+| `bankModules/{slug}` | one document per bank preparation module |
+| `content/{studyPlan,promptTemplate,topicAnalysis,bankOverview,bankModelTests}` | shared config and bank data |
+| `questionReports/{id}` | problems reported by users |
+| `admins/{uid}` | existence of this document makes that user an admin |
+
+1. Publish [`firestore.rules`](./firestore.rules). Content is publicly readable and only admins can write it. Users can file reports but only admins can read, update or delete them.
+2. Make a user an admin: sign in to the app once, open `/admin` (it shows your UID), then in the Firebase Console create the document `admins/<that UID>` (any field, e.g. `role: "admin"`). Clients cannot write to `admins`.
+3. Seed Firestore: run `npm run dev`, sign in as the admin, open `/admin` -> **ডেটা সিড** and start the seed. It writes the local JSON files to Firestore (development server only).
+4. Admins see edit, delete and add controls, and the `/admin` dashboard (reports queue, question search/edit/delete). Other users see a **রিপোর্ট** button on each question instead.

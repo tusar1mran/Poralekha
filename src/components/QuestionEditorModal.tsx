@@ -3,6 +3,8 @@
 import React, { useEffect, useState } from "react";
 import { Save, X } from "lucide-react";
 import type { MCQQuestion, OptionKey, SubjectKey } from "@/lib/types";
+import { createExamQuestion, createWeekQuestion, updateQuestion } from "@/lib/content-admin";
+import type { Exam, ExamSet } from "@/lib/types";
 
 const EXAM_CATEGORIES = [
   "প্রাথমিক শিক্ষক নিয়োগ",
@@ -32,6 +34,7 @@ export function QuestionEditorModal({
   defaultSubject = "bangla",
   defaultTopic = "",
   target = "section",
+  examContext,
   onClose,
   onSaved,
 }: {
@@ -42,6 +45,8 @@ export function QuestionEditorModal({
   defaultSubject?: SubjectKey;
   defaultTopic?: string;
   target?: "section" | "modelTest";
+  /** When set, a new question is added to this exam paper instead of a week. */
+  examContext?: { exam: Exam; set: ExamSet };
   onClose: () => void;
   onSaved: (saved: MCQQuestion) => void;
 }) {
@@ -138,34 +143,13 @@ export function QuestionEditorModal({
     setError("");
     try {
       if (mode === "edit" && initialQuestion) {
-        const res = await fetch(
-          `/api/weeks/${initialQuestion.week}/questions/${encodeURIComponent(initialQuestion.id)}`,
-          {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-          }
-        );
-        const data = await res.json();
-        if (!res.ok) {
-          throw new Error(data.error || "আপডেট ব্যর্থ হয়েছে।");
-        }
-        onSaved(data.question as MCQQuestion);
+        const saved = await updateQuestion(initialQuestion, payload);
+        onSaved(saved);
       } else {
-        const res = await fetch(`/api/weeks/${weekNum}/questions`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            target,
-            sectionKey: subject,
-            question: payload,
-          }),
-        });
-        const data = await res.json();
-        if (!res.ok) {
-          throw new Error(data.error || "সংরক্ষণ ব্যর্থ হয়েছে।");
-        }
-        onSaved(data.question as MCQQuestion);
+        const saved = examContext
+          ? await createExamQuestion(examContext.exam, examContext.set, payload)
+          : await createWeekQuestion(weekNum, target, subject, payload);
+        onSaved(saved);
       }
       onClose();
     } catch (err) {
@@ -213,7 +197,7 @@ export function QuestionEditorModal({
           )}
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {mode === "create" && (
+            {mode === "create" && !examContext && (
               <div>
                 <label className="block text-xs font-semibold mb-1">সপ্তাহ</label>
                 <input
@@ -241,6 +225,9 @@ export function QuestionEditorModal({
                   borderColor: "var(--border-subtle)",
                 }}
               >
+                {!SUBJECT_OPTIONS.some((s) => s.key === subject) && (
+                  <option value={subject}>{subject}</option>
+                )}
                 {SUBJECT_OPTIONS.map((s) => (
                   <option key={s.key} value={s.key}>
                     {s.label}

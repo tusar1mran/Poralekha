@@ -62,6 +62,8 @@ export interface MCQQuestion {
   subtopic?: string;
   /** Where the question and its exam tag were checked (URL or book name) */
   source?: string;
+  /** Set when the question belongs to an exam-wise paper (collection examSetQuestions). */
+  examSetId?: string;
 }
 
 export interface SubjectSection {
@@ -421,4 +423,58 @@ export interface AggregatedQuestionResponse {
   questions: MCQQuestion[];
   total: number;
   facets: FilterFacets;
+}
+
+export type ReportReason =
+  | "wrong_answer"
+  | "wrong_question"
+  | "wrong_option"
+  | "wrong_explanation"
+  | "duplicate"
+  | "other";
+
+export type ReportStatus = "open" | "resolved" | "dismissed";
+
+export interface QuestionReport {
+  id: string;
+  questionId: string;
+  week: number;
+  moduleSlug: string | null;
+  questionText: string;
+  reason: ReportReason;
+  note: string;
+  reporterUid: string;
+  reporterName: string;
+  status: ReportStatus;
+  adminNote?: string;
+  /** epoch millis; 0 while the server timestamp is pending */
+  createdAt: number;
+}
+
+/** An exam family in the exam-wise question bank, e.g. BCS, Primary, NSI. */
+export interface Exam {
+  id: string;
+  name: string;
+  shortName: string;
+  description: string;
+  order: number;
+  /** Default marks deducted per wrong answer for tests built from this exam. */
+  negativeMark: number;
+}
+
+/**
+ * One paper of an exam: a past paper for a year ("past") or an authored model test ("model").
+ * Its questions live in `examSetQuestions/{id}`; `questionCount` is kept in step by the admin tools.
+ */
+export interface ExamSet {
+  id: string;
+  examId: string;
+  title: string;
+  year: number | null;
+  kind: "past" | "model";
+  durationMinutes: number;
+  totalMarks: number;
+  negativeMark: number;
+  questionCount: number;
+  order: number;
 }

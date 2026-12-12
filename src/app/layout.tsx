@@ -6,6 +6,7 @@ import {
   Noto_Serif_Bengali,
   Tiro_Bangla,
 } from "next/font/google";
+import { AppShell } from "@/components/AppShell";
 import { AuthModal } from "@/components/AuthModal";
 import { AuthProvider } from "@/components/AuthProvider";
 import { ProgressProvider } from "@/components/ProgressProvider";
@@ -109,7 +110,7 @@ export default async function RootLayout({
       <body className="min-h-screen antialiased">
         <AuthProvider>
           <ProgressProvider initialGuestProgress={initialProgress}>
-            {children}
+            <AppShell>{children}</AppShell>
             <AuthModal />
           </ProgressProvider>
         </AuthProvider>

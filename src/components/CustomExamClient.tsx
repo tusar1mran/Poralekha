@@ -2,7 +2,6 @@
 
 import { History, Minus, Play, Plus, RotateCcw, Shuffle, SlidersHorizontal } from "lucide-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { AppShell } from "./AppShell";
 import { useAuth } from "./AuthProvider";
 import { CustomExamResult } from "./CustomExamResult";
 import { CustomExamRunner } from "./CustomExamRunner";
@@ -673,7 +672,7 @@ function CustomExamContent({
 
       {/* Start */}
       <div
-        className="sticky bottom-3 z-30 rounded-lg border p-3 sm:p-4 shadow-lg flex flex-wrap items-center justify-between gap-3"
+        className="sticky bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:bottom-3 z-30 rounded-lg border p-3 sm:p-4 shadow-lg flex flex-wrap items-center justify-between gap-3"
         style={{ backgroundColor: "var(--bg-elevated)", borderColor: "var(--border-strong)" }}
       >
         <div className="text-sm min-w-0">
@@ -731,8 +730,8 @@ export function CustomExamClient(props: {
   bankQuestions: BankMCQQuestion[];
 }) {
   return (
-    <AppShell>
+    <>
       <CustomExamContent {...props} />
-    </AppShell>
+    </>
   );
 }

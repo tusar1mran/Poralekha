@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Cloud, LogOut, Settings } from "lucide-react";
-import { AppShell } from "@/components/AppShell";
 import { AuthForm } from "@/components/AuthModal";
 import { useAuth } from "@/components/AuthProvider";
 import { useProgress } from "@/components/ProgressProvider";
@@ -162,8 +161,8 @@ function LoginContent() {
 
 export default function LoginPage() {
   return (
-    <AppShell>
+    <>
       <LoginContent />
-    </AppShell>
+    </>
   );
 }
