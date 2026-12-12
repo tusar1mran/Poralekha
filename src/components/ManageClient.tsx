@@ -13,6 +13,7 @@ import {
 import { useAppShell } from "./AppShell";
 import { buildLecturePrompt, toBanglaDigits } from "@/lib/format";
 import { saveWeekDocument } from "@/lib/content-admin";
+import { fetchWithSessionCache, getCached, setCached } from "@/lib/session-cache";
 import type {
   ProgressData,
   PromptTemplateData,
@@ -73,14 +74,34 @@ function ManageContent({
     return `${base}\n\n${schemaPart}`;
   }, [weekPlanMeta, promptTemplate, selectedWeek, includeJsonSchema]);
 
-  const loadWeekJson = async (weekNum: number) => {
+  // Seed initialWeek1 (week 3) into session cache so initial mount skips duplicate /api/weeks/3 fetch
+  if (initialWeek1 && getCached<WeekData>(`week:json:${initialWeek1.week}`) === undefined) {
+    setCached(`week:json:${initialWeek1.week}`, initialWeek1);
+  }
+
+  const loadWeekJson = async (weekNum: number, force = false) => {
+    const key = `week:json:${weekNum}`;
+    const cached = !force ? getCached<WeekData>(key) : undefined;
+    if (cached !== undefined) {
+      setError("");
+      setLoadingJson(false);
+      setJsonText(JSON.stringify(cached, null, 2));
+      return;
+    }
     setLoadingJson(true);
     setError("");
     try {
-      const res = await fetch(`/api/weeks/${weekNum}`, { cache: "no-store" });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "লোড ব্যর্থ হয়েছে");
-      setJsonText(JSON.stringify(data.week, null, 2));
+      const week = await fetchWithSessionCache<WeekData>(
+        key,
+        async () => {
+          const res = await fetch(`/api/weeks/${weekNum}`, { cache: "no-store" });
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.error || "লোড ব্যর্থ হয়েছে");
+          return data.week as WeekData;
+        },
+        { force }
+      );
+      setJsonText(JSON.stringify(week, null, 2));
     } catch (err) {
       setError(err instanceof Error ? err.message : "লোড করা যায়নি");
     } finally {

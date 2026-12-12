@@ -6,8 +6,10 @@ import React, {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from "react";
+import { useRouter } from "next/navigation";
 import {
   createUserWithEmailAndPassword,
   onAuthStateChanged,
@@ -25,6 +27,7 @@ import {
 } from "@/lib/firebase";
 import { upsertUserProfile } from "@/lib/firebase-progress";
 import { checkIsAdmin } from "@/lib/content-admin";
+import { clearSessionCache } from "@/lib/session-cache";
 
 export type AuthModalTab = "login" | "signup";
 
@@ -103,12 +106,14 @@ function mapFirebaseAuthError(error: unknown): string {
 }
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
+  const router = useRouter();
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState<boolean>(isFirebaseConfigured);
   const [isAdmin, setIsAdmin] = useState(false);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [authModalTab, setAuthModalTab] = useState<AuthModalTab>("login");
   const [profileRevision, setProfileRevision] = useState(0);
+  const prevUidRef = useRef<string | null | undefined>(undefined);
 
   useEffect(() => {
     if (!isFirebaseConfigured) {
@@ -123,6 +128,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
 
     const unsubscribe = onAuthStateChanged(auth, (nextUser) => {
+      const nextUid = nextUser?.uid ?? null;
+      if (prevUidRef.current !== undefined && prevUidRef.current !== nextUid) {
+        clearSessionCache();
+        router.refresh();
+      }
+      prevUidRef.current = nextUid;
       setUser(nextUser);
       setLoading(false);
       if (nextUser) {
@@ -134,7 +145,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     });
 
     return () => unsubscribe();
-  }, []);
+  }, [router]);
 
   const openAuthModal = useCallback((tab: AuthModalTab = "login") => {
     setAuthModalTab(tab);
@@ -214,10 +225,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     if (!auth) return;
     try {
       await signOut(auth);
+      clearSessionCache();
+      router.refresh();
     } catch (error) {
       throw new Error(mapFirebaseAuthError(error));
     }
-  }, []);
+  }, [router]);
 
   const value = useMemo<AuthContextValue>(
     () => ({

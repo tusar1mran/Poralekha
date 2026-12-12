@@ -12,7 +12,15 @@ import { QuestionCard } from "./QuestionCard";
 import { QuestionEditorModal } from "./QuestionEditorModal";
 import { Skeleton } from "./PageSkeleton";
 import { deleteQuestion } from "@/lib/content-admin";
-import { fetchExam, fetchExamSet, fetchSetQuestions } from "@/lib/exam-client";
+import {
+  fetchExam,
+  fetchExamSet,
+  fetchSetQuestions,
+  getCachedExam,
+  getCachedExamSet,
+  getCachedSetQuestions,
+  setCachedSetQuestions,
+} from "@/lib/exam-client";
 import { toBanglaDigits } from "@/lib/format";
 import type { BankMCQQuestion, BankModelTest, Exam, ExamSet, MCQQuestion } from "@/lib/types";
 
@@ -25,10 +33,18 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
   const { showToast } = useAppShell();
   const { progress, dispatchProgress } = useProgress();
 
-  const [exam, setExam] = useState<Exam | null>(null);
-  const [set, setSet] = useState<ExamSet | null>(null);
-  const [questions, setQuestions] = useState<MCQQuestion[]>([]);
-  const [state, setState] = useState<"loading" | "ready" | "missing" | "error">("loading");
+  const [exam, setExam] = useState<Exam | null>(() => getCachedExam(examId) ?? null);
+  const [set, setSet] = useState<ExamSet | null>(() => getCachedExamSet(setId) ?? null);
+  const [questions, setQuestions] = useState<MCQQuestion[]>(() => getCachedSetQuestions(setId) ?? []);
+  const [state, setState] = useState<"loading" | "ready" | "missing" | "error">(() => {
+    const ce = getCachedExam(examId);
+    const cs = getCachedExamSet(setId);
+    const cq = getCachedSetQuestions(setId);
+    if (ce !== undefined && cs !== undefined && cq !== undefined) {
+      return ce && cs ? "ready" : "missing";
+    }
+    return "loading";
+  });
   const [tab, setTab] = useState<Tab>("read");
   const [visible, setVisible] = useState(30);
 
@@ -37,25 +53,47 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
   const [editing, setEditing] = useState<MCQQuestion | null>(null);
   const [importOpen, setImportOpen] = useState(false);
 
-  const load = useCallback(async () => {
-    try {
-      const [e, s, q] = await Promise.all([fetchExam(examId), fetchExamSet(setId), fetchSetQuestions(setId)]);
-      if (!e || !s) {
+  const load = useCallback(
+    async (force = false) => {
+      try {
+        const [e, s, q] = await Promise.all([
+          fetchExam(examId, force),
+          fetchExamSet(setId, force),
+          fetchSetQuestions(setId, force),
+        ]);
+        if (!e || !s) {
+          setState("missing");
+          return;
+        }
+        setExam(e);
+        setSet(s);
+        setQuestions(q);
+        setState("ready");
+      } catch {
+        setState("error");
+      }
+    },
+    [examId, setId]
+  );
+
+  useEffect(() => {
+    const ce = getCachedExam(examId);
+    const cs = getCachedExamSet(setId);
+    const cq = getCachedSetQuestions(setId);
+    if (ce !== undefined && cs !== undefined && cq !== undefined) {
+      if (!ce || !cs) {
         setState("missing");
         return;
       }
-      setExam(e);
-      setSet(s);
-      setQuestions(q);
+      setExam(ce);
+      setSet(cs);
+      setQuestions(cq);
       setState("ready");
-    } catch {
-      setState("error");
+      return;
     }
-  }, [examId, setId]);
-
-  useEffect(() => {
+    setState("loading");
     void load();
-  }, [load]);
+  }, [examId, setId, load]);
 
   const modelTest = useMemo<BankModelTest | null>(() => {
     if (!set || !exam) return null;
@@ -78,7 +116,11 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
     if (!window.confirm("এই প্রশ্নটি স্থায়ীভাবে মুছে ফেলবেন?")) return;
     try {
       await deleteQuestion(q);
-      setQuestions((prev) => prev.filter((x) => x.id !== q.id));
+      setQuestions((prev) => {
+        const next = prev.filter((x) => x.id !== q.id);
+        setCachedSetQuestions(setId, next);
+        return next;
+      });
       showToast("প্রশ্ন মুছে ফেলা হয়েছে।");
     } catch {
       showToast("প্রশ্ন মুছে ফেলা যায়নি।");
@@ -236,10 +278,18 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
         onClose={() => setEditorOpen(false)}
         onSaved={(saved) => {
           if (editorMode === "edit") {
-            setQuestions((prev) => prev.map((q) => (q.id === saved.id ? saved : q)));
+            setQuestions((prev) => {
+              const next = prev.map((q) => (q.id === saved.id ? saved : q));
+              setCachedSetQuestions(setId, next);
+              return next;
+            });
             showToast("প্রশ্ন আপডেট হয়েছে।");
           } else {
-            setQuestions((prev) => [...prev, saved]);
+            setQuestions((prev) => {
+              const next = [...prev, saved];
+              setCachedSetQuestions(setId, next);
+              return next;
+            });
             showToast("নতুন প্রশ্ন যোগ হয়েছে।");
           }
         }}
@@ -250,7 +300,7 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
           exams={[exam]}
           target={{ exam, set }}
           onClose={() => setImportOpen(false)}
-          onDone={() => void load()}
+          onDone={() => void load(true)}
         />
       )}
     </div>

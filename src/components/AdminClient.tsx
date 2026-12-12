@@ -20,6 +20,8 @@ import {
   deleteQuestion,
   deleteReport,
   fetchAllQuestions,
+  getCachedAllQuestions,
+  getCachedQuestionReports,
   listQuestionReports,
   setReportStatus,
   type EditableQuestion,
@@ -148,17 +150,19 @@ function useQuestionEditor(onChanged: () => void) {
 
 function ReportsPanel() {
   const { showToast } = useAppShell();
-  const [reports, setReports] = useState<QuestionReport[]>([]);
-  const [questions, setQuestions] = useState<EditableQuestion[]>([]);
+  const [reports, setReports] = useState<QuestionReport[]>(() => getCachedQuestionReports() ?? []);
+  const [questions, setQuestions] = useState<EditableQuestion[]>(() => getCachedAllQuestions() ?? []);
   const [filter, setFilter] = useState<ReportStatus | "all">("open");
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState<boolean>(
+    () => getCachedQuestionReports() === undefined || getCachedAllQuestions() === undefined
+  );
   const [error, setError] = useState("");
 
-  const load = useCallback(async () => {
+  const load = useCallback(async (force = false) => {
     setLoading(true);
     setError("");
     try {
-      const [r, q] = await Promise.all([listQuestionReports(), fetchAllQuestions()]);
+      const [r, q] = await Promise.all([listQuestionReports(undefined, force), fetchAllQuestions(force)]);
       setReports(r);
       setQuestions(q);
     } catch (e) {
@@ -169,10 +173,18 @@ function ReportsPanel() {
   }, []);
 
   useEffect(() => {
+    const cr = getCachedQuestionReports();
+    const cq = getCachedAllQuestions();
+    if (cr !== undefined && cq !== undefined) {
+      setReports(cr);
+      setQuestions(cq);
+      setLoading(false);
+      return;
+    }
     void load();
   }, [load]);
 
-  const { setEditing, modal } = useQuestionEditor(() => void load());
+  const { setEditing, modal } = useQuestionEditor(() => void load(true));
 
   const byId = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]);
   const visible = reports.filter((r) => filter === "all" || r.status === filter);
@@ -181,7 +193,7 @@ function ReportsPanel() {
     try {
       await fn();
       showToast(msg);
-      await load();
+      await load(true);
     } catch {
       showToast("কাজটি সম্পন্ন করা যায়নি।");
     }
@@ -302,18 +314,18 @@ const btn =
 
 function QuestionsPanel() {
   const { showToast } = useAppShell();
-  const [all, setAll] = useState<EditableQuestion[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [all, setAll] = useState<EditableQuestion[]>(() => getCachedAllQuestions() ?? []);
+  const [loading, setLoading] = useState<boolean>(() => getCachedAllQuestions() === undefined);
   const [error, setError] = useState("");
   const [search, setSearch] = useState("");
   const [scope, setScope] = useState("all");
   const [shown, setShown] = useState(PAGE_SIZE);
 
-  const load = useCallback(async () => {
+  const load = useCallback(async (force = false) => {
     setLoading(true);
     setError("");
     try {
-      setAll(await fetchAllQuestions());
+      setAll(await fetchAllQuestions(force));
     } catch (e) {
       setError(e instanceof Error ? e.message : "লোড করা যায়নি।");
     } finally {
@@ -321,10 +333,16 @@ function QuestionsPanel() {
     }
   }, []);
   useEffect(() => {
+    const cq = getCachedAllQuestions();
+    if (cq !== undefined) {
+      setAll(cq);
+      setLoading(false);
+      return;
+    }
     void load();
   }, [load]);
 
-  const { setEditing, modal } = useQuestionEditor(() => void load());
+  const { setEditing, modal } = useQuestionEditor(() => void load(true));
 
   const scopes = useMemo(() => {
     const weeks = Array.from(new Set(all.filter((q) => q.week > 0).map((q) => q.week))).sort(
@@ -352,7 +370,7 @@ function QuestionsPanel() {
     try {
       await deleteQuestion(q);
       showToast("প্রশ্ন মুছে ফেলা হয়েছে।");
-      await load();
+      await load(true);
     } catch {
       showToast("প্রশ্ন মুছে ফেলা যায়নি।");
     }

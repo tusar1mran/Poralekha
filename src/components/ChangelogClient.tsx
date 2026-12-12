@@ -20,7 +20,9 @@ import {
   addChangelogEntries,
   deleteChangelogEntry,
   fetchChangelog,
+  getCachedChangelog,
   saveChangelogEntry,
+  setCachedChangelog,
   sortChangelog,
 } from "@/lib/content-admin";
 import { INITIAL_CHANGELOG } from "@/lib/changelog-seed";
@@ -74,15 +76,15 @@ const emptyDraft = (): Draft => ({ id: null, date: today(), type: "feature", tit
 export function ChangelogClient() {
   const { isAdmin } = useAuth();
   const { showToast } = useAppShell();
-  const [entries, setEntries] = useState<ChangelogEntry[] | null>(null);
+  const [entries, setEntries] = useState<ChangelogEntry[] | null>(() => getCachedChangelog() ?? null);
   const [error, setError] = useState("");
   const [filter, setFilter] = useState<ChangelogType | "all">("all");
   const [draft, setDraft] = useState<Draft | null>(null);
   const [saving, setSaving] = useState(false);
 
-  const load = useCallback(async () => {
+  const load = useCallback(async (force = false) => {
     try {
-      setEntries(await fetchChangelog());
+      setEntries(await fetchChangelog(force));
       setError("");
     } catch {
       setError("আপডেটের তালিকা লোড করা যায়নি।");
@@ -91,6 +93,11 @@ export function ChangelogClient() {
   }, []);
 
   useEffect(() => {
+    const cached = getCachedChangelog();
+    if (cached !== undefined) {
+      setEntries(cached);
+      return;
+    }
     void load();
   }, [load]);
 
@@ -131,7 +138,7 @@ export function ChangelogClient() {
       });
       showToast("আপডেট সেভ হয়েছে।");
       setDraft(null);
-      await load();
+      await load(true);
     } catch {
       showToast("সেভ করা যায়নি।");
     } finally {
@@ -144,7 +151,7 @@ export function ChangelogClient() {
     try {
       await deleteChangelogEntry(entry.id);
       showToast("আপডেট মুছে ফেলা হয়েছে।");
-      await load();
+      await load(true);
     } catch {
       showToast("মুছে ফেলা যায়নি।");
     }
@@ -155,7 +162,9 @@ export function ChangelogClient() {
       await addChangelogEntries(INITIAL_CHANGELOG);
       showToast("শুরুর আপডেটগুলো যোগ হয়েছে।");
       // Show them straight away: a cached "document not found" can otherwise hide the new doc.
-      setEntries(sortChangelog(INITIAL_CHANGELOG));
+      const seeded = sortChangelog(INITIAL_CHANGELOG);
+      setCachedChangelog(seeded);
+      setEntries(seeded);
     } catch {
       showToast("যোগ করা যায়নি।");
     }

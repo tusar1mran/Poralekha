@@ -7,7 +7,12 @@ import { useAuth } from "./AuthProvider";
 import { ExamImportModal } from "./ExamImportModal";
 import { Skeleton } from "./PageSkeleton";
 import { ViewToggle, useViewMode } from "./ViewToggle";
-import { fetchExamSets, fetchExams } from "@/lib/exam-client";
+import {
+  fetchExamSets,
+  fetchExams,
+  getCachedExamSets,
+  getCachedExams,
+} from "@/lib/exam-client";
 import { toBanglaDigits } from "@/lib/format";
 import type { Exam, ExamSet } from "@/lib/types";
 
@@ -16,15 +21,15 @@ const card = { backgroundColor: "var(--bg-surface)", borderColor: "var(--border-
 /** "Pick an exam" cards shown at the top of the question bank. */
 export function ExamHubStrip() {
   const { isAdmin } = useAuth();
-  const [exams, setExams] = useState<Exam[] | null>(null);
-  const [sets, setSets] = useState<ExamSet[]>([]);
+  const [exams, setExams] = useState<Exam[] | null>(() => getCachedExams() ?? null);
+  const [sets, setSets] = useState<ExamSet[]>(() => getCachedExamSets() ?? []);
   const [error, setError] = useState("");
   const [importOpen, setImportOpen] = useState(false);
   const [view, setView] = useViewMode();
 
-  const load = useCallback(async () => {
+  const load = useCallback(async (force = false) => {
     try {
-      const [e, s] = await Promise.all([fetchExams(), fetchExamSets()]);
+      const [e, s] = await Promise.all([fetchExams(force), fetchExamSets(force)]);
       setExams(e);
       setSets(s);
     } catch {
@@ -34,6 +39,13 @@ export function ExamHubStrip() {
   }, []);
 
   useEffect(() => {
+    const cachedExams = getCachedExams();
+    const cachedSets = getCachedExamSets();
+    if (cachedExams !== undefined && cachedSets !== undefined) {
+      setExams(cachedExams);
+      setSets(cachedSets);
+      return;
+    }
     void load();
   }, [load]);
 
@@ -126,7 +138,7 @@ export function ExamHubStrip() {
         <ExamImportModal
           exams={exams ?? []}
           onClose={() => setImportOpen(false)}
-          onDone={() => void load()}
+          onDone={() => void load(true)}
         />
       )}
     </section>

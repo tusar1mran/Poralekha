@@ -21,7 +21,13 @@ import { ExamImportModal } from "./ExamImportModal";
 import { Skeleton } from "./PageSkeleton";
 import { ViewToggle, useViewMode } from "./ViewToggle";
 import { deleteExamSet, saveExamSet, slugify } from "@/lib/content-admin";
-import { buildRandomPool, fetchExam, fetchExamSets } from "@/lib/exam-client";
+import {
+  buildRandomPool,
+  fetchExam,
+  fetchExamSets,
+  getCachedExam,
+  getCachedExamSets,
+} from "@/lib/exam-client";
 import { toBanglaDigits } from "@/lib/format";
 import type { BankMCQQuestion, BankModelTest, Exam, ExamSet } from "@/lib/types";
 
@@ -34,30 +40,56 @@ export function ExamPageClient({ examId }: { examId: string }) {
   const { showToast } = useAppShell();
   const { progress, dispatchProgress } = useProgress();
 
-  const [exam, setExam] = useState<Exam | null>(null);
-  const [sets, setSets] = useState<ExamSet[]>([]);
-  const [state, setState] = useState<"loading" | "ready" | "missing" | "error">("loading");
+  const [exam, setExam] = useState<Exam | null>(() => getCachedExam(examId) ?? null);
+  const [sets, setSets] = useState<ExamSet[]>(() => {
+    const all = getCachedExamSets();
+    return all ? all.filter((s) => s.examId === examId) : [];
+  });
+  const [state, setState] = useState<"loading" | "ready" | "missing" | "error">(() => {
+    const ce = getCachedExam(examId);
+    const cs = getCachedExamSets();
+    if (ce !== undefined && cs !== undefined) {
+      return ce ? "ready" : "missing";
+    }
+    return "loading";
+  });
   const [importOpen, setImportOpen] = useState(false);
   const [view, setView] = useViewMode();
 
-  const load = useCallback(async () => {
-    try {
-      const [e, all] = await Promise.all([fetchExam(examId), fetchExamSets()]);
-      if (!e) {
+  const load = useCallback(
+    async (force = false) => {
+      try {
+        const [e, all] = await Promise.all([fetchExam(examId, force), fetchExamSets(force)]);
+        if (!e) {
+          setState("missing");
+          return;
+        }
+        setExam(e);
+        setSets(all.filter((s) => s.examId === examId));
+        setState("ready");
+      } catch {
+        setState("error");
+      }
+    },
+    [examId]
+  );
+
+  useEffect(() => {
+    const ce = getCachedExam(examId);
+    const cs = getCachedExamSets();
+    if (ce !== undefined && cs !== undefined) {
+      if (!ce) {
         setState("missing");
         return;
       }
-      setExam(e);
-      setSets(all.filter((s) => s.examId === examId));
+      setExam(ce);
+      setSets(cs.filter((s) => s.examId === examId));
       setState("ready");
-    } catch {
-      setState("error");
+      return;
     }
-  }, [examId]);
-
-  useEffect(() => {
+    setState("loading");
     void load();
-  }, [load]);
+  }, [examId, load]);
 
   // Random model test builder
   const [picked, setPicked] = useState<Set<string> | null>(null);
@@ -129,7 +161,7 @@ export function ExamPageClient({ examId }: { examId: string }) {
       showToast("সেট তৈরি হয়েছে। এবার প্রশ্ন যোগ করুন।");
       setForm({ title: "", year: "", kind: "past", duration: "60" });
       setFormOpen(false);
-      await load();
+      await load(true);
     } catch {
       showToast("সেট তৈরি করা যায়নি।");
     }
@@ -140,7 +172,7 @@ export function ExamPageClient({ examId }: { examId: string }) {
     try {
       await deleteExamSet(s.id);
       showToast("সেট মুছে ফেলা হয়েছে।");
-      await load();
+      await load(true);
     } catch {
       showToast("সেট মুছে ফেলা যায়নি।");
     }
@@ -448,7 +480,7 @@ export function ExamPageClient({ examId }: { examId: string }) {
       )}
 
       {importOpen && (
-        <ExamImportModal exams={[exam]} onClose={() => setImportOpen(false)} onDone={() => void load()} />
+        <ExamImportModal exams={[exam]} onClose={() => setImportOpen(false)} onDone={() => void load(true)} />
       )}
     </div>
   );

@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    staleTimes: {
+      dynamic: 86400,
+      static: 86400,
+    },
+  },
   async headers() {
     return [
       {

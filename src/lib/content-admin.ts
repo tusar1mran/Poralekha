@@ -24,6 +24,13 @@ import {
   decodeFromFirestore,
   encodeForFirestore,
 } from "./firestore-codec";
+import { invalidateExamCache } from "./exam-client";
+import {
+  fetchWithSessionCache,
+  getCached,
+  invalidateCache,
+  setCached,
+} from "./session-cache";
 import type {
   ChangelogEntry,
   Exam,
@@ -49,15 +56,37 @@ function requireDb(): Firestore {
 // Admin check
 // ---------------------------------------------------------------------------
 
+const ADMIN_REPORTS_KEY = "admin:reports";
+const ADMIN_ALL_QUESTIONS_KEY = "admin:allQuestions";
+const CHANGELOG_KEY = "changelog:entries";
+
+export function getCachedQuestionReports(): QuestionReport[] | undefined {
+  return getCached<QuestionReport[]>(ADMIN_REPORTS_KEY);
+}
+
+export function getCachedAllQuestions(): EditableQuestion[] | undefined {
+  return getCached<EditableQuestion[]>(ADMIN_ALL_QUESTIONS_KEY);
+}
+
+export function getCachedChangelog(): ChangelogEntry[] | undefined {
+  return getCached<ChangelogEntry[]>(CHANGELOG_KEY);
+}
+
+export function setCachedChangelog(entries: ChangelogEntry[]): void {
+  setCached(CHANGELOG_KEY, entries);
+}
+
 export async function checkIsAdmin(uid: string): Promise<boolean> {
   const db = getFirebaseDb();
   if (!db) return false;
-  try {
-    const snap = await getDoc(doc(db, COLLECTIONS.admins, uid));
-    return snap.exists();
-  } catch {
-    return false;
-  }
+  return fetchWithSessionCache(`admin:check:${uid}`, async () => {
+    try {
+      const snap = await getDoc(doc(db, COLLECTIONS.admins, uid));
+      return snap.exists();
+    } catch {
+      return false;
+    }
+  });
 }
 
 // ---------------------------------------------------------------------------
@@ -165,6 +194,8 @@ export async function updateQuestion(
   }
 
   if (!result) throw new Error("প্রশ্নটি পাওয়া যায়নি।");
+  invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
+  if (question.examSetId) invalidateExamCache({ setId: question.examSetId });
   return result;
 }
 
@@ -225,6 +256,8 @@ export async function deleteQuestion(question: EditableQuestion): Promise<void> 
   }
 
   if (!removed) throw new Error("প্রশ্নটি পাওয়া যায়নি।");
+  invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
+  if (question.examSetId) invalidateExamCache({ setId: question.examSetId });
 }
 
 export async function createWeekQuestion(
@@ -255,6 +288,7 @@ export async function createWeekQuestion(
     return true;
   });
   if (!ok) throw new Error(`সপ্তাহ ${weekNumber} খুঁজে পাওয়া যায়নি।`);
+  invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
   return created;
 }
 
@@ -262,6 +296,8 @@ export async function saveWeekDocument(weekNumber: number, data: WeekData): Prom
   const db = requireDb();
   const normalized: WeekData = { ...data, week: weekNumber };
   await setDoc(weekRef(db, weekNumber), encodeForFirestore(normalized) as Record<string, unknown>);
+  invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
+  setCached(`week:json:${weekNumber}`, normalized);
   return normalized;
 }
 
@@ -290,24 +326,35 @@ export async function submitQuestionReport(input: {
     status: "open",
     createdAt: serverTimestamp(),
   });
+  invalidateCache(ADMIN_REPORTS_KEY);
 }
 
-export async function listQuestionReports(status?: ReportStatus): Promise<QuestionReport[]> {
-  const db = requireDb();
-  const base = collection(db, COLLECTIONS.reports);
-  const q = status
-    ? query(base, where("status", "==", status))
-    : query(base, orderBy("createdAt", "desc"));
-  const snap = await getDocs(q);
-  const rows = snap.docs.map((d) => {
-    const data = d.data();
-    return {
-      ...data,
-      id: d.id,
-      createdAt: data.createdAt?.toMillis?.() ?? 0,
-    } as QuestionReport;
-  });
-  return rows.sort((a, b) => b.createdAt - a.createdAt);
+export async function listQuestionReports(
+  status?: ReportStatus,
+  force = false
+): Promise<QuestionReport[]> {
+  const key = status ? `${ADMIN_REPORTS_KEY}:${status}` : ADMIN_REPORTS_KEY;
+  return fetchWithSessionCache(
+    key,
+    async () => {
+      const db = requireDb();
+      const base = collection(db, COLLECTIONS.reports);
+      const q = status
+        ? query(base, where("status", "==", status))
+        : query(base, orderBy("createdAt", "desc"));
+      const snap = await getDocs(q);
+      const rows = snap.docs.map((d) => {
+        const data = d.data();
+        return {
+          ...data,
+          id: d.id,
+          createdAt: data.createdAt?.toMillis?.() ?? 0,
+        } as QuestionReport;
+      });
+      return rows.sort((a, b) => b.createdAt - a.createdAt);
+    },
+    { force }
+  );
 }
 
 export async function setReportStatus(
@@ -321,45 +368,53 @@ export async function setReportStatus(
     adminNote: adminNote ?? "",
     resolvedAt: status === "open" ? null : serverTimestamp(),
   });
+  invalidateCache(ADMIN_REPORTS_KEY);
 }
 
 export async function deleteReport(reportId: string): Promise<void> {
   const db = requireDb();
   await deleteDoc(doc(db, COLLECTIONS.reports, reportId));
+  invalidateCache(ADMIN_REPORTS_KEY);
 }
 
 // ---------------------------------------------------------------------------
 // Question lookup for the dashboard (all weekly + bank questions)
 // ---------------------------------------------------------------------------
 
-export async function fetchAllQuestions(): Promise<EditableQuestion[]> {
-  const db = requireDb();
-  const out: EditableQuestion[] = [];
-  const weeks = await getDocs(collection(db, COLLECTIONS.weeks));
-  for (const d of weeks.docs) {
-    const w = decodeFromFirestore<WeekData>(d.data());
-    for (const s of w.sections) {
-      for (const q of s.mcqs ?? []) out.push({ ...q, week: w.week, isModelTest: false });
-    }
-    for (const q of w.modelTest?.questions ?? []) out.push({ ...q, week: w.week, isModelTest: true });
-  }
-  const modules = await getDocs(collection(db, COLLECTIONS.bankModules));
-  for (const d of modules.docs) {
-    const m = decodeFromFirestore<BankModule>(d.data());
-    for (const q of m.mcqs ?? []) {
-      out.push({ ...(q as unknown as EditableQuestion), week: 0, moduleSlug: q.moduleSlug ?? m.slug });
-    }
-  }
-  const mt = await getDoc(modelTestsRef(db));
-  if (mt.exists()) {
-    const data = decodeFromFirestore<{ modelTests: BankModelTest[] }>(mt.data());
-    for (const t of data.modelTests ?? []) {
-      for (const q of t.questions ?? []) {
-        out.push({ ...(q as unknown as EditableQuestion), week: 0, isModelTest: true });
+export async function fetchAllQuestions(force = false): Promise<EditableQuestion[]> {
+  return fetchWithSessionCache(
+    ADMIN_ALL_QUESTIONS_KEY,
+    async () => {
+      const db = requireDb();
+      const out: EditableQuestion[] = [];
+      const weeks = await getDocs(collection(db, COLLECTIONS.weeks));
+      for (const d of weeks.docs) {
+        const w = decodeFromFirestore<WeekData>(d.data());
+        for (const s of w.sections) {
+          for (const q of s.mcqs ?? []) out.push({ ...q, week: w.week, isModelTest: false });
+        }
+        for (const q of w.modelTest?.questions ?? []) out.push({ ...q, week: w.week, isModelTest: true });
       }
-    }
-  }
-  return out;
+      const modules = await getDocs(collection(db, COLLECTIONS.bankModules));
+      for (const d of modules.docs) {
+        const m = decodeFromFirestore<BankModule>(d.data());
+        for (const q of m.mcqs ?? []) {
+          out.push({ ...(q as unknown as EditableQuestion), week: 0, moduleSlug: q.moduleSlug ?? m.slug });
+        }
+      }
+      const mt = await getDoc(modelTestsRef(db));
+      if (mt.exists()) {
+        const data = decodeFromFirestore<{ modelTests: BankModelTest[] }>(mt.data());
+        for (const t of data.modelTests ?? []) {
+          for (const q of t.questions ?? []) {
+            out.push({ ...(q as unknown as EditableQuestion), week: 0, isModelTest: true });
+          }
+        }
+      }
+      return out;
+    },
+    { force }
+  );
 }
 
 // ---------------------------------------------------------------------------
@@ -390,6 +445,7 @@ async function syncQuestionCount(db: Firestore, setId: string, count: number) {
 export async function saveExam(exam: Exam): Promise<void> {
   const db = requireDb();
   await setDoc(doc(db, COLLECTIONS.exams, exam.id), encodeForFirestore(exam) as Record<string, unknown>);
+  invalidateExamCache({ examId: exam.id });
 }
 
 export async function saveExamSet(set: ExamSet): Promise<void> {
@@ -400,12 +456,14 @@ export async function saveExamSet(set: ExamSet): Promise<void> {
   if (!existing.exists()) {
     await setDoc(examSetQuestionsRef(db, set.id), { questions: [] });
   }
+  invalidateExamCache({ examId: set.examId, setId: set.id });
 }
 
 export async function deleteExamSet(setId: string): Promise<void> {
   const db = requireDb();
   await deleteDoc(examSetQuestionsRef(db, setId));
   await deleteDoc(examSetRef(db, setId));
+  invalidateExamCache({ setId, all: true });
 }
 
 const OPTION_KEYS_ALL = ["ক", "খ", "গ", "ঘ"] as const;
@@ -507,6 +565,7 @@ export async function addQuestionsToSet(
     tx.set(ref, encodeForFirestore({ questions: current }) as Record<string, unknown>);
   });
   await syncQuestionCount(db, set.id, total);
+  invalidateExamCache({ examId: exam.id, setId: set.id });
   return { added, skipped, errors, created };
 }
 
@@ -609,6 +668,7 @@ export async function importExamBundle(
       }
     })
   );
+  invalidateExamCache({ all: true });
   return { examId, sets: bundle.sets?.length ?? 0, added, skipped, errors };
 }
 
@@ -624,11 +684,17 @@ export function sortChangelog(entries: ChangelogEntry[]): ChangelogEntry[] {
   return [...entries].sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
 }
 
-export async function fetchChangelog(): Promise<ChangelogEntry[]> {
-  const snap = await getDoc(changelogRef(requireDb()));
-  if (!snap.exists()) return [];
-  const data = decodeFromFirestore<{ entries?: ChangelogEntry[] }>(snap.data());
-  return sortChangelog(data.entries ?? []);
+export async function fetchChangelog(force = false): Promise<ChangelogEntry[]> {
+  return fetchWithSessionCache(
+    CHANGELOG_KEY,
+    async () => {
+      const snap = await getDoc(changelogRef(requireDb()));
+      if (!snap.exists()) return [];
+      const data = decodeFromFirestore<{ entries?: ChangelogEntry[] }>(snap.data());
+      return sortChangelog(data.entries ?? []);
+    },
+    { force }
+  );
 }
 
 async function mutateChangelog(edit: (entries: ChangelogEntry[]) => ChangelogEntry[]) {
@@ -641,6 +707,7 @@ async function mutateChangelog(edit: (entries: ChangelogEntry[]) => ChangelogEnt
       : [];
     tx.set(ref, encodeForFirestore({ entries: edit(current) }) as Record<string, unknown>);
   });
+  invalidateCache(CHANGELOG_KEY);
 }
 
 export async function saveChangelogEntry(entry: ChangelogEntry): Promise<void> {
