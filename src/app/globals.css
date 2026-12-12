@@ -40,6 +40,15 @@ html[data-font-size="xl"] {
   }
 }
 
+/* Font family names provided by the @fontsource packages imported in layout.tsx */
+:root {
+  --font-noto-serif: "Noto Serif Bengali Variable";
+  --font-noto-sans: "Noto Sans Bengali Variable";
+  --font-anek-bangla: "Anek Bangla Variable";
+  --font-tiro-bangla: "Tiro Bangla";
+  --font-inter: "Inter Variable";
+}
+
 /* Selectable Bangla Font Families */
 :root,
 html[data-font="noto-serif"] {

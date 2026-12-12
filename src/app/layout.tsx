@@ -1,11 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Anek_Bangla,
-  Inter,
-  Noto_Sans_Bengali,
-  Noto_Serif_Bengali,
-  Tiro_Bangla,
-} from "next/font/google";
 import { AppShell } from "@/components/AppShell";
 import { AuthModal } from "@/components/AuthModal";
 import { AuthProvider } from "@/components/AuthProvider";
@@ -13,42 +6,13 @@ import { ProgressProvider } from "@/components/ProgressProvider";
 import { getProgress } from "@/lib/data-store";
 import { DEFAULT_PROGRESS } from "@/lib/progress-utils";
 import type { ProgressData } from "@/lib/types";
+// Self-hosted fonts (npm packages) so the build never depends on fetching Google Fonts.
+import "@fontsource-variable/noto-serif-bengali/index.css";
+import "@fontsource-variable/noto-sans-bengali/index.css";
+import "@fontsource-variable/anek-bangla/index.css";
+import "@fontsource-variable/inter/index.css";
+import "@fontsource/tiro-bangla/400.css";
 import "./globals.css";
-
-const notoSerifBengali = Noto_Serif_Bengali({
-  subsets: ["bengali", "latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-noto-serif",
-  display: "swap",
-});
-
-const tiroBangla = Tiro_Bangla({
-  subsets: ["bengali", "latin"],
-  weight: ["400"],
-  variable: "--font-tiro-bangla",
-  display: "swap",
-});
-
-const notoSansBengali = Noto_Sans_Bengali({
-  subsets: ["bengali", "latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-noto-sans",
-  display: "swap",
-});
-
-const anekBangla = Anek_Bangla({
-  subsets: ["bengali", "latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-anek-bangla",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-inter",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "পড়ালেখা | সরকারি চাকরি প্রস্তুতি (১১–২০তম গ্রেড)",
@@ -104,7 +68,6 @@ export default async function RootLayout({
       data-font-size={fontSize}
       data-font={fontFamily}
       data-layout={layoutWidth}
-      className={`${notoSerifBengali.variable} ${tiroBangla.variable} ${notoSansBengali.variable} ${anekBangla.variable} ${inter.variable}`}
       suppressHydrationWarning
     >
       <body className="min-h-screen antialiased">
