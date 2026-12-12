@@ -531,9 +531,20 @@ export interface ExamBundle {
 }
 
 /** Creates or updates an exam and its papers (with questions) from one pasted JSON bundle. */
+export interface ImportProgress {
+  /** 0-based index of the paper inside this bundle */
+  index: number;
+  total: number;
+  title: string;
+  questions: number;
+  /** false when the paper starts, true once it has been written */
+  done: boolean;
+}
+
 export async function importExamBundle(
   bundle: ExamBundle,
-  existingExams: Exam[]
+  existingExams: Exam[],
+  onProgress?: (p: ImportProgress) => void
 ): Promise<{ examId: string; sets: number; added: number; skipped: number; errors: string[] }> {
   const examId = bundle.exam.id?.trim() || slugify(bundle.exam.shortName || bundle.exam.name);
   const prev = existingExams.find((e) => e.id === examId);
@@ -551,8 +562,15 @@ export async function importExamBundle(
   let added = 0;
   let skipped = 0;
   const errors: string[] = [];
-  let order = 1;
-  for (const s of bundle.sets ?? []) {
+  const sets = bundle.sets ?? [];
+  const processSet = async (s: (typeof sets)[number], index: number) => {
+    const progressBase = {
+      index,
+      total: sets.length,
+      title: s.title,
+      questions: s.questions?.length ?? 0,
+    };
+    onProgress?.({ ...progressBase, done: false });
     const kind = s.kind === "model" ? "model" : "past";
     const year = kind === "past" ? Number(s.year) || null : null;
     const id = s.id?.trim() || slugify(`${examId}-${kind === "past" ? year ?? s.title : s.title}`);
@@ -567,9 +585,8 @@ export async function importExamBundle(
       totalMarks: s.totalMarks ?? (s.questions?.length ?? 0),
       negativeMark: s.negativeMark ?? exam.negativeMark,
       questionCount: prevSet.exists() ? (prevSet.data().questionCount ?? 0) : 0,
-      order: s.order ?? order,
+      order: s.order ?? index + 1,
     };
-    order += 1;
     await saveExamSet(set);
     if (s.questions?.length) {
       const res = await addQuestionsToSet(exam, set, s.questions);
@@ -577,7 +594,21 @@ export async function importExamBundle(
       skipped += res.skipped;
       errors.push(...res.errors.map((e) => `${set.title}: ${e}`));
     }
-  }
+    onProgress?.({ ...progressBase, done: true });
+  };
+
+  // Papers are independent documents, so write several at once instead of one by one.
+  const CONCURRENCY = 6;
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(CONCURRENCY, sets.length) }, async () => {
+      while (next < sets.length) {
+        const i = next;
+        next += 1;
+        await processSet(sets[i], i);
+      }
+    })
+  );
   return { examId, sets: bundle.sets?.length ?? 0, added, skipped, errors };
 }
 

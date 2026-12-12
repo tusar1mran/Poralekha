@@ -1,5 +1,6 @@
 "use client";
 
+import { toBanglaDigits } from "@/lib/format";
 import React, { useState } from "react";
 import { Upload, X } from "lucide-react";
 import {
@@ -61,6 +62,17 @@ export function ExamImportModal({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [report, setReport] = useState("");
+  const [progress, setProgress] = useState<{
+    exam: string;
+    title: string;
+    bundle: number;
+    bundles: number;
+    doneSets: number;
+    totalSets: number;
+    doneQ: number;
+    totalQ: number;
+    startedAt: number;
+  } | null>(null);
 
   const run = async () => {
     setError("");
@@ -99,11 +111,32 @@ export function ExamImportModal({
         const lines: string[] = [];
         let errs: string[] = [];
         let done = 0;
+        const totalSets = bundles.reduce((n, b) => n + (b.sets?.length ?? 0), 0);
+        const totalQ = bundles.reduce(
+          (n, b) => n + (b.sets ?? []).reduce((m, s) => m + (s.questions?.length ?? 0), 0),
+          0
+        );
+        let doneSets = 0;
+        let doneQ = 0;
+        const startedAt = Date.now();
+        const bundleCount = bundles.length;
         for (const bundle of bundles) {
           done += 1;
-          setReport(`${done}/${bundles.length} — ${bundle.exam.name} ইমপোর্ট হচ্ছে...\n${lines.join("\n")}`);
+          setProgress({
+            exam: bundle.exam.name, title: "", bundle: done, bundles: bundleCount,
+            doneSets, totalSets, doneQ, totalQ, startedAt,
+          });
           try {
-            const res = await importExamBundle(bundle, known);
+            const res = await importExamBundle(bundle, known, (p) => {
+              if (p.done) {
+                doneSets += 1;
+                doneQ += p.questions;
+              }
+              setProgress({
+                exam: bundle.exam.name, title: p.title, bundle: done, bundles: bundleCount,
+                doneSets, totalSets, doneQ, totalQ, startedAt,
+              });
+            });
             known = [...known.filter((e) => e.id !== res.examId), { id: res.examId } as Exam];
             lines.push(
               `${bundle.exam.name}: ${res.sets}টি সেট, ${res.added}টি প্রশ্ন যোগ, ${res.skipped}টি বাদ (ডুপ্লিকেট)`
@@ -120,6 +153,7 @@ export function ExamImportModal({
       setError(e instanceof Error ? e.message : "ইমপোর্ট ব্যর্থ হয়েছে।");
     } finally {
       setBusy(false);
+      setProgress(null);
     }
   };
 
@@ -220,6 +254,7 @@ export function ExamImportModal({
             style={{ backgroundColor: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
             placeholder="এখানে JSON পেস্ট করুন"
           />
+          {progress && <ImportProgressBar p={progress} />}
           {error && <p className="text-sm text-rose-600 whitespace-pre-line">{error}</p>}
           {report && <p className="text-sm whitespace-pre-line">{report}</p>}
           <div className="flex justify-end gap-2">
@@ -243,6 +278,64 @@ export function ExamImportModal({
           </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+function fmtDuration(ms: number) {
+  const s = Math.max(0, Math.round(ms / 1000));
+  const m = Math.floor(s / 60);
+  return m > 0 ? `${toBanglaDigits(m)} মি ${toBanglaDigits(s % 60)} সে` : `${toBanglaDigits(s)} সে`;
+}
+
+/** Live import progress: overall bar by questions, current organisation and paper, time and estimate. */
+function ImportProgressBar({
+  p,
+}: {
+  p: {
+    exam: string;
+    title: string;
+    bundle: number;
+    bundles: number;
+    doneSets: number;
+    totalSets: number;
+    doneQ: number;
+    totalQ: number;
+    startedAt: number;
+  };
+}) {
+  const pct = p.totalQ > 0 ? Math.min(100, Math.round((p.doneQ / p.totalQ) * 100)) : 0;
+  const elapsed = Date.now() - p.startedAt;
+  const eta = p.doneQ > 0 ? (elapsed / p.doneQ) * (p.totalQ - p.doneQ) : null;
+  return (
+    <div
+      role="progressbar"
+      aria-valuenow={pct}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      className="rounded-lg border p-3 space-y-2"
+      style={{ borderColor: "var(--border-subtle)", backgroundColor: "var(--bg-surface-alt)" }}
+    >
+      <div className="flex items-center justify-between text-sm font-semibold">
+        <span>
+          {p.exam} ({toBanglaDigits(p.bundle)}/{toBanglaDigits(p.bundles)})
+        </span>
+        <span>{toBanglaDigits(pct)}%</span>
+      </div>
+      <div className="h-2 rounded-full overflow-hidden" style={{ backgroundColor: "var(--border-subtle)" }}>
+        <div
+          className="h-full rounded-full transition-all duration-300"
+          style={{ width: `${pct}%`, backgroundColor: "var(--accent)" }}
+        />
+      </div>
+      <p className="text-xs truncate" style={{ color: "var(--text-secondary)" }}>
+        {p.title ? `চলছে: ${p.title}` : "শুরু হচ্ছে..."}
+      </p>
+      <p className="text-xs" style={{ color: "var(--text-muted)" }}>
+        সেট {toBanglaDigits(p.doneSets)}/{toBanglaDigits(p.totalSets)} • প্রশ্ন {toBanglaDigits(p.doneQ)}/
+        {toBanglaDigits(p.totalQ)} • সময় {fmtDuration(elapsed)}
+        {eta !== null ? ` • আনুমানিক বাকি ${fmtDuration(eta)}` : ""}
+      </p>
     </div>
   );
 }
