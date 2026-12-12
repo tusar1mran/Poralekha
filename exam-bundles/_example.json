@@ -1,0 +1,32 @@
+{
+  "exam": {
+    "id": "example",
+    "name": "নমুনা সংস্থা",
+    "shortName": "Example",
+    "description": "ফরম্যাট দেখানোর নমুনা। এটি ইমপোর্ট করা হবে না।",
+    "order": 99,
+    "negativeMark": 0.5
+  },
+  "sets": [
+    {
+      "id": "example-2024",
+      "title": "নমুনা পরীক্ষা ২০২৪",
+      "year": 2024,
+      "kind": "past",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "negativeMark": 0.5,
+      "questions": [
+        {
+          "question": "নমুনা প্রশ্ন: ২ + ৩ = কত?",
+          "options": ["৪", "৫", "৬", "৭"],
+          "correctAnswer": "খ",
+          "explanation": "২ + ৩ = ৫।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "নমুনা — এটি বাস্তব প্রশ্ন নয়"
+        }
+      ]
+    }
+  ]
+}

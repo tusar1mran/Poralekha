@@ -57,6 +57,7 @@ export function ExamImportModal({
   onDone: () => void;
 }) {
   const [text, setText] = useState("");
+  const [loaded, setLoaded] = useState<{ names: string[]; bundles: ExamBundle[] } | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [report, setReport] = useState("");
@@ -64,12 +65,17 @@ export function ExamImportModal({
   const run = async () => {
     setError("");
     setReport("");
-    let parsed: unknown;
-    try {
-      parsed = JSON.parse(text);
-    } catch (e) {
-      setError(`JSON সঠিক নয়: ${e instanceof Error ? e.message : "parse error"}`);
-      return;
+
+    // Bundle mode with files chosen from disk: import those without going through the textarea.
+    let bundles: ExamBundle[] | null = !target && loaded ? loaded.bundles : null;
+    let parsed: unknown = null;
+    if (!bundles) {
+      try {
+        parsed = JSON.parse(text);
+      } catch (e) {
+        setError(`JSON সঠিক নয়: ${e instanceof Error ? e.message : "parse error"}`);
+        return;
+      }
     }
     setBusy(true);
     try {
@@ -85,20 +91,27 @@ export function ExamImportModal({
         );
         if (res.added > 0) onDone();
       } else {
-        const bundles = (Array.isArray(parsed) ? parsed : [parsed]) as ExamBundle[];
+        bundles = bundles ?? ((Array.isArray(parsed) ? parsed : [parsed]) as ExamBundle[]);
         if (bundles.some((b) => !b?.exam?.name || !Array.isArray(b.sets))) {
           throw new Error('প্রতিটি bundle-এ "exam" (name সহ) এবং "sets" array দিন।');
         }
         let known = exams;
         const lines: string[] = [];
         let errs: string[] = [];
+        let done = 0;
         for (const bundle of bundles) {
-          const res = await importExamBundle(bundle, known);
-          known = [...known.filter((e) => e.id !== res.examId), { id: res.examId } as Exam];
-          lines.push(
-            `${bundle.exam.name}: ${res.sets}টি সেট, ${res.added}টি প্রশ্ন যোগ, ${res.skipped}টি বাদ (ডুপ্লিকেট)`
-          );
-          errs = errs.concat(res.errors);
+          done += 1;
+          setReport(`${done}/${bundles.length} — ${bundle.exam.name} ইমপোর্ট হচ্ছে...\n${lines.join("\n")}`);
+          try {
+            const res = await importExamBundle(bundle, known);
+            known = [...known.filter((e) => e.id !== res.examId), { id: res.examId } as Exam];
+            lines.push(
+              `${bundle.exam.name}: ${res.sets}টি সেট, ${res.added}টি প্রশ্ন যোগ, ${res.skipped}টি বাদ (ডুপ্লিকেট)`
+            );
+            errs = errs.concat(res.errors);
+          } catch (e) {
+            lines.push(`${bundle.exam.name}: ব্যর্থ — ${e instanceof Error ? e.message : "অজানা ত্রুটি"}`);
+          }
         }
         setReport(lines.join("\n") + (errs.length ? `\nত্রুটি:\n${errs.join("\n")}` : ""));
         onDone();
@@ -110,9 +123,41 @@ export function ExamImportModal({
     }
   };
 
-  const onFile = async (file?: File) => {
-    if (file) setText(await file.text());
+  const onFiles = async (files: FileList | null) => {
+    if (!files || files.length === 0) return;
+    setError("");
+    setReport("");
+    if (target) {
+      setText(await files[0].text());
+      return;
+    }
+    const names: string[] = [];
+    const bundles: ExamBundle[] = [];
+    const problems: string[] = [];
+    for (const file of Array.from(files)) {
+      try {
+        const data = JSON.parse((await file.text()).replace(/^\uFEFF/, "")) as unknown;
+        const list = (Array.isArray(data) ? data : [data]) as ExamBundle[];
+        bundles.push(...list);
+        names.push(file.name);
+      } catch (e) {
+        problems.push(`${file.name}: JSON সঠিক নয় (${e instanceof Error ? e.message : "parse error"})`);
+      }
+    }
+    setText("");
+    setLoaded(bundles.length ? { names, bundles } : null);
+    if (problems.length) setError(problems.join("\n"));
   };
+
+  const loadedSummary = loaded
+    ? `${loaded.names.length}টি ফাইল • ${loaded.bundles.length}টি সংস্থা • ${loaded.bundles.reduce(
+        (n, b) => n + (b.sets?.length ?? 0),
+        0
+      )}টি সেট • ${loaded.bundles.reduce(
+        (n, b) => n + (b.sets ?? []).reduce((m, s) => m + (s.questions?.length ?? 0), 0),
+        0
+      )}টি প্রশ্ন`
+    : "";
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/55 overflow-y-auto">
@@ -140,7 +185,7 @@ export function ExamImportModal({
           <p className="text-xs leading-relaxed" style={{ color: "var(--text-secondary)" }}>
             {target
               ? "প্রশ্নের JSON array পেস্ট করুন। options চারটির array বা {ক,খ,গ,ঘ} object হতে পারে; correctAnswer ক/খ/গ/ঘ বা A–D। একই প্রশ্ন আবার দিলে বাদ যাবে।"
-              : "একটি bundle পেস্ট করুন। একই পরীক্ষা বা সেট আবার দিলে আপডেট হবে এবং নতুন প্রশ্ন যোগ হবে (ডুপ্লিকেট বাদ)। kind: \"past\" (বছরের প্রশ্ন) বা \"model\"।"}
+              : "একটি bundle পেস্ট করুন, অথবা নিচে একসাথে একাধিক .json ফাইল বেছে নিন (exam-bundles/ ফোল্ডারের সব ফাইল)। একই পরীক্ষা বা সেট আবার দিলে আপডেট হবে এবং নতুন প্রশ্ন যোগ হবে (ডুপ্লিকেট বাদ)। kind: \"past\" (বছরের প্রশ্ন) বা \"model\"।"}
           </p>
           <details className="text-xs">
             <summary className="cursor-pointer font-semibold">উদাহরণ ফরম্যাট</summary>
@@ -154,9 +199,18 @@ export function ExamImportModal({
           <input
             type="file"
             accept="application/json,.json"
-            onChange={(e) => void onFile(e.target.files?.[0])}
+            multiple={!target}
+            onChange={(e) => void onFiles(e.target.files)}
             className="text-xs"
           />
+          {loaded && !target && (
+            <p
+              className="text-sm rounded border px-3 py-2"
+              style={{ borderColor: "var(--accent)", backgroundColor: "var(--accent-soft)" }}
+            >
+              নির্বাচিত: {loadedSummary}
+            </p>
+          )}
           <textarea
             value={text}
             onChange={(e) => setText(e.target.value)}
@@ -179,7 +233,7 @@ export function ExamImportModal({
             </button>
             <button
               type="button"
-              disabled={busy || !text.trim()}
+              disabled={busy || (!text.trim() && !(loaded && !target))}
               onClick={run}
               className="px-3.5 py-2 rounded-md text-sm font-semibold text-white cursor-pointer disabled:opacity-60"
               style={{ backgroundColor: "var(--accent)" }}
