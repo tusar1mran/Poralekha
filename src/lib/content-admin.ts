@@ -25,6 +25,7 @@ import {
   encodeForFirestore,
 } from "./firestore-codec";
 import type {
+  ChangelogEntry,
   Exam,
   ExamSet,
   OptionKey,
@@ -578,4 +579,56 @@ export async function importExamBundle(
     }
   }
   return { examId, sets: bundle.sets?.length ?? 0, added, skipped, errors };
+}
+
+// ---------------------------------------------------------------------------
+// Changelog (Settings > আপডেট). One document: content/changelog = { entries: [...] }
+// ---------------------------------------------------------------------------
+
+function changelogRef(db: Firestore) {
+  return doc(db, COLLECTIONS.content, "changelog");
+}
+
+export function sortChangelog(entries: ChangelogEntry[]): ChangelogEntry[] {
+  return [...entries].sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
+}
+
+export async function fetchChangelog(): Promise<ChangelogEntry[]> {
+  const snap = await getDoc(changelogRef(requireDb()));
+  if (!snap.exists()) return [];
+  const data = decodeFromFirestore<{ entries?: ChangelogEntry[] }>(snap.data());
+  return sortChangelog(data.entries ?? []);
+}
+
+async function mutateChangelog(edit: (entries: ChangelogEntry[]) => ChangelogEntry[]) {
+  const db = requireDb();
+  const ref = changelogRef(db);
+  await runTransaction(db, async (tx) => {
+    const snap = await tx.get(ref);
+    const current = snap.exists()
+      ? (decodeFromFirestore<{ entries?: ChangelogEntry[] }>(snap.data()).entries ?? [])
+      : [];
+    tx.set(ref, encodeForFirestore({ entries: edit(current) }) as Record<string, unknown>);
+  });
+}
+
+export async function saveChangelogEntry(entry: ChangelogEntry): Promise<void> {
+  await mutateChangelog((list) => {
+    const i = list.findIndex((e) => e.id === entry.id);
+    if (i === -1) return [...list, entry];
+    const next = [...list];
+    next[i] = entry;
+    return next;
+  });
+}
+
+export async function deleteChangelogEntry(id: string): Promise<void> {
+  await mutateChangelog((list) => list.filter((e) => e.id !== id));
+}
+
+export async function addChangelogEntries(entries: ChangelogEntry[]): Promise<void> {
+  await mutateChangelog((list) => {
+    const have = new Set(list.map((e) => e.id));
+    return [...list, ...entries.filter((e) => !have.has(e.id))];
+  });
 }

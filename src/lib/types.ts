@@ -478,3 +478,15 @@ export interface ExamSet {
   questionCount: number;
   order: number;
 }
+
+export type ChangelogType = "feature" | "questions" | "module" | "improvement" | "fix";
+
+/** One release note shown on Settings > আপডেট. Stored in Firestore doc content/changelog. */
+export interface ChangelogEntry {
+  id: string;
+  /** YYYY-MM-DD */
+  date: string;
+  type: ChangelogType;
+  title: string;
+  items: string[];
+}

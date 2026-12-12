@@ -1,13 +1,16 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import {
   Check,
+  ChevronRight,
   Cloud,
   CloudOff,
   CloudUpload,
   Loader2,
   LogIn,
+  Megaphone,
   LogOut,
   RotateCcw,
   Settings as SettingsIcon,
@@ -194,6 +197,30 @@ function SettingsContent() {
       className="mx-auto space-y-6"
       style={{ maxWidth: "var(--reading-max-width, 58rem)" }}
     >
+      {/* Updates / changelog */}
+      <Link
+        href="/settings/changelog"
+        className="flex items-center gap-3 rounded-lg border px-4 py-3.5 transition-colors hover:border-[var(--accent)]"
+        style={{
+          backgroundColor: "var(--bg-surface)",
+          borderColor: "var(--border-subtle)",
+        }}
+      >
+        <span
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
+          style={{ backgroundColor: "var(--accent-soft)" }}
+        >
+          <Megaphone className="w-5 h-5" style={{ color: "var(--accent-text)" }} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">আপডেট ও চেঞ্জলগ</span>
+          <span className="block text-xs" style={{ color: "var(--text-secondary)" }}>
+            নতুন ফিচার, প্রশ্ন ও মডিউল কবে যোগ হয়েছে দেখুন
+          </span>
+        </span>
+        <ChevronRight className="w-4 h-4 shrink-0 opacity-60" />
+      </Link>
+
       {/* Account & Firebase Cloud Sync */}
       <section
         className="rounded-lg border p-5 sm:p-6 space-y-4"
