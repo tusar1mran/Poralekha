@@ -12,25 +12,18 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookOpen,
-  Check,
   ChevronDown,
   Cloud,
   CloudOff,
   ClipboardCheck,
   CloudUpload,
-  Database,
   Filter,
   Landmark,
   Loader2,
   LogIn,
   LogOut,
-  MoreHorizontal,
-  Moon,
   Settings,
   ShieldCheck,
-  SlidersHorizontal,
-  Sun,
-  Type,
   X,
 } from "lucide-react";
 import { useAuth } from "./AuthProvider";
@@ -85,13 +78,8 @@ export function AppShell({
   const [menuOpen, setMenuOpen] = useState(false);
   const [imgError, setImgError] = useState(false);
   const [syncingLocal, setSyncingLocal] = useState(false);
-  const [moreOpen, setMoreOpen] = useState(false);
-  const [displayOpen, setDisplayOpen] = useState(false);
-  const [sheetOpen, setSheetOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement | null>(null);
-  const moreRef = useRef<HTMLDivElement | null>(null);
   const headerRef = useRef<HTMLElement | null>(null);
-  const displayRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     setImgError(false);
@@ -101,25 +89,18 @@ export function AppShell({
   // Close every header dropdown when navigating to another page.
   useEffect(() => {
     setMenuOpen(false);
-    setMoreOpen(false);
-    setDisplayOpen(false);
-    setSheetOpen(false);
   }, [pathname]);
 
-  // One outside-click / Escape handler for the account, "more" and display dropdowns.
+  // Outside-click / Escape handler for the account dropdown.
   useEffect(() => {
-    if (!menuOpen && !moreOpen && !displayOpen) return;
+    if (!menuOpen) return;
     const onPointerDown = (e: MouseEvent) => {
       const target = e.target as Node;
       if (menuRef.current && !menuRef.current.contains(target)) setMenuOpen(false);
-      if (moreRef.current && !moreRef.current.contains(target)) setMoreOpen(false);
-      if (displayRef.current && !displayRef.current.contains(target)) setDisplayOpen(false);
     };
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setMenuOpen(false);
-        setMoreOpen(false);
-        setDisplayOpen(false);
       }
     };
     document.addEventListener("mousedown", onPointerDown);
@@ -128,7 +109,7 @@ export function AppShell({
       document.removeEventListener("mousedown", onPointerDown);
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, [menuOpen, moreOpen, displayOpen]);
+  }, [menuOpen]);
 
   // Publish the sticky header height so sticky bars below it (exam timer) never hide behind it.
   useEffect(() => {
@@ -265,36 +246,9 @@ export function AppShell({
       icon: ClipboardCheck,
       active: pathname.startsWith("/exam"),
     },
-    {
-      href: "/manage",
-      label: "ডাটা ও প্রম্পট",
-      title: "ডাটা ও প্রম্পট",
-      primary: false,
-      icon: Database,
-      active: pathname.startsWith("/manage"),
-    },
-    {
-      href: "/settings",
-      label: "সেটিংস",
-      title: "সেটিংস",
-      primary: false,
-      icon: Settings,
-      active: pathname.startsWith("/settings"),
-    },
   ];
-  if (isAdmin) {
-    navLinks.push({
-      href: "/admin",
-      label: "অ্যাডমিন",
-      title: "অ্যাডমিন ড্যাশবোর্ড",
-      primary: false,
-      icon: ShieldCheck,
-      active: pathname.startsWith("/admin"),
-    });
-  }
   const primaryLinks = navLinks.filter((item) => item.primary);
-  const moreLinks = navLinks.filter((item) => !item.primary);
-  const moreActive = moreLinks.some((item) => item.active);
+  const settingsActive = pathname.startsWith("/settings");
 
   return (
     <AppContext.Provider value={{ settings, updateSettings, showToast }}>
@@ -349,154 +303,41 @@ export function AppShell({
                 );
               })}
 
-              <div className="relative" ref={moreRef}>
-                <button
-                  type="button"
-                  onClick={() => setMoreOpen((prev) => !prev)}
-                  aria-haspopup="menu"
-                  aria-expanded={moreOpen}
-                  className="flex items-center gap-1.5 py-2 text-sm border-b-2 transition-colors whitespace-nowrap cursor-pointer"
-                  style={
-                    moreActive || moreOpen
-                      ? {
-                          borderColor: "var(--accent)",
-                          color: "var(--accent-text)",
-                          fontWeight: 700,
-                        }
-                      : {
-                          borderColor: "transparent",
-                          color: "var(--text-secondary)",
-                          fontWeight: 500,
-                        }
-                  }
-                >
-                  <MoreHorizontal className="w-4 h-4" />
-                  <span>আরও</span>
-                  <ChevronDown className="w-3 h-3 opacity-70" />
-                </button>
-
-                {moreOpen && (
-                  <div
-                    role="menu"
-                    className="absolute left-0 mt-2 w-52 rounded-lg border shadow-lg p-1.5 space-y-0.5 z-50"
-                    style={{
-                      backgroundColor: "var(--bg-elevated)",
-                      borderColor: "var(--border-strong)",
-                      color: "var(--text-primary)",
-                    }}
-                  >
-                    {moreLinks.map((item) => {
-                      const Icon = item.icon;
-                      return (
-                        <Link
-                          key={item.href}
-                          href={item.href}
-                          role="menuitem"
-                          onClick={() => setMoreOpen(false)}
-                          className="flex items-center gap-2 px-2.5 py-2 rounded-md text-sm hover:opacity-80"
-                          style={{
-                            backgroundColor: item.active ? "var(--accent-soft)" : "transparent",
-                            color: item.active ? "var(--accent-text)" : "var(--text-primary)",
-                            fontWeight: item.active ? 700 : 500,
-                          }}
-                        >
-                          <Icon className="w-4 h-4" />
-                          <span>{item.title}</span>
-                        </Link>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
             </nav>
 
             <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-              {/* Display controls: auto-read, font size, theme */}
-              <div className="sm:relative" ref={displayRef}>
-                <button
-                  type="button"
-                  onClick={() => setDisplayOpen((prev) => !prev)}
-                  aria-haspopup="menu"
-                  aria-expanded={displayOpen}
-                  title="ডিসপ্লে সেটিংস (থিম, ফন্ট, অটো-রিড)"
-                  className="inline-flex items-center justify-center gap-1.5 min-h-9 min-w-9 px-2 sm:px-2.5 py-1.5 rounded-md border text-xs font-medium cursor-pointer"
+              {/* Admin shortcut (admins only) */}
+              {isAdmin && (
+                <Link
+                  href="/admin"
+                  title="অ্যাডমিন ড্যাশবোর্ড"
+                  aria-label="অ্যাডমিন ড্যাশবোর্ড"
+                  className="inline-flex items-center justify-center min-h-9 min-w-9 rounded-md border cursor-pointer"
                   style={{
-                    borderColor: displayOpen ? "var(--accent)" : "var(--border-subtle)",
-                    backgroundColor: displayOpen ? "var(--accent-soft)" : "var(--bg-surface-alt)",
-                    color: "var(--text-primary)",
+                    borderColor: pathname.startsWith("/admin") ? "var(--accent)" : "var(--border-subtle)",
+                    backgroundColor: pathname.startsWith("/admin") ? "var(--accent-soft)" : "var(--bg-surface-alt)",
+                    color: pathname.startsWith("/admin") ? "var(--accent-text)" : "var(--text-primary)",
                   }}
                 >
-                  <SlidersHorizontal className="w-3.5 h-3.5" />
-                  <span className="hidden sm:inline">ডিসপ্লে</span>
-                  <ChevronDown className="w-3 h-3 opacity-70" />
-                </button>
+                  <ShieldCheck className="w-4 h-4" />
+                </Link>
+              )}
 
-                {displayOpen && (
-                  <div
-                    role="menu"
-                    className="fixed left-3 right-3 top-[4.25rem] sm:absolute sm:left-auto sm:right-0 sm:top-auto sm:mt-2 sm:w-64 rounded-lg border shadow-lg p-2 space-y-1.5 z-50"
-                    style={{
-                      backgroundColor: "var(--bg-elevated)",
-                      borderColor: "var(--border-strong)",
-                      color: "var(--text-primary)",
-                    }}
-                  >
-                    <button
-                      type="button"
-                      onClick={() => updateSettings({ autoMarkAsRead: !settings.autoMarkAsRead })}
-                      title="পড়া শেষ হলে অটো-মার্ক অন/অফ করুন"
-                      className="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-md text-xs font-medium cursor-pointer"
-                      style={{
-                        backgroundColor: settings.autoMarkAsRead
-                          ? "var(--accent-soft)"
-                          : "var(--bg-surface-alt)",
-                        color: settings.autoMarkAsRead
-                          ? "var(--accent-text)"
-                          : "var(--text-secondary)",
-                      }}
-                    >
-                      <span className="inline-flex items-center gap-1.5">
-                        <Check className="w-3.5 h-3.5" />
-                        অটো-রিড
-                      </span>
-                      <span className="font-semibold">{settings.autoMarkAsRead ? "চালু" : "বন্ধ"}</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={cycleFontSize}
-                      title="ফন্টের আকার পরিবর্তন করুন"
-                      className="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-md text-xs font-medium cursor-pointer"
-                      style={{ backgroundColor: "var(--bg-surface-alt)", color: "var(--text-primary)" }}
-                    >
-                      <span className="inline-flex items-center gap-1.5">
-                        <Type className="w-3.5 h-3.5" />
-                        ফন্টের আকার
-                      </span>
-                      <span className="font-semibold">{fontLabel}</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={cycleTheme}
-                      title="পড়ার থিম পরিবর্তন (কাগজ / সেপিয়া / ডার্ক)"
-                      className="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-md text-xs font-medium cursor-pointer"
-                      style={{ backgroundColor: "var(--bg-surface-alt)", color: "var(--text-primary)" }}
-                    >
-                      <span className="inline-flex items-center gap-1.5">
-                        {settings.theme === "dark" ? (
-                          <Moon className="w-3.5 h-3.5" />
-                        ) : (
-                          <Sun className="w-3.5 h-3.5" />
-                        )}
-                        থিম
-                      </span>
-                      <span className="font-semibold">{themeLabel}</span>
-                    </button>
-                  </div>
-                )}
-              </div>
-
+              {/* Settings: a plain icon button, no popover */}
+              <Link
+                href="/settings"
+                title="সেটিংস"
+                aria-label="সেটিংস"
+                aria-current={pathname.startsWith("/settings") ? "page" : undefined}
+                className="inline-flex items-center justify-center min-h-9 min-w-9 rounded-md border cursor-pointer"
+                style={{
+                  borderColor: pathname.startsWith("/settings") ? "var(--accent)" : "var(--border-subtle)",
+                  backgroundColor: pathname.startsWith("/settings") ? "var(--accent-soft)" : "var(--bg-surface-alt)",
+                  color: pathname.startsWith("/settings") ? "var(--accent-text)" : "var(--text-primary)",
+                }}
+              >
+                <Settings className="w-4 h-4" />
+              </Link>
 
               {/* Auth Control */}
               {authLoading ? (
@@ -768,14 +609,14 @@ export function AppShell({
                 label: item.label,
                 Icon: item.icon,
                 active: item.active,
-                href: item.href as string | null,
+                href: item.href as string,
               })),
               {
-                key: "more",
-                label: "আরও",
-                Icon: MoreHorizontal,
-                active: moreActive || sheetOpen,
-                href: null as string | null,
+                key: "settings",
+                label: "সেটিংস",
+                Icon: Settings,
+                active: settingsActive,
+                href: "/settings",
               },
             ].map(({ key, label, Icon, active, href }) => {
               const inner = (
@@ -810,7 +651,7 @@ export function AppShell({
               );
               const cls =
                 "group flex flex-col items-center justify-center min-w-0 select-none [-webkit-tap-highlight-color:transparent]";
-              return href ? (
+              return (
                 <Link
                   key={key}
                   href={href}
@@ -819,62 +660,10 @@ export function AppShell({
                 >
                   {inner}
                 </Link>
-              ) : (
-                <button
-                  key={key}
-                  type="button"
-                  onClick={() => setSheetOpen((v) => !v)}
-                  aria-expanded={sheetOpen}
-                  aria-label="আরও মেনু"
-                  className={`${cls} cursor-pointer`}
-                >
-                  {inner}
-                </button>
               );
             })}
           </div>
         </nav>
-
-        {sheetOpen && (
-          <div className="no-print md:hidden fixed inset-0 z-[39]" onClick={() => setSheetOpen(false)}>
-            <div className="absolute inset-0 bg-black/40" />
-            <div
-              role="dialog"
-              aria-label="আরও"
-              onClick={(e) => e.stopPropagation()}
-              className="absolute inset-x-0 bottom-0 rounded-t-[28px] border-t p-4 space-y-1 shadow-2xl"
-              style={{
-                backgroundColor: "var(--bg-surface)",
-                borderColor: "var(--border-subtle)",
-                paddingBottom: "calc(5rem + env(safe-area-inset-bottom))",
-                animation: "sheet-up 0.22s ease-out",
-              }}
-            >
-              <div
-                className="mx-auto mb-2 h-1 w-10 rounded-full"
-                style={{ backgroundColor: "var(--border-strong)" }}
-              />
-              {moreLinks.map((item) => {
-                const Icon = item.icon;
-                return (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="flex items-center gap-4 rounded-full px-4 py-3.5 text-sm"
-                    style={{
-                      backgroundColor: item.active ? "var(--accent-soft)" : "transparent",
-                      color: item.active ? "var(--accent-text)" : "var(--text-primary)",
-                      fontWeight: item.active ? 700 : 500,
-                    }}
-                  >
-                    <Icon className="w-5 h-5" />
-                    <span>{item.title}</span>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        )}
 
         {/* Toast stack */}
         <div className="no-print fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] md:bottom-5 left-4 right-4 sm:left-auto sm:right-5 z-50 flex flex-col gap-2 sm:max-w-sm sm:w-full pointer-events-none">
