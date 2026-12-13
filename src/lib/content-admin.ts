@@ -24,6 +24,7 @@ import {
   decodeFromFirestore,
   encodeForFirestore,
 } from "./firestore-codec";
+import { examSetDisplayTitle } from "./format";
 import { invalidateExamCache } from "./exam-client";
 import {
   fetchWithSessionCache,
@@ -450,13 +451,17 @@ export async function saveExam(exam: Exam): Promise<void> {
 
 export async function saveExamSet(set: ExamSet): Promise<void> {
   const db = requireDb();
-  const ref = examSetRef(db, set.id);
+  const normalized: ExamSet =
+    set.kind === "past" && set.year
+      ? { ...set, title: examSetDisplayTitle({ title: set.title.trim(), year: set.year }) }
+      : { ...set, title: set.title.trim() };
+  const ref = examSetRef(db, normalized.id);
   const existing = await getDoc(ref);
-  await setDoc(ref, encodeForFirestore(set) as Record<string, unknown>);
+  await setDoc(ref, encodeForFirestore(normalized) as Record<string, unknown>);
   if (!existing.exists()) {
-    await setDoc(examSetQuestionsRef(db, set.id), { questions: [] });
+    await setDoc(examSetQuestionsRef(db, normalized.id), { questions: [] });
   }
-  invalidateExamCache({ examId: set.examId, setId: set.id });
+  invalidateExamCache({ examId: normalized.examId, setId: normalized.id });
 }
 
 export async function deleteExamSet(setId: string): Promise<void> {
@@ -548,6 +553,10 @@ export async function addQuestionsToSet(
     const current: MCQQuestion[] = snap.exists()
       ? decodeFromFirestore<{ questions: MCQQuestion[] }>(snap.data()).questions ?? []
       : [];
+    for (const q of current) {
+      if (set.year && q.year !== set.year) q.year = set.year;
+      if (!q.examOrg) q.examOrg = exam.name;
+    }
     const seen = new Set(current.map((q) => q.question.trim()));
     added = 0;
     skipped = 0;
@@ -618,6 +627,15 @@ export async function importExamBundle(
   await saveExam(exam);
 
   const db = requireDb();
+  if (examId !== "example" && existingExams.some((e) => e.id === "example")) {
+    try {
+      await deleteDoc(examSetQuestionsRef(db, "example-2024"));
+      await deleteDoc(examSetRef(db, "example-2024"));
+      await deleteDoc(doc(db, COLLECTIONS.exams, "example"));
+    } catch {
+      // ignore cleanup failures
+    }
+  }
   let added = 0;
   let skipped = 0;
   const errors: string[] = [];

@@ -168,7 +168,7 @@ export function ExamImportModal({
     setReport("");
 
     let jsonFiles = rawList.filter((f) => f.name.toLowerCase().endsWith(".json"));
-    if (!target && jsonFiles.length > 1) {
+    if (!target) {
       jsonFiles = jsonFiles.filter((f) => !f.name.startsWith("_"));
     }
     if (jsonFiles.length === 0) {

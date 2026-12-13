@@ -79,7 +79,7 @@ Create **one file per organisation** at `exam-bundles/<exam.id>.json`, for examp
   "sets": [
     {
       "id": "bcs-45",
-      "title": "৪৫তম বিসিএস প্রিলিমিনারি",
+      "title": "৪৫তম বিসিএস প্রিলিমিনারি (২০২৩)",
       "year": 2023,
       "kind": "past",
       "durationMinutes": 120,
@@ -119,7 +119,7 @@ Create **one file per organisation** at `exam-bundles/<exam.id>.json`, for examp
 | Field | Required | Rule |
 | --- | --- | --- |
 | `id` | yes | Unique, lowercase ASCII letters, digits and hyphens, starting with the exam id. Build it from the exam id + year (+ post or phase if needed): `bcs-45`, `primary-2022-phase-3`, `health-2023-health-assistant`. **Never use Bangla in ids.** |
-| `title` | yes | Bangla title that identifies the paper: `৪৫তম বিসিএস প্রিলিমিনারি`, `প্রাথমিক সহকারী শিক্ষক ২০২২ (৩য় ধাপ)`. |
+| `title` | yes | Bangla title that identifies the paper and **MUST explicitly include the Bangla 4-digit `year`** plus any phase, division, level or set/code qualifier (and never end with a dangling `পরীক্ষার`): e.g. `৪৫তম বিসিএস প্রিলিমিনারি (২০২৩)`, `প্রাথমিক সহকারী শিক্ষক ২০২২ (৩য় ধাপ)`. |
 | `year` | yes | Integer 4-digit year the exam was held (Gregorian). |
 | `kind` | yes | `"past"`. |
 | `durationMinutes` | yes | Integer minutes, from the circular. |

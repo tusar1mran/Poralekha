@@ -21,6 +21,8 @@ const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
 const isStr = (v) => typeof v === "string" && v.trim().length > 0;
 const isInt = (v) => Number.isInteger(v);
 const isNum = (v) => typeof v === "number" && Number.isFinite(v);
+const BN_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+const toBn = (n) => String(n).replace(/\d/g, (d) => BN_DIGITS[Number(d)] ?? d);
 
 if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) {
   console.error(`Directory not found: ${dir}`);
@@ -81,6 +83,7 @@ for (const file of files) {
     err(where, '"sets" must be a non-empty array');
     continue;
   }
+  const seenTitlesInExam = new Set();
   bundle.sets.forEach((set, si) => {
     const sw = `${file} > sets[${si}]${isStr(set?.id) ? ` (${set.id})` : ""}`;
     if (!set || typeof set !== "object") return err(sw, "must be an object");
@@ -94,6 +97,20 @@ for (const file of files) {
     }
     if (!isStr(set.title)) err(sw, "title is required");
     if (!isInt(set.year) || set.year < 1980 || set.year > THIS_YEAR + 1) err(sw, `year must be a 4-digit integer (got ${JSON.stringify(set.year)})`);
+    else if (isStr(set.title)) {
+      const bnYear = toBn(set.year);
+      if (!set.title.includes(bnYear)) {
+        err(sw, `title "${set.title}" must include the Bangla exam year ${bnYear}`);
+      }
+      if (/\sপরীক্ষার$/.test(set.title.trim())) {
+        warn(sw, `title "${set.title}" ends with dangling "পরীক্ষার"`);
+      }
+      const normTitle = set.title.trim();
+      if (seenTitlesInExam.has(normTitle)) {
+        warn(sw, `duplicate set title "${normTitle}" in ${file}; add phase/division/set qualifier`);
+      }
+      seenTitlesInExam.add(normTitle);
+    }
     if (set.kind !== "past") err(sw, 'kind must be "past"');
     if (!isInt(set.durationMinutes) || set.durationMinutes <= 0) err(sw, "durationMinutes must be a positive integer");
     if (!isInt(set.totalMarks) || set.totalMarks <= 0) err(sw, "totalMarks must be a positive integer");
