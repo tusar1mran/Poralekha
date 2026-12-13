@@ -1,7 +1,7 @@
 "use client";
 
 import { toBanglaDigits } from "@/lib/format";
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { Upload, X } from "lucide-react";
 import {
   addQuestionsToSet,
@@ -59,9 +59,11 @@ export function ExamImportModal({
 }) {
   const [text, setText] = useState("");
   const [loaded, setLoaded] = useState<{ names: string[]; bundles: ExamBundle[] } | null>(null);
+  const [dragging, setDragging] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [report, setReport] = useState("");
+  const fileInputRef = useRef<HTMLInputElement>(null);
   const [progress, setProgress] = useState<{
     exam: string;
     title: string;
@@ -157,18 +159,31 @@ export function ExamImportModal({
     }
   };
 
-  const onFiles = async (files: FileList | null) => {
-    if (!files || files.length === 0) return;
+  const onFiles = async (files: FileList | File[] | null) => {
+    const rawList = files ? Array.from(files) : [];
+    if (fileInputRef.current) fileInputRef.current.value = "";
+    if (rawList.length === 0) return;
+
     setError("");
     setReport("");
+
+    let jsonFiles = rawList.filter((f) => f.name.toLowerCase().endsWith(".json"));
+    if (!target && jsonFiles.length > 1) {
+      jsonFiles = jsonFiles.filter((f) => !f.name.startsWith("_"));
+    }
+    if (jsonFiles.length === 0) {
+      setError("কোনো .json ফাইল পাওয়া যায়নি।");
+      return;
+    }
+
     if (target) {
-      setText(await files[0].text());
+      setText(await jsonFiles[0].text());
       return;
     }
     const names: string[] = [];
     const bundles: ExamBundle[] = [];
     const problems: string[] = [];
-    for (const file of Array.from(files)) {
+    for (const file of jsonFiles) {
       try {
         const data = JSON.parse((await file.text()).replace(/^\uFEFF/, "")) as unknown;
         const list = (Array.isArray(data) ? data : [data]) as ExamBundle[];
@@ -181,6 +196,15 @@ export function ExamImportModal({
     setText("");
     setLoaded(bundles.length ? { names, bundles } : null);
     if (problems.length) setError(problems.join("\n"));
+  };
+
+  const handleDrop = async (e: React.DragEvent<HTMLDivElement>) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setDragging(false);
+    if (busy) return;
+    const files = await extractDroppedFiles(e.dataTransfer);
+    await onFiles(target ? files.slice(0, 1) : files);
   };
 
   const loadedSummary = loaded
@@ -231,19 +255,69 @@ export function ExamImportModal({
             </pre>
           </details>
           <input
+            ref={fileInputRef}
             type="file"
             accept="application/json,.json"
             multiple={!target}
             onChange={(e) => void onFiles(e.target.files)}
-            className="text-xs"
+            className="hidden"
           />
+          <div
+            role="button"
+            tabIndex={0}
+            onClick={() => !busy && fileInputRef.current?.click()}
+            onKeyDown={(e) => {
+              if ((e.key === "Enter" || e.key === " ") && !busy) {
+                e.preventDefault();
+                fileInputRef.current?.click();
+              }
+            }}
+            onDragEnter={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              if (!busy) setDragging(true);
+            }}
+            onDragOver={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              if (!busy) setDragging(true);
+            }}
+            onDragLeave={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
+                setDragging(false);
+              }
+            }}
+            onDrop={(e) => void handleDrop(e)}
+            className="rounded-lg border-2 border-dashed px-4 py-5 text-center transition-colors cursor-pointer select-none"
+            style={{
+              borderColor: dragging ? "var(--accent)" : "var(--border-strong)",
+              backgroundColor: dragging ? "var(--accent-soft)" : "var(--bg-surface-alt)",
+            }}
+          >
+            <Upload className="w-6 h-6 mx-auto mb-1.5" style={{ color: "var(--accent-text)" }} />
+            <p className="text-xs sm:text-sm font-medium">
+              {target
+                ? "এখানে .json ফাইল টেনে আনুন (Drag & Drop) অথবা ক্লিক করে বেছে নিন"
+                : "এখানে এক বা একাধিক .json ফাইল (বা পুরো exam-bundles ফোল্ডার) Drag & Drop করুন, অথবা ক্লিক করে বেছে নিন"}
+            </p>
+          </div>
           {loaded && !target && (
-            <p
-              className="text-sm rounded border px-3 py-2"
+            <div
+              className="text-sm rounded border px-3 py-2 flex items-center justify-between gap-2"
               style={{ borderColor: "var(--accent)", backgroundColor: "var(--accent-soft)" }}
             >
-              নির্বাচিত: {loadedSummary}
-            </p>
+              <span>নির্বাচিত: {loadedSummary}</span>
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => setLoaded(null)}
+                className="text-xs underline shrink-0 cursor-pointer disabled:opacity-50"
+              >
+                মুছুন
+              </button>
+            </div>
           )}
           <textarea
             value={text}
@@ -338,4 +412,48 @@ function ImportProgressBar({
       </p>
     </div>
   );
+}
+
+async function readEntryFiles(entry: FileSystemEntry): Promise<File[]> {
+  if (entry.isFile) {
+    const fileEntry = entry as FileSystemFileEntry;
+    return new Promise((resolve) => {
+      fileEntry.file(
+        (f) => resolve([f]),
+        () => resolve([])
+      );
+    });
+  }
+  if (entry.isDirectory) {
+    const dirEntry = entry as FileSystemDirectoryEntry;
+    const reader = dirEntry.createReader();
+    const entries: FileSystemEntry[] = [];
+    while (true) {
+      const batch = await new Promise<FileSystemEntry[]>((resolve) => {
+        reader.readEntries(
+          (list) => resolve(list),
+          () => resolve([])
+        );
+      });
+      if (batch.length === 0) break;
+      entries.push(...batch);
+    }
+    const nested = await Promise.all(entries.map(readEntryFiles));
+    return nested.flat();
+  }
+  return [];
+}
+
+/** Extracts dropped files, recursively reading folders when dropped from the OS file manager. */
+async function extractDroppedFiles(dt: DataTransfer): Promise<File[]> {
+  const items = Array.from(dt.items ?? []);
+  const entries = items
+    .map((item) => item.webkitGetAsEntry?.() ?? null)
+    .filter((entry): entry is FileSystemEntry => entry !== null);
+
+  if (entries.length > 0) {
+    const all = (await Promise.all(entries.map(readEntryFiles))).flat();
+    if (all.length > 0) return all;
+  }
+  return Array.from(dt.files ?? []);
 }
