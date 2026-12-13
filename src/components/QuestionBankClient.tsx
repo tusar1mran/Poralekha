@@ -8,6 +8,7 @@ import { QuestionCard } from "./QuestionCard";
 import { QuestionEditorModal } from "./QuestionEditorModal";
 import { useAuth } from "./AuthProvider";
 import { deleteQuestion } from "@/lib/content-admin";
+import { fetchExamSets, fetchSetQuestions } from "@/lib/exam-client";
 import { toBanglaDigits, toEnglishDigits } from "@/lib/format";
 import type { FilterFacets, MCQQuestion, ProgressData, SubjectKey } from "@/lib/types";
 
@@ -36,6 +37,44 @@ function QuestionBankContent({
     progress.settings.showAnswersByDefault ? "guide" : "practice"
   );
   const [visibleCount, setVisibleCount] = useState(40);
+  const [examLoad, setExamLoad] = useState<{ done: number; total: number; failed: boolean }>({
+    done: 0,
+    total: 0,
+    failed: false,
+  });
+
+  // Exam-wise papers (examSetQuestions) are too large to ship with the server render,
+  // so load them in the browser in small batches and merge them into the list.
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      try {
+        const sets = await fetchExamSets();
+        if (cancelled) return;
+        setExamLoad({ done: 0, total: sets.length, failed: false });
+        const BATCH = 8;
+        for (let i = 0; i < sets.length; i += BATCH) {
+          const chunk = sets.slice(i, i + BATCH);
+          const lists = await Promise.all(chunk.map((s) => fetchSetQuestions(s.id).catch(() => [])));
+          if (cancelled) return;
+          const incoming = lists.flatMap((list, idx) =>
+            list.map((q) => ({ ...q, examSetId: q.examSetId ?? chunk[idx].id }))
+          );
+          setQuestions((prev) => {
+            const seen = new Set(prev.map((q) => q.id));
+            const fresh = incoming.filter((q) => !seen.has(q.id));
+            return fresh.length ? [...prev, ...fresh] : prev;
+          });
+          setExamLoad({ done: Math.min(i + BATCH, sets.length), total: sets.length, failed: false });
+        }
+      } catch {
+        if (!cancelled) setExamLoad((p) => ({ ...p, failed: true }));
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     setMode(progress.settings.showAnswersByDefault ? "guide" : "practice");
@@ -520,6 +559,14 @@ function QuestionBankContent({
         <span className="font-semibold">
           ফলাফল: {toBanglaDigits(filteredQuestions.length)}টি প্রশ্ন পাওয়া গেছে
         </span>
+        {examLoad.total > 0 && examLoad.done < examLoad.total && (
+          <span style={{ color: "var(--text-muted)" }}>
+            পরীক্ষার প্রশ্ন লোড হচ্ছে ({toBanglaDigits(examLoad.done)}/{toBanglaDigits(examLoad.total)})...
+          </span>
+        )}
+        {examLoad.failed && (
+          <span style={{ color: "var(--text-muted)" }}>পরীক্ষার প্রশ্ন সম্পূর্ণ লোড হয়নি।</span>
+        )}
         {filteredQuestions.length > visibleCount && (
           <span style={{ color: "var(--text-muted)" }}>
             দেখানো হচ্ছে {toBanglaDigits(visibleItems.length)}টি
