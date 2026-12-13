@@ -1,0 +1,1395 @@
+{
+  "exam": {
+    "id": "bpsc",
+    "name": "বিপিএসসি (নন-ক্যাডার)",
+    "shortName": "BPSC",
+    "description": "বাংলাদেশ সরকারি কর্ম কমিশন (বিপিএসসি) নন-ক্যাডার পরীক্ষার বিগত বছরের প্রশ্ন",
+    "order": 15,
+    "negativeMark": 0.5
+  },
+  "sets": [
+    {
+      "id": "bpsc-psc-assistant-director-recruitment-exam-question",
+      "title": "বাংলাদেশ সরকারি কর্ম কমিশন (PSC) এর সহকারী পরিচালক ২০০৬",
+      "year": 2006,
+      "kind": "past",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "negativeMark": 0.5,
+      "questions": [
+        {
+          "question": "'নাগার্নো কারাবাখ' হলো একটি-",
+          "options": [
+            "ছিটমহল",
+            "সমরকেন্দ্র",
+            "গোয়েন্দা সংস্থা",
+            "বিদ্রোহী দল"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "নাগার্নো কারাবাখ আজারবাইজানের আন্তর্জাতিকভাবে স্বীকৃত সীমার মধ্যে অবস্থিত একটি পাহাড়ি অঞ্চল, যার নিয়ন্ত্রণ ও মালিকানা নিয়ে আর্মেনিয়া ও আজারবাইজানের মধ্যে দীর্ঘকাল ধরে সংঘাত ও বিরোধ চলে আসছে। এটি ছিটমহল নয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A7%8B-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%96-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "question": "'সিটি অব জয়' চলচ্চিত্রে কোন নগরীর দীনতা প্রকাশ পেয়েছে?",
+          "options": [
+            "ঢাকা",
+            "করাচি",
+            "দিল্লি",
+            "কোলকাতা"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'সিটি অব জয়' (City of Joy) হলো বিখ্যাত ফরাসি লেখক ডমিনিক ল্যাপিয়ের-এর একটি উপন্যাস। এই উপন্যাসের কাহিনি ভারতের কোলকাতা (তৎকালীন কলকাতা)-র বস্তি অঞ্চলের মানুষের চরম দারিদ্র্য, সংগ্রাম এবং একই সাথে তাদের মানবিকতা ও জীবন-প্রীতি তুলে ধরে। ১৯৯২ সালে এই উপন্যাস অবলম্বনে একই নামের একটি চলচ্চিত্রও নির্মিত হয়েছিল।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%BF%E0%A6%9F%E0%A6%BF-%E0%A6%85%E0%A6%AC-%E0%A6%9C%E0%A7%9F-%E0%A6%9A%E0%A6%B2%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A8%E0%A6%97%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%A6%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "question": "বিশ্বের প্রথম নির্বাচিত মহিলা প্রধানমন্ত্রী কে ?",
+          "options": [
+            "ইন্দিরা গান্ধী",
+            "চন্দ্রিকা কুমারাতুঙ্গা",
+            "শ্রীমাভো বন্দরনায়েক",
+            "বেনজির ভুট্টো"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "শ্রীলংকার শ্রীমাভো বন্দরনায়েক; ১৯৬৪ খ্রিস্টাব্দে প্রধানমন্ত্রী নির্বাচিত হন।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%95%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-26914"
+        },
+        {
+          "question": "বেগম সুফিয়া কামাল সম্পর্কে কোন বক্তব্যটি সঠিক?",
+          "options": [
+            "একজন কবি ও রাজনীতিবিদ",
+            "একজন কবি ও সমাজসেবক",
+            "শিশুতোষ গ্রন্থলেখক ও সমাজসেবক",
+            "একজন কবি ও গৃহিণী"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বেগম সুফিয়া কামাল (১৯১১-৯৯)-এর বিখ্যাত কাব্যগ্রন্থ 'সাঁঝের মায়া', 'মন ও জীবন', 'উদাত্ত পৃথিবী', অভিযাত্রিক', 'মায়া কাজল প্রভৃতি। তিনি সমাজসেবা ও নারীকল্যাণমূলক নানা কাজের সঙ্গে সংশ্লিষ্ট ছিলেন। এই কর্মের স্বীকৃতির জন্য তাঁকে বাংলাদেশের জনগণ 'জননী সাহসিকা' অভিধায় অভিষিক্ত করেছে।",
+          "subject": "focus",
+          "topic": "মানসিক দক্ষতা",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE-%E0%A6%B8%E0%A7%81%E0%A6%AB%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AC%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95"
+        },
+        {
+          "question": "'আসমানীরে দেখতে যদি তোমরা সবে চাও'-পংক্তিটি কোন কবির লেখা?",
+          "options": [
+            "মোজাম্মেল হক",
+            "কামিনী রায়",
+            "জসীমউদ্‌দীন",
+            "সত্যেন্দ্রনাথ দত্ত"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "পল্লীকবি জসীমউদ্‌দীনের (১৯০৩-১৯৭৬) 'আসমানী' কবিতার অন্তর্গত এ লাইনটি।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%86%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A6%A6%E0%A6%BF-%E0%A6%A4%E0%A7%8B%E0%A6%AE%E0%A6%B0%E0%A6%BE-%E0%A6%B8%E0%A6%AC%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%93-%E0%A6%AA%E0%A6%82%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%B2%E0%A7%87%E0%A6%96%E0%A6%BE"
+        },
+        {
+          "question": "নিচের কোনটি নাটক?",
+          "options": [
+            "এক পয়সার বাঁশি",
+            "বহুবচন",
+            "উত্তরণ",
+            "খাতার শেষপাতা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "উত্তরণ: এই নামে বাংলা সাহিত্যে একাধিক সাহিত্যকর্ম থাকলেও, এটি সিকান্দার আবু জাফর রচিত একটি বিখ্যাত নাটক। এক পয়সার বাঁশি: এটি কবি জসীম উদ‍্‌দীন রচিত একটি কাব্যগ্রন্থ (কবিতার বই)।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95"
+        },
+        {
+          "question": "মুনীর চৌধুরীর 'রক্তাক্ত প্রান্তর' কোন শ্রেণীর নাটক?",
+          "options": [
+            "পৌরাণিক",
+            "সামাজিক",
+            "ঐতিহাসিক",
+            "রূপক"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "এটি তাঁর প্রথম পূর্ণাঙ্গ মৌলিক নাটক। পানিপথের তৃতীয় যুদ্ধের (১৭৬১) ঘটনা অবলম্বনে তিন অঙ্কবিশিষ্ট ঐতিহাসিক এ নাটকটির কাহিনী গ্রহণ করেন কায়কোবাদের 'মহাশ্মশান' থেকে।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95"
+        },
+        {
+          "question": "বাংলা সাহিত্যের ইতিহাসে যুগ বিভাগ কয়টি?",
+          "options": [
+            "৪টি",
+            "৩টি",
+            "৫টি",
+            "৬টি"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বাংলা সাহিত্যের ইতিহাসে যুগবিভাগ তিনটি। যথা-প্রাচীনযুগ (৬৫০-১২০০), মধ্যযুগ (১২০১-১৮০০) ও আধুনিক যুগ (১৮০১-বর্তমান সময় পর্যন্ত)।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%95%E0%A7%9F%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "question": "নিচের কোনটি উপন্যাস নয়?",
+          "options": [
+            "যাপিত জীবন",
+            "খোয়াবনামা",
+            "পথ জানা নেই",
+            "ওঙ্কার"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "'যাপিত জীবন' সেলিনা হোসেনের উপন্যাস। 'খোয়াবনামা' আখতারুজ্জামান ইলিয়াসের উপন্যাস। 'পথ জানা নাই' শামসুদ্দীন আবুল কালামের গল্পগ্রন্থ। 'ওঙ্কার' আহমদ ছফার উপন্যাস, রচিত হয়েছে ৬৯-এর গণ-অভুত্থানের পটভূমিতে।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%89%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%A8%E0%A7%9F"
+        },
+        {
+          "question": "'আমলার মামলা' নাটকটি লিখেছেন-",
+          "options": [
+            "শওকত ওসমান",
+            "হুমায়ুন আহমদ",
+            "মুনীর চৌধুরী",
+            "সেলিম আল-দীন"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "নাটকটি কথাসাহিত্যিক শওকত ওসমানের (১৯১৭-১৯৯৮)। তাঁর অন্যান্য নাটক 'তস্কর ও লস্কর', 'বাগদাদের কবি', 'পূর্ণ স্বাধীনতা চূর্ণ স্বাধীনতা', 'করের মণি' প্রভৃতি।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%86%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B2%E0%A6%BF%E0%A6%96%E0%A7%87%E0%A6%9B%E0%A7%87%E0%A6%A8-35606"
+        },
+        {
+          "question": "কোনটি মুক্তিযুদ্ধভিত্তিক গ্রন্থ?",
+          "options": [
+            "নন্দিত নরকে",
+            "আমি বীরাঙ্গনা বলছি",
+            "চৌচির",
+            "অভিশপ্ত নগরী"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "নীলিমা ইব্রাহিম-এর মুক্তিযুদ্ধভিত্তিক গবেষণামূলক প্রবন্ধগ্রন্থ 'আমি বীরাঙ্গনা বলছি'। বাংলাদেশের মুক্তিযুদ্ধের সময় বাংলার যেসব নারী কোনো না কোনোভাবে হানাদার পাকিস্তানি বাহিনীর হাতে দিনের পর দিন পাশবিক নির্যাতনের শিকার হয়েছেন, সেই সব যুদ্ধাহত কয়েকজনের সত্য কাহিনীনির্ভর জীবন ইতিহাস এই ‘আমি বীরাঙ্গনা বলছি'। 'নন্দিত নরকে' (উপন্যাস) -- হুমায়ূন আহমেদ। 'চৌচির' (উপন্যাস)-- আবুল ফজল। 'অভিশপ্ত নগরী'(উপন্যাস)-- সত্যেন সেন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A5"
+        },
+        {
+          "question": "প্রাচীন ভারতীয় আর্যভাষা চিহ্নিত করুন:",
+          "options": [
+            "পালি",
+            "প্রাকৃত",
+            "বৈদিক",
+            "ভোজপুরী"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "প্রাচীন ভারতীয় আর্য ভাষা হলো বৈদিক বা ছান্দসু, সংস্কৃত, বৌদ্ধ-সংস্কৃত।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9A%E0%A7%80%E0%A6%A8-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE-%E0%A6%9A%E0%A6%BF%E0%A6%B9%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A7%81%E0%A6%A8"
+        },
+        {
+          "question": "'যা পূর্বে ছিল এখন নেই' এক কথায় কি হবে?",
+          "options": [
+            "অপূর্ব",
+            "অদৃষ্টপূর্ব",
+            "অভূতপূর্ব",
+            "ভূতপূর্ব"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'যা পূর্বে ছিল এখন নেই' - এর এক কথায় প্রকাশ হলো ভূতপূর্ব ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/13th-bcs"
+        },
+        {
+          "question": "নিচের কোনটি নেতিবাচক বাক্য?",
+          "options": [
+            "হৈম তাহার অর্থ বুঝিতে ব্যর্থ হইল",
+            "হৈম তাহার অর্থ বুঝিল না",
+            "হৈম কি তাহার অর্থ বুঝিল না",
+            "হৈম তাহার অর্থ বুঝিল!"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "হৈম তাহার অর্থ বুঝিল না: এই বাক্যটিতে 'না' ব্যবহার করে বোঝার কাজটিকে অস্বীকার করা হয়েছে। এটি একটি স্পষ্ট নেতিবাচক বাক্য।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%AF"
+        },
+        {
+          "question": "নিম্নে উল্লিখিত ফৌজদারি আদালতের যে তালিকা দেয়া হলো তার মধ্যে কোনটির অবস্থান প্রথম হওয়া উচিত বলে মনে করেন?",
+          "options": [
+            "মেট্রোপলিটন ম্যাজিস্ট্রেটের আদালত",
+            "দায়রা জজ আদালত",
+            "দ্বিতীয় শ্রেণীর ম্যাজিস্ট্রেট",
+            "প্রথম শ্রেণীর ম্যাজিস্ট্রেট"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "এ আদালত কেবল বিভাগীয় শহরে থাকে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%A8%E0%A7%87-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%96%E0%A6%BF%E0%A6%A4-%E0%A6%AB%E0%A7%8C%E0%A6%9C%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%86%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AF%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A7%9F%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5"
+        },
+        {
+          "question": "সোনাদিয়া দ্বীপ কেন বিখ্যাত?",
+          "options": [
+            "মাছের প্রজনন ক্ষেত্র বলে",
+            "ঝড়ঝঞ্ঝা কবলিত এলাকা বলে",
+            "জনমানবহীন এলাকা বলে",
+            "সামুদ্রিক মাছ শিকারের জন্য"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "এ দ্বীপটির অবস্থান কক্সবাজারের পশ্চিমে বঙ্গোপসাগরের গভীরে। এ দ্বীপটি সামুদ্রিক মাছ শিকার এবং অতিথি পাখির জন্য বিখ্যাত।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA-%E0%A6%95%E0%A7%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A4"
+        },
+        {
+          "question": "NIPORT কি?",
+          "options": [
+            "পোলট্রি ফার্ম বিষয়ক গবেষণা প্রতিষ্ঠান",
+            "বন্দর বিষয়ক গবেষণা প্রতিষ্ঠান",
+            "জনসংখ্যা বিষয়ক গবেষণা প্রতিষ্ঠান",
+            "নদী বিষয়ক গবেষণা প্রতিষ্ঠান"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "১৯৭৬ সালে সরকার একটি সুসমন্বিত জনসংখ্যা নীতি প্রণয়ন করে। ঐ নীতির আলোকে উন্নত স্বাস্থ্য ও ছোট পরিবার ইত্যাদি বিষয়ে জনগণকে শিক্ষিত ও উদ্বুদ্ধকরণের লক্ষ্যে বিপুলসংখ্যক কর্মী সমন্বয়ে দেশব্যাপী একটি সুসংগঠিত নেটওয়ার্ক গড়ে তোলা হয়। ১৯৭৭ সালে মধ্যম পর্যায়ে program manager বা কর্মসূচি ব্যবস্থাপকদের প্রশিক্ষণ দানের জন্য National Institute of Population Training (NIPOT) স্থাপন করা হয়। পরে এ সংস্থাটিকে আরো সম্প্রসারণ করা হয় এবং এর নতুন নামকরণ করা হয় National Institute of Population Research and Training (NIPORT) ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/27th-bcs"
+        },
+        {
+          "question": "বাংলাদেশের সংবিধানের প্রথম সংশোধনীর উদ্দেশ্য কি ছিল?",
+          "options": [
+            "প্রধান বিচারপতি নিয়োগ",
+            "৯৩ হাজার যুদ্ধবন্দির বিচার অনুষ্ঠান",
+            "সুপ্রিম কোর্ট প্রতিষ্ঠা",
+            "মহিলাদের জন্য সংসদে আসন সংরক্ষণ"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "প্রথম সংশোধনী গৃহীত হয় ১৫ জুলাই ১৯৭৩, রাষ্ট্রপতি অনুমোদন করেন ১৭ জুলাই ১৯৭৩। এ সংশোধনীর উদ্দেশ্য ছিল '৭১ সালের স্বাধীনতা যুদ্ধে যারা গণহত্যাজনিত অপরাধ, যুদ্ধাপরাধ এবং মানবতাবিরোধী অপরাধে লিপ্ত ছিল তাদের বিচারের জন্য সরকারকে ক্ষমতা প্রদান। এ সংশোধনীর মাধ্যমে যুদ্ধাপরাধীদের আইনের আশ্রয়, প্রকাশ্য বিচার, সুপ্রিম কোর্টে মামলা দায়ের করার অধিকার থেকে বঞ্চিত করা হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/21th-bcs"
+        },
+        {
+          "question": "বাংলাদেশকে কোন আরব দেশ সর্বপ্রথম স্বাধীন রাষ্ট্র হিসেবে স্বীকৃতি প্রদান করে ?",
+          "options": [
+            "মিশর",
+            "জর্ডান",
+            "ইরাক",
+            "কুয়েত"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "৮ জুলাই ১৯৭২ ইরাক বাংলাদেশকে স্বীকৃতি দেয়। ১৫ সেপ্টেম্বর ১৯৭৩ মিশর বাংলাদেশকে স্বীকৃতি দেয়। ৪ নভেম্বর ১৯৭৩ কুয়েত বাংলাদেশকে স্বীকৃতি দেয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/22th-bcs"
+        },
+        {
+          "question": "Which phrase contains words opposed to each other in meaning?",
+          "options": [
+            "heat and warmth",
+            "hopes and aspirations",
+            "bullets and bayonets",
+            "reproduction and death"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "(ক) heat and warmth -- তাপ ও উষ্ণতা একই (খ) hope and aspiration -- আশা ও আকাঙ্ক্ষা একই; (গ) bullet and bayonet- গুলি ও রাইফেলের অগ্রভাগের ফলা একই (ঘ) reproduction and death- পুনরুৎপাদন/পুনর্জন্ম ও মৃত্যু বিপরীতার্থক। সুতরাং সঠিক উত্তর (ঘ)।",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/23th-bcs"
+        },
+        {
+          "question": "Which of the following is a correct proverb?",
+          "options": [
+            "Fools rush where an angel fears to tread.",
+            "A fool rushes where an angel fears to tread.",
+            "Fools rush in where angels fear to tread.",
+            "Fools rush in where the angels fear to tread."
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Fools rush in where angels fear to tread এটি প্রবাদ বাক্য যার অর্থ হাতিঘোড়া গেল তল, ভেড়া বলে কত জল।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/16th-bcs"
+        },
+        {
+          "question": "“Plebiscite” is a term related to—",
+          "options": [
+            "people",
+            "painting",
+            "politics",
+            "law"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Plebiscite অর্থ গণভোট হওয়ায় এটি politics- এর সাথে related.\n\nChoose the appropriate vocabulary to fill in the gaps in the following:-",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/15th-bcs"
+        },
+        {
+          "question": "১ হতে ৪৯ পর্যন্ত সংখ্যার গড় কত ?",
+          "options": [
+            "২৩",
+            "২৪.৫",
+            "২৫",
+            "২৬.৫"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "১ থেকে ৪৯ পর্যন্ত স্বাভাবিক সংখ্যাগুলোর গড় বের করার জন্য একটি সহজ সূত্র ব্যবহার করা যেতে পারে:\nগড় = (প্রথম সংখ্যা + শেষ সংখ্যা) ÷ ২\nএখানে, প্রথম সংখ্যা = ১, শেষ সংখ্যা = ৪৯\nসুতরাং, গড় হবে:\nগড় = (১ + ৪৯) ÷ ২\nগড় = ৫০ ÷ ২ গড় = ২৫\nসুতরাং, সঠিক উত্তরটি হল ২৫",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%AA%E0%A7%AF-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%9C-%E0%A6%95%E0%A6%A4-73075"
+        },
+        {
+          "question": "বৈদ্যুতিক পাখা ধীরে ধীরে ঘুরলে বিদ্যুৎ খরচ-",
+          "options": [
+            "কম হয়",
+            "খুব কম হয়",
+            "বেশি হয়",
+            "একই হয়"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বিদ্যুৎ প্রবাহে রেগুলেটর বা রোধ যুক্ত করে বৈদ্যুতিক পাখায় বিদ্যুৎ প্রবাহ কম বেশি করা হয়। রোধ ব্যবহার করে যে পরিমাণ প্রবাহ কমানো হয় সে প্রবাহ উত্তাপে রূপান্তরিত হয় এবং এ উত্তাপ রেগুলেটরকে উত্তপ্ত করে। অর্থাৎ প্রবাহিত অংশের সম্পূর্ণ অংশ ব্যবহৃত হয়। যার কারণে ধীরে ঘুরলেও একই খরচ হয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/11th-bcs"
+        },
+        {
+          "question": "লোকভর্তি হল ঘরে শূন্য ঘরের চেয়ে শব্দ ক্ষীণ হয়, কারণ-",
+          "options": [
+            "শূন্য ঘর নীরব থাকে",
+            "শূন্য ঘরে শব্দের শোষণ বেশি হয়",
+            "লোকভর্তি ঘরে মানুষের শোরগোল হয়",
+            "শূন্য ঘরে শব্দের শোষণ কম হয়"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "যখন একটি হল ঘর মানুষে ভর্তি থাকে, তখন ঘরের ভেতরের আসবাবপত্র, পর্দা এবং সবচেয়ে গুরুত্বপূর্ণ হলো মানুষের শরীর ও পোশাক শব্দের একটি বড় অংশ শোষণ করে নেয়। ফলে, উৎপন্ন শব্দের প্রতিফলিত অংশ (যা প্রতিধ্বনি সৃষ্টি করে এবং শব্দের প্রাবল্য বাড়ায়) খুব দ্রুত কমে যায়, এবং শব্দটি তুলনামূলকভাবে ক্ষীণ বা মৃদু শোনায়। অন্যদিকে, একটি শূন্য ঘরে শব্দ শোষণ করার মতো পর্যাপ্ত বস্তু থাকে না। শব্দের বেশিরভাগ অংশ দেওয়াল, মেঝে এবং ছাদ থেকে প্রতিফলিত হয়। এই বারবার প্রতিফলনের (Reverberation) ফলে শব্দের প্রাবল্য দীর্ঘ সময় ধরে বজায় থাকে, তাই শূন্য ঘরে শব্দ অনেক বেশি জোরালো এবং দীর্ঘস্থায়ী মনে হয়। সুতরাং, লোকভর্তি ঘরে শব্দের শোষণ বেশি হয় এবং শূন্য ঘরে শব্দের শোষণ কম হয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/23th-bcs"
+        },
+        {
+          "question": "মাধ্যাকর্ষণজনিত ত্বরণ সর্বোচ্চ কোথায়?",
+          "options": [
+            "ভূ-পৃষ্ঠে",
+            "ভূ-পৃষ্ঠ থেকে ২০০০ ফুট নিচে",
+            "ভূ-কেন্দ্রে",
+            "ভূ-পৃষ্ঠ থেকে ২০০০ ফুট উঁচুতে"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "অভিকর্ষ বলের প্রভাবে ভূপৃষ্ঠে মুক্তভাবে পড়ন্ত কোনো বস্তুর বেগ বৃদ্ধির হারকে অকির্ষজ ত্বরণ বা মাধ্যাকর্ষণজনিত ত্বরণ বলে। একে g দ্বারা প্রকাশ করা হয়। g-এর মান ভূপৃষ্ঠে সবচেয়ে বেশি আর ভূ-কেন্দ্রে শূন্য। তবে ভূপৃষ্ঠের সর্বত্র g-এর মান সমান নয়। মেরু অঞ্চলে g-এর মান সর্বোচ্চ (9.83217 ms²), আর বিষুব অঞ্চলে g-এর মান সবচেয়ে কম (9.78039 ms²)। তবে g-এর আদর্শ মান 45° অক্ষাংশে সমুদ্র সমতলে ধরা হয়; এ আদর্শ মান 9.8 ms2। ভূপৃষ্ঠ থেকে যতই উপরে যাওয়া যায় বা ভূপৃষ্ঠ থেকে যতই ভূকেন্দ্রের দিকে যাওয়া যায় ততই g-এর মান কমতে থাকে। সঠিক উত্তর (ক)।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://sattacademy.com/mcq/%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%9C%E0%A6%A8%E0%A6%BF%E0%A6%A4-%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%8B%E0%A6%9A%E0%A7%8D%E0%A6%9A-%E0%A6%95%E0%A7%8B%E0%A6%A5%E0%A6%BE%E0%A7%9F-87217"
+        },
+        {
+          "question": "প্রেসার কুকারে রান্না তাড়াতাড়ি হয়, কারণ",
+          "options": [
+            "বদ্ধ পাত্রে তাপ সংরক্ষিত হয়",
+            "রান্নার জন্য শুধু তাপ নয় চাপও কাজে লাগে",
+            "উচ্চ চাপে তরলের স্ফুটনাঙ্ক বৃদ্ধি পায়",
+            "সঞ্চিত বাষ্পের তাপ রান্নার সহায়ক"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "প্রেসার কুকার মোটা দেয়াল বিশিষ্ট একটি আবদ্ধ পাত্র। রান্নার সময় প্রেসার কুকার উত্তপ্ত করলে ভেতরের জলীয়বাষ্প বের হতে পারে না বলে চাপ বাড়তে থাকে। চাপ বাড়ার ফলে পানির স্ফুটনাঙ্ক বেড়ে যায়। এতে অপেক্ষাকৃত তাড়াতাড়ি রান্না সম্পন্ন হয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/27th-bcs"
+        },
+        {
+          "question": "গ্যালিলিও কি?",
+          "options": [
+            "মঙ্গল গ্রহের একটি উপগ্রহ",
+            "বৃহস্পতি গ্রহের একটি উপগ্রহ",
+            "শনি গ্রহের একটি উপগ্রহ",
+            "পৃথিবী থেকে পাঠানো বৃহস্পতির একটি কৃত্রিম উপগ্রহ"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "গ্যালিলিও হচ্ছে পৃথিবী থেকে নাসার পাঠানো বৃহস্পতির একটি মনুষ্যবিহীন কৃত্রিম উপগ্রহ । এই কৃত্রিম উপগ্রহটির নাম বিজ্ঞানী গ্যালিলিও-এর নামানুসারে নামকরণ করা হয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html | https://uttoron.academy/QuestionBank/QuestionPreview/18th-bcs"
+        },
+        {
+          "question": "'গ্লাসনস্ত' কথাটির অর্থ কী ?",
+          "options": [
+            "সমাজতন্ত্রের সংগঠন",
+            "গণতন্ত্রের পুনঃপ্রবর্তন",
+            "মুক্ত আলোচনা",
+            "গণতান্ত্রিক সংগঠন"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "গ্লাসনস্ত অর্থ মুক্ত বা খোলামেলা আলোচনা। ১৯৮৫ খ্রিস্টাব্দে মিখাইল গর্বাচেভের এ নীতির (পেরেস্ত্রৈকা-অর্থনৈতিক পুনর্গঠন) ফলে সাবেক সোভিয়েত ইউনিয়ন ভেঙে ১৫টি রাষ্ট্র গঠিত হয় বলে ধারণা করা হয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "আয়তন অনুসারে এশিয়ার সবচেয়ে ছোট দেশ কোনটি?",
+          "options": [
+            "ওমান",
+            "ইয়েমেন",
+            "ভুটান",
+            "মালদ্বীপ"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "আয়তনে এশিয়ার ছোট দেশ মালদ্বীপ। দেশটির রাজধানী মালে। আয়তন ২৯৮ বর্গ কিমি।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "ঘানা-এর প্রধান ভাষা কী ?",
+          "options": [
+            "মেন্ডি",
+            "স্প্যানিশ",
+            "ইংরেজি",
+            "হাউসা"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "ঘানার দাপ্তরিক ভাষা (official language) ইংরেজি। হাউসা (Hausa) ঘানার দাপ্তরিক ভাষা না হলেও এটা ঘানার lingua-franca (বহু ভাষাভাষী অঞ্চলে যে ভাষা যোগাযোগের মাধ্যম হিসেবে ব্যবহৃত হয়)। ঘানার ১৬% মুসলমান হাউসা ভাষায় কথা বলে। উল্লেখ্য, মেন্ডি ও স্প্যানিশ ঘানার ভাষা নয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "নিচের কোনটিকে 'ইউরোপের রণক্ষেত্র' বলা হয় ?",
+          "options": [
+            "নেদারল্যান্ড",
+            "বেলজিয়াম",
+            "ফিনল্যান্ড",
+            "সুইজারল্যান্ড"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ভৌগোলিক উপনাম অনুসারে ইউরোপের ককপিট/রণক্ষেত্র - বেলজিয়াম; ইউরোপের ক্রীড়াভূমি-সুইজারল্যান্ড এবং হাজার হ্রদ/দ্বীপের দেশ- ফিনল্যান্ড।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "সুইজারল্যান্ডের প্রাচীন নাম কী?",
+          "options": [
+            "হেলভেসিয়া",
+            "রোডেশিয়া",
+            "ডয়েসল্যান্ড",
+            "সলসবেরি"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "সুইজারল্যান্ডের প্রাচীন নাম 'হেলভেসিয়া'। হারারে (জিম্বাবুয়ে)-র পুরাতন নাম সলসবেরি, দক্ষিণ রোডেশিয়া ছিল জিম্বাবুয়ের পূর্বনাম এবং জার্মানির ঐতিহাসিক বা অন্য ভাষার নাম ডয়েসল্যান্ড।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "Trans World Airlines' কোন দেশের বিমান সংস্থা ?",
+          "options": [
+            "বেলজিয়াম",
+            "ডেনমার্ক",
+            "যুক্তরাষ্ট্র",
+            "ইন্দোনেশিয়া"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ট্রান্স ওয়ার্ল্ড এয়ারলাইনস (TWA) ছিল যুক্তরাষ্ট্রের একটি বিমান সংস্থা। এটি ১৯৩০ সালে প্রতিষ্ঠিত হয়েছিল এবং ২০০১ সালে আমেরিকান এয়ারলাইনস দ্বারা অধিগ্রহণ করা না পর্যন্ত পরিচালিত হয়েছিল ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "ভলভো কোন দেশের গাড়ি?",
+          "options": [
+            "ইতালি",
+            "সুইডেন",
+            "জার্মানি",
+            "জাপান"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সঠিক উত্তর হলো সুইডেন। ভলভো (Volvo) হলো সুইডেনের একটি বিখ্যাত বহুজাতিক গাড়ি নির্মাণকারী প্রতিষ্ঠান।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "'দেনাপাওনা' উপন্যাস ও 'দেনাপাওনা' ছোটগল্পের লেখক যথাক্রমে-",
+          "options": [
+            "শরৎচন্দ্র চট্টোপাধ্যায় ও তারাশঙ্কর বন্দ্যোপাধ্যায়",
+            "রবীন্দ্রনাথ ঠাকুর ও শরৎচন্দ্র চট্টোপাধ্যায়",
+            "অবনীন্দ্রনাথ ঠাকুর ও জ্যোতিরিন্দ্রনাথ ঠাকুর",
+            "শরৎচন্দ্র চট্টোপাধ্যায় ও রবীন্দ্রনাথ ঠাকুর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'দেনাপাওনা' (উপন্যাস): এটি লিখেছেন শরৎচন্দ্র চট্টোপাধ্যায়। 'দেনাপাওনা' (ছোটগল্প): এটি লিখেছেন রবীন্দ্রনাথ ঠাকুর। এই গল্পটিই তাঁর বিখ্যাত 'নিরুপমা' চরিত্রটিকে কেন্দ্র করে লেখা এবং যৌতুক প্রথার উপর ভিত্তি করে রচিত।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "ছোট প্রাণ ছোট ব্যথা, ছোট ছোট দুঃখ কথা নিতান্তই সহজ সরল ছোটগল্প সম্পর্কে এ বক্তব্য কার?",
+          "options": [
+            "প্রমথ চৌধুরী",
+            "প্রমথনাথ বিশী",
+            "প্রেমেন্দ্র মিত্র",
+            "রবীন্দ্রনাথ ঠাকুর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "এ কবিতার মধ্যেই রবীন্দ্রনাথ ঠাকুর ছোটগল্প সম্পর্কে বলেছেন, 'অন্তরে অতৃপ্তি রবে সাঙ্গ করি মনে হবে/শেষ হয়ে হইল না শেষ।'",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "'টেকচাঁদ ঠাকুর' কার ছদ্মনাম?",
+          "options": [
+            "প্যারীচাঁদ মিত্র",
+            "কালীপ্রসন্ন সিংহ",
+            "ভূদেব মুখোপাধ্যায়",
+            "তারাশঙ্কর বন্দ্যোপাধ্যায়"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "টেকচাঁদ ঠাকুর বাংলা উপন্যাসের জনক প্যারীচাঁদ মিত্রের ছদ্মনাম। অন্যদিকে, কালীপ্রসন্ন সিংহের ছদ্মনাম 'হুতোম পেঁচা'।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "নিচের কোনটি শরৎচন্দ্রের আত্মজীবনীমূলক উপন্যাস?",
+          "options": [
+            "চরিত্রহীন",
+            "দত্তা",
+            "শ্রীকান্ত",
+            "পথের দাবী"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "অপরাজেয় কথাসাহিত্যিক শরৎচন্দ্র চট্টোপাধ্যায় (১৮৭৬-১৯৩৮)-এর আত্মজৈবনিক উপন্যাস 'শ্রীকান্ত' ৪ খণ্ডে রচিত। উল্লেখযোগ্য চরিত্র হচ্ছে শ্রীকান্ত, ইন্দ্রনাথ, অন্নদাদিদি, রাজলক্ষ্মী, অভয়া, রোহিণী, গুরুদেব, যদুনাথ, সুনন্দা, কুশারী, পুঁটু, গহর, কমললতা। উপন্যাসটির সমাপ্তি টানা হয় কমললতার নিরুদ্দেশ যাত্রার মধ্য দিয়ে।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "'মোদের গরব, মোদের আশা, আ-মরি বাংলা ভাষা'-গানটির রচয়িতা কে?",
+          "options": [
+            "অতুলচন্দ্র গুপ্ত",
+            "অতুল প্রসাদ সেন",
+            "গোবিন্দ চন্দ্র দাস",
+            "অচিন্ত্যকুমার সেনগুপ্ত"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "'মোদের গরব, মোদের আশা, আ-মরি বাংলা ভাষা'-গানটির রচয়িতা হলেন অতুল প্রসাদ সেন।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "কোনটি সৈয়দ মুজতবা আলীর রচিত গ্রন্থ?",
+          "options": [
+            "চাচা কাহিনী",
+            "বরফগলা নদী",
+            "খেলারাম খেলে যা",
+            "কবি"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "রম্য লেখক সৈয়দ মুজতবা আলীর (১৯০৪-১৯৭৪) গল্পগ্রন্থ 'চাচা কাহিনী' (১৯৫২)। 'বরফ গলা নদী' (উপন্যাস) জহির রায়হানের, 'খেলা রাম খেলে যা' (উপন্যাস) সৈয়দ শামসুল হকের, 'কবি' (উপন্যাস) তারাশঙ্কর বন্দ্যোপাধ্যায়ের।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "কোনটি বঙ্কিমচন্দ্রের উপন্যাস?",
+          "options": [
+            "কপালকুণ্ডলা",
+            "রামের সুমতি",
+            "হাজার বছর ধরে",
+            "যোগায়োগ"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "উপন্যাসিক বঙ্কিমচন্দ্রের (১৮৩৮-১৮৯৯) তথা বাংলা সাহিত্যের প্রথম রোমান্টিক সংলাপ হচ্ছে 'কপালকুণ্ডলা' (১৮৬৬) উপন্যাসের 'পথিক তুমি পথ হারাইয়াছ'। 'রামের সুমতি (সুখপাঠ্য বড়গল্প) শরচ্চন্দ্র চট্টোপাধ্যায়ের, 'হাজার বছর ধরে' (উপন্যাস) জহির রায়হানের এবং 'যোগাযোগ' (উপন্যাস) রবীন্দ্রনাথ ঠাকুরের।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "কোনটি ঠিক?",
+          "options": [
+            "বিদ্রোহী-কাব্যগ্রন্থ",
+            "শেষের কবিতা - নাট্যগ্রন্থ",
+            "বিষবৃক্ষ - উপন্যাস",
+            "নৌকাডুবি -গল্পগ্রন্থ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "'বিদ্রোহী' (কবিতা) কাজী নজরুল ইসলামের; 'শেষের কবিতা' (উপন্যাস) রবীন্দ্রনাথ ঠাকুরের, 'নৌকাডুবি' (উপন্যাস) রবীন্দ্রনাথ ঠাকুরের এবং বিষবৃক্ষ' (উপন্যাস) বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "গৃহদাহ' উপন্যাসের প্রধান দু'টি চরিত্রের নাম কি?",
+          "options": [
+            "নগেন্দ্রনাথ ও কুন্দনন্দিনী",
+            "সুরেশ ও অচলা",
+            "গোবিন্দলাল ও রোহিনী",
+            "মধুসুদন ও কুমুদিনী"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "শরৎচন্দ্র চট্টোপাধ্যায়ের উপন্যাস 'গৃহদাহ (১৯২০)- এর কয়েকটি উল্লেখযোগ্য চরিত্র মহিম, সুরেশ, অচলা, মৃণাল। মহিম ও সুরেশ দুই পুরুষের প্রতি অচলার আকর্ষণ-বিকর্ষণ এই উপন্যাসের মূল উপকরণ। উপন্যাসে বিবাহ-বহির্ভূত অসামাজিক প্রেমের কাহিনী তুলে ধরা হয়েছে।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "ঢাকা + ঈশ্বরী = ঢাকেশ্বরী --- নিচের কোন নিয়মে এ সন্ধি হয়েছে?",
+          "options": [
+            "আ + ঈ = এ",
+            "অ + ঈ = এ",
+            "আ + ই = এ",
+            "অ + ই = এ"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ঢাকেশ্বরী শব্দটি হলো একটি স্বরসন্ধি। এখানে, প্রথম শব্দের শেষ বর্ণ ('ঢাকা'-র 'আ') এবং দ্বিতীয় শব্দের প্রথম বর্ণ ('ঈশ্বরী'-র 'ঈ') মিলে একটি নতুন বর্ণ বা ধ্বনি তৈরি হয়েছে। স্বরসন্ধির একটি নিয়ম অনুসারে, 'আ' বা 'আ'-এর পর 'ই' বা 'ঈ' থাকলে উভয় মিলে 'এ' হয় এবং সেই 'এ' পূর্ববর্তী ব্যঞ্জনের সঙ্গে যুক্ত হয়। তাই, 'ঢাকা' (আ) + 'ঈশ্বরী' (ঈ) = 'ঢাকেশ্বরী' (এ-কার)।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "'বিপদে মোরে রক্ষা করো' 'বিপদে' শব্দে কোন কারকে কোন বিভক্তি?",
+          "options": [
+            "কর্তায় সপ্তমী",
+            "কর্মে শূন্য",
+            "অপাদানে সপ্তমী",
+            "করণে ২য়া"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "যেখানে কোনো কিছু থেকে বিচ্যুতিকরণ, রক্ষা পাওয়া, ভয় বা উৎপন্ন বোঝায়, তাকে অপাদান কারক বলে। 'বিপদে' (বিপদ থেকে) রক্ষা করো অর্থে এটি অপাদান কারকে সপ্তমী (-এ) বিভক্তি।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "কোনটি রূপক সমাসের উদাহরণ ?",
+          "options": [
+            "চাঁদমুখ",
+            "ভবনদী",
+            "বড়বাবু",
+            "বাগানবাড়ি"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "চাঁদমুখ - মুখ চাঁদের ন্যায় (উপমিত কর্মধারয়)। ভবনদী- ভব রূপ নদী (রূপক কর্মধারয়)। বড়বাবু- বড় যে বাবু (কর্মধারয়)। বাগানবাড়ী - বাগান ঘেরা বাড়ি (মধ্যপদলোপী কর্মধারয়)।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "বাংলা ভাষায় বর্গীয় বর্ণ কয়টি ?",
+          "options": [
+            "২৫টি",
+            "৩৯টি",
+            "২৬টি",
+            "৪৯টি"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ব্যঞ্জনবর্ণের ক থেকে ম পর্যন্ত পাঁচটি বর্গে মোট ২৫টি ধ্বনি রয়েছে। এ পাঁচটি বর্গ হচ্ছে ক-বর্গ, চ-বর্গ, ট-বর্গ, ত-বর্গ ও প-বর্গ। এ পঁচিশটি ধ্বনি উচ্চারণে জিহবার সাথে অন্য বাগযন্ত্রের কোনো কোনো অংশ কিংবা ওষ্ঠের (ওপরে ঠোট) সাথে অধরের (নিচের ঠোট) স্পর্শ ঘটে, অর্থাৎ এ ধ্বনিগুলোর উচ্চারণে বাক্প্রত্যঙ্গের কোথাও না কোথাও ফুসফুসতাড়িত বাতাস বাধা পেরিয়ে বেরিয়ে যায়। বাধা পেয়ে স্পষ্ট হয় বলে এগুলোকে স্পর্শ ধ্বনি বলে।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "বাংলা ভাষায় 'ঞ' হরফটির উচ্চারণ কত প্রকারের হয় ?",
+          "options": [
+            "এক",
+            "দুই",
+            "তিন",
+            "চার"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বাংলা ভাষায় 'ঞ' হরফটির উচ্চারণ মূলত দুই প্রকারের হয় । স্বতন্ত্র 'ঞ': যখন এটি কোনো ব্যঞ্জনবর্ণের সাথে যুক্ত না হয়ে একা বসে, তখন এর উচ্চারণ 'ইঅ' (ঁয়)-এর মতো হয়, যেমন - মিঞ (মিঁয়ো)। যুক্ত 'ঞ':যখন 'ঞ' হরফটি চ, ছ, জ, ঝ – এই বর্ণগুলোর কোনোটির আগে বা পরে যুক্ত হয়, তখন এর উচ্চারণ দন্ত্য-ন (ন)-এর মতো হয়, যেমন - অঞ্চল (অন্‌চল্‌), ব্যঞ্জন (ব্যান্‌জন)।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "বাংলাদেশ সরকার 'প্রাথমিক শিক্ষা' সবার জন্য নিশ্চিত করার জন্য আগামী কত সালকে নির্ধারিত করেছে?",
+          "options": [
+            "২০১০",
+            "২০১২",
+            "২০১৫",
+            "২০১৮"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "২০০০ খ্রিস্টাব্দে জাতিসংঘের সাধারণ পরিষদে গৃহীত 'মিলেনিয়াম ডেভেলপমেন্ট লক্ষ্যমাত্রা' অনুযায়ী ১০০ ভাগ শিক্ষার হার নিশ্চিতকরণে সময় নির্ধারণ করা হয়েছিল ২০১৫ খ্রিস্টাব্দ পর্যন্ত।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "অধ্যাপক ড. মুহাম্মদ ইউনূসের ক্ষুদ্র ঋণ কর্মসূচির লক্ষ্যে 'গ্রামীণ ব্যাংক' প্রতিষ্ঠার সময়কাল কত?",
+          "options": [
+            "১৯৭২",
+            "১৯৭৩",
+            "১৯৭৪",
+            "১৯৭৬"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "গ্রামীণ ব্যাংক প্রথমে প্রকল্প হিসেবে ১৯৭৬ সালে চট্টগ্রামের জোবরা থেকে যাত্রা শুরু করে। ১৯৮৩ খ্রিস্টাব্দে ব্যাংক হিসেবে স্বীকৃতি লাভ করে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "বাংলাদেশে মোট কয়টি ক্যাডেট কলেজ আছে?",
+          "options": [
+            "৮টি",
+            "১০টি",
+            "১২টি",
+            "১৫টি"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশে বর্তমানে মোট ১২টি ক্যাডেট কলেজ রয়েছে, যার মধ্যে ৯টি ছেলেদের এবং ৩টি মেয়েদের জন্য। এই কলেজগুলো প্রতিরক্ষা মন্ত্রণালয়ের তত্ত্বাবধানে পরিচালিত হয় এবং সামরিক বাহিনীতে যোগ্য কর্মকর্তা তৈরির জন্য এদের ভূমিকা রয়েছে ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "কৃষিনির্ভর বাংলাদেশে কৃষি ব্যাংক প্রতিষ্ঠিত হয় কত সালে ?",
+          "options": [
+            "১৯৪৭",
+            "১৯৫৬",
+            "১৯৬৯",
+            "১৯৭৩"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "কৃষিঋণ কার্যক্রম পরিচালনার ক্ষেত্রে কৃষি ব্যাংক দেশের সর্ববৃহৎ জাতীয় বিশেষায়িত প্রতিষ্ঠান। গ্রাম বাংলার কৃষিসহ সার্বিক উন্নয়নের মাধ্যমে দেশের খাদ্যে স্বয়ংসম্পূর্ণতা অর্জনের লক্ষ্যে এ ব্যাংকের সৃষ্টি। ১৯৭৩ সালে একটি বিশেষায়িত সরকারি ব্যাংক হিসেবে এটি প্রতিষ্ঠিত হয়। দেশে কৃষিঋণ পরিচালনা কর্মকাণ্ডের সিংহভাগই এককভাবে বাংলাদেশ কৃষি ব্যাংকের অবদান।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "বিখ্যাত বাংলাপিডিয়ার প্রকাশক কোন প্রতিষ্ঠান?",
+          "options": [
+            "বাংলা একাডেমি",
+            "এশিয়াটিক সোসাইটি অব বাংলাদেশ",
+            "বাংলা বিভাগ, ঢাকা বিশ্ববিদ্যালয়",
+            "ইউনিভার্সিটি প্রেস লিমিটেড"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "২০০৩ খ্রিস্টাব্দে ১০ খণ্ডে বাংলা ও ইংরেজি ভাষায় অধ্যাপক সিরাজুল ইসলামের সম্পাদনায় 'বাংলাপিডিয়া' নামে বাংলাদেশের একটি জাতীয় জ্ঞানকোষ প্রকাশ করে এশিয়াটিক সোসাইটি অব বাংলাদেশ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "Choose the correct spelling.",
+          "options": [
+            "Posthumous",
+            "Postumus",
+            "Postumous",
+            "Postumouse"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "সঠিক উত্তর Posthumous. যার অর্থ রচয়িতার মৃত্যুর পর প্রকাশিত।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The two words ' repentant ' and 'reluctant mean---",
+          "options": [
+            "the same",
+            "neither same nor opposite",
+            "the opposite",
+            "none of these"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "repentant (অনুতপ্ত), reluctant (অনিচ্ছুক) wont দুটি সমার্থকও নয়, বিপরীতার্থকও নয়। সুতরাং সঠিক উত্তর (খ)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "Choose the appropriate preposition to fill in the gap in the following sentence. He fell --- his bike.",
+          "options": [
+            "of",
+            "off",
+            "into",
+            "upon"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "fell হচ্ছে fall-এর past form. (ক) fall of বলতে কোনো phrase নেই (খ) fall off- কমে যাওয়া, ক্ষুদ্রতর হওয়া। যেমন-Attendance at my lectures has fallen off considerably.(গ) fell into- বিভক্ত হওয়া। যেমন- My talk falls naturally unto three parts. (ঘ) fall on/upon আক্রমণ করা; যেমন- They fell on him with sticks নেমে যাওয়া অর্থে fall off সঠিক।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The word 'Syntax' denotes",
+          "options": [
+            "rules for organising a paragraph",
+            "rules for correct pronunciation",
+            "rules for sentence building",
+            "rules for sentence analysis"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাক্যের অন্তর্গত পদগুলো উপযুক্ত স্থানে বসানোই Syntax অর্থাৎ বাক্য গঠনের নিয়ম কানুনকে Syntax বলে। সুতরাং (গ) সঠিক ।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "Choose the correct tense in the sentence I---him only one letter up to now.",
+          "options": [
+            "sent",
+            "have sent",
+            "shall send",
+            "had sent"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বাক্যে up to ‘now’ শব্দটি থাকায় বাক্যটি Present indefinite বা Present perfect tense-এর হবে। এখানে option এ ‘Send’ verb টি না থাকায় present perfect tense হয়েছে, যার গঠন হলো- sub + have/has + verb এর p.p. form + obj.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The synonym of the word ‘morose’ is-",
+          "options": [
+            "vindictive",
+            "adventurous",
+            "depressed",
+            "cheerful"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "morose - হতাশাগ্রস্ত। এখানে (ক) vindictive - প্রতিহিংসাপরায়ণ; (খ) adventurous- দুঃসাহসী; (গ) depressed- হতাশাগ্রস্ত; (ঘ) cheerful- হাসিখুশী। সুতরাং অর্থানুসারে (গ) সঠিক।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The correct passive form of the sentence Jerina is writing a letter' is",
+          "options": [
+            "A letter has written by Jerina",
+            "A letter has been written by Jerina",
+            "A letter was written by Jerina",
+            "A letter is being written by Jerina"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Active voice-এ Present continuous tense থাকলে passive করার সময় Sub + am/is/are + being + verb এর past participle বসে। সুতরাং নিয়মানুসারে (ঘ) সঠিক।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "'If cigarettes were banned, life---",
+          "options": [
+            "will be healthier",
+            "becomes healthier",
+            "should become healthy",
+            "would become healthy"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "If + past indefinite হলে পরে would + verb-base form হবে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The word ‘Omniscient’ means-",
+          "options": [
+            "one who knows everything",
+            "one who has total power",
+            "one who is present everywhere",
+            "one who eats all types of food"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Omniscient-এর অর্থ সর্বজ্ঞানী। অর্থাৎ যে সবকিছু জানে। তাই (ক) সঠিক।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "Don't worry you can----me. I'll do the job for you.",
+          "options": [
+            "count a",
+            "count on",
+            "count upon",
+            "count for"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Count (a) -- গণনা করা ; count on - নির্ভর করা; Count upon-নির্ভর করা; Count for- গুরুত্বপূর্ণ হওয়া। অর্থানুসারে Count on এবং Count upon দুটিই সঠিক।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "Choose the correct sentence.",
+          "options": [
+            "I have many works to do",
+            "I have many work to do",
+            "I have a lot of work to do",
+            "I have great deal works to do"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Work-এর plural সাধারণত হয় না। তবে সাহিত্যিক কর্মের ক্ষেত্রে হয়। যেমন Nazrul's works for literature are great. Work uncountable noun, তাই এর পূর্বে many হবে না। আবার a lot of uncountable noun-এর ক্ষেত্রে ব্যবহৃত হয় বলে (গ) সঠিক।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "We have postponed --- anyone the news until after the marriage.",
+          "options": [
+            "telling",
+            "to tell",
+            "for telling",
+            "without telling"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Postpone এর পর gerund অর্থাৎ verb + ing বসে। তাই (ক) সঠিক উত্তর ।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The customer gets what he pays ---",
+          "options": [
+            "off",
+            "at",
+            "for",
+            "from"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Pay off -- পুরা পাওনাদি মিটিয়ে দেয়া; Pay at --- এর ব্যবহার হয় না। Pay for --- ব্যয় বহন করা। Pay from --- এর ব্যবহার নেই। সুতরাং বাক্যের অর্থানুসারে (গ) ই সঠিক।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "He is --- to drinking.",
+          "options": [
+            "devoted",
+            "used",
+            "addicted",
+            "accustomed"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "(ক) devoted to একান্তভাবে নিয়োজিত; অনুরক্ত\n(খ) used to- অতীতের অভ্যাস বোঝাতে ব্যবহৃত হয়।\n(গ) addicted to আসক/নেশাগ্রস্ত\n(ঘ) accustomed to- কোনো কিছুতে অভ্যন্ত\nসুতরাং বাক্যে drinking থাকায় আসক্ত বা নেশাগ্রস্ত বোঝাচ্ছে। তাই (গ) সঠিক ।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The general public --- a large number of computers now as the prices are decreasing.",
+          "options": [
+            "must buy",
+            "must have bought",
+            "must be buying",
+            "must have to buy"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Logical conclusion (যৌক্তিক সিদ্ধান্ত/ অনুমান)-এর ক্ষেত্রে বর্তমানে ঘটছে এমন ঘটনার ক্ষেত্রে Future continuous Tense ( Sub + must be + verb + ing + extension) ব্যবহার করতে হয়। তাই (গ) সঠিক উত্তর।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "If teaching --- more, fewer teachers would leave the profession.",
+          "options": [
+            "pays",
+            "is paying",
+            "paid",
+            "is paid"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Conditional sentence- এর principal clause-এর present form থাকলে if সম্বলিত clause-টি Past Indefinite Tense হয়। তাই (গ) সঠিক।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "By the middle of the twenty first century, the computer---a necessity in every home.",
+          "options": [
+            "become",
+            "becoming",
+            "has become",
+            "will have become"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "সময়ের পূর্বে by ব্যবহার করলে নিকট ভবিষ্যৎ বোঝায় এবং sentence টি Future tense-এ হবে। তবে এ ক্ষেত্রে Future Perfect tense সাধারণত ব্যবহৃত হয়। সুতরাং সঠিক উত্তর (ঘ)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "One's finger prints are---",
+          "options": [
+            "different from those of any other person",
+            "different from any other person",
+            "different than any other person",
+            "differs from another person"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "একই sentence-এ একই বিষয়ের সাথে সম্পর্কযুক্ত দুটি ভিন্ন ব্যক্তি, বস্তু বা প্রাণী হলে বাক্যের শেষ অংশে সম্পর্কিত বিষয়টির পরিবর্তে thah of (singular হলে) অথবা those of (Plural হলে) + সম্পর্কিত ভিন্ন ব্যক্তি, বস্তু বা প্রাণী ব্যবহৃত হয়। সুতরাং নিয়মানুসারে (ক) ই সঠিক উত্তর।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "A' Level means--",
+          "options": [
+            "Aged Level",
+            "Adult Level",
+            "Advanced Level",
+            "Any Level"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "A Level-এর পূর্ণরূপ হচ্ছে Advanced Level ব্রিটেনে স্কুল পর্যায়ে ১৮ বছর বয়সে কোনো নির্দিষ্ট বিষয়ে এই পরীক্ষা নেয়া হয়। এটি O Level -এর পরবর্তী Level । আমাদের দেশে O Level-কে মাধ্যমিক পর্যায়ের এবং A Level-কে উচ্চ মাধ্যমিক পর্যায়ের মানসম্পন্ন ধরা হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "Keats belonged to---",
+          "options": [
+            "Eighteenth century",
+            "Nineteenth century",
+            "Twentieth century",
+            "Seventeenth century"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "John keats ইংরেজি সাহিতো রোমান্টিক কবিদের একজন। তিনি poet of beauty হিসাবে সুপরিকল্পিত। তার জন্ম ১৭৯৫ সালে এবং মৃত্যু ১৮২১ সালে। সুতরাং তিনি Nineteenth century-এর একজন কবি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "The Good Earth deals with---",
+          "options": [
+            "Irish life",
+            "Bengali life",
+            "Chinese life",
+            "English life"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "আমেরিকান মহিলা ঔপন্যাসিক নোবেল বিজয়ী Pearl S. Buck-এর অন্যতম উপন্যাস 'The Good Earth', চীনের গ্রামাঞ্চলের এক কৃষক পরিবারের পারিবারিক জীবনের পটভূমিতে উপন্যাসটি রচিত হয়েছে ।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "একটি সমবাহু ত্রিভুজের একটি বাহু ১৬ মিটার। ত্রিভুজটির ক্ষেত্রফল কত?",
+          "options": [
+            "৬৪ √(৩) বর্গমিটার",
+            "৬৪ বর্গমিটার",
+            "১৯২ বর্গমিটার",
+            "৩২ √(৩) বর্গমিটার"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "সমবাহু ত্রিভুজের বাহু, a = ১৬ মিটার।\nসমবাহু ত্রিভুজের ক্ষেত্রফল = (3/4) a² বর্গ একক\n= (3/4) (16)² বর্গমিটার\n= (3/4) × 256 বর্গমিটার\n= 64 √(3) বর্গমিটার",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "একটি বর্গক্ষেত্রের পরিসীমা একটি আয়তক্ষেত্রের পরিসীমার সমান। আয়তক্ষেত্রটির দৈর্ঘ্য প্রস্থের ৩ গুণ এবং ক্ষেত্রফল ৭৬৮ বর্গমিটার। বর্গক্ষেত্রের এক বাহুর দৈর্ঘ্য কত?",
+          "options": [
+            "১২৮ মিটার",
+            "৬৪ মিটার",
+            "৪৮ মিটার",
+            "৩২ মিটার"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "ধরি, আয়তক্ষেত্রের প্রস্থ = ক মিটার\nআয়তক্ষেত্রের দৈর্ঘ্য = ৩ক মিটার\nআয়তক্ষেত্রের ক্ষেত্রফল = ৩ক × ক = ৩ক² বর্গমিটার\nপ্রশ্নমতে, ৩ক² = ৭৬৮\nবা, ক² = ৭৬৮ ÷ ৩\nবা, ক² = ২৫৬\nবা, ক = ১৬\nসুতরাং আয়তক্ষেত্রের প্রস্থ = ১৬ মিটার\nআয়তক্ষেত্রের দৈর্ঘ্য = ৩ × ১৬ = ৪৮ মিটার\nআয়তক্ষেত্রের পরিসীমা = ২ ( দৈর্ঘ্য + প্রস্থ )\n= ২ ( ৪৮ + ১৬ ) মিটার\n= ২ × ৬৪ মিটার= ১২৮ মিটার\nযেহেতু বর্গক্ষেত্রের পরিসীমা একটি আয়তক্ষেত্রের পরিসীমার সমান সেহেতু বর্গক্ষেত্রের পরিসীমাও ১২৮ মিটার ।\nসুতরাং বর্গক্ষেত্রের বাহুর দৈর্ঘ্য = ১২৮ ÷ ৪ = ৩২ মিটার",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": ".০২, .০০৮, ১.০০২, ৪০.০১২ ও x-এর গড় ১২.২১২৪। x-এর মান হচ্ছে-",
+          "options": [
+            "২০.০০২",
+            "২০.০২০",
+            "২০.২০০",
+            "২০.০২২"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "প্রদত্ত সংখ্যাগুলো হলো: ০.০২, ০.০০৮, ১.০০২, ৪০.০১২ এবং x\nসংখ্যাগুলোর মোট সংখ্যা (n) হলো: ৫ টি\nসংখ্যাগুলোর গড় হলো: ১২.২১২৪\nপ্রশ্নমতে,\n(০.০২ + ০.০০৮ + ১.০০২ + ৪০.০১২ + x ) ÷ ৫ = ১২.২১২৪\nবা, x + ৪১.০৪২ = ৬১.০৬২\nবা, x = ৬১.০৬২ - ৪১.০৪২\nবা, x = ২০.০২",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "দু'টি বৃত্তের ব্যাসার্ধের অনুপাত ৩:২। বৃত্ত দু'টির আয়তনের অনুপাত কত হবে?",
+          "options": [
+            "২:৩",
+            "৩:৪",
+            "৪:৯",
+            "৯:৪"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "দু'টি বৃত্তের ব্যাসার্ধের অনুপাত ৩:২ হলে, বৃত্ত দু'টির ক্ষেত্রফলের অনুপাত হবে ৯:৪। কারণ, দুটি বৃত্তের ক্ষেত্রফলের অনুপাত তাদের ব্যাসার্ধের বর্গের অনুপাতের সমান। এখানে, ব্যাসার্ধের অনুপাত (৩/২)² = ৯/৪।",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "2xy + y = 14 এবং x = 3 হলে 2y + x = ?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "দেওয়া আছে, 2xy + y = 14 এবং x = 3\nএখানে, 2xy + y = 14\nবা, 2.3.y + y = 14 [ x = 3 বসিয়ে ]\nবা, 6y + y = 14\nবা, 7y = 14\nবা, y = 2\nসুতরাং 2y + x\n= 2 × 2 + 3\n= 4 + 3\n= 7",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "যদি x = y = 2z এবং x.y.z = 256 হয় , তবে y = ?",
+          "options": [
+            "2",
+            "2 √(2)",
+            "4 2 3",
+            "8"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "x = y = 2z\nএবং x.y.z = 256\nবা, y.y. (y/2) = 256\nবা, y³ = 512\nবা, y³ = 8³\nসুতরাং y = 8",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "r^(! . n) c_r = ?",
+          "options": [
+            "(n/n - r)",
+            "(n/r)",
+            "| (n/r)",
+            "(n/! ( n - r ) !)"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "r^(! . n) c_r\n= (r/! n ! r ! ( n - r ) !)\n= (n/! ( n - r ) !)",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "যদি x > 7 এবং y > - 3 হয়, তবে কোনটি সঠিক?",
+          "options": [
+            "xy > 7",
+            "xy > - 21",
+            "xy < 3",
+            "- x > 2y"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "যেহেতু x এবং y -এর মান ধনাত্মক বা ঋণাত্মক হতে পারে (বা অসমতার নিয়ম অনুযায়ী), দুটি অসমতা গুণ করলে বা এদের সর্বনিম্ন সীমা হিসাব করলে:\nx > 7 এবং y > -3 হলে, এদের গুণফল xy > 7 × (-3) = -21 হবে।\nঅন্য অপশনগুলো সবসময় সত্য নয়, কারণ x ও y-এর মানের ওপর ভিত্তি করে xy > 7 বা অন্য শর্তগুলো ভিন্ন হতে পারে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "যদি f(x) = (2/x + 5 x - 3) হয়, তবে ƒ(3) = কত ?",
+          "options": [
+            "0",
+            "(11/6)",
+            "(11/3)",
+            "অনির্ণেয়"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "f(x) = (2/x + 5 x - 3)\nসুতরাং ƒ(3) = (2 × 3 + 5/3 - 3)\n= (6 + 5/0)\n= (11/0) যা অনির্ণেয়\n[ কোন ভগ্নাংশের হর শূন্য হলে তা অনির্ণেয় হয়। ]",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "x⁴ + 2 x³ + 3 x² + 4 x + 5 কে x + 3 দ্বারা ভাগ করলে ভাগশেষ কত হবে?",
+          "options": [
+            "48",
+            "- 47",
+            "47",
+            "- 48"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ভাগশেষ উপপাদ্য (Remainder Theorem) ব্যবহার করে সমাধান:\nভাজক থেকে x এর মান :\nx + 3 = 0 সুতরাং, x = -3।\nx = -3 কে মূল বহুপদীতে বসাই:\nP(x) = x⁴ + 2 x³ + 3 x² + 4 x + 5\nP(-3) = (-3)^4 + 2(-3)² + 3(-3)² + 4(-3) + 5\nP(-3) = 81 - 54 + 27 - 12 + 5\nP(-3) = 27 + 27 - 12 + 5\nP(-3) = 54 - 12 + 5\nP(-3) = 42 + 5\nP(-3) = 47\nসুতরাং, ভাগশেষ হবে 47",
+          "subject": "math",
+          "topic": "বীজগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "পাঁচ অঙ্কের বৃহত্তম সংখ্যার সাথে কোন ক্ষুদ্রতম সংখ্যা যোগ করলে যোগফল ৬, ৮, ১০ ও ১৪ দ্বারা বিভাজ্য হবে?",
+          "options": [
+            "৭০১",
+            "৭০৯",
+            "৮০১",
+            "৮০৩"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "৬,৮,১০ এবং ১৪-এর ল.সা.গু. = ৮৪০\nপাঁচ অঙ্কের বৃহত্তম সংখ্যা হলো ৯৯৯৯৯।\n৮৪০ দিয়ে ৯৯৯৯৯ কে ভাগ করলে ভাগশেষ হয় ৩৯ ।\nযেহেতু প্রশ্ন করা হয়েছে, পাঁচ অঙ্কের বৃহত্তম সংখ্যার সাথে কোন ক্ষুদ্রতম সংখ্যা যোগ করলে যোগফল বিভাজ্য হবে,\nঅতএব, নির্ণেয় ক্ষুদ্রতম সংখ্যাটি হলো: ৮৪০ − ৩৯ = ৮০১",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "এক ব্যক্তি ঘণ্টায় ৪ কি. মি. বেগে হেটে 'A' স্থান হতে 'B' স্থানে গেল। কিছুক্ষণ পর 'B' স্থান হতে ঘণ্টায় ৫ কিমি বেগে হেটে 'A' স্থানে ফিরে আসে। ফেরার পথে তার অর্ধঘণ্টা সময় কম লাগল। 'A' হতে 'B'-এর দূরত্ব কত?",
+          "options": [
+            "১২ কিমি",
+            "১১ কিমি",
+            "১০ কিমি",
+            "৯ কিমি"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ধরি, A স্থান হতে B স্থানের দূরত্ব হলো d কিমি।\nA থেকে B তে যেতে প্রয়োজনীয় সময় (t1​): (d/৫) ঘণ্টা\nB থেকে A তে ফিরে আসতে প্রয়োজনীয় সময় (t2​): (d/৫) ঘন্টা\nপ্রশ্নমতে, (d/৪) - (d/৫) = (১/২)\nবা, (d/২০) = (১/২)\nবা, ২d = ২০\nবা, d = ১০\nA স্থান হতে B স্থানের দূরত্ব হলো ১০ কিমি।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "দুই অঙ্কবিশিষ্ট একটি সংখ্যার মান ৫৪ বেশি হয় যদি অঙ্ক দু'টি বিপরীতভাবে লেখা হয়। অঙ্ক দুটির যোগফল ১২ হলে সংখ্যাটি কত?",
+          "options": [
+            "৪৮",
+            "৮৪",
+            "৩৯",
+            "৯৩"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ধরি, দুই অঙ্কবিশিষ্ট সংখ্যাটির দশক স্থানীয় অঙ্কটি হলো x এবং একক স্থানীয় অঙ্কটি হলো y\nমূল সংখ্যাটির মান: ১০x + y\nঅঙ্ক স্থান পরিবর্তন করলে নতুন সংখ্যাটির মান: ১০y + x\nপ্রথম শর্তমতে,\n(১০y+x)−(১০x+y) = ৫৪\n(১০y+x)−(১০x+y) = ৫৪\n১০y+x−১০x−y = ৫৪\n(১০y−y)+(x−১০x) = ৫৪\n৯y−৯x = ৫৪\ny−x = ৬..............(১)\nদ্বিতীয় শর্তমতে,\nx+y = ১২..............(২)\nসমীকরণ ১ এবং সমীকরণ ২ যোগ করে পাই:\n(y−x)+(x+y) = ৬+১২\n২y = ১৮\ny = ৯\ny-এর মান (সমীকরণ ২)-এ বসিয়ে x-এর মান বের করি:\nx + ৯ = ১২\nx = ১২ − ৯\nx = ৩\nদশক স্থানীয় অঙ্ক x = ৩ এবং একক স্থানীয় অঙ্ক y = ৯\nমূল সংখ্যাটি হলো ১০x+y\n= ১০(৩)+৯\n= ৩০+৯\n= ৩৯",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "শতকরা বার্ষিক কত হার সুদে কোনো নির্দিষ্ট পরিমাণ টাকা ৩ বছরে ৫৬০ টাকা ও ৫ বছরে ৬০০ টাকায় পরিণত হয়?",
+          "options": [
+            "৫%",
+            "৪%",
+            "৪ (১/২) %",
+            "৬%"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "২ বছরের সুদ =(৬০০ − ৫৬০) টাকা = ৪০ টাকা\n১ বছরের সুদ = ৪০​ ÷ ২ = ২০ টাকা।\n৩ বছরের সুদ = ২০ × ৩ = ৬০ টাকা।\nআসল = ৫৬০ − ৬০ = ৫০০ টাকা।\nসুতরাং ৫০০ টাকার ৩ বছরের সুদ = ৬০ টাকা\n১ টাকার ১ বছরের সুদ = (৬০/৫০০ × ৩) টাকা\n১০০ টাকার ১ বছরের সুদ = (৬০ × ১০০/৫০০ × ৩) = ৪ টাকা",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "প্রতি ডজন কলা ২৪ টাকায় ক্রয় করে প্রতি কুড়ি কি দরে বিক্রয় করলে ২৫% লাভ হবে?",
+          "options": [
+            "৪০ টাকা",
+            "৪৫ টাকা",
+            "৪২ টাকা",
+            "৫০ টাকা"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "১২ টি কলার ক্রয়মূল্য = ২৪ টাকা\n১ টি কলার ক্রয়মূল্য = ২৪ ÷ ২ = ২ টাকা\n২০ টি কলার ক্রয়মূল্য = ২ × ২০ = ৪০ টাকা\n২৫% লাভে\nক্রয়মূল্য ১০০ টাকা হলে বিক্রয়মূল্য = ১২৫ টাকা\nক্রয়মূল্য ১ টাকা হলে বিক্রয়মূল্য = (১২৫/১০০) টাকা\nক্রয়মূল্য ৪০ টাকা হলে বিক্রয়মূল্য = (১২৫ × ৪০/১০০) = ৫০ টাকা",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "2 x + (2/x) = 3 হলে x² + (1/x²) = ?",
+          "options": [
+            "(1/4)",
+            "(1/2)",
+            "(1/6)",
+            "2"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "দেওয়া আছে,\n2 x + (2/x) = 3\nবা, 2 ( x + (1/x) ) = 3\nবা, x + (1/x) = (3/2)\nবা, (^(x + 1 x ) 2) = (^(3 2 ) 2)\nবা, x² + 2 · x · (1/x) + (^(1 x ) 2) = (9/4)\nবা, x² + (1/x²) = (9/4) - 2\nবা, x² + (1/x²) = (9/- 8 4)\nবা, x² + (1/x²) = (1/4)",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "একটি বর্গক্ষেত্রের বাহুর দৈর্ঘ্য 5 সে. মি. হলে, ঐ বর্গক্ষেত্রের বর্গের উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল হচ্ছে--",
+          "options": [
+            "50 √(2) বর্গ সেমি",
+            "25 বর্গ সেমি",
+            "50 বর্গ সেমি",
+            "25 √(2) বর্গ সেমি"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "প্রশ্নটি অসামঞ্জস্যপূর্ণ। তবে 'বর্গের ওপর'-এর পরিবর্তে 'কর্ণের ওপর' হলে সমাধান হবে নিম্নরূপ:\nকোনো বর্গক্ষেত্রের এক বাহুর দৈর্ঘ্য a একক হলে তার কর্ণের দৈর্ঘ্য = a √(2)\nতাহলে প্রদত্ত বর্গক্ষেত্রের কর্ণের দৈর্ঘ্য = 5 √(2)\nফলে অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল = (^(5 2 ) 2) বর্গ সেমি\n= 25 × 2 বর্গ সেমি\n= 50 বর্গ সেমি",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "কয়েকজন শ্রমিক একটি কাজ ১৮ দিনে করে দিবে বলে ঠিক করে। কিন্তু তাদের মধ্যে ৯ জন অনুপস্থিত থাকায় কাজটি ৩৬ দিনে সম্পন্ন হয়। ৩৬ জন শ্রমিক নিযুক্ত হলে কতদিনে কাজটি সম্পন্ন হতো?",
+          "options": [
+            "৯ দিনে",
+            "১০ দিনে",
+            "১২ দিনে",
+            "১৮ দিনে"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "যে কাজ ১৮ দিনে করার কথা সেই কাজ দ্বিগুণ সময় অর্থাৎ ৩৬ দিনে সম্পন্ন করেছে ।\nতার মানে শ্রমিক সংখ্যা অর্ধেক অনুপস্থিত ছিল\nএখানে অর্ধেক অনুপস্থিতির পরিমাণ ৯ জন শ্রমিক\nসুতরাং সম্পুর্ণ শ্রমিক মানে ১৮ জন\nঅর্থাৎ ১৮ জন শ্রমিক কাজটি করার কথা ১৮ দিনে\n১ জন শ্রমিকে কাজটি করতে পারবে = ১৮ × ১৮ = ৩২৪ দিনে\n৩৬ জন শ্রমিক নিযুক্ত হলে কাজটি করতে পারবে = ৩২৪ ÷ ৩৬ = ৯ দিনে ।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "অস্থি ও দাঁত গঠনে সহায়তা করে কোনটি?",
+          "options": [
+            "আয়োডিন",
+            "ক্যালসিয়াম ও ফসফরাস",
+            "লৌহ ও ফসফরাস",
+            "জিঙ্ক"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "হাড় ও দাঁতের গঠনে প্রধান কাজ করে ক্যালসিয়াম। ফসফরাস দাঁত ও অস্থি গঠন, রক্ত সঞ্চালন, পেশী সংকোচন, উৎসেচক তৈরি প্রভৃতি শারীরবৃত্তীয় কাজ করে। আয়োডিনের অভাবে গলগণ্ড, বামনত্ব প্রভৃতি দেখা দেয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "বিপাকীয় ক্ষতিকর বর্জ্য পদার্থ অপসারণ প্রক্রিয়াকে কি বলে?",
+          "options": [
+            "রেচন",
+            "শোধন",
+            "নিঃসরণ",
+            "বিপাক"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "মানুষের রেচন পদার্থের মধ্যে বিপাকে সৃষ্ট নাইট্রোজেনযুক্ত বর্জ্য পদার্থই প্রধান। রেচন পদার্থের ৭৫ শতাংশ বৃক্ক দ্বারা নিষ্কাশিত হয় বলে বৃক্ককে প্রধান রেচন অঙ্গ বলা হয়।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "হেপাটাইটিস (জন্ডিস) রোগের প্রধান কারণ কি?",
+          "options": [
+            "ভাইরাস",
+            "প্রটোজোয়া",
+            "হেলমিনথিস",
+            "ব্যাকটেরিয়া"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "যকৃত বা লিভারের কোষগুলো কোনো ভাইরাস, ব্যাকটেরিয়া বা নেশা উদ্রেককারী বস্তুর কারণে ধ্বংস হলে রক্তে পিত্তরস বা বিলিরুবিনের মাত্রা বেড়ে জন্ডিসের উৎপত্তি হয়। জন্ডিস প্রধানত এ,বি,সি বা ডেল্টা ভাইরাসের জন্য হয়ে থাকে। কিন্তু এদের মধ্যে 'বি' ভাইরাস মারাত্মক। তবে হেপাটাইটিস 'বি' ও 'এ'-এর টিকা আছে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "মানবদেহে শতকরা কত ভাগ খনিজ লবণ থাকে?",
+          "options": [
+            "১৫%",
+            "১০%",
+            "২%",
+            "৪%"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "আমাদের দেহে খনিজ লবণ শারীরবৃত্তীয় কার্য, রোগ প্রতিরোধ, অস্থি গঠন ইত্যাদি কার্যে অংশগ্রহণ করে। প্রয়োজনীয় খনিজ লবণের প্রায় ৭৫% ক্যালসিয়াম ও ফসফরাস। শরীর গঠনে আমিষের পরে খনিজ লবণের স্থান। দুধ, পনির, ডিমের কুসুম, বাদাম প্রভৃতি হতে আমরা খনিজ লবণ পেয়ে থাকি।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        },
+        {
+          "question": "ওজোন স্তরে সবচেয়ে বেশি ক্ষতি করে কোন গ্যাস?",
+          "options": [
+            "ক্লোরিন",
+            "ব্রোমিন",
+            "হাইড্রোজেন",
+            "ব্রোমিন ও নাইট্রোজেন"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ওজোন স্তরে সবচেয়ে বেশি ক্ষতি করে ক্লোরিন গ্যাস। ক্লোরোফ্লোরোকার্বন বা সিএফসি (CFC) গ্যাস যখন বায়ুমণ্ডলের স্ট্র্যাটোস্ফিয়ারে পৌঁছায়, তখন সূর্যের অতিবেগুনি রশ্মির প্রভাবে এটি ভেঙে গিয়ে মুক্ত ক্লোরিন পরমাণু তৈরি করে। এই একটিমাত্র মুক্ত ক্লোরিন পরমাণু চেইন রিঅ্যাকশনের মাধ্যমে ওজোন স্তরের প্রায় ১ লক্ষ ওজোন অণুকে ধ্বংস করতে পারে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/02/psc-assistant-director-recruitment-exam-question-solution-2006.html"
+        }
+      ]
+    }
+  ]
+}

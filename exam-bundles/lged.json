@@ -1,0 +1,2834 @@
+{
+  "exam": {
+    "id": "lged",
+    "name": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর (এলজিইডি)",
+    "shortName": "LGED",
+    "description": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর (এলজিইডি) নিয়োগ পরীক্ষার বিগত বছরের প্রশ্ন",
+    "order": 7,
+    "negativeMark": 0.25
+  },
+  "sets": [
+    {
+      "id": "lged-lged-assistant-engineer-2019",
+      "title": "স্থানীয় সরকার বিভাগের সহকারী প্রকৌশলী (পুর) ২০১৯",
+      "year": 2019,
+      "kind": "past",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "question": "প্রতীকধর্মী গ্রন্থ কোনটি?",
+          "options": [
+            "অনুদিত অন্ধকার",
+            "চাঁদের অমাবস্যা",
+            "কুলায় কালস্রোত",
+            "ক্রীতদাসের হাসি"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "শওকত ওসমানের ‘ক্রীতদাসের হাসি’ উপন্যাসটিতে প্রতীক আশ্রয়ে তৎকালীন পাকিস্তানিদের বিরূপ শাসনের চিত্র রূপক ও প্রতীকের মাধ্যমে অঙ্কন করা হয়েছে। এ উপন্যাসে ‘তাতারি’ বাঙালি জনতার এবং ‘বাদশা হারুন’ আইয়ুব খানের প্রতীক। তাতারির হাসি এ উপন্যাসে বাঙালির স্বাধীনতার প্রতীক হয়ে উঠেছে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%95%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A5-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "question": "‘হাতেম তাই’ গ্রন্থের অনুবাদক কে?",
+          "options": [
+            "ফকির গরিবুল্লাহ",
+            "সৈয়দ হামজা",
+            "আলাওল",
+            "সাবিরিদ খান"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সৈয়দ হামজা রচিত কাব্যগ্রন্থ: মধুমালতী, আমির হামজা (শেষাংশ), হাতেম তাই।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%AE-%E0%A6%A4%E0%A6%BE%E0%A6%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A5%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%95%E0%A7%87"
+        },
+        {
+          "question": "Concrete slump test-এ ASTM cone-এর উচ্চতা কত?",
+          "options": [
+            "12 inch",
+            "4 inch",
+            "6 inch",
+            "8 inch"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ইঞ্জিনিয়াররা কনক্রিট স্লাম্প টেস্টের উল্লেখ করার সময় ASTM স্ট্যান্ডার্ড এবং AASHTO স্পেসিফিকেশন ব্যবহার করে। আমেরিকান মানগুলো স্পষ্টই বলেছে যে, স্লাম্পটি শঙ্কুটির উচ্চতা 12 ইঞ্চি (300 মিমি) হওয়া উচিত।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/concrete-slump-test-%E0%A6%8F-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A7%83%E0%A6%A4-astm-cone-%E0%A6%8F%E0%A6%B0-%E0%A6%89%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%A4%E0%A6%BE-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "question": "Choose the right preposition : He did everything — pursuit of happiness.",
+          "options": [
+            "at",
+            "for",
+            "in",
+            "with"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "In pursuit of something অর্থ কোনো কিছুর অনুসরণে বা পশ্চাদ্ধাবনে। In যোগে বাক্যটির বাংলা: সুখের সন্ধানে তিনি সকল কিছু করলেন।",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/choose-the-right-preposition-he-did-everything-pursuit-of-happiness"
+        },
+        {
+          "question": "নদী শাসন কী?",
+          "options": [
+            "বন্যা নিয়ন্ত্রণ",
+            "নদীর পাড়ে বাঁধ নির্মাণ",
+            "নদীর গতিপথ নিয়ন্ত্রণ",
+            "নদী খনন"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বিভিন্ন নদী যেমন— ব্রহ্মপুত্র, পদ্মা/গঙ্গা, মেঘনা, সুরমা ও কুশিয়ারা নদীতে ড্রেজিং করে, নদী ভাঙন প্রতিরোধ, নাব্যতা বৃদ্ধি, নদীর গতিপথ নিয়ন্ত্রণ এবং বন্যা নিয়ন্ত্রণের ব্যবস্থা গ্রহণই হলো নদী শাসন।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%A6%E0%A7%80-%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%95%E0%A7%80"
+        },
+        {
+          "question": "Choose the correct sentence :",
+          "options": [
+            "Credit it to my account",
+            "Credit it with my account",
+            "Credit it at my account",
+            "Credit it in my account"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Credit something to something অর্থ হিসাব-নিকাশের জমার ঘরে শামিল করা। সুতরাং সঠিক বাক্য হলো credit it to my account।",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/choose-the-correct-sentence-32997"
+        },
+        {
+          "question": "Come on, its time to go home. Here 'home' is :",
+          "options": [
+            "Pronoun",
+            "Noun",
+            "Adjective",
+            "Adverb"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Home, abroad, here, there, nowhere বাক্যকে adverb of place নির্দেশ করে এবং where প্রশ্নের উত্তর প্রদান করে। প্রদত্ত বাক্যে home শব্দটি adverb of place নির্দেশ করছে।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/41th-bcs"
+        },
+        {
+          "question": "LPG গ্যাসের মূল উপাদান কী?",
+          "options": [
+            "মিথেন ও বিউটেন",
+            "মিথেন",
+            "প্রোপেন ও বিউটেন",
+            "ইথেন"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "LPG বা লিকুইড পেট্রোলিয়াম গ্যাস হলো চাপে শীতলীকৃত জ্বালানি গ্যাস। এটি প্রোপেন ও বিউটেনের মিশ্রণকেও নির্দেশ করে। এটি মূলত দাহ্য হাইড্রোকার্বন গ্যাসের মিশ্রণ এবং জ্বালানি হিসেবে রন্ধনকার্যে, গাড়িতে ও ভবনের তাপমাত্রা বৃদ্ধিতে (HVAC) ব্যবহৃত হয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/lpg-%E0%A6%AE%E0%A7%82%E0%A6%B2-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A7%80"
+        },
+        {
+          "question": "‘ময়মনসিংহ গীতিকা’র সংগ্রাহক কে ছিলেন?",
+          "options": [
+            "আশুতোষ ভট্টাচার্য",
+            "রওশন ইজদানী",
+            "চন্দ্রকুমার দে",
+            "দীনেশচন্দ্র সেন"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "তৎকালীন ময়মনসিংহ জেলার নেত্রকোনা মহকুমার আইথর নামক স্থানের অধিবাসী চন্দ্রকুমার দে ময়মনসিংহ গীতিকা’র সংগ্রাহক ছিলেন। ১৯২৩-৩২ সালে ডক্টর দীনেশচন্দ্র সেন এ গানগুলো অন্যদের সহায়তায় সংগ্রহ করেন এবং স্বীয় সম্পাদনায় কলকাতা বিশ্ববিদ্যালয় থেকে প্রকাশ করেন।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%AE%E0%A7%88%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9-%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95-%E0%A6%95%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8"
+        },
+        {
+          "question": "খাদ্য তৈরির জন্য উদ্ভিদ বায়ু থেকে কী গ্রহণ করে?",
+          "options": [
+            "জিংক",
+            "অক্সিজেন",
+            "কার্বন ডাই-অক্সাইড",
+            "ফসফরাস"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "পরিবেশে বেঁচে থাকার জন্য উদ্ভিদ বিভিন্ন জড় বস্তুর উপর নির্ভর করে। যেমন : সূর্যের আলো, মাটি, পানি, বায়ু ইত্যাদি। উদ্ভিদ সূর্যের আলো, পানি এবং বায়ু থেকে কার্বন ডাই-অক্সাইড ব্যবহার করে নিজের খাদ্য নিজেই তৈরি করে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/40th-bcs"
+        },
+        {
+          "question": "মুনীর চৌধুরী অনূদিত নাটক কোনটি?",
+          "options": [
+            "রক্তাক্ত প্রান্তর",
+            "মুখরা রমণী বশীকরণ",
+            "কবর",
+            "চিঠি"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "শেক্সপিয়রের ‘টেমিং অব দ্য শ্রু’ নাটকের অনুবাদ করে মুনীর চৌধুরী নামকরণ করেন ‘মুখরা রমণী বশীকরণ’। এছাড়া তাঁর রচিত ‘কবর’ ভাষা আন্দোলনভিত্তিক, ‘রক্তাক্ত প্রান্তর’ পানিপথের তৃতীয় যুদ্ধ এবং ‘চিঠি’ নাটকটি ঢাকা বিশ্ববিদ্যালয়ের একটা বিশেষ সময়কে ভিত্তি করে রচিত হয়েছে।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80-%E0%A6%85%E0%A6%A8%E0%A7%82%E0%A6%A6%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A6%95-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "question": "Select the antonym of the word DESTITUTE",
+          "options": [
+            "affluent",
+            "necessary",
+            "bold",
+            "talkative"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Destitute (নিঃস্ব)-এর বিপরীত শব্দ affluent (প্রাচুর্যশালী)। Necessary অর্থ প্রয়োজনীয়, bold অর্থ সাহসী আর talkative অর্থ বাচাল।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/select-the-antonym-of-the-word-destitute"
+        },
+        {
+          "question": "'To carry coals to new castle' Means :",
+          "options": [
+            "Always doing something",
+            "Doing a useful job",
+            "Carrying something valuable",
+            "Doing a meaningless job"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'To carry coals to new castle' একটি প্রবাদ বাক্য, যার অর্থ 'তেলা মাথায় তেল দেয়া' বা যার সাহায্য দরকার নেই তাকে সাহায্য করা। প্রবাদটির অর্থ প্রকাশ পায় doing a meaningless job (অহেতুক কাজ করা) দ্বারা।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/to-carry-coals-to-new-castle-means"
+        },
+        {
+          "question": "সর্বোচ্চ কত dB পর্যন্ত noise level সহনীয়?",
+          "options": [
+            "৯৫",
+            "৫০",
+            "৬৫",
+            "৮০"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "মানুষের কান ৪৫ থেকে ৯০ ডেসিবল পর্যন্ত তীব্রতার শব্দ সহ্য করতে পারে। বিশ্ব স্বাস্থ্য সংস্থা শব্দের নিরাপদ তীব্রতার নির্দেশ করেছে ৪৫ ডেসিবল। ৬৫ ডেসিবলের বেশি শব্দ মানুষের স্বাস্থ্যের জন্য ক্ষতিকর।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদসমূহে মৌলিক অধিকারগুলো সন্নিবেশিত আছে?",
+          "options": [
+            "৩১ থেকে ৫২",
+            "১ থেকে ১০",
+            "১১ থেকে ২০",
+            "২৬ থেকে ৪৭"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলাদেশের সংবিধানে ২৬ থেকে ৪৭ নং অনুচ্ছেদে মৌলিক অধিকারগুলো সন্নিবেশিত আছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনটি দেশী শব্দ?",
+          "options": [
+            "হরতাল",
+            "টোপর",
+            "ভবন",
+            "চেয়ার"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "কুলা, গঞ্জ, চোঙা, টোপর, ডাব, ডাগর, ঢেঁকি ইত্যাদি দেশি শব্দ। হরতাল গুজরাটি শব্দ, ভবন তৎসম শব্দ, চেয়ার ইংরেজি শব্দ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Welding-এ ব্যবহৃত E70xx electrode-এর allowable shear capacity কত?",
+          "options": [
+            "21 ksi",
+            "70 ksi",
+            "42 ksi",
+            "35 ksi"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "E70xx ইলেকট্রোডের ক্ষেত্রে nominal tensile strength হলো 70 ksi। এর allowable shear stress সাধারণত ০.৩ গুণ ধরা হয় (0.30 x 70 = 21 ksi)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "নিচের কোনটি সৈয়দ ওয়ালীউল্লাহর রচনা?",
+          "options": [
+            "সারেং বউ",
+            "সূর্যদীঘল বাড়ী",
+            "আরেক ফাল্গুন",
+            "চাঁদের অমাবস্যা"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "‘চাঁদের অমাবস্যা’ সৈয়দ ওয়ালীউল্লাহ রচিত একটি মনোসমীক্ষামূলক উপন্যাস। সারেং বউ, সূর্যদীঘল বাড়ী, আরেক ফাল্গুন যথাক্রমে শহীদুল্লাহ কায়সার, আবু ইসহাক এবং জহির রায়হান রচিত উপন্যাস।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Runa wants to go home and :",
+          "options": [
+            "so we are",
+            "so want we",
+            "so do we",
+            "we do so"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Affirmative agreement-এর ক্ষেত্রে affirmative উক্তি + and + so + auxiliary verb + subject। সুতরাং বাক্যটির জন্য সঠিক expression হলো so do we।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "দ্রুত এবং উচ্চ শক্তিসম্পন্ন কনক্রিটের জন্য কোন ধরনের curing সবচেয়ে উপযোগী?",
+          "options": [
+            "Spreading with water",
+            "Flooding with water",
+            "Covering with wet jute cloth",
+            "Steam chamber"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "দ্রুত শক্তি অর্জনের জন্য এবং প্রি-কাস্ট কনক্রিট মেম্বারের ক্ষেত্রে Steam curing বা Steam chamber পদ্ধতি সবচেয়ে বেশি উপযোগী।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "দুই Lane-এর একটি National Highway-এর Width কত হবে?",
+          "options": [
+            "3.65 meter",
+            "7.30 meter",
+            "14.60 meter",
+            "5.50 meter"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "দুই Lane বিশিষ্ট একটি National Highway-এর ন্যূনতম প্রস্থ 5.50 মিটার।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Clean dry air-এ কত শতাংশ Oxygen থাকে?",
+          "options": [
+            "75",
+            "15",
+            "23",
+            "48"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "[Note : Dry clean air-এ নাইট্রোজেন ও অক্সিজেনই বেশি থাকে। —Nitrogen = 78.09%, —Oxygen = 20.95% (নিকটতম উত্তর ২৩ বা ২১ এর কাছাকাছি), —argon = 0.93%, —Carbon dioxide = 0.04%, Total = 100.00%]",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘দস্তখত’ শব্দের অর্থ কোনটি?",
+          "options": [
+            "সাক্ষর",
+            "আদ্যাক্ষর",
+            "স্বাক্ষর",
+            "অঙ্গীকার"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "দস্তখত ফারসি শব্দ। যার অর্থ স্বাক্ষর, সহি।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘উত্তমাশা অন্তরীপ’ কোন দেশে অবস্থিত?",
+          "options": [
+            "ডেনমার্ক",
+            "ইয়েমেন",
+            "দক্ষিণ আফ্রিকা",
+            "সুদান"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "উত্তমাশা অন্তরীপ (Cape of Good Hope) অবস্থিত দক্ষিণ আফ্রিকার দক্ষিণ আটলান্টিক মহাসাগর ও ভারত মহাসাগরের মাঝে।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "The professor wanted me to send my email address and :",
+          "options": [
+            "so send I",
+            "so do I",
+            "so did I",
+            "so I send"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Affirmative বাক্যের ক্ষেত্রে agreement-এর structure হলো : affirmative উক্তি + and + so + auxiliary verb + subject। Affirmative উক্তিটি past indefinite tense এ থাকায় সঠিক expression হলো so did I।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Of the two girls, Ushoshi is — intelligent, (Fill up the gap)",
+          "options": [
+            "far",
+            "most",
+            "as",
+            "more"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Of the two + plural noun + sub + verb + the + comparative হলো সঠিক sequence। সুতরাং শূন্যস্থানে Comparative form more বসবে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "রবীন্দ্রনাথ ঠাকুরের ‘শেষের কবিতা’ কোন ধরনের রচনা?",
+          "options": [
+            "ছোটগল্প",
+            "কাব্য",
+            "নাটক",
+            "উপন্যাস"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বিশ্বকবি রবীন্দ্রনাথ ঠাকুর রচিত ‘শেষের কবিতা’ একটি উপন্যাস। তাঁর রচিত আরও কয়েকটি উপন্যাস: চোখের বালি, গোরা, যোগাযোগ, চতুরঙ্গ, ঘরে-বাইরে, চার অধ্যায়, মালঞ্চ।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের কততম অনুচ্ছেদে তফসিল সম্পর্কে বলা হয়েছে?",
+          "options": [
+            "৪৮ অনুচ্ছেদ",
+            "৮০ অনুচ্ছেদ",
+            "৪২ অনুচ্ছেদ",
+            "১৫৩ অনুচ্ছেদ"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলাদেশের সংবিধানের ১৫৩তম অনুচ্ছেদে সাতটি তফসিলের কথা লিখা আছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘লোকরহস্য’ প্রবন্ধের রচয়িতা কে?",
+          "options": [
+            "কাজী নজরুল ইসলাম",
+            "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+            "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+            "রামমোহন রায়"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় রচিত প্রবন্ধগ্রন্থ: লোকরহস্য, কমলাকান্তের দপ্তর, মুচিরাম গুড়ের জীবনচরিত, বিজ্ঞানরহস্য, সাম্য, বিবিধ প্রবন্ধ, কৃষ্ণচরিত্র, ধর্মতত্ত্ব।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘ঐরাবত’ শব্দের অর্থ কী?",
+          "options": [
+            "হরিণ",
+            "হাতি",
+            "বিড়াল",
+            "পাখি"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "‘ঐরাবত’ শব্দটি দ্বারা পৌরাণিক মতে সমুদ্র মন্থনে উত্থিত হাতিবিশেষ, ইন্দ্রের বাহন, দিকপাল বিশেষ, নাগ বিশেষ, কদমফুলের গাছ ইত্যাদি বোঝানো হয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "একটি বিপজ্জনক কাঠামোর ভারবহনের জন্য যে অস্থায়ী ব্যবস্থা গ্রহণ করা হয়, তাকে কী বলে?",
+          "options": [
+            "Jacking",
+            "Shoring",
+            "Underpinning",
+            "Scaffolding"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "কোনো বিল্ডিং, জাহাজের কাঠামো বা তীর ধসের আশঙ্কা দেখা দিলে বা পুনর্সংস্কারের প্রয়োজন হলে যে বিশেষ প্রক্রিয়ায় এগুলো রক্ষা করা হয় তাকে শোরিং বলে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "10 কাঠা জমির ক্ষেত্রফল কত বর্গফুট?",
+          "options": [
+            "7350",
+            "7000",
+            "7200",
+            "7400"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "এক কাঠা = 721.46 ft² ≈ 720 বর্গফুট। ∴ 10 \" = 720 × 10 = 7200। আবার, এক শতক = 435.6 ft²।",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলাদেশের বড়পুকুরিয়া কয়লাখনি হতে কি পরিমাণ কয়লা বছরে উত্তোলন করা হচ্ছে?",
+          "options": [
+            "৭-৮ মিলিয়ন টন",
+            "০৮-১০ মিলিয়ন টন",
+            "১২-১৫ মিলিয়ন টন",
+            "২০-২২ মিলিয়ন টন"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বড়পুকুরিয়া কয়লাখনি থেকে বছরে প্রায় ৮ থেকে ১০ লক্ষ বা ১ মিলিয়ন টনের কাছাকাছি কয়লা উত্তোলনের লক্ষ্যমাত্রা থাকে ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "শুষ্ক Soil-এর degree of saturation কত?",
+          "options": [
+            "1.0",
+            "0",
+            "0.1",
+            "0.5"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Saturation-এর ডিগ্রি সাধারণত শতাংশ হিসেবে প্রকাশিত হয়। মাটি একেবারে শুকনো হয়ে গেলে saturation-এর ডিগ্রি শূন্যের সমান হয় এবং মাটি পুরোপুরি সিক্ত হয়ে গেলে ১০০% হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Green Building কী?",
+          "options": [
+            "Building with green garden",
+            "Green colour-এর building",
+            "Environment friendly building",
+            "Green tree covered building"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "সবুজ বিল্ডিং হলো এমন একটি বিল্ডিং, যার ডিজাইন ও নির্মাণ কার্যক্রম নেতিবাচক প্রভাবগুলোকে হ্রাস বা নির্মূল করে এবং আমাদের জলবায়ু ও প্রাকৃতিক পরিবেশে ইতিবাচক প্রভাব তৈরি করতে পারে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Which word is misspelt?",
+          "options": [
+            "Garulous",
+            "Freight",
+            "Gallery",
+            "Gratitude"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ভুল বানানবিশিষ্ট word টি হলো garulous, যার সঠিক বানান garrulous (বাচাল; বাক্‌বাগীশ)। অন্য word-গুলোর বানান সঠিক। Freight অর্থ পরিবহন মাসুল, gallery অর্থ শিল্পকর্ম প্রদর্শনের ভবন বা কক্ষ আর gratitude অর্থ কৃতজ্ঞতা।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ঐতিহাসিক ‘ছয় দফা’ ঘোষণা করা হয় কত সালে?",
+          "options": [
+            "১৯৬৯",
+            "১৯৬৪",
+            "১৯৬৬",
+            "১৯৬৮"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "৫ ফেব্রুয়ারি ১৯৬৬ বঙ্গবন্ধু শেখ মুজিব লাহোরে বিরোধী দলসমূহের জাতীয় সম্মেলনের বিষয় নির্বাচনী কমিটিতে ঐতিহাসিক ছয় দফা ঘোষণা করেন। ঐতিহাসিক ছয় দফাকে ম্যাগনা কার্টা-এর সাথে তুলনা করা হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "OTM কী?",
+          "options": [
+            "Optional Tendering Method",
+            "Open Tendering Method",
+            "Operating Tendering Method",
+            "Opening Tender Method"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "OTM একটি Public Tendering। যেখানে যে কোনো Company/Firm/Bidder's Openly Bidding করতে পারে, এটাকে Competitive Tender বা Public Tender ও বলা হয়ে থাকে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলাদেশের একমাত্র কৃত্রিম হ্রদ কোন নদীতে বাঁধ দিয়ে তৈরি করা হয়েছে?",
+          "options": [
+            "কর্ণফুলী",
+            "পদ্মা",
+            "তিস্তা",
+            "সাঙ্গু"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "কাপ্তাই হ্রদ বাংলাদেশের পার্বত্য চট্টগ্রাম অঞ্চলের রাঙামাটি জেলার একটি হ্রদ। কর্ণফুলী পানি বিদ্যুৎ কেন্দ্রের জন্য ১৯৬২ সালে কর্ণফুলী নদীর ওপর কাপ্তাই বাঁধ নির্মাণ করা হলে রাঙামাটি জেলার ৫৪ হাজার একর কৃষি জমি ডুবে যায় এবং এ হ্রদের সৃষ্টি হয়।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন প্রণালী আফ্রিকা মহাদেশকে ইউরোপ হতে পৃথক করেছে?",
+          "options": [
+            "ফ্লোরিডা",
+            "হরমুজ",
+            "জিব্রাল্টার",
+            "মালাক্কা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "জিব্রাল্টার প্রণালী হলো ভূমধ্যসাগরকে আটলান্টিক মহাসাগরের সাথে সংযোগকারী সমুদ্র প্রণালী। এটি উত্তর আফ্রিকাকে ইউরোপ থেকে পৃথক করেছে।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "'The Origin of Species' is a :",
+          "options": [
+            "Scientific writing",
+            "Social drama",
+            "Allegory",
+            "Novel"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "'The Origin of Species' হলো বৈজ্ঞানিক লেখনী। আর এটি লেখেন Charles Darwin। বইটি ১৮৫৯ সালে প্রকাশিত হয়। এ গ্রন্থে তিনি মানব বিবর্তনের বৈজ্ঞানিক তত্ত্ব প্রদান করেন।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ভবন কাঠামো Design-এর জন্য ঢাকা অঞ্চলে বাতাসের গতিবেগ কত ধরা হয়?",
+          "options": [
+            "২৬০ কিমি/ঘণ্টা",
+            "১৫০ কিমি/ঘণ্টা",
+            "২১০ কিমি/ঘণ্টা",
+            "১৭৫ কিমি/ঘণ্টা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বিল্ডিং ডিজাইনের ক্ষেত্রে অনেক গুরুত্বপূর্ণ বিষয় হচ্ছে wind speed calculation। বাংলাদেশের স্থানভেদে এর মান বিভিন্ন হয়। সমুদ্র উপকূলবর্তী এলাকাগুলোতে এটি বেশি হয়ে থাকে। Rajshahi = 155 km/h, Sirajgonj = 160 km/h, Chattagram = 260 km/h, Bhola = 225 km/h, Patuakhali = 260 km/h। (দ্রষ্টব্য: BNBC অনুযায়ী ঢাকার জন্য ২১০ কিমি/ঘণ্টা ডিজাইন উইন্ড স্পিড ধরা হয়)।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Padma সেতুর একটি Span-এর Length কত?",
+          "options": [
+            "150 meter",
+            "100 meter",
+            "175 meter",
+            "125 meter"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "নির্মাণাধীন পদ্মা সেতু একটি বহুমুখী সড়ক ও রেল সেতু। এ সেতুর দৈর্ঘ্য ৬.১৫ কিমি এবং প্রস্থ ১৮.১০ মিটার। সেতুর প্রতিটি স্প্যানের দৈর্ঘ্য ১৫০ মিটার। চার লেন বিশিষ্ট এ সেতুর স্প্যান সংখ্যা ৪১টি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "BNBC-2006 অনুযায়ী ঢাকা শহরের Zone co-efficient কত?",
+          "options": [
+            "0.36",
+            "0.075",
+            "0.15",
+            "0.25"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ডিজাইনের ভিত্তিতে ঢাকা শহরের Seismic Zone Coefficient হলো Z = 0.15।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কাবাডি খেলায় প্রতি দলের পক্ষে কতজন খেলোয়াড় মাঠে নামেন?",
+          "options": [
+            "১২ জন",
+            "৬ জন",
+            "৭ জন",
+            "৮ জন"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "হাডুডুকে কাবাডি নামকরণ করা এবং জাতীয় খেলা হিসেবে স্বীকৃতি দেওয়া হয় ১৯৭২ সালে। কাবাডি খেলায় প্রতি দলের পক্ষে ৭ জন করে মোট ১৪ জন খেলোয়াড় মাঠে নামেন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Water-এর chlorine demand হলো —",
+          "options": [
+            "difference of applied and residual chlorine",
+            "applied chlorine",
+            "residual chlorine",
+            "sum of applied and residual chlorine"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "পানি বা অপরিষ্কার পানিতে মিশ্রিত chlorine এবং একটি নির্দিষ্ট সময়ে বিক্রিয়ার পরে অবশিষ্ট chlorine-এর মধ্যে পার্থক্যই হলো Chlorine demand।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Concrete-এর water-cement ratio 0.40 হলে, পানির পরিমাণ কত হবে?",
+          "options": [
+            "৪.৪৮ গ্যালন",
+            "৪.৮০ গ্যালন",
+            "৪.০৮ গ্যালন",
+            "৫.২০ গ্যালন"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সাধারণত ১ ব্যাগ সিমেন্টের (৫০ কেজি) জন্য ওয়াটার-সিমেন্ট রেশিও ০.৪০ হলে পানির পরিমাণ হয় ২০ লিটার। ২০ লিটারকে গ্যালনে রূপান্তর করলে (১ গ্যালন ≈ ৪.৫৪ লিটার) প্রায় ৪.৪৮ গ্যালন হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "নিচে বর্ণিত যে কারণে Concrete-এর strength বাড়ে—",
+          "options": [
+            "decrease in size of aggregate",
+            "increase in water-cement ratio",
+            "increase in fineness of cement",
+            "decrease in curing time"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "সিমেন্ট যত বেশি মিহি (fine) হবে, তার hydration প্রক্রিয়া তত দ্রুত হবে এবং কনক্রিটের প্রাথমিক শক্তি (early strength) তত বাড়বে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন বানানটি শুদ্ধ?",
+          "options": [
+            "অতিথি",
+            "অতিথী",
+            "অতীথী",
+            "অথিতি"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "অ + তিথি = অতিথি শুদ্ধ বানান। যার অর্থ— গৃহে আগত ব্যক্তি, মেহমান, আগন্তুক।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "স্বাধীন বাংলাদেশের ঘোষণাপত্র কবে পাঠ করা হয়?",
+          "options": [
+            "২৬ এপ্রিল ১৯৭১",
+            "১০ এপ্রিল ১৯৭১",
+            "১২ এপ্রিল ১৯৭১",
+            "১৭ এপ্রিল ১৯৭১"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "স্বাধীন বাংলাদেশের ঘোষণাপত্র ১৭ এপ্রিল ১৯৭১ তারিখে মেহেরপুরের বৈদ্যনাথতলায় (মুজিবনগর) আনুষ্ঠানিকভাবে পাঠ করা হয়। মুজিবনগর সরকারের শপথগ্রহণ অনুষ্ঠানে অধ্যাপক এম ইউসুফ আলী এই ঘোষণাপত্র পাঠ করেন, যা মূলত ১০ এপ্রিল ১৯৭১ তারিখে প্রণীত হয়েছিল এবং ২৬ মার্চ ১৯৭১ থেকে কার্যকর বলে ঘোষণা করা হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘সার্থক জনম আমার জন্মেছি এই দেশে’—গানটির রচয়িতা কে?",
+          "options": [
+            "রবীন্দ্রনাথ ঠাকুর",
+            "অতুল প্রসাদ সেন",
+            "রজনীকান্ত সেন",
+            "কাজী নজরুল ইসলাম"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "‘সার্থক জনম আমার জন্মেছি এই দেশে’ গানটির রচয়িতা রবীন্দ্রনাথ ঠাকুর। তাঁর রচিত আরও কয়েকটি উল্লেখযোগ্য গান: গ্রামছাড়া ওই রাঙা মাটির পথ, আমার মন ভুলায় রে, আজি ঝরো ঝরো মুখর বাদল দিনে, ভেঙে মোর ঘরের চাবি নিয়ে যাবি কে আমারে।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "SPT-তে ব্যবহৃত hammer এর ওজন কত?",
+          "options": [
+            "140 lb",
+            "120 lb",
+            "150 lb",
+            "160 lb"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "SPT পরীক্ষায় একটি ঘন-প্রাচীরযুক্ত Sample tube ব্যবহার করা হয়, যার বাইরের ব্যাস ৫০.৮ মিমি, অভ্যন্তরের ব্যাস ৩৫ মিমি ও প্রায় ৬৫০ মিমি দৈর্ঘ্যের হয়। এটি ৬৩.৫ কেজি (১৪০ পাউন্ড) ভরসহ একটি ড্রপ হাতুড়ি থেকে আঘাত করে borehole-এর নিচে মাটিতে চালিত হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Technically, glass is mineral and :",
+          "options": [
+            "water so",
+            "so is water",
+            "water is so",
+            "so water is"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Be verb যুক্ত affirmative statement-এর ক্ষেত্রে structure: affirmative statement + and + be verb + sub। সুতরাং বাক্যটির জন্য সঠিক expression হলো so is water।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বায়োগ্যাসে প্রধানত কী থাকে?",
+          "options": [
+            "নাইট্রোজেন",
+            "হাইড্রোজেন",
+            "মিথেন",
+            "ইথিলিন"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বায়োগ্যাস হলো পচনশীল জৈবসমূহ থেকে তৈরি গ্যাস। পশুর গোবর ও অন্যান্য পচনশীল পদার্থ বাতাসের অনুপস্থিতিতে পচানোর ফলে যে গ্যাস তৈরি হয় তাই হচ্ছে বায়োগ্যাস। বায়োগ্যাসে প্রধানত মিথেন থাকে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘নাট্যাচার্য’ হিসেবে খ্যাতি অর্জন করেছিলেন—",
+          "options": [
+            "মামুন অর রশীদ",
+            "দীনবন্ধু মিত্র",
+            "সেলিম আল দীন",
+            "মমতাজ উদ্দীন আহমদ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ড. সেলিম আল দীন (১৯৪৯-২০০৮) নাটক রচনায় আঙ্গিক রূপায়ণে ও বিষয় নির্বাচনে নতুনত্ব দেখিয়ে বাংলাদেশের নাট্যসাহিত্যে একটি বিশিষ্ট স্থান অধিকার করেছেন। শুধু বাংলাদেশের নাটকের ক্ষেত্রেই নয় সামগ্রিক বাংলা নাটকের ধারায় তাঁর নিরীক্ষাধর্মী স্বতন্ত্র অবদান এক ব্যতিক্রমী দৃষ্টান্ত হিসেবে বিবেচনার যোগ্য। আর এ কারণে তিনি বাংলা নাট্য ইতিহাসে নাট্যাচার্য হিসেবে খ্যাতিমান।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "নিচের কোন বানানটি সঠিক?",
+          "options": [
+            "অনুষঙ্গিক",
+            "আনুসঙ্গিক",
+            "আনুষঙ্গিক",
+            "আনুসাংগিক"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "অনুষঙ্গ + ইক = আনুষঙ্গিক হলো শুদ্ধ বানান। যার অর্থ সংশ্লিষ্ট, প্রাসঙ্গিক, গৌণ, অপ্রধান।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "রাস্তা নির্মাণে Road curve-এ Cambering কেন দরকার?",
+          "options": [
+            "Good Look এর জন্য",
+            "Road Protection এর জন্য",
+            "Smooth Driving এর জন্য",
+            "Surface Drainage এর জন্য"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "সাধারণত Road-গুলোতে দুই পাশে একটু নিচু এবং মাঝখানে উঁচু রাখা হয়, এটাই Camber। রাস্তার উপরে যেন পানি জমে না থাকে তাই এই Camber দেওয়া হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "আন্তর্জাতিক তারিখ রেখা কত ডিগ্রি বরাবর কল্পনা করা হয়?",
+          "options": [
+            "৩৬০° বরাবর",
+            "০° বরাবর",
+            "১২০° বরাবর",
+            "১৮০° বরাবর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বস্তুত ১৮০° দ্রাঘিমা বা মধ্যরেখা, যেখানে দিনের সীমানা +১২ এবং -১২ দুটি সময়ক্ষেত্রে বিভক্ত। ১৮০° মাঝখানের দূরত্বে অবস্থিত।",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "নিচের কোনটি Shallow foundation নয়?",
+          "options": [
+            "Combined footing",
+            "Strap footing",
+            "Mat",
+            "Caisson"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Foundation which is placed near the surface of the earth অর্থাৎ যে ভিত্তি মাটি থেকে খুব বেশি গভীরে করা হয়, সেটাই Shallow Foundation। Classification: 1. Strip Footing, 2. Spread or Isolated Footing, 3. Combined Footing, 4. Mat or Raft Footing।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "দেশি শব্দের উদাহরণ কোনটি?",
+          "options": [
+            "কুলা",
+            "গিন্নি",
+            "চাঁদ",
+            "বৃক্ষ"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "‘কুলা’ দেশি শব্দ। এছাড়াও গঞ্জ, চোঙা, টোপর, ডাব, ডাগর, ঢেঁকি ইত্যাদি দেশি শব্দ। গিন্নি, চাঁদ ও বৃক্ষ যথাক্রমে অর্ধ-তৎসম, তদ্ভব ও তৎসম শব্দ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Which one is the correct spelling?",
+          "options": [
+            "Paletable",
+            "Pallatable",
+            "Pelatable",
+            "Palatable"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "সঠিক বানানযুক্ত word টি হলো palatable (প্যালাটাব্ল্) যার অর্থ রুচিকর; সুস্বাদু।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Compression-এর ক্ষেত্রে Concrete-এর extreme fiber stress কত allowable?",
+          "options": [
+            "0.55fc'",
+            "0.45fc'",
+            "0.35fc'",
+            "0.405fc'"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "fc' = Compressive Strength of Concrete। সাধারণত ডিজাইনের ক্ষেত্রে কনক্রিটের এলাউয়েবল এক্সট্রিম ফাইবার স্ট্রেস ০.৪৫fc' ধরা হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "সাধারণত MAT foundation উপযোগী বিবেচনা করা হয়, যখন Individual footing-এর আয়তন সমগ্র আয়তনের —এর বেশি হয়।",
+          "options": [
+            "৫০",
+            "২৫",
+            "৩০",
+            "৪০"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "পৃথক বা অন্য কোনো ফাউন্ডেশন অঞ্চলটি কাঠামোর নিচে মোট স্থলভাগের প্রায় ৫০% আচ্ছাদন করে।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমান শৈশবে কোন বিদ্যালয়ে তাঁর পাঠ শুরু করেন?",
+          "options": [
+            "ভাটিয়াপাড়া প্রাথমিক বিদ্যালয়",
+            "সেন্ট গ্রেগরি স্কুল, ঢাকা",
+            "টুঙ্গিপাড়া প্রাথমিক বিদ্যালয়",
+            "গিমাডাঙ্গা প্রাথমিক বিদ্যালয়"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বঙ্গবন্ধু শেখ মুজিবুর রহমান ১৭ মার্চ ১৯২০ গোপালগঞ্জ জেলার টুঙ্গিপাড়া গ্রামে জন্মগ্রহণ করেন। ১৯২৭ সালে তিনি গিমাডাঙ্গা প্রাথমিক বিদ্যালয়ে ভর্তি হয়ে তাঁর পাঠ শুরু করেন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "দুই Span বিশিষ্ট একটি বীমের First interior support-এর Exterior face-এ Negative Moment কত?",
+          "options": [
+            "1/14 wl²",
+            "1/9 wl²",
+            "1/10 wl²",
+            "1/11 wl²"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "[Note : সঠিক উত্তর 1/9 wl²]",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলা ভাষায় যতি চিহ্নের প্রচলন করেন কে?",
+          "options": [
+            "রবীন্দ্রনাথ ঠাকুর",
+            "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+            "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+            "প্রমথ চৌধুরী"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাংলা গদ্যের জনক ঈশ্বরচন্দ্র বিদ্যাসাগর বাংলা বিরাম বা যতি চিহ্নের স্রষ্টা। তিনি প্রথম বাংলা গদ্যে বিরাম চিহ্ন ব্যবহার করেন। তিনি ‘বেতালপঞ্চবিংশতি’ গ্রন্থে প্রথম বিরাম চিহ্নের সফল ব্যবহার করেন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "নিচের কোনটির মাধ্যমে রাস্তার পুরুত্ব কমানো যায়?",
+          "options": [
+            "Stabilization of soil",
+            "Drainage of soil",
+            "Compaction of soil",
+            "উপরের সবগুলোর সমন্বয়ে"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "স্থিতিশীলতা, Drainage & Compaction-এর মাধ্যমে মাটির পুরুত্ব কমানো যায়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "পানিতে Calcium থাকলে কী হয়?",
+          "options": [
+            "turbidity",
+            "bad test",
+            "color",
+            "hardness"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "পানিতে প্রাকৃতিকভাবে ক্যালসিয়াম থাকে। এটি খনিজ পদার্থ থেকে দ্রবীভূত হতে পারে। যেমন: মার্বেল, ডলোমাইট, জিপসাম, ফ্লুরাইট এবং অ্যাপাটাইট। ক্যালসিয়াম Water hardness নির্ণয়ের কাজে ব্যবহৃত হয় কেননা পানিতে Ca²+ আয়ন পাওয়া যায়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন বাক্যে ‘ক্ষমতা’ অর্থে ‘মুখ’ শব্দটির ব্যবহার ঘটেছে?",
+          "options": [
+            "যত বড় মুখ নয় তত বড় কথা",
+            "মুখে মুখে কথা বলো না তো",
+            "তার রাস্তার মুখেই চায়ের স্টল",
+            "তোমার তো মুখের লাগাম নেই"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বাংলা ভাষায় কতগুলো বিশেষ্য, বিশেষণ ও ক্রিয়া জাতীয় পদ রয়েছে যেগুলো বাক্যে বিশিষ্ট অর্থে ব্যবহৃত হয় এবং একই শব্দ ভিন্ন ভিন্ন বাক্যে ব্যবহৃত হয়ে ভিন্ন ভিন্ন অর্থ প্রকাশ করে। এ জাতীয় শব্দগুলো বাক্যের পরিবেশ ও পরিস্থিতির সঙ্গে সঙ্গতি রেখে এক একটা শব্দের অর্থ নির্ণীত হয়ে থাকে। যেমন- ‘যত বড় মুখ নয় তত বড় কথা’ এ বাক্যে ‘মুখ’ শব্দটি ‘ক্ষমতা’ অর্থে ব্যবহৃত হয়েছে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Which of the following words can be used as both masculine and feminine?",
+          "options": [
+            "Spouse",
+            "Actor",
+            "Gander",
+            "Spinster"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Word-গুলোর মধ্যে যে শব্দটি masculine এবং feminine উভয়ই হিসেবে ব্যবহৃত হতে পারে সেটি হলো spouse (স্বামী বা স্ত্রী)। Actor (অভিনেতা) এবং gander (রাজহংস) হলো Masculine gender আর spinster (অবিবাহিত মহিলা) হলো feminine gender।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলাদেশকে কয়টি ভূমিকম্প এলাকায় (Seismic Zone) ভাগ করা হয়েছে?",
+          "options": [
+            "৪টি",
+            "২টি",
+            "৩টি",
+            "৫টি"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশে তিনটি ভূমিকম্প এলাকায় ভাগ করা হয়েছে। যথা : জোন-১; পঞ্চগড়, রংপুর, গাইবান্ধা, কুড়িগ্রাম, জামালপুর, শেরপুর, ময়মনসিংহ, নেত্রকোনা, সুনামগঞ্জ, কিশোরগঞ্জ, মৌলভীবাজার, সিলেট, হবিগঞ্জ, ব্রাহ্মণবাড়িয়ার সম্পূর্ণ অংশ এবং ঠাকুরগাঁও, সিরাজগঞ্জ, টাঙ্গাইল, রাঙামাটি, খাগড়াছড়ি ও কক্সবাজারের অংশবিশেষ। জোন-২; রাজশাহী, নাটোর, মাগুরা, মেহেরপুর, কুমিল্লা, ব্রাহ্মণবাড়িয়া, ফেনী এবং ঢাকা। জোন-৩; বরিশাল, পটুয়াখালী এবং সব দ্বীপ ও চর।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Medha wants to go shopping tomorrow. The word 'tomorrow' is :",
+          "options": [
+            "Adverb",
+            "Noun",
+            "Verb",
+            "Adjective"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "প্রদত্ত বাক্যে ‘tomorrow’ adverb of time নির্দেশ করছে, কারণ ‘tomorrow’ শব্দটি ‘when’ প্রশ্নের উত্তর প্রদান করে। Adverb of time-এর কয়েকটি উদাহরণ হলো today, recently, lately, now।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "রাস্তার highest point কে কী বলা হয়?",
+          "options": [
+            "Berm",
+            "Crown",
+            "Camber",
+            "Gradient"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সাধারণত রাস্তার দুইপাশে নিচু এবং মাঝখানে উঁচু থাকে। রাস্তার মাঝখানের উঁচু অংশকে Crown বলা হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "একটি Traverse leg-এর length তার Latitude কে কী দিয়ে গুণ করলে পাওয়া যাবে?",
+          "options": [
+            "Tangent of its reduce bearing",
+            "Secant of its reduce bearing",
+            "Sine of its reduce bearing",
+            "Cosine of its reduce bearing"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "যেকোনো একটি Traverse station থেকে একটি লাইন টানলে তাকেই Traverse leg বলে। সূত্র অনুযায়ী, Latitude = l cosθ, তাই length l = Latitude / cosθ = Latitude × secθ। সুতরাং Latitude-কে Secant of its reduce bearing দিয়ে গুণ করলে length পাওয়া যাবে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘ক্ষ’ যুক্তবর্ণটি কোন কোন বর্ণ নিয়ে গঠিত?",
+          "options": [
+            "ক + ষ",
+            "ক + ম",
+            "ষ + ম",
+            "খ + ষ"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "‘ক্ষ’ যুক্তবর্ণটি বিশিষ্ট করলে ক্ + ষ পাওয়া যায়। যেমন: শিক্ষা, দক্ষ, রক্ষা। ‘হ্ম’ = হ্ + ম। যেমন- ব্রহ্ম, ব্রাহ্মণ।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "নির্মাণ স্থলের পার্শ্বে রেললাইন থাকলে ন্যূনতম কত জায়গা ছেড়ে সাইট নির্ধারণ করা উচিত?",
+          "options": [
+            "১.২৫ মিটার",
+            "১.৫০ মিটার",
+            "২.০ মিটার",
+            "২.৫০ মিটার"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "রেললাইনের পার্শ্ববর্তী এলাকায় কোনো নির্মাণ কাজ করতে হলে সাধারণত নিরাপত্তা নিশ্চিত করতে ২.৫০ মিটার বা তার বেশি জায়গা ছেড়ে সাইট নির্ধারণ করা উচিত।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Select the correct sentence :",
+          "options": [
+            "Distribute the mangoes among the four girls.",
+            "Distribute the mangoes between the four girls.",
+            "Distribute the mangoes to the four girls.",
+            "Distribute the mangoes for the four girls."
+          ],
+          "correctAnswer": "ক",
+          "explanation": "দুইয়ের অধিকের মধ্যে বোঝাতে 'among' prepositionটি ব্যবহৃত হয়। সুতরাং সঠিক বাক্য Distribute the mangoes among the four girls। অর্থাৎ আমগুলো চারজন মেয়ের মাঝে ভাগ করে দাও।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "১৫০ জনের অধিক সংখ্যক ব্যবহারকারীর জন্য নির্মিত শিক্ষা প্রতিষ্ঠানের ভবনের Corridor এর ন্যূনতম Width কত (BNBC অনুযায়ী)?",
+          "options": [
+            "০.৯০ মিটার",
+            "২.৪০ মিটার",
+            "১.৮০ মিটার",
+            "১.১০ মিটার"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "BNBC গাইডলাইন অনুযায়ী, যেখানে ১৫০ জনের বেশি ব্যবহারকারী থাকে, সেখানে শিক্ষা প্রতিষ্ঠানের করিডোর বা বারান্দার ন্যূনতম প্রস্থ ১.৮০ মিটার হতে হবে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘Blue Economy’ কোন বিষয়ের সাথে সংশ্লিষ্ট?",
+          "options": [
+            "বিশ্বায়ন",
+            "বাজার অর্থনীতি",
+            "সমুদ্র অর্থনীতি",
+            "সবুজ অর্থনীতি"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Blue Economy বলতে বোঝায় সমুদ্রভিত্তিক অর্থনীতি। সমুদ্র থেকে যা-ই আহরণ করা হোক না কেন যদি সেটা দেশের অর্থনীতিতে যুক্ত হয় সেটাই Blue Economy। যেমন: সামুদ্রিক শৈবাল, মাছ, খনিজ সম্পদ বা খনিজ তেল।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "5 km একটি Road-এ Right of Way (RoW) 10 meter এর জন্য কত হেক্টর জমি প্রয়োজন?",
+          "options": [
+            "২ হেক্টর",
+            "৫০ হেক্টর",
+            "৫ হেক্টর",
+            "১০ হেক্টর"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ = ৫০০০ মি. × ১০ মি. = ৫০,০০০ বর্গমিটার। আমরা জানি, ১০,০০০ বর্গমিটার = ১ হেক্টর। অতএব, ৫০,০০০ বর্গমিটার = ৫ হেক্টর।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ACI অনুসারে সর্বনিম্ন কত শতাংশ Steel area RC কলামে দিতে হয়?",
+          "options": [
+            "২",
+            "০.৫",
+            "১",
+            "১.৫"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "If the detailed RC is not available the steel reinforcement may be calculated approximately on the % basis of concrete: lintels, slabs etc: 0.7% to 1%; beams: 1% to 2%; columns: 1% to 8%; foundation: 0.5% to 0.8%. (Note: ACI কোড অনুযায়ী কলামে রিইনফোর্সমেন্ট ১% থেকে ৮% এর মধ্যে থাকতে হয়)।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘Life is not a bed of roses’ means :",
+          "options": [
+            "None of the above.",
+            "Life is a bed of merry gold.",
+            "Life is a bed of flowers other than rose.",
+            "Life is a painful journey."
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "‘Life is not a bed of rose’ (জীবন পুষ্পশয্যা নয়) দ্বারা বোঝায় যে মানুষের জীবন দুঃখ-কষ্টে পূর্ণ অর্থাৎ জীবন হলো দুঃখ-কষ্টে পূর্ণযাত্রা (Life is a painful journey)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘একসেস টু ইনফরমেশন’ কোন কর্তৃপক্ষের অধীন?",
+          "options": [
+            "তথ্য মন্ত্রণালয়",
+            "প্রধানমন্ত্রী কার্যালয়",
+            "রাষ্ট্রপতির কার্যালয়",
+            "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয়"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "একসেস টু ইনফরমেশন (এটুআই) হলো বাংলাদেশের প্রধানমন্ত্রীর কার্যালয়ের প্রকল্পের অধীন গণযোগাযোগ অধিদপ্তর কর্তৃক ৬৪টি জেলা তথ্য অফিস ও ৪টি উপজেলা তথ্য অফিসের মাধ্যমে দেশের প্রত্যন্ত অঞ্চল এবং সাধারণ কৌশলের মাধ্যমে আন্তঃব্যক্তিক, যোগাযোগ স্থাপনের লক্ষ্যে প্রচার কার্যক্রম বাস্তবায়ন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "এক Ton Cement-এর জন্য কত Bag cement কিনতে হবে?",
+          "options": [
+            "40 bags",
+            "100 bags",
+            "50 bags",
+            "20 bags"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "1 Bag of cement = 35 liters = 0.035m³ = 50kg. 0.035 m³ → 50kg. X → 1000 kg. X = 0.7 m³. 1 Bag → 0.035m³. Y → 0.7 m³. Y = 20 Bags.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনো member-এর দুই প্রান্ত fixed থাকলে Effective Length Factor, K কত হবে?",
+          "options": [
+            "0.5",
+            "1.0",
+            "2.0",
+            "0.7"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ছবির চার্ট অনুযায়ী: কলামের দুই প্রান্ত Fixed (আবদ্ধ) থাকলে তাত্ত্বিক Effective length factor হয় ০.৫।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলা সাহিত্যে অমিত্রাক্ষর ছন্দে রচিত প্রথম কাব্যগ্রন্থ—",
+          "options": [
+            "মেঘনাদবধ কাব্য",
+            "বীরাঙ্গনা কাব্য",
+            "পদ্মাবতী",
+            "তিলোত্তমাসম্ভব কাব্য"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "‘পদ্মাবতী’ নাটকেই মাইকেল প্রথম অমিত্রাক্ষর ছন্দ ব্যবহার করেন। এর ভাষারীতি প্রধানত গদ্য। তবে সফল প্রয়োগ ঘটান ‘তিলোত্তমাসম্ভব কাব্যে’।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "He is bent — going. (Fill up the gap)",
+          "options": [
+            "on",
+            "at",
+            "for",
+            "to"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Bent on হলো কোনো উদ্দেশ্য সাধনে দৃঢ়সংকল্প। On যোগে বাক্যটির বাংলা : তিনি যেতে দৃঢ় সংকল্পবদ্ধ।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "500W গ্রেডের bar-এর সর্বনিম্ন Yield Strength কত?",
+          "options": [
+            "500 GPa",
+            "500 psi",
+            "500 ksi",
+            "500 MPa"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "500w অর্থ 500Mpa -> 500 mega pascal. 1 mega pascal = 145 pound.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনটি পানির surface water উৎস নয়?",
+          "options": [
+            "Tube-well",
+            "Pond",
+            "Lake",
+            "River"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "মানুষের ব্যবহার্য মিঠা পানির উৎস দুই ধরনের হতে পারে। যেমন : ভূ-পৃষ্ঠের পানি (Surface Water) ও ভূ-গর্ভের পানি (Ground water)। Surface Water : Pond, Lake, River. Ground Water : Tube well.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Perfectly is :",
+          "options": [
+            "Noun",
+            "Adverb",
+            "Verb",
+            "Adjective"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Perfectly হলো adverb, কারণ adjective-এর সাথে ly যুক্ত করে adverb গঠিত হয়। ly যুক্ত আরও কয়েকটি adverb হলো recently, lately, happily, handsomely ইত্যাদি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ঘূর্ণিঝড় ‘সিডর’ কত সালে বাংলাদেশে আঘাত হানে?",
+          "options": [
+            "২০০৮",
+            "২০০৫",
+            "২০০৬",
+            "২০০৭"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "সিংহলিজ ভাষার শব্দ ‘সিডর’ (Sidr)-এর অর্থ চোখ। উত্তর ভারত মহাসাগরীয় অঞ্চলে সৃষ্ট ঘূর্ণিঝড়ের মধ্যে এটি চতুর্থ নামকৃত ঘূর্ণিঝড়, যা বাংলাদেশে আঘাত হানে ১৫ নভেম্বর ২০০৭।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন নদী বাংলাদেশ হতে ভারতে প্রবেশ করেছে?",
+          "options": [
+            "ব্রহ্মপুত্র",
+            "মহানন্দা",
+            "কূলিক",
+            "হাঁড়িয়াভাঙ্গা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "কূলিক নদী ভারতের পশ্চিমবঙ্গ এবং বাংলাদেশের উত্তরবঙ্গ দিয়ে প্রবাহিত একটি আন্তঃসীমান্ত নদী। এটি বাংলাদেশের উত্তরভাগের ঠাকুরগাঁও জেলার বালিয়াডাঙ্গী উপজেলার রায়পুর ইউনিয়নের বিলঝিল থেকে উৎপন্ন হয়ে একই জেলার হরিপুর উপজেলার ভাতুরিয়া ইউনিয়ন দিয়ে প্রবাহিত হয়ে পশ্চিমবঙ্গের উত্তর দিনাজপুর জেলায় প্রবেশ করেছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ভাষা আন্দোলনের প্রভাবে রচিত উপন্যাস হচ্ছে—",
+          "options": [
+            "নকল শহর",
+            "আরেক ফালগুন",
+            "দোযখের ওম",
+            "আসাদের শার্ট"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ভাষা আন্দোলন নির্ভর উপন্যাস ‘আরেক ফালগুন’-এর রচয়িতা জহির রায়হান। বাঙালি জাতীয়তাবাদী আন্দোলন ও ১৯৫২ সালের ২১ ফেব্রুয়ারি পালনের অভিজ্ঞতায় তিনি এ উপন্যাস রচনা করেন। তাঁর উল্লেখযোগ্য উপন্যাস : হাজার বছর ধরে, বরফ গলা নদী।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "মাটির Shear Strength—",
+          "options": [
+            "উলম্ব পীড়ন (Normal Stress) কমলে কমে যায়",
+            "Angle of internal friction-এর সমানুপাতিক",
+            "Angle of internal friction ব্যস্তানুপাতিক",
+            "উলম্ব পীড়ন (Normal Stress) বাড়লে কমে যায়"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "মাটির Shear Strength সাধারণত উলম্ব পীড়ন বা Normal Stress-এর ওপর নির্ভর করে। Normal Stress কমে গেলে মাটির কণাগুলোর মধ্যে ঘর্ষণ কমে যায়, ফলে Shear Strength-ও কমে যায়।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "The verb form of the noun 'knowledge' is—",
+          "options": [
+            "knowledgise",
+            "know",
+            "knowledgeable",
+            "knowledgeably"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Knowledge (জ্ঞান)-এর verb form হলো know (জানা)। অন্যদিকে শব্দটির adjective এবং adverb form হলো যথাক্রমে knowledgeable এবং knowledgeably।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "একটি বিমের উপর Uniformly distributed Load থাকলে তার Bending moment diagram কীরূপ হবে?",
+          "options": [
+            "Cubical",
+            "Linear",
+            "Circular",
+            "Parabolic"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বিমের উপর ইউনিফর্মলি ডিস্ট্রিবিউটেড লোড (UDL) থাকলে লোড ডায়াগ্রাম আয়তাকার, শেয়ার ফোর্স ডায়াগ্রাম লিনিয়ার এবং বেন্ডিং মোমেন্ট ডায়াগ্রাম প্যারাবোলিক (Parabolic) হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "একটি 5 inch কনক্রিট slab যদি 3 bar (60 grade) ব্যবহার করা হয়, তাহলে সর্বোচ্চ c/c spacing কত হবে?",
+          "options": [
+            "18 inch",
+            "10 inch",
+            "12 inch",
+            "15 inch"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "BNBC বা ACI কোড অনুযায়ী স্ল্যাবে মেইন রিইনফোর্সমেন্টের সর্বোচ্চ স্পেসিং স্লাব থিকনেসের ৩ গুণ বা ১৮ ইঞ্চির বেশি হওয়া উচিত নয়। ৫ ইঞ্চি স্ল্যাবের ক্ষেত্রে ৩ গুণ করলে ১৫ ইঞ্চি হয়, তবে অপশন অনুযায়ী ১৮ ইঞ্চি সর্বোচ্চ সীমা হিসেবে ধরা হয়েছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Which one is a noun?",
+          "options": [
+            "Mute",
+            "Flute",
+            "Cute",
+            "Acute"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Option-গুলোর মধ্যে noun শব্দটি হলো flute (একপাশে ফুঁ দিয়ে বাজানোর বাঁশিবিশেষ, যার ছিদ্রগুলো আঙুলের সাহায্যে খোলা বা বন্ধ করা হয়)। Option-এর বাকি তিনটি শব্দ adjective। Mute অর্থ নীরব, cute অর্থ আকর্ষণীয় আর acute অর্থ তীব্র।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ফরমালিনের রাসায়নিক নাম—",
+          "options": [
+            "বেনজিন",
+            "ইনসুলিন",
+            "ফরমালডিহাইড",
+            "প্যারাফিন"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ফরমালডিহাইডের ৪০% জলীয় দ্রবণকে ফরমালিন বলে। জৈব পচনরোধক ও যন্ত্রপাতির জীবাণুনাশক হিসেবে এটি ব্যবহৃত হয়। এছাড়া রাসায়নিক শিল্পে প্লাস্টিক ব্যাকেলাইট, মেলামাইন, মাস্টার গাম, ফরমিকা, বৈদ্যুতিক সকেট ইত্যাদি তৈরিতে ফরমালিন ব্যবহৃত হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "‘সবুজের অভিযান’ শীর্ষক কবিতার রচয়িতা কে?",
+          "options": [
+            "সত্যেন্দ্রনাথ দত্ত",
+            "কাজী নজরুল ইসলাম",
+            "রবীন্দ্রনাথ ঠাকুর",
+            "মোহিতলাল মজুমদার"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "‘সবুজের অভিযান’ কবিতাটি রবীন্দ্রনাথ ঠাকুরের ‘বলাকা’ কাব্যের অন্তর্গত। ‘বলাকা’র আরও কয়েকটি উল্লেখযোগ্য কবিতা : ছবি, শাহ-জাহান, বলাকা, শঙ্খ, চঞ্চলা, দান প্রভৃতি।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/LGED-Assistant-Engineer-2019.html"
+        }
+      ]
+    },
+    {
+      "id": "lged-deputy-assistant-engineer-2019",
+      "title": "স্থানীয় সরকার বিভাগের উপ-সহকারী প্রকৌশলী / নকশাকার ২০১৯",
+      "year": 2019,
+      "kind": "past",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "question": "আটলান্টিক ও প্রশান্ত মহাসাগরকে যুক্ত করেছে কোনটি?",
+          "options": [
+            "পক প্রণালী",
+            "সুয়েজ খাল",
+            "পানামা খাল",
+            "কোনোটিই নয়"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "স্থলভূমি কেটে তৈরি করা পানামা খাল আটলান্টিক মহাসাগরকে প্রশান্ত মহাসাগরের সাথে যুক্ত করেছে। সুয়েজ খাল লোহিত ও ভূমধ্যসাগরকে সংযুক্ত করেছে। অন্যদিকে পক প্রণালী হলো ভারত মহাসাগর ও আরব সাগরকে যুক্তকারী প্রণালী.",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%86%E0%A6%9F%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95-%E0%A6%93-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-74494"
+        },
+        {
+          "question": "What is Synonym of the word 'Delude'?",
+          "options": [
+            "Permit",
+            "Aggravate",
+            "Demand",
+            "Deceive"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Delude এবং deceive অর্থ-প্রতারণা করা। Permit অর্থ-অনুমতি প্রদান করা, Aggravate অর্থ-অধিক শোচনীয় করে তোলা আর Demand অর্থ-দাবি করা।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/what-it-the-synonym-of-delude"
+        },
+        {
+          "question": "রবীন্দ্রনাথের কোন গ্রন্থটি নাটক?",
+          "options": [
+            "ঘরে বাইরে",
+            "রক্তকরবী",
+            "চোখের বালি",
+            "বলাকা"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "রবীন্দ্রনাথ ঠাকুর রচিত নাটক: রক্তকরবী, চিত্রাঙ্গদা, বিসর্জন, ডাকঘর, মালিনী, অচলায়তন, বৈকুণ্ঠের খাতা। ঘরে-বাইরে, চোখের বালি রবীন্দ্রনাথ ঠাকুর রচিত উপন্যাস। 'বলাকা' রবীন্দ্রনাথ রচিত কাব্যগ্রন্থ।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/22th-bcs"
+        },
+        {
+          "question": "প্রকল্প অনুমোদনের সাথে সংশ্লিষ্ট কোনটি?",
+          "options": [
+            "Construction Supervision",
+            "Material testing",
+            "Tendering Authority",
+            "Planning Commission"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "প্রকল্প অনুমোদনের সাথে সংশ্লিষ্ট সংস্থা হলো Planning Commission বা পরিকল্পনা কমিশন।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A5%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "question": "'ত্রিশ লক্ষ শহীদের রক্তে বাংলাদেশ স্বাধীন হয়েছে'— বাক্যটি কোন কালের?",
+          "options": [
+            "সাধারণ ভবিষ্যৎ",
+            "নিত্যবৃত্ত বর্তমান",
+            "পুরাঘটিত বর্তমান",
+            "পুরাঘটিত অতীত"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ক্রিয়া পূর্বে শেষ হলে এবং তার ফল এখনও বর্তমান থাকলে, পুরাঘটিত বর্তমান কাল ব্যবহৃত হয়। যেমন— ত্রিশ লক্ষ শহীদের রক্তে বাংলাদেশ স্বাধীন হয়েছে; এবার আমি পরীক্ষায় উত্তীর্ণ হয়েছি; এতক্ষণ আমি অংক করেছি।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B6-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%B6%E0%A6%B9%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0"
+        },
+        {
+          "question": "'সবার উপরে মানুষ সত্য তাহার উপরে নাই'— পঙক্তিটির রচয়িতা কে?",
+          "options": [
+            "বিদ্যাপতি",
+            "আলাওল",
+            "চন্ডীদাস",
+            "জ্ঞানদাস"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "'সবার উপরে মানুষ সত্য, তাহার উপরে নাই'— এ উক্তিটি চণ্ডীদাস রচিত। এছাড়াও 'সই কেমনে ধরিব হিয়া/আমার বঁধুয়া আন বাড়ি যায়/আমার আঙিনা দিয়া'— তার বিখ্যাত বিরহ বিষয়ক পদ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%B7-%E0%A6%B8%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%A4%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87%E0%A6%A8-34238"
+        },
+        {
+          "question": "The poem 'Solitary Reaper' is written by —",
+          "options": [
+            "Keats",
+            "Shakespeare",
+            "Shelley",
+            "Wordsworth"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'Solitary Reaper' কবিতাটির কবি poet of nature নামে পরিচিত William Wordsworth। ১৭৯৮ সালে William Wordsworth কবি Coleridge-এর সাথে যৌথভাবে Lyrical Ballads রচনা করেন।",
+          "subject": "english",
+          "topic": "English Literature",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/36th-bcs"
+        },
+        {
+          "question": "শূন্য মাধ্যমে শব্দের গতিবেগ কত?",
+          "options": [
+            "৩৩২ m/s",
+            "৪৩২ m/s",
+            "২৮০ m/s",
+            "০"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "শব্দ একটি যান্ত্রিক তরঙ্গ। অর্থাৎ মাধ্যম ছাড়া এটি চলতে পারে না। কাজেই শূন্য মাধ্যমে শব্দের বেগ শূন্য।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/37th-bcs"
+        },
+        {
+          "question": "কোন ধাতু স্বাভাবিক তাপমাত্রায় তরল?",
+          "options": [
+            "সোডিয়াম",
+            "পারদ",
+            "ইউরেনিয়াম",
+            "লিথিয়াম"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "পারদ একটি ভারী, রুপালি সাদা ধাতু। অন্যান্য ধাতুর তুলনায় এর তাপ পরিবাহিতা কম কিন্তু তড়িৎ পরিবাহিতা বেশি। পারদের ইলেকট্রনের গঠনের ফলে এর পরমাণু থেকে ইলেকট্রন অপসারণ কঠিন হয়ে পড়ে। ফলে পারদের ধর্মের সাথে মৌলিক গ্যাসসমূহের সামঞ্জস্য দেখা যায়। যেমন এদের পরমাণুসমূহের মধ্যে দুর্বল আকর্ষণ বল থাকে। তাই পারদ স্বাভাবিক তাপমাত্রায় তরল।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A7%E0%A6%BE%E0%A6%A4%E0%A7%81-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%A4%E0%A6%B0%E0%A6%B2-50971"
+        },
+        {
+          "question": "বস্তুর ওজন কোন স্থানে সবচেয়ে বেশি?",
+          "options": [
+            "বিষুব অঞ্চলে",
+            "মেরু অঞ্চলে",
+            "পাহাড়ের উপর",
+            "কোনোটিই নয়"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বিষুবীয় অঞ্চল থেকে মেরু অঞ্চলের দিকে অগ্রসর হলে g-এর মান বাড়তে থাকে। অর্থাৎ অক্ষাংশ বাড়লে g-এর মান বাড়ে। মেরু অঞ্চলে g-এর মান সবচেয়ে বেশি। অর্থাৎ g = 9.83ms⁻²।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/26th-bcs"
+        },
+        {
+          "question": "বাংলা সাহিত্যের সর্বাধিক সমৃদ্ধ ধারা—",
+          "options": [
+            "প্রবন্ধ",
+            "নাটক",
+            "গীতিকবিতা",
+            "ছোটগল্প"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "আধুনিক মানুষের জীবনের বিভিন্ন দিক, মনোজগতের নানা ভাবনা অবলম্বনে গীতিকবিতা রচিত হয় বলে সীমাহীন বৈচিত্র্যের সৃষ্টি হয়েছে। আর বিষয় বৈচিত্র্যের পথ ধরে বৈচিত্র্য এসেছে নতুন আঙ্গিকে ভাষার ব্যবহারে, ছন্দে, রূপকল্পে ইত্যাদি নানা ক্ষেত্রে। তাই বাংলা সাহিত্যের অপরাপর শাখা অপেক্ষা গীতিকবিতাই ব্যক্তিগত জগৎ ও জীবনকে বেশি নাড়া দেয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/12th-bcs"
+        },
+        {
+          "question": "গঠন অনুসারে বাংলা বাক্য কয় প্রকার?",
+          "options": [
+            "৪ প্রকার",
+            "২ প্রকার",
+            "৫ প্রকার",
+            "৩ প্রকার"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "গঠন অনুযায়ী বাক্য তিন প্রকার। যথা: ১. সরল বাক্য, ২. মিশ্র বা জটিল বাক্য ও ৩. যৌগিক বাক্য।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://sattacademy.com/mcq/%E0%A6%97%E0%A6%A0%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-18480"
+        },
+        {
+          "question": "বাংলাদেশের সীমান্তবর্তী কোন জেলার সাথে ভারতের সংযোগ নেই?",
+          "options": [
+            "পঞ্চগড়",
+            "চাঁপাইনবাবগঞ্জ",
+            "বান্দরবান",
+            "দিনাজপুর"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশের সীমান্তবর্তী দুটি জেলার সাথে ভারতের সীমান্ত নেই। জেলা দুটি হলো কক্সবাজার ও বান্দরবান।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html | https://uttoron.academy/QuestionBank/QuestionPreview/26th-bcs"
+        },
+        {
+          "question": "4 অনুপাতে 200 cft কংক্রিটের জন্য coarse aggregate-এর পরিমাণ আনুমানিক কত?",
+          "options": [
+            "১৭০ cft",
+            "১০০ cft",
+            "২০০ cft",
+            "১৩৬ cft"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Windows কী?",
+          "options": [
+            "Programming Language",
+            "Antivirus Software",
+            "Operating System",
+            "Data Storage Device"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Windows হলো সফটওয়্যার জগতের দিকপাল বিল গেটসের প্রতিষ্ঠান মাইক্রোসফটের প্রথম (১৯৮৫) কম্পিউটার অপারেটিং সিস্টেম। Windows-কে ১৯৯৫ সালে Windows 95 হিসেবে উন্নত করা হয়, যা ছিল ৩২ বিটের অপারেটিং সিস্টেম। Windows-10 হলো সর্বশেষ সংস্করণ যা ২৯ জুলাই ২০১৫ উন্মুক্ত করা হয়.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "He went down the road? Here 'down' is a —",
+          "options": [
+            "preposition",
+            "adverb",
+            "noun",
+            "verb"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "যে word সাধারণত noun অথবা pronoun-এর পূর্বে বসে তার সাথে বাক্যের অন্য word-এর সম্পর্ক নির্দেশ করে তাকে preposition বলে। প্রদত্ত বাক্যে 'down' noun 'the road'-এর পূর্বে বসে অন্য word-এর সাথে সম্পর্ক নির্দেশ করায় down শব্দটি preposition.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Which sentence is correct?",
+          "options": [
+            "My father informed of the matter to the police.",
+            "I knew the police of the matter.",
+            "My father informed the matter to the police.",
+            "My father informed the police of the matter."
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Inform somebody of something অর্থ-কাউকে কোনো কিছু সম্পর্কে জানানো বা অবহিত করা। সুতরাং সঠিক বাক্য : My father informed the police of the matter. (বিষয়টি আমার বাবা পুলিশকে অবহিত করল).",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "একটি মানচিত্রে RF (Representative Fraction) এর মান 1:10,000। একটি জরিপ রেখার প্রকৃত দৈর্ঘ্য ৫০০ মিটার হলে, মানচিত্রে তার দৈর্ঘ্য কত হবে?",
+          "options": [
+            "৫ মিলিমিটার",
+            "৫ ইঞ্চি",
+            "৫ মিটার",
+            "৫ সেন্টিমিটার"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "স্থপতি এফ আর খান কোন টাওয়ারের স্থপতি?",
+          "options": [
+            "বুর্জ খলিফা টাওয়ার",
+            "সিয়ার্স টাওয়ার",
+            "পেট্রোনাস টাওয়ার",
+            "টোকিও টাওয়ার"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ফজলুর রহমান খান (এফ আর খান) বিশ্বখ্যাত বাংলাদেশী স্থপতি ও পুরকৌশলী। তিনি শিকাগোর সিয়ার্স টাওয়ার, জন হ্যানকক সেন্টার, সৌদির বাদশাহ আব্দুল আজিজ আন্তর্জাতিক বিমান বন্দরসহ বহু স্থাপনার স্থপতি.",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Beam-এর Inflection point-এ বেন্ডিং মোমেন্ট কত?",
+          "options": [
+            "শূন্য",
+            "কোনোটিই নয়",
+            "সর্বোচ্চ",
+            "সর্বনিম্ন"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Inflection point হলো যেখানে sign পরিবর্তন শুরু হয়; তাই Beam-এর ক্ষেত্রে এর মান শূন্য.",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Length Comparator যন্ত্রটি সিমেন্টের কোন test এর জন্য ব্যবহৃত হয়?",
+          "options": [
+            "Soundness Test",
+            "Setting Time Test",
+            "Fineness Test",
+            "Normal Consistency Test"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Length Comparator are used to determine the length changes on different type of hardened mortar and concrete prisms with different sized. এটি সাধারণত সিমেন্টের স্থায়িত্ব বা Soundness পরীক্ষার সাথে সম্পর্কিত.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ASTM-এর পূর্ণরূপ কী?",
+          "options": [
+            "American Society for Testing and Materials.",
+            "American Standard of Test and Mechanics.",
+            "American Standard of Testing Materials.",
+            "American Society of Testing Materials."
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ASTM-এর পূর্ণরূপ— American Society for Testing and Materials.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "১ : ৩ : ৬ অনুপাতে ১০০ cft কনক্রিটে সিমেন্ট প্রয়োজন—",
+          "options": [
+            "৯ ব্যাগ",
+            "১২ ব্যাগ",
+            "১০ ব্যাগ",
+            "১১ ব্যাগ"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "RTM বলতে কী বুঝায়?",
+          "options": [
+            "Restricted Tendering Method",
+            "Routine Tendering Method",
+            "Reserved Tendering Method",
+            "Request for Project"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "এটি একটি Tendering procurement। এর অপর নাম Limited Bidding and Selective Tendering (এই Tendering প্রক্রিয়ায় শুধুমাত্র Shortlisted Firmগুলো Tenderdrop করতে পারে)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "পানির pH = 6.5 হলে তা—",
+          "options": [
+            "Acidic water",
+            "Alkaline water",
+            "Neutral Water",
+            "Industrial water"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "pH = 7 হলে, দ্রবণটি হবে নিরপেক্ষ; pH > 7 হলে, দ্রবণটি ক্ষারীয় হবে; pH < 7 হলে, দ্রবণটি অম্লীয় বা Acidic হবে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "The correct plural form of 'half' is—",
+          "options": [
+            "halve",
+            "halves",
+            "halfs",
+            "haffs"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "যেসব noun-এর শেষে f বা fe থাকে তাদের f বা fe-এর স্থলে ves যোগ করে plural noun গঠিত হয়। সুতরাং half-এর plural form হলো halves।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Spiral Column-এ 16mm ব্যাসের কমপক্ষে কয়টি রড ব্যবহার করা যায়?",
+          "options": [
+            "৮ টি",
+            "৫ টি",
+            "৪ টি",
+            "৬ টি"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "IS-এর 456 : 2000 অনুযায়ী আয়তাকার Column-এ সর্বনিম্ন 4 pcs এবং Spiral Column-এ সর্বনিম্ন 6 pcs rod use করতে হবে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "সঠিক বানানে লেখা হয়েছে কোন শব্দটি?",
+          "options": [
+            "নিক্বন",
+            "নিক্কণ",
+            "নিক্বণ",
+            "নিক্কন"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সঠিক বানানটি হলো নিক্কণ ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "AB রেখার সম্মুখ বিয়ারিং 130° হলে, এর পিছনের বিয়ারিং কত?",
+          "options": [
+            "310°",
+            "30°",
+            "50°",
+            "220°"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "130° + 180° = 310°। As Forward Bearing 180° থেকে ছোট বলে 180° যোগ করা লাগবে।",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "উল্লিখিত পরীক্ষাসমূহের মধ্যে কোনটি বিটুমিন পরীক্ষায় ব্যবহৃত হয় না?",
+          "options": [
+            "Viscosity Test",
+            "Compressive Strength Test",
+            "Specific Gravity Test",
+            "Penetration Test"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Bitumin পরীক্ষায় ব্যবহৃত Testগুলো হলো: Penetration Test, Ductility Test, Softening Point Test, Specific Gravity Test, Viscosity Test, Float Test, Flash & Fire Point Test, Determination of Water Content, Determination of loss on heating।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "T-Beam-এর Slab-এর নিচের অংশকে কী বলে?",
+          "options": [
+            "Web",
+            "Top",
+            "Flange",
+            "Bottom"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "T-Beam-এর উপরের চওড়া অংশকে Flange এবং নিচের উল্লম্ব অংশকে Web বা Rib বলা হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "CIRDAP-এর সদর দপ্তর কোথায়?",
+          "options": [
+            "দিল্লি",
+            "বালি",
+            "ঢাকা",
+            "ব্যাংকক"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "CIRDAP (Center on Integrated Rural Development for Asia and the Pacific)-এর সদর দপ্তর বাংলাদেশের রাজধানী ঢাকায় (চামেলী হাউস) অবস্থিত। এটি ১৯৭৯ সালের ৬ জুলাই প্রতিষ্ঠিত হয়।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "সিমেন্ট মর্টারের কম্প্রেসিভ টেস্টের জন্য ব্যবহৃত কিউবের ডাইমেনশন কত?",
+          "options": [
+            "4\"×4\"×4\"",
+            "4cm×4cm×4cm",
+            "2\"×2\"×2\"",
+            "2cm×2cm×2cm"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "[Note : Concrete mortar দিয়ে ব্লক তৈরি করে। ব্লকগুলি Curing-এর পর Compression machine-এ এর crushing level টা দেখা হয় কত KN লোড সে নিতে পারে। এটা Compressive Test-এর জন্য ব্যবহৃত কিউবের ডাইমেনশন 70.6 mm × 70.6 mm × 70.6 mm ।]",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "দুটি বল P ও Q (P > Q) একই সরলরেখায় পরস্পর বিপরীতমুখীভাবে কাজ করলে বলদ্বয়ের লব্ধি কত হবে?",
+          "options": [
+            "P.Q",
+            "P - Q",
+            "P + Q",
+            "√(P² + Q²)"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "লব্ধি =",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন উপন্যাসটি মুক্তিযুদ্ধের প্রেক্ষাপটে লেখা?",
+          "options": [
+            "খোয়াবনামা",
+            "নেকড়ে অরণ্য",
+            "হাজার বছর ধরে",
+            "দালিল"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "'নেকড়ে অরণ্য' শওকত ওসমান রচিত মুক্তিযুদ্ধভিত্তিক উপন্যাস। এ ছাড়াও জলাঙ্গী, জাহান্নাম হইতে বিদায়, দুই সৈনিক শওকত ওসমান রচিত মুক্তিযুদ্ধভিত্তিক উপন্যাস।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "দুই বিন্দুর পিজোমেট্রিক লেভেলের পার্থক্যকে কী বলে?",
+          "options": [
+            "ক ও খ উভয়ই",
+            "কোনোটিই নয়",
+            "হাইড্রোলিক হেড",
+            "পজিশন হেড"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "হাইড্রোলিক হেড দুই বা ততোধিক পয়েন্টের Hydraulic gradient বা নতি নির্ণয়ে ব্যবহার হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "40 গ্রেড রডের Ultimate Strength কত?",
+          "options": [
+            "400 Mpa",
+            "275 Mpa",
+            "250 Mpa",
+            "265 Mpa"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনটি surveying instrument নয়?",
+          "options": [
+            "Microscope",
+            "Level machine",
+            "Theodolite",
+            "Plain Table"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "List of surveying instrument-গুলো হলো : Cosmoblable, Theodolite, Plain table, Graphometer, Total station, Dumpy level, Surveyor's tape, Levelling Staff, Prism, Prismatic Compass ইত্যাদি। 'Microscope' surveying instrument নয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "একটি মাটির Porosity 0.42 হলে Void Ratio কত?",
+          "options": [
+            "1.22",
+            "0.41",
+            "0.82",
+            "0.31"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "রেলওয়েতে সাধারণত কোনটিকে আদর্শ Sleeper ধরা হয়?",
+          "options": [
+            "Cast Iron Sleeper",
+            "Concrete Sleeper",
+            "Steel Sleeper",
+            "Wooden Sleeper"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Wooden Sleeper are universally used। কেননা আদর্শ Sleeper হওয়ার যেসব category আছে, তা এই sleeper পূরণ করে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Ballad কী?",
+          "options": [
+            "লোকগাথা",
+            "গাঁথা",
+            "সাদৃশ্য",
+            "গীতিকা"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Ballad-এর বাংলা প্রতিশব্দ হলো গীতিকা। এটি সাধারণত কোনো কাহিনীমূলক লোকসংগীতকে বোঝায়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "The greater the demand, — the price.",
+          "options": [
+            "the higher",
+            "highest",
+            "high",
+            "higher"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "The + comparative form .... the + comparative form হলো সঠিক double comparative degree-এর উদাহরণ। সুতরাং সঠিক expression হলো the higher।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Adjective form of the word 'heart' is —",
+          "options": [
+            "heartiest",
+            "hearty",
+            "heartful",
+            "heartier"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Heart (হৃদয়)-এর Adjective form হিসেবে heartening/hearty ব্যবহার করা যায়। Hearty অর্থ আন্তরিক। Hearty-এর comparative form হলো heartier আর superlative form হলো heartiest।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কবি শামসুর রাহমানের কাব্যগ্রন্থ হচ্ছে—",
+          "options": [
+            "বিরামহীন উৎসব",
+            "প্রথম দিনের সূর্য",
+            "তৃষ্ণার তানপুরা",
+            "নিরালোকে দিব্যরথ"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'নিরালোকে দিব্যরথ' শামসুর রাহমান রচিত কাব্যগ্রন্থ। তাঁর উল্লেখযোগ্য কাব্যগ্রন্থ: প্রথম গান, দ্বিতীয় মৃত্যুর আগে, রৌদ্র করোটিতে, বিধ্বস্ত নীলিমা, নিজ বাসভূমে, বন্দি শিবির থেকে, ফিরিয়ে নাও ঘাতক কাঁটা, উদ্ভট উটের পিঠে চলেছে স্বদেশ, বুক তার বাংলাদেশের হৃদয় ইত্যাদি।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Mild steel-এর Poisson's ratio-এর range কত?",
+          "options": [
+            "০.৩০-০.৩১",
+            "০.১০-০.২০",
+            "০.২৬-০.২৬",
+            "০.২৭-০.৩০"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Mild steel-এর poisson's ratio - (০.২৭ - ০.৩০), Stainless steel - (০.৩০ - ০.৩১), Concrete - (০.১ - ০.২), Cast iron - (০.২১ - ০.২৬)",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "L-মিটার দৈর্ঘ্যবিশিষ্ট একটি সাধারণ বিমের উপর w kg/m (নিজ ভরসহ) বিস্তৃত লোড কাজ করলে সর্বোচ্চ 'শিয়ার বল' কত হবে?",
+          "options": [
+            "wL²/4 kg",
+            "wL²/8 kg",
+            "wL/3 kg",
+            "wL/2 kg"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "মোট লোড = WL; A-তে লোড = WL/2; B-তে লোড = WL/2; অর্থাৎ সর্বোচ্চ শেয়ার বল হবে WL/2 kg।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Had I known in advance, I — enough money.",
+          "options": [
+            "will take",
+            "would have taken",
+            "would take",
+            "took"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "3rd conditional-এর structure অনুযায়ী if + past perfect tense বা Had + sub + verb-এর p.p. থাকলে result clause-এর structure হবে sub + would have + verb-এর p.p. + extension। সুতরাং বাক্যটির জন্য সঠিক expression হলো would have taken।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Which spelling is correct?",
+          "options": [
+            "chocklate",
+            "chocolatte",
+            "chocolate",
+            "chocollate"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "সঠিক বানানযুক্ত wordটি হলো chocolate (কোকো গুঁড়া করে তৈরি মিঠাই বিশেষ)।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলা ভাষায় যতি চিহ্নের প্রচলন করেন কে?",
+          "options": [
+            "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+            "প্যারীচাঁদ মিত্র",
+            "রবীন্দ্রনাথ ঠাকুর",
+            "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ঈশ্বরচন্দ্র বিদ্যাসাগরকে বাংলা গদ্যের যথার্থ শিল্পী বা গদ্যের জনক বলা হয়। তিনিই প্রথম বাংলা ভাষায় যতি চিহ্নের প্রচলন করেন। তিনি 'বেতালপঞ্চবিংশতি' গ্রন্থে প্রথম যতি চিহ্নের সফল ব্যবহার করেন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "The teacher made the students — an essay.",
+          "options": [
+            "to write",
+            "writing",
+            "write",
+            "wrote"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Make somebody + verb-এর base form হলো causative verb make-এর correct sequence। Write যোগে বাক্যটির বাংলা: শিক্ষক ছাত্র-ছাত্রীদের দিয়ে একটি প্রবন্ধ লিখিয়ে নিলেন।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "My father — home last night.",
+          "options": [
+            "had come",
+            "came",
+            "was coming",
+            "has come"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বাক্যে last night থাকলে বাক্যটি past indefinite tense-এ হবে। Past Indefinite tense-এ verb-এর past form ব্যবহৃত হয়। Come-এর past form হলো came।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "মুজিবনগর সরকার কর্তৃক স্বাধীনতার ঘোষণাপত্র কবে জারি করা হয়েছিল?",
+          "options": [
+            "২০ মে ১৯৭১",
+            "২৬ মে ১৯৭১",
+            "১৭ এপ্রিল ১৯৭১",
+            "১০ এপ্রিল ১৯৭১"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "১৯৭১ সালের ২৬ মার্চ স্বাধীনতার ঘোষণা করা হয়। কিন্তু মুজিবনগর সরকার আনুষ্ঠানিকভাবে ঘোষণাপত্র জারি করে ১০ এপ্রিল ১৯৭১। ১৭ এপ্রিল ১৯৭১ মুজিবনগর সরকার শপথগ্রহণ করে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Find out the wrongly spelt word:",
+          "options": [
+            "Ascertain",
+            "Beaurocrat",
+            "Committee",
+            "Humorous"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ভুল বানানযুক্ত wordটি হলো beaurocrat (যার সঠিক বানান bureaucrat (সরকারি কর্মকর্তা, কর্মচারী বা আমলা)। Ascertain (নিশ্চিত করা); Committee (সভা, সমিতি) এবং Humorous (রসাশ্রিত)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনটি Standard Sieve?",
+          "options": [
+            "# 60",
+            "# 100",
+            "# 40",
+            "1/2\""
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সঠিক উত্তর # 100 = 0.150 mm।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় পুরস্কার কোনটি?",
+          "options": [
+            "বাংলা একাডেমি পদক",
+            "ক্রীড়া পদক",
+            "একুশে পদক",
+            "স্বাধীনতা পদক"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় পুরস্কার হলো স্বাধীনতা পুরস্কার। এটি প্রবর্তন করা হয় ১৯৭৭ সালে।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলা ভাষায় ব্যবহৃত দেশি শব্দ কোনটি?",
+          "options": [
+            "খুকি",
+            "ঢেউ",
+            "ছবি",
+            "চন্দ"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ঢেউ, কুলা, গঞ্জ, চোঙা, টোপর, ডাব, ডাগর, ঢেঁকি ইত্যাদি দেশি শব্দ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Find the correct passive voice of the sentence-'Roses smell sweet'",
+          "options": [
+            "Roses are sweet smelling which someone smells.",
+            "Roses are sweet when smelt.",
+            "Roses are sweet when we smell.",
+            "Roses are smelling sweet."
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Feel, sell, smell, sound ইত্যাদি quasi-passive verb-গুলোর পরে complement থাকলে passive করার নিয়ম: Sub অপরিবর্তিত + is/are + complement + when + it/they + is/are + verb-এর pp। সুতরাং বাক্যটির passive voice: Roses are sweet when (they are) smelt.",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন পদার্থটি কোয়াগুলেন্ট (Coagulent) হিসেবে ব্যবহৃত হয় না?",
+          "options": [
+            "সোডিয়াম অ্যালুমিনেট",
+            "ব্লিচিং পাউডার",
+            "ফিটকিরি",
+            "ফেরিক সালফেট"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "যে তড়িৎ বিশ্লেষ্য পদার্থ ব্যবহার করে কোলয়েড কণাকে অধঃক্ষিপ্ত করা হয়, তাকে কোয়াগুলেশন এজেন্ট বলে। কোলয়েড কণাগুলো বিভব মাধ্যমে ছড়িয়ে থাকে এবং কোলয়েড দ্রবণের স্থায়িত্বকে নির্দিষ্ট করে। যেমন: সোডিয়াম অ্যালুমিনেট, ফিটকিরি, ফেরিক সালফেট, পলি অ্যালুমিনিয়াম ক্লোরাইড, অ্যালুমিনিয়াম ক্লোরাইড, অ্যালুমিনিয়াম ক্লোরোহাইড্রেট।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ফোর্থ এস্টেট বলতে কী বুঝায়?",
+          "options": [
+            "ক্ষমতা",
+            "রাজনীতি",
+            "সম্পত্তি",
+            "সংবাদপত্র"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "আধুনিক রাষ্ট্র ব্যবস্থায় রাষ্ট্র চারটি স্তম্ভের উপরে দাঁড়িয়ে থাকে। যথা- আইন বিভাগ, বিচার বিভাগ, নির্বাহী বিভাগ ও সংবাদপত্র। সংবাদপত্র হলো- ফোর্থ এস্টেট বা চতুর্থ স্তম্ভ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বিষুবরেখার সম্মুখ বিয়ারিং ও পশ্চাৎ বিয়ারিংয়ের মধ্যে ফেজ পার্থক্য কত?",
+          "options": [
+            "১৮০°",
+            "৩৬০°",
+            "০°",
+            "৯০°"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "কোনো রেখা মধ্যরেখা (পৃথিবীর উত্তর-দক্ষিণ মেরু সংযোগকারী রেখা) হতে ডানাবর্তে যে কোণ উৎপন্ন করে তাকে বিয়ারিং বলে। বিয়ারিং দুই প্রকার: i. পূর্ণবৃত্ত বিয়ারিং ii. হ্রাসকৃত বিয়ারিং। বিষুব রেখা: পৃথিবীর মাঝখানে কল্পিত একটি রেখা। সাধারণত সম্মুখ ও পশ্চাৎ বিয়ারিংয়ের পার্থক্য ১৮০° হয়।",
+          "subject": "math",
+          "topic": "জ্যামিতি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "'লবণ' শব্দের বিশেষণ কোনটি?",
+          "options": [
+            "ললিত",
+            "লোনা",
+            "লবণাক্ত",
+            "নোনতা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "'লবণ' বিশেষ্য শব্দটির অর্থ: ক্ষারযুক্ত দ্রব্য বা নুন। 'লবণ'-এর বিশেষণ 'লবণাক্ত'।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "সম্প্রতি বাংলাদেশের কোন জেলায় উল্লেখযোগ্য পরিমাণ গ্যাস পাওয়া গিয়েছে?",
+          "options": [
+            "হবিগঞ্জ",
+            "সিলেট",
+            "ভোলা",
+            "ব্রাহ্মণবাড়িয়া"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশে সর্বশেষ সন্ধান পাওয়া গ্যাসক্ষেত্র 'ভোলা নর্থ'। এখানে উল্লেখযোগ্য পরিমাণ গ্যাসের সন্ধান পাওয়া গেছে। এটি ভোলা জেলায় অবস্থিত।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "'A bolt from the blue' means —",
+          "options": [
+            "A happy ending",
+            "A sudden bad news",
+            "A thunderstorm",
+            "A hailstorm"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "'A bolt from the blue' অর্থ— বিনা মেঘে বজ্রপাত; আকস্মিক ঘটনা (a sudden bad news)। তাছাড়া a happy ending অর্থ— সুখকর সমাপ্তি, a thunderstorm অর্থ— বজ্র বিদ্যুৎপূর্ণ ঝড়বৃষ্টি আর a hailstorm অর্থ— শিলাবৃষ্টি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "RFP বলতে কী বুঝায়?",
+          "options": [
+            "Request for Proposal",
+            "Request for Promotion",
+            "Request for Procurement",
+            "Request for Project"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "RFP এর পূর্ণরূপ হলো Request for Proposal। এটি মূলত কোনো প্রজেক্ট বা কাজের জন্য দরপত্র বা প্রস্তাব আহ্বানের একটি আনুষ্ঠানিক প্রক্রিয়া।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্ম সাল কোনটি?",
+          "options": [
+            "১৯২০",
+            "১৯২১",
+            "১৯১৭",
+            "১৯১৮"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমান ১৭ মার্চ ১৯২০ গোপালগঞ্জ জেলার টুঙ্গিপাড়া গ্রামে জন্মগ্রহণ করেন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Gunter's chain-এ কত শিকলে ১ মাইল হয়?",
+          "options": [
+            "৮০ শিকল",
+            "১০০ শিকল",
+            "৫০ শিকল",
+            "৭০ শিকল"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "১ Gunter's chain = ৪ রড = ১০০ লিংক; ১ মাইল = ৮০ chain = ৮০ শিকল; ১ একর = ১০ শিকল = ১০০ শিকল।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "পৃথিবীর গভীরতম মহাসাগর কোনটি?",
+          "options": [
+            "দক্ষিণ মহাসাগর",
+            "উত্তর মহাসাগর",
+            "ভারত মহাসাগর",
+            "প্রশান্ত মহাসাগর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "পৃথিবীর বৃহত্তম ও গভীরতম মহাসাগর হলো প্রশান্ত মহাসাগর। এর গভীরতম স্থান মারিয়ানা ট্রেঞ্চ গভীরতা ১০,৯২৪ মিটার।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "'রূপসী বাংলা' কাব্যগ্রন্থটি কার রচনা?",
+          "options": [
+            "জীবনানন্দ দাশ",
+            "বিষ্ণু দে",
+            "কাজী নজরুল ইসলাম",
+            "বুদ্ধদেব বসু"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "'রূপসী বাংলা' কাব্যগ্রন্থের কবি জীবনানন্দ দাশ। এছাড়াও ঝরা পালক, ধূসর পাণ্ডুলিপি, বনলতা সেন, মহাপৃথিবী, বেলা অবেলা কালবেলা তাঁর রচিত কাব্যগ্রন্থ।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনটি কাজী নজরুল ইসলামের রচনা?",
+          "options": [
+            "চক্রবাক",
+            "বলাকা",
+            "সোনার তরী",
+            "চিত্রা"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "'চক্রবাক' কাজী নজরুল ইসলাম রচিত কাব্যগ্রন্থ। এছাড়াও অগ্নি-বীণা, বিষের বাঁশি, সাম্যবাদী, সর্বহারা, সিন্ধু হিন্দোল, সন্ধ্যা, প্রলয় শিখা প্রভৃতি কাব্যগ্রন্থ তিনি রচনা করেন। বলাকা, সোনার তরী ও চিত্রা রবীন্দ্রনাথ ঠাকুর রচিত কাব্যগ্রন্থ।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "১৯৭১ সালে মুক্তিযুদ্ধ চলাকালেই রচিত হয়েছিল যে উপন্যাস—",
+          "options": [
+            "১৯৭১",
+            "রাইফেল রোটি আওরাত",
+            "হাঙর নদী গ্রেনেড",
+            "দুই সৈনিক"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "আনোয়ার পাশার 'রাইফেল রোটি আওরাত'-এর রচনাকাল ১৯৭১ সালের এপ্রিল থেকে জুন মাস। তিনি উপন্যাসটি রচনা করতে যুদ্ধক্ষেত্রে বসে চলচ্চিত্রের মতো একেকটি ছবি এঁকেছেন। তৎকালীন রাজনৈতিক ঘটনাপ্রবাহ তিনি রং তুলির আঁচড়ে একের পর এক সাজিয়েছেন। উপন্যাসের খণ্ড খণ্ড কাহিনী এ বক্তব্যের উজ্জ্বল স্বাক্ষর বহন করে।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "দুই লেনবিশিষ্ট জাতীয় মহাসড়ক কত চওড়া হওয়া উচিত?",
+          "options": [
+            "৯.০০ মিটার",
+            "১২.০০ মিটার",
+            "১৫.০০ মিটার",
+            "৭.৫০ মিটার"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "প্রদত্ত ছক অনুযায়ী, National highway-এর double lane-এর প্রস্থ ১২ মিটার হওয়া উচিত।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনটি সৈয়দ ওয়ালীউল্লাহর রচনা নয়?",
+          "options": [
+            "আনন্দ মঠ",
+            "চাঁদের অমাবস্যা",
+            "লালসালু",
+            "কাঁদো নদী কাঁদো"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "'আনন্দমঠ' বঙ্কিমচন্দ্র চট্টোপাধ্যায় রচিত উপন্যাস। এছাড়াও কপালকুণ্ডলা, মৃণালিনী, বিষবৃক্ষ, কৃষ্ণকান্তের উইল, চন্দ্রশেখর, দেবী চৌধুরানী, রাজসিংহ, সীতারাম প্রভৃতি তাঁর উল্লেখযোগ্য উপন্যাস।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "'A man of letter' means—",
+          "options": [
+            "An unwise man",
+            "A wise man",
+            "An illiterate person",
+            "A stupid man"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "A man of letter (s)-এর অর্থ পন্ডিত ব্যক্তি বা জ্ঞানী ব্যক্তি (a wise man)। An unwise person অর্থ অজ্ঞ ব্যক্তি; an illiterate person অর্থ অশিক্ষিত ব্যক্তি আর a stupid man অর্থ নির্বোধ ব্যক্তি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "জাতীয় সংসদের ১ম আসনটি কোন জেলায়?",
+          "options": [
+            "বান্দরবান",
+            "কক্সবাজার",
+            "চাঁপাইনবাবগঞ্জ",
+            "পঞ্চগড়"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলাদেশের জাতীয় সংসদের নির্বাচনী আসন সংখ্যা ৩০০। পঞ্চগড় ১ নং আসন ও ৩০০ নং আসন বান্দরবান।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Tunnel Boring Machine (TBM) কী নির্মাণে ব্যবহৃত হয়?",
+          "options": [
+            "Bridge",
+            "Elevated Rail",
+            "Under Pass",
+            "Underground Rail"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Tunnel Boring Machine (TBM) সাধারণত মাটির নিচে টানেল বা সুড়ঙ্গ তৈরির কাজে ব্যবহৃত হয়, যা বিশেষ করে Underground Rail বা মেট্রো রেলের সুড়ঙ্গ নির্মাণে অপরিহার্য।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "I — here since 2012.",
+          "options": [
+            "lived",
+            "live",
+            "have been living",
+            "am living"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Since + নির্দিষ্ট সময় থাকলে বাক্যটি present perfect continuous tense-এ হয়। Present perfect continuous tense-এর structure: Sub + have/has + been + verb + ing + since + নির্দিষ্ট সময়। সুতরাং বাক্যটির জন্য যথাযথ expression হলো have been living।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "সম্প্রতি বাংলাদেশের কোন জেলায় লোহার সন্ধান পাওয়া গেছে?",
+          "options": [
+            "বগুড়া",
+            "সিলেট",
+            "দিনাজপুর",
+            "ময়মনসিংহ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "সম্প্রতি বাংলাদেশের দিনাজপুরের হাকিমপুরে লোহার খনির সন্ধান মিলেছে। যেখানে প্রচুর লোহা সঞ্চিত আছে বলে বিশেষজ্ঞদের ধারণা।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বালির ২ টি নমুনার FM (সূক্ষ্মতা গুণাঙ্ক) যথাক্রমে ২.৫০ ও ২.২৫। সমান অনুপাতে এই দুই ধরনের বালির মিশ্রণের Combined FM কত?",
+          "options": [
+            "৪.৭৫",
+            "২.৩৮",
+            "৪.৫০",
+            "২.৩৭"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "ক্যান্টিলিভার বিমের Main Reinforcement কোথায় থাকে?",
+          "options": [
+            "Top of the beam section",
+            "Top & Bottom of the beam section",
+            "Middle of the beam section",
+            "Bottom of the beam section"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "সাধারণত যে জায়গায় tension হয়, সেখানে Reinforcement দেওয়া হয়। Cantilever Beam-এর ক্ষেত্রে Top section-এ tension create হয়। ঐখানে Reinforcement দেওয়া হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "১ মিটার কত ফুটের সমান?",
+          "options": [
+            "৩.৩৮০২",
+            "৩.২৮০৮",
+            "৩.২০০",
+            "৩.৩৯০৫"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "১ মিটার = ৩.২৮০৮ ফুট",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "In order to improve farming methods, we need —",
+          "options": [
+            "a machinery",
+            "machine",
+            "machineries",
+            "machinery"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Machinery হলো uncountable noun, যার অর্থ যন্ত্রপাতি, কলকবজা। এর পূর্বে কোনো article বা এর সাথে ies যোগ করা যায় না। Machinery যোগে বাক্যটির বাংলা: খামার পদ্ধতি উন্নত করতে আমাদের যন্ত্রপাতি প্রয়োজন।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বন্যা নিয়ন্ত্রণের সর্বোত্তম পন্থা কোনটি?",
+          "options": [
+            "দুই পাড়ে বাঁধ নির্মাণ",
+            "নদীশাসন",
+            "ড্যাম নির্মাণ",
+            "নদী খনন"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বন্যা নিয়ন্ত্রণের জন্য নদীশাসন (River Training) সবচেয়ে কার্যকর দীর্ঘমেয়াদী পদ্ধতি। এর মাধ্যমে নদীর গতিপথ নিয়ন্ত্রণ ও পাড় রক্ষা করা হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "পানযোগ্য পানির সর্বাধিক As কত হতে পারে?",
+          "options": [
+            "30 ppb",
+            "10 ppb",
+            "40 ppb",
+            "50 ppb"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "পানযোগ্য পানির সর্বাধিক As হতে পারে 50ppb। জার্মানিতে আর্সেনিকের দূষণ প্রবণতা বেশি হওয়ায় ১৯৯৬ সালে জার্মান সরকার নিজ দেশের জন্য আর্সেনিকের সর্বোচ্চ মাত্রা আন্তর্জাতিক মাত্রার চেয়ে কমিয়ে 0.01ppb সীমায় অনুমোদন দিয়েছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "সুয়েজ খাল কোথায় অবস্থিত?",
+          "options": [
+            "মিশর",
+            "ইরাক",
+            "মালয়েশিয়া",
+            "ইরান"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "সুয়েজ খাল মিশরে অবস্থিত একটি কৃত্রিম খাল। এশিয়ার সাথে ইউরোপের নৌ যোগাযোগ সহজীকরণের নিমিত্তে এটি খনন করা হয়। এটি ভূমধ্যসাগর ও লোহিত সাগরকে সংযুক্ত করেছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "যদি A এবং B স্থানের staff reading যথাক্রমে 5.70 ft এবং 6.85 ft হয় এবং A স্থানের R.L = 100 ft হয় তাহলে B স্থানের R.L কত হবে?",
+          "options": [
+            "105.6 ft",
+            "101.15 ft",
+            "102.5 ft",
+            "98.85 ft"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কখনও হাল ছেড়ে দিও না—ইংরেজি অনুবাদ কোনটি?",
+          "options": [
+            "Never give up trying.",
+            "Never say die.",
+            "Never stop trying.",
+            "Never give up hope."
+          ],
+          "correctAnswer": "খ",
+          "explanation": "কখনো হাল ছেড়ে দিও না; কখনো হতাশ হয়ো না-এর ইংরেজি হলো— Never say die।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Beam ও Slab একত্রে ঢালাই করলে তাকে কী বলা হয়?",
+          "options": [
+            "Continuous beam",
+            "Rectangular",
+            "T-Beam",
+            "কোনোটিই নয়"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "যখন বিম এবং স্ল্যাবকে একক সত্তা হিসেবে একত্রে ঢালাই করা হয়, তখন স্ল্যাবের একটি অংশ বিমের সাথে কাজ করে এবং এটি ইংরেজি 'T' অক্ষরের মতো দেখায় বলে একে T-Beam বলা হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Which is the verb form of the word 'Brief'?",
+          "options": [
+            "Briefless",
+            "None of these",
+            "Brevity",
+            "Briefly"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Brief শব্দটি noun, adjective এবং verb হিসেবে ব্যবহৃত হয়। Verb হিসেবে brief অর্থ-নির্দেশ বা উপদেশ প্রদান করা; (বাণিজ্য) সংক্ষিপ্ত বিবরণ দেওয়া। সুতরাং option গুলোতে brief -এর verb form দেওয়া নেই।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন পঙক্তিটি বাংলাদেশের জাতীয় সংগীতের অংশ?",
+          "options": [
+            "ধানের ক্ষেতে রৌদ্র ছায়ায় লুকাচুরির খেলা রে ভাই।",
+            "অঘ্রানে তোর ধানের ক্ষেতে সোনার হাসি দেখেছে লো কে।",
+            "অঘ্রানে তোর ভরা ক্ষেতে কী দেখেছি মধুর হাসি।",
+            "ধানের ক্ষেতে ঢেউ খেলে যায় বাতাস কাহার দেশে।"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ওমা, অঘ্রানে তোর ভরা ক্ষেতে আমি কী দেখেছি মধুর হাসি। / কী শোভা কী ছায়া গো, কী স্নেহ, কী মায়া গো-রবীন্দ্রনাথ ঠাকুর রচিত আমাদের 'জাতীয় সংগীত'-এর চরণ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "Cement-এর Specific Gravity কত?",
+          "options": [
+            "২.১৫",
+            "৩.১৫",
+            "৩.৫০",
+            "২.৬৭"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "পোর্টল্যান্ড সিমেন্টের জন্য Sp. Gravity = ৩.১৫।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "He is — all a poet.",
+          "options": [
+            "beyond",
+            "to",
+            "above",
+            "over"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "শূন্যস্থানে above all বসালে বাক্যটি অর্থপূর্ণ হবে। 'Above all' phrase-টির অর্থ সর্বোপরি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "মাটির উর্বরতা বৃদ্ধিতে সাহায্য করে—",
+          "options": [
+            "হাইড্রোজেন",
+            "কার্বন ডাই অক্সাইড",
+            "অক্সিজেন",
+            "নাইট্রোজেন"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "মাটির উর্বরতা বৃদ্ধিতে নাইট্রোজেন খুবই প্রয়োজনীয় উপাদান। ইউরিয়া সার মূলত নাইট্রোজেন ধারণকারী সার। মাটির উর্বরতা বৃদ্ধিতে এ সার কার্যকরী ভূমিকা রাখে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বাংলাদেশের স্বাধীনতা যুদ্ধের সময় মুজিবনগর সরকার শপথগ্রহণ অনুষ্ঠানে কে শপথবাক্য পাঠ করিয়েছিলেন?",
+          "options": [
+            "অধ্যাপক ইউসুফ আলী",
+            "ক্যাপ্টেন এম মনসুর আলী",
+            "সৈয়দ নজরুল ইসলাম",
+            "জনাব তাজউদ্দীন আহমদ"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "১৭ এপ্রিল ১৯৭১ অধ্যাপক ইউসুফ আলী মুজিবনগর সরকারের শপথবাক্য পাঠ করান। শপথ গ্রহণ অনুষ্ঠান পরিচালনা করেন আব্দুল মান্নান।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "মুক্তিযুদ্ধভিত্তিক নাটক কোনটি?",
+          "options": [
+            "পায়ের আওয়াজ পাওয়া যায়",
+            "মুখরা রমণী বশীকরণ",
+            "শুভা সুন্দর কল্যাণী আনন্দ",
+            "নুরলদীনের সারাজীবন"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "সৈয়দ শামসুল হক রচিত মুক্তিযুদ্ধ বিষয়ক প্রথম কাব্যনাটক 'পায়ের আওয়াজ পাওয়া যায়'। এটি মুক্তিযুদ্ধ বিষয়ক তাঁর সর্বাধিক সার্থক ও সফল কাব্যনাটক। 'নুরলদীনের সারা জীবন' তাঁর রচিত দ্বিতীয় কাব্যনাটক। 'মুখরা রমণী বশীকরণ' মুনীর চৌধুরী রচিত অনুবাদ নাটক।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোন বানানটি শুদ্ধ?",
+          "options": [
+            "অভ্যন্তরীণ",
+            "অভ্যন্তরিন",
+            "আভ্যন্তরীন",
+            "আভ্যন্তরিন"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "প্রদত্ত শব্দগুলোর মধ্যে শুদ্ধ বানানটি হলো 'অভ্যন্তরীণ'।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "বৃষ্টিপাত সাধারণত কোন এককে পরিমাপ করা হয়?",
+          "options": [
+            "বর্গমিটার",
+            "ঘনমিটার",
+            "মিলিমিটার",
+            "কোনোটিই নয়"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বৃষ্টিপাত পরিমাপ করা হয় রেইনগেজ যন্ত্র দ্বারা। এটি পরিমাপ করা হয় মিলিমিটার এককে।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কম্পিউটারের কাজের গতি কী দ্বারা প্রকাশ করা হয়?",
+          "options": [
+            "ন্যানো সেকেন্ড",
+            "ঘণ্টা",
+            "মিনিট",
+            "সেকেন্ড"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "কম্পিউটারের কাজের গতি পরিমাপ করা হয় ন্যানো সেকেন্ড দ্বারা। এক ন্যানো সেকেন্ড হলো এক সেকেন্ডের ১০০০০০০০০০ ভাগের একভাগ।",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "কোনটি Steel Truss-এর member নয়?",
+          "options": [
+            "Kingpost",
+            "Lintel",
+            "Rafter",
+            "Purline"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Lintel হলো দরজা/জানালার উপরে দেয়া অনুভূমিক সাপোর্ট। যা steel truss-এর অন্তর্ভুক্ত নয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "60 grade steel বলতে কী বুঝায়?",
+          "options": [
+            "fy = 60 ksi",
+            "কোনোটিই নয়",
+            "ft = 60 ksi",
+            "Ld = 60 inch"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "আমরা সাধারণত বাজারে যে রডগুলো পাই তার গায়ে লেখা থাকে 400W। এর মানে হচ্ছে mega pascal। তাহলে 400 x 145 = 58,000 P = 60,000 P। অর্থাৎ 60k। 60G-এর মানে হচ্ছে 60K = 60,000 psi (Pound per Square Inch)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        },
+        {
+          "question": "'মনরে কৃষি-কাজ জান না এমন মানব-জমিন রইল পতিত আবাদ করলে ফলত সোনা' গানটির রচয়িতা কে?",
+          "options": [
+            "কাজী নজরুল ইসলাম",
+            "রবীন্দ্রনাথ ঠাকুর",
+            "রামপ্রসাদ সেন",
+            "নিধু বাবু"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "শাক্তপদাবলির আদি ও শ্রেষ্ঠ কবি রামপ্রসাদ সেনের একটি বিখ্যাত গান হলো 'মনরে কৃষি কাজ জান না/ এমন মানব-জমিন রইল পতিত/ আবাদ করলে ফলত সোনা'।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/06/Deputy-Assistant-Engineer-2019.html"
+        }
+      ]
+    }
+  ]
+}

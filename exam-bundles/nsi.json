@@ -1,0 +1,2218 @@
+{
+  "exam": {
+    "id": "nsi",
+    "name": "এনএসআই (NSI)",
+    "shortName": "NSI",
+    "description": "জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) নিয়োগ পরীক্ষার বিগত বছরের প্রশ্ন",
+    "order": 10,
+    "negativeMark": 0.25
+  },
+  "sets": [
+    {
+      "id": "nsi-nsi-field-officer-2023",
+      "title": "জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) এর ফিল্ড অফিসার ২০২৩",
+      "year": 2023,
+      "kind": "past",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "question": "'আনন্দমঠ' উপন্যাসের লেখক কে?",
+          "options": [
+            "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+            "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+            "শরৎচন্দ্র চট্টোপাধ্যায়",
+            "আনন্দমোহন বাগচী"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বাংলা সাহিত্যের প্রথম সার্থক উপন্যাস রচয়িতা বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের 'আনন্দমঠ' (১৮৮২) উপন্যাসটি ছিয়াত্তরের মন্বন্তরে বাঙালি জীবনের বিপর্যয় এবং উত্তরবঙ্গের সন্ন্যাসী বিদ্রোহের পটভূমিতে রচিত। স্বদেশপ্রেম, স্বাজাত্যবোধ, ধর্মভীরুতা এ উপন্যাসের মূল উপজীব্য। এ উপন্যাসে ব্যবহৃত 'বন্দে মাতরম' গানটি পরবর্তীতে ব্রিটিশ বিরোধী আন্দোলনের স্লোগানে পরিণত হয়। উল্লেখ্য, 'আনন্দমঠ', 'দেবী চৌধুরানী' ও 'সীতারাম' বঙ্কিমচন্দ্রের ত্রয়ী উপন্যাস।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://uttoron.academy/QuestionBank/QuestionPreview/31th-bcs"
+        },
+        {
+          "question": "'তাহারেই পড়ে মনে' কবিতাটি কোন কাব্যগ্রন্থ থেকে নেওয়া হয়েছে?",
+          "options": [
+            "মায়া কাজল",
+            "সাঁঝের মায়া",
+            "উদাত্ত পৃথিবী",
+            "মন ও জীবন"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বেগম সুফিয়া কামালের 'তাহারেই পড়ে মনে' কবিতাটি ১৯৩৫ খ্রিষ্টাব্দে 'মাসিক মোহাম্মদী' পত্রিকায় প্রথম প্রকাশিত হয়। পরবর্তীতে তাঁর 'সাঁঝের মায়া' (১৯৩৮) কাব্যগ্রন্থের অন্তর্ভুক্ত হয়। এ কবিতায় কবির ব্যক্তিগত জীবনের দুঃখময় ঘটনার ছায়াপাতের পাশাপাশি প্রকৃতি ও মানবমনের সম্পর্কের একটি গুরুত্বপূর্ণ দিক তাৎপর্যময় অভিব্যক্তি পেয়েছে।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%A4%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%87-%E0%A6%AA%E0%A6%A1%E0%A6%BC%E0%A7%87-%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A5-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%B9%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "question": "'শিখণ্ডী' শব্দের অর্থ কী?",
+          "options": [
+            "কবুতর",
+            "কোকিল",
+            "খরগোশ",
+            "ময়ূর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'ময়ূর' শব্দের প্রতিশব্দ : শিখণ্ডী, কেকী, শিখী, কলাপী। 'কোকিল' শব্দের প্রতিশব্দ : অন্যপুষ্ট, কাকপুষ্ট, পরপুষ্ট, পরভৃত, বসন্তদূত, পিক, কাদম্বরী, মধুসখ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://uttoron.academy/QuestionBank/QuestionPreview/31th-bcs"
+        },
+        {
+          "question": "নিচের কোনটি 'পর্বত' শব্দের সমার্থক শব্দ নয়?",
+          "options": [
+            "মহিধর",
+            "নগ",
+            "অচল",
+            "অখিল"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'পর্বত' শব্দের সমার্থক শব্দ : মহিধর, অচল, নগ, পাহাড়, শিখরী, শৃঙ্গধর, ভূভৃৎ। 'অখিল' শব্দের প্রতিশব্দ : পৃথিবী, ধরা, বসুন্ধরা ইত্যাদি।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6-%E0%A6%A8%E0%A6%AF%E0%A6%BC"
+        },
+        {
+          "question": "বাংলা বর্ণমালায় মাত্রাহীন বর্ণের সংখ্যা কত?",
+          "options": [
+            "সাত",
+            "আট",
+            "নয়",
+            "দশ"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলা বর্ণমালায় মাত্রাহীন বর্ণের সংখ্যা ১০টি। স্বরবর্ণ ৪টি— এ, ঐ, ও, ঔ এবং ব্যঞ্জনবর্ণ ৬টি— ঙ, ঞ, ৎ, ং, ঃ, ঁ। উল্লেখ্য, পূর্ণমাত্রা ৩২টি এবং অর্ধমাত্রা ৮টি। মনে রাখার উপায় : \"মাত্রাসহ বত্রিশ বর্ণ মাত্রাছাড়া দশ, অর্ধমাত্রার আটটি ধরে মোট বর্ণ পঞ্চাশ।\"",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A8-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%95%E0%A6%A4"
+        },
+        {
+          "question": "'বৃষ্টি পড়ে টাপুর টুপুর' এর মধ্যে 'টাপুর টুপুর' কী অব্যয়?",
+          "options": [
+            "অনন্বয়ী অব্যয়",
+            "পদান্বয়ী অব্যয়",
+            "অনুকার অব্যয়",
+            "সংযোজক অব্যয়"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "যে সকল অব্যয় অব্যক্ত রব, শব্দ বা ধ্বনির অনুকরণে গঠিত হয়, সেগুলোকে অনুকার বা ধ্বন্যাত্মক অব্যয় বলে। যেমন : বৃষ্টির শব্দ— টাপুর টুপুর, বজ্রের ধ্বনি— কড় কড়, স্রোতের ধ্বনি— কল কল, বাতাসের গতি— শন শন, সিংহের গর্জন— গরগর, কাকের ডাক— কা কা ইত্যাদি।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%9C%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%9F%E0%A7%81%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%8F%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%9F%E0%A7%81%E0%A6%B0-%E0%A6%9F%E0%A7%81%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%B0%E0%A7%82%E0%A6%AA-%E0%A6%85%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A7%9F"
+        },
+        {
+          "question": "কানে কানে যে কথা = কানাকানি— এখানে 'কানাকানি' কোন ধরনের সমাস?",
+          "options": [
+            "সমানাধিকরণ বহুব্রীহি",
+            "ব্যতিহার বহুব্রীহি",
+            "ব্যাধিকরণ বহুব্রীহি",
+            "মধ্যপদলোপী বহুব্রীহি"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ক্রিয়ার পারস্পরিক অর্থে ব্যতিহার বহুব্রীহি হয়। এ সমাসে পূর্বপদে 'আ' এবং উত্তরপদে 'ই' যুক্ত হয়। যেমন : কানে কানে যে কথা = কানাকানি, হাতে হাতে যে যুদ্ধ = হাতাহাতি। এমনিভাবে— চুলাচুলি, গালাগালি, দেখাদেখি, লাঠালাঠি, হাসাহাসি, কোলাকুলি ইত্যাদি।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AF%E0%A7%87-%E0%A6%95%E0%A6%A5%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%8F%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A7%E0%A6%B0%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%B8"
+        },
+        {
+          "question": "Identify the determiner in the following sentence : 'I have no news for you.'",
+          "options": [
+            "have",
+            "news",
+            "no",
+            "for"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Noun-এর পূর্বে বসে যে সকল word-এর (noun) নির্দিষ্টতা, অনির্দিষ্টতা, সংখ্যা, পরিমাণ প্রভৃতি নির্দেশ করে তাদের Determiner বলে। প্রদত্ত sentence-এ I have no news for you-তে news একটি noun। এর আগে no বসে news-এর সংখ্যাকে নির্দেশ করছে। সুতরাং no এই বাক্যে Determiner।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://uttoron.academy/QuestionBank/QuestionPreview/40th-bcs"
+        },
+        {
+          "question": "The plural number of 'Oasis' is—",
+          "options": [
+            "Oasies",
+            "Oasises",
+            "Oases",
+            "Oasisees"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Oasis-এর plural form হিসেবে সঠিক হচ্ছে Oases।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/the-plural-number-of-oasis-is-63615"
+        },
+        {
+          "question": "Choose the correct spelling—",
+          "options": [
+            "Questionnaire",
+            "Questionaire",
+            "Questionnairre",
+            "Questionnairee"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "প্রশ্নাবলি অর্থ প্রকাশ করতে Questionnaire বানানটি সঠিক। অর্থাৎ অপশন (ক) সঠিক উত্তর।",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/choose-the-correct-spelling-42669"
+        },
+        {
+          "question": "In Shakespeare's play Hamlet, Hamlet was prince of—",
+          "options": [
+            "Denmark",
+            "Norway",
+            "Britain",
+            "France"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "William Shakespeare-এর বিখ্যাত নাটক 'Hamlet'-এর মূল চরিত্র হ্যামলেট ছিল ডেনমার্কের রাজপুত্র। নাটকটির মূল বিষয় হলো প্রতিশোধ। এখানে ডেনমার্কের রাজা King Hamlet তার ভাই Claudius কর্তৃক বিষ প্রয়োগে খুন এবং Prince কর্তৃক তার বাবা হত্যার প্রতিশোধ গ্রহণই নাটকটির মূল বিষয়বস্তু।",
+          "subject": "english",
+          "topic": "English Literature",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://uttoron.academy/QuestionBank/QuestionPreview/41th-bcs"
+        },
+        {
+          "question": "The people who carry a coffin at a funeral are called—",
+          "options": [
+            "Undertakers",
+            "Supporters",
+            "Pallbearers",
+            "Mourners"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Undertakers− ঠিকাদার, Supporters− সমর্থক, Pallbearers− কফিন বাহক, Mourners− শোকার্ত।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://uttoron.academy/QuestionBank/QuestionPreview/30th-bcs"
+        },
+        {
+          "question": "১ থেকে ১০০ পর্যন্ত লিখতে ৫ সংখ্যাটি কতবার আসে?",
+          "options": [
+            "১০",
+            "১১",
+            "১৮",
+            "২০"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "১ থেকে ১০০ পর্যন্ত লিখতে ৫ সংখ্যাটি আসে এমন সংখ্যাগুলো হলো : ৫, ১৫, ২৫, ৩৫, ৪৫, ৫০, ৫১, ৫২, ৫৩, ৫৪, ৫৫, ৫৬, ৫৭, ৫৮, ৫৯, ৬৫, ৭৫, ৮৫, ৯৫।\nঅর্থাৎ ৫ সংখ্যাটি মোট ২০ বার আসে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A7%A7-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A7%E0%A7%A6%E0%A7%A6-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%B2%E0%A6%BF%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A7%AF-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%A4%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A7%83%E0%A6%A4-%E0%A6%B9%E0%A7%9F"
+        },
+        {
+          "question": "একটি ক্লাসে ৩০ জন ছাত্র আছে যাদের মধ্যে ১৮ জন ফুটবল খেলে, ১৪ জন ক্রিকেট খেলে এবং ৫ জন কিছুই খেলে না। কত জন উভয়টিই খেলে?",
+          "options": [
+            "৩",
+            "৫",
+            "৭",
+            "৯"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "শুধু ফুটবল বা শুধু ক্রিকেট অথবা উভয়টিই খেলে\n= (৩০ − ৫) জন = ২৫ জন।\nফুটবল খেলে ১৮ জন এবং ক্রিকেট খেলে ১৪ জন।\nমনে করি,\nউভয়টিই খেলে x জন।\nতাহলে, শুধু ফুটবল খেলে (১৮ − x) জন,\nশুধু ক্রিকেট খেলে (১৪ − x) জন।\n⇒ ১৮ − x + x + ১৪ − x = ২৫\n⇒ ৩২ − x = ২৫\n⇒ −x = −৭\n⇒ x = ৭\n∴ উভয়টিই খেলে ৭ জন।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://uttoron.academy/QuestionBank/QuestionPreview/21th-bcs"
+        },
+        {
+          "question": "একটি চৌবাচ্চা তিনটি নল দিয়ে যথাক্রমে ৮, ১২ ও ২৪ ঘণ্টায় পূর্ণ হতে পারে। তিনটি নল একসাথে খুলে দিলে চৌবাচ্চাটির তিন-চতুর্থাংশ পূর্ণ হতে কত সময় লাগবে?",
+          "options": [
+            "৪ ঘণ্টা",
+            "৫ ঘণ্টা",
+            "৩ ঘণ্টা",
+            "২ ঘণ্টা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "১ম নল দ্বারা ৮ ঘণ্টায় পূর্ণ হয় ১ অংশ\n∴ ১ম নল দ্বারা ১ ঘণ্টায় পূর্ণ হয় 18 অংশ\nআবার, ২য় নল দ্বারা ১২ ঘণ্টায় পূর্ণ হয় ১ অংশ\n∴ ২য় নল দ্বারা ১ ঘণ্টায় পূর্ণ হয় 112 অংশ\nআবার, ৩য় নল দ্বারা ২৪ ঘণ্টায় পূর্ণ হয় ১ অংশ\n∴ ৩য় নল দ্বারা ১ ঘণ্টায় পূর্ণ হয় 124 অংশ\n৩টি নল দ্বারা একত্রে ১ ঘণ্টায় পূর্ণ হয়\n= 18+112+124 অংশ\n= 3+2+124=14 অংশ\n14 অংশ পূর্ণ হয় ১ ঘণ্টায়\n∴ ১ অংশ পূর্ণ হয় ৪ ঘণ্টায়\n∴ 34 অংশ পূর্ণ হয় 4×34=3 ঘণ্টায়",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%9A%E0%A7%8C%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%BE-%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%A8%E0%A6%B2-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A7%87-%E0%A7%AE%E0%A7%A7%E0%A7%A8-%E0%A6%93-%E0%A7%A8%E0%A7%AA-%E0%A6%98%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%A8%E0%A6%B2-%E0%A6%8F%E0%A6%95%E0%A6%B8"
+        },
+        {
+          "question": "পিতা ও মাতার বয়সের গড় ৪৫ বছর। আবার পিতা, মাতা ও এক পুত্রের বয়সের গড় ৩৬ বছর। পুত্রের বয়স—",
+          "options": [
+            "৯ বছর",
+            "১৪ বছর",
+            "১৫ বছর",
+            "১৮ বছর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "পিতা ও মাতার মোট বয়স = ৪৫ × ২ = ৯০ বছর\nআবার,\nপিতা, মাতা ও পুত্রের মোট বয়স = ৩৬ × ৩ = ১০৮ বছর\n∴ পুত্রের বয়স = (১০৮ − ৯০) = ১৮ বছর।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%AA%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%93-%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%9F%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%9C-%E0%A7%AA%E0%A7%AB-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE-%E0%A6%93-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%9F%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%9C-%E0%A7%A9%E0%A7%AC-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AA%E0%A7%81%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-38343"
+        },
+        {
+          "question": "নিচের সংখ্যা সিরিজের প্রশ্নবোধক স্থানে কোন সংখ্যাটি বসবে? ৩, ৫, ৯, ১১, ১৫, ১৭, ২১, ?",
+          "options": [
+            "২৩",
+            "২৫",
+            "২৭",
+            "২৯"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "ধারাটি : ৩, ৫, ৯, ১১, ১৫, ১৭, ২১, ...\nধারাটির বিজোড় স্থানের পদগুলো হচ্ছে : ৩, ৯, ১৫, ২১, ...\nএখানে, সাধারণ অন্তর ৬।\nআবার, ধারাটির জোড় স্থানের পদগুলো হচ্ছে : ৫, ১১, ১৭, ...\nএখানে, সাধারণ অন্তর ৬।\n∴ ধারাটির ৮ম পদ = ৬ষ্ঠ পদ + ৬ = ১৭ + ৬ = ২৩",
+          "subject": "focus",
+          "topic": "মানসিক দক্ষতা",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A7%8D%E0%A6%A8%E0%A6%AC%E0%A7%8B%E0%A6%A7%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%B8%E0%A6%AC%E0%A7%87%E0%A7%A9-%E0%A7%AB-%E0%A7%AF-%E0%A7%A7%E0%A7%A7-%E0%A7%A7%E0%A7%AB-%E0%A7%A7%E0%A7%AD-%E0%A7%A8%E0%A7%A7"
+        },
+        {
+          "question": "কত তারিখে শেখ মুজিবুর রহমানকে 'বঙ্গবন্ধু' উপাধি দেওয়া হয়?",
+          "options": [
+            "২২ ফেব্রুয়ারি ১৯৬৯",
+            "২৩ ফেব্রুয়ারি ১৯৬৯",
+            "১৭ জানুয়ারি ১৯৬৮",
+            "৫ জানুয়ারি ১৯৬৯"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "আগরতলা ষড়যন্ত্র মামলা থেকে ১৯৬৯ সালের ২২ ফেব্রুয়ারি শেখ মুজিবসহ অন্যান্য বন্দীদের মুক্তি দিলে ২৩ ফেব্রুয়ারি রেসকোর্স ময়দানে (বর্তমানে সোহরাওয়ার্দী উদ্যান) ছাত্র সংগ্রাম পরিষদের পক্ষ থেকে শেখ মুজিবুর রহমানকে সংবর্ধনা দেওয়া হয়। সেখানে তাকে 'বঙ্গবন্ধু' উপাধিতে ভূষিত করেন তৎকালীন ডাকসু ভিপি তোফায়েল আহমেদ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%95%E0%A6%A4-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96%E0%A7%87-%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%A7%E0%A6%BF-%E0%A6%A6%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%B9%E0%A7%9F"
+        },
+        {
+          "question": "ASIO কোন দেশের গোয়েন্দা সংস্থা?",
+          "options": [
+            "অস্ট্রিয়া",
+            "অস্ট্রেলিয়া",
+            "আর্মেনিয়া",
+            "আর্জেন্টিনা"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ASIO (Australian Security Intelligence Organisation) হচ্ছে অস্ট্রেলিয়ার নিরাপত্তা গোয়েন্দা সংস্থা। এটি ১৯৪৯ সালের ১৬ মার্চ প্রতিষ্ঠিত হয়। এর সদর দপ্তর দেশটির রাজধানী ক্যানবেরায় অবস্থিত।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/asio-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE"
+        },
+        {
+          "question": "বাংলাদেশ কবে প্রথম স্বল্পোন্নত দেশ থেকে উন্নয়নশীল দেশের শর্ত পূরণ করতে সক্ষম হয়?",
+          "options": [
+            "২১ মার্চ ২০১৮",
+            "২০ মার্চ ২০১৮",
+            "২৬ মার্চ ২০১৮",
+            "২৮ মার্চ ২০১৮"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বাংলাদেশ ২১ মার্চ ২০১৮ প্রথম স্বল্পোন্নত দেশ থেকে উন্নয়নশীল দেশের শর্ত পূরণ করতে সক্ষম হয়। উল্লেখ্য, বাংলাদেশ স্বল্পোন্নত দেশের কাতারে শামিল হয় ১৯৭৫ সালে এবং ২০২৬ সালে উন্নয়নশীল দেশ হিসেবে গণ্য হবে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%95%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%A4-%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A6%B6%E0%A7%80%E0%A6%B2-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%B0%E0%A7%8D%E0%A6%A4-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE-%E0%A6%B9%E0%A6%AF"
+        },
+        {
+          "question": "বাংলাদেশের হস্তলিখিত সংবিধানে প্রথম স্বাক্ষর করেন কে?",
+          "options": [
+            "ড. কামাল হোসেন",
+            "বেগম রাজিয়া বানু",
+            "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+            "আবু সায়ীদ চৌধুরী"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশের হস্তলিখিত সংবিধানে প্রথম স্বাক্ষর করেন বঙ্গবন্ধু শেখ মুজিবুর রহমান। উল্লেখ্য, বাংলাদেশের প্রথম হস্তলিখিত সংবিধানের মূল লেখক এ. কে. এম আবদুর রউফ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%B2%E0%A6%BF%E0%A6%96%E0%A6%BF%E0%A6%A4-%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%95%E0%A7%87"
+        },
+        {
+          "question": "জাতিসংঘ শান্তিরক্ষা মিশনে 'জুডিশিয়াল এক্সপার্ট' হিসেবে প্রথমবারের মতো কতজন বাংলাদেশী নারী বিচারক নিয়োগ পান?",
+          "options": [
+            "১ জন",
+            "২ জন",
+            "৩ জন",
+            "৪ জন"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "প্রথমবারের মতো জাতিসংঘের শান্তিরক্ষা মিশনে জুডিশিয়াল এক্সপার্ট বা বিচারবিষয়ক বিশেষজ্ঞ হিসেবে নিয়োগ পান বাংলাদেশের অধস্তন আদালতের ৪ জন নারী বিচারক। তাদের মধ্য ৩ জন দক্ষিণ সুদানে ও ১ জন সোমালিয়ায় বিচারিক অভিজ্ঞতা বিনিময় ও দুই দেশের বিচার বিভাগকে সমুন্নত করতে বিভিন্ন বিষয়ে পরামর্শ আদান-প্রদান করার জন্য নিয়োগ লাভ করেন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%98-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%A1%E0%A6%BF%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A4%E0%A7%8B-%E0%A6%95%E0%A6%A4%E0%A6%9C%E0%A6%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6"
+        },
+        {
+          "question": "'পিপিপি'-এর পূর্ণরূপ কোনটি?",
+          "options": [
+            "প্রাইভেট প্র্যাকটিস অন ফিজিক্স",
+            "প্রাইভেট প্র্যাকটিশনার অন পাবলিক হেলথ",
+            "পাবলিক প্রাইভেট পার্টনারশিপ",
+            "প্রাইভেট প্র্যাকটিস প্রসিকিউটর"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "পিপিপি-এর পূর্ণরূপ : পাবলিক প্রাইভেট পার্টনারশিপ (Public Private Partnership)। এছাড়াও PPP-এর আরও একটি পূর্ণরূপ : Purchasing Power Parity, যা পিপিপি নামে সমধিক পরিচিত।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%AA%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%B0%E0%A7%82%E0%A6%AA-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF"
+        },
+        {
+          "question": "'নর্ড স্ট্রিম-২' পাইপলাইন প্রকল্প কোন সাগরের তলদেশে অবস্থিত?",
+          "options": [
+            "কাস্পিয়ান সাগর",
+            "কৃষ্ণ সাগর",
+            "ভূমধ্যসাগর",
+            "বাল্টিক সাগর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "নর্ড স্ট্রিম-২ পাইপ লাইন প্রকল্পটি জার্মানি ও রাশিয়ার একটি যৌথ প্রকল্প। এটি বাল্টিক সাগরের তলদেশ দিয়ে রাশিয়া থেকে গ্যাস সরবরাহের একটি পাইপলাইন প্রকল্প ইউরোপের দেশগুলোতে।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A7%A8-%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%AA%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%B2%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4"
+        },
+        {
+          "question": "'মোসাদ'-এর সদর দপ্তর কোথায় অবস্থিত?",
+          "options": [
+            "বে-এরশেভা",
+            "জেরুজালেম",
+            "হাইফা",
+            "তেল আবিব"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'মোসাদ' হলো ইসরাইলের প্রধান ও জাতীয় গোয়েন্দা সংস্থা। এর কাজের রিপোর্ট ও গোয়েন্দা তথ্য সরাসরি প্রধানমন্ত্রীকে দিতে হয়। এটি ১৩ ডিসেম্বর ১৯৪৯ সালে প্রতিষ্ঠিত হয়। এর সদর দপ্তর ইসরাইলের তেল আবিবে অবস্থিত।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%AE%E0%A7%8B%E0%A6%B8%E0%A6%BE%E0%A6%A6-%E0%A6%8F%E0%A6%B0-%E0%A6%B8%E0%A6%A6%E0%A6%B0-%E0%A6%A6%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A5%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4"
+        },
+        {
+          "question": "টেলিভিশনে ছবি প্রেরণের সময় ছবিকে যে পদ্ধতিতে ক্ষুদ্র ক্ষুদ্র অংশে বিভক্ত করা হয় তাকে কী বলা হয়?",
+          "options": [
+            "টানিং",
+            "স্ক্যানিং",
+            "স্ক্রিনিং",
+            "গ্যানিং"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "টেলিভিশনে ছবি প্রেরণের সময় ছবিকে ক্ষুদ্র ক্ষুদ্র অংশে বা পিক্সেল বিভক্ত করা হয়। পরে প্রতিটি পিক্সেলকে ইলেকট্রন বিম দ্বারা স্ক্যান করা হয়। এভাবে একটা ছবির বাম থেকে ডানে এবং উপর থেকে নিচে প্রতিটি পিক্সেলকে স্ক্যানিং করে।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%9B%E0%A6%AC%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%9B%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%AF%E0%A7%87-%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%85%E0%A6%82%E0%A6%B6%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%B9%E0%A7%9F-"
+        },
+        {
+          "question": "বিগব্যাং তত্ত্বের প্রবক্তা কে?",
+          "options": [
+            "আইনস্টাইন",
+            "জি. ল্যামেটার",
+            "স্টিফেন হকিং",
+            "গ্যালিলিও"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বিগব্যাং তত্ত্বের প্রবক্তা জর্জ ল্যামেটার। তিনি প্রথম বিগব্যাং সম্পর্কে ধারণা প্রদান করেন। এছাড়া পদার্থ বিজ্ঞানী স্টিফেন হকিং তার 'A Brief History of Time' গ্রন্থে বিগব্যাং তত্ত্বের পক্ষে যুক্তি দেন এবং পদার্থবিদ্যার দৃষ্টিকোণ থেকে এর ব্যাখ্যা উপস্থাপন করেন। 'মহাবিশ্ব ক্রমেই সম্প্রসারিত হচ্ছে' এ তত্ত্ব প্রদান করেন বিজ্ঞানী হাবল।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://uttoron.academy/QuestionBank/QuestionPreview/33th-bcs"
+        },
+        {
+          "question": "ওজোনস্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?",
+          "options": [
+            "ট্রপোমন্ডল",
+            "স্ট্রাটোমন্ডল",
+            "মেসোমন্ডল",
+            "তাপমন্ডল"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ট্রপোবিরতির উপরের দিকে প্রায় ৫০ কিমি পর্যন্ত স্ট্রাটোমন্ডল নামে পরিচিত। এই স্তরেই ওজোন (O3) গ্যাসের স্তর বেশি পরিমাণে আছে। এ ওজোন স্তর সূর্যের আলোর বেশির ভাগ অতিবেগুনি রশ্মি শুষে নেয়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html | https://sattacademy.com/mcq/%E0%A6%93%E0%A6%9C%E0%A7%8B%E0%A6%A8-%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4"
+        },
+        {
+          "question": "কাজী নজরুল ইসলামের কোন কাব্যগ্রন্থটি 'লাঙ্গল' পত্রিকায় প্রকাশিত হয়?",
+          "options": [
+            "ভাঙার গান",
+            "সাম্যবাদী",
+            "সর্বহারা",
+            "বিষের বাঁশী"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সাপ্তাহিক 'লাঙ্গল' পত্রিকাটি কাজী নজরুল ইসলামের সম্পাদনায় ১৯২৫ সালের ১৬ ডিসেম্বর কলকাতা থেকে প্রকাশিত হয়। 'লাঙ্গল' পত্রিকার প্রথম সংখ্যার প্রধান আকর্ষণ ছিল 'সাম্যবাদী' শিরোনামে এগারোটি কবিতার সমাহার। বৈপ্লবিক ও মানবতাবাদী এ কাব্যগ্রন্থের অন্যতম কবিতা— সাম্যবাদী, ঈশ্বর, মানুষ, পাপ, চোর-ডাকাত, বারাঙ্গনা, কুলি-মজুর ইত্যাদি। পত্রিকাটির অন্যান্য সংখ্যায় নজরুলের বিখ্যাত কবিতা 'কৃষাণীর গান', 'সব্যসাচী' এবং 'সর্বহারা' প্রকাশিত হয়। কমরেড মুজফফর আহমেদ ও সৌমেন্দ্রনাথ ঠাকুর এ পত্রিকার অন্যতম লেখক ছিলেন।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'সব কটা জানালা খুলে দাও না' গানটির রচয়িতা কে?",
+          "options": [
+            "কাজী নজরুল ইসলাম",
+            "আবদুল গাফফার চৌধুরী",
+            "নজরুল ইসলাম বাবু",
+            "আলতাফ মাহমুদ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "'সব কটা জানালা খুলে দাও না' দেশাত্মবোধক গানটির রচয়িতা— নজরুল ইসলাম বাবু, সুরকার— আহমেদ ইমতিয়াজ বুলবুল এবং গানটির কণ্ঠশিল্পী সাবিনা ইয়াসমিন। অন্যদিকে, আবদুল গাফফার চৌধুরী রচিত 'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির দ্বিতীয় সুরকার আলতাফ মাহমুদ।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "নিচের কোন বানানটি শুদ্ধ?",
+          "options": [
+            "মূমূর্ষু",
+            "মূর্ধণ্য",
+            "ন্যূনতম",
+            "চাহণ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "শুদ্ধ বানান হলো— ন্যূনতম। অন্যদিকে, অশুদ্ধ বানান মুমূর্ষু, মূর্ধণ্য ও চাহন-এর শুদ্ধরূপ যথাক্রমে মুমূর্ষু, মূর্ধন্য ও চাহন।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'হে সিন্ধু! বন্ধু মোর—মজিনু তব রূপে।'— এটি কোন ধরনের বাক্য?",
+          "options": [
+            "প্রার্থনাসূচক",
+            "অনুজ্ঞাসূচক",
+            "কার্যকারণাত্মক",
+            "বিস্ময়সূচক"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "যে বাক্যে বিস্ময়, হর্ষ, শোক, ঘৃণা, ক্রোধ, ভয় ইত্যাদি ভাব প্রকাশ পায় তাকে বিস্ময় বা আবেগসূচক বাক্য বলে। যেমন : (i) 'হে সিন্ধু! বন্ধু মোর— মজিনু তব রূপে।' (ii) কী সাংঘাতিক লোক! (iii) বাহ! সুন্দর লিখেছ তো (iv) তুমি এত নীচ!",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'চলচ্চিত্র'-এর সঠিক সন্ধিবিচ্ছেদ কোনটি?",
+          "options": [
+            "চল + চিত্র",
+            "চলন্ত + চিত্র",
+            "চলৎ + চিত্র",
+            "চলঃ + চিত্র"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ব্যঞ্জনসন্ধির নিয়মানুসারে ত ও দ্-এর পর চ ও ছ থাকলে ত ও দ্ স্থানে চ হয়। যেমন : চলৎ + চিত্র = চলচ্চিত্র, সৎ + চিন্তা = সচ্চিন্তা, উৎ + ছেদ = উচ্ছেদ, বিপদ + চয় = বিপচ্চয়, বিপদ + ছায়া = বিপচ্ছায়া ইত্যাদি।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "নিচের কোন শব্দে স্বভাবতই 'ণ' ব্যবহৃত হয়েছে?",
+          "options": [
+            "হরিণ",
+            "পরায়ণ",
+            "বণিক",
+            "তৃণ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ণত্ব বিধানের নিয়মানুসারে কতগুলো শব্দে স্বভাবতই 'ণ' ব্যবহৃত হয়। যেমন : বণিক, চাণক্য, মাণিক্য, গণ, লবণ, কল্যাণ, বিপণি, আপণ, তৃণ, গণনা, বাণ ইত্যাদি।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'তিনি ব্যাকরণে পণ্ডিত' এ বাক্যে 'ব্যাকরণে' কোন কারকে কোন বিভক্তি?",
+          "options": [
+            "অধিকরণে ৭মী",
+            "সম্প্রদানে ৭মী",
+            "অপাদানে ২য়া",
+            "কর্মে ২য়া"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বিষয় বিশেষে বা কোনো বিশেষ গুণে কারও কোনো দক্ষতা বা ক্ষমতা থাকলে সেখানে বৈষয়িক অধিকরণ হয়। যেমন : তিনি ব্যাকরণে পণ্ডিত, আমাদের সেনারা সাহসে দুর্জয়, যুদ্ধে অপরাজেয়।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'যে নারীর স্বামী ও পুত্র নেই'-এর এককথায় প্রকাশ কী হবে?",
+          "options": [
+            "কুমারী",
+            "অনূঢ়া",
+            "অবীরা",
+            "বিধবা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "যে নারীর স্বামী ও পুত্র নেই— অবিরা। অন্যদিকে, বিবাহিত নয় এমন নারী— অনূঢ়া, অবিবাহিত কন্যা— কুমারী, যে নারীর স্বামী মৃত— বিধবা।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "What kind of noun is 'girls'?",
+          "options": [
+            "Collective",
+            "Material",
+            "Proper",
+            "Common"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "যেসব noun একই জাতীয় ব্যক্তি, বস্তু, স্থান বোঝায় তাদের common noun বলে। Girl দ্বারা সমস্ত বালিকা জাতকেই বোঝায়। কাজেই এটি common noun।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "The principal along with his students — planting trees for two hours.",
+          "options": [
+            "have been",
+            "has been",
+            "is",
+            "are"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "দুটি subject যদি as well as/together with/along with/accompanied by/with প্রভৃতি দ্বারা যুক্ত থাকে তাহলে এর ঠিক আগের subject-কে main ধরে সেই অনুযায়ী verb বসাতে হবে। Subject singular হলে verb singular, subject plural হলে verb plural হবে। এ নিয়মে, অপশন (খ) has been সঠিক। কেননা, has been (singular verb) প্রথম subject the principal (singular)-কে অনুসরণ করেছে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "Choose the masculine gender—",
+          "options": [
+            "Infant",
+            "Squire",
+            "Ass",
+            "Pig"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "[Note : অপশন (খ) জমিদার (squire) (গ) গাধা (ass) এ দুটোই masculine gender, বাকি অপশন (ক) ও (ঘ) masculine নয়।]",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "Identify the correct sentence—",
+          "options": [
+            "Yesterday he has gone home.",
+            "Yesterday he did gone home.",
+            "Yesterday he had gone home.",
+            "Yesterday he went home."
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Sentence-এ yesterday থাকায় এটি past indefinite tense। এক্ষেত্রে subject + verb-এর past form + extension নিয়মটি অনুসরণ করতে হবে। অর্থাৎ সঠিক উত্তর অপশন (ঘ)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "The adjective 'savoury' is connected with—",
+          "options": [
+            "colour",
+            "dress",
+            "money",
+            "food"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Savoury অর্থ সুস্বাদু, যা শুধু খাদ্যদ্রব্যের সাথে সংগতিপূর্ণ। colour− রঙ, dress− পোশাক, money− টাকার সাথে এর কোনো সম্পর্ক নেই। ∴ সঠিক উত্তর অপশন (ঘ) (food)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "Change the voice: 'They greet me cheerfully every mooring'.",
+          "options": [
+            "Every morning I was greeted cheerfully.",
+            "I am greeted cheerfully by them every morning.",
+            "I am being greeted cheerfully by them every morning.",
+            "Cheerfully greeting is done by them every morning."
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Present indefinite tense-এর affirmative sentence-কে active voice থেকে passive করার ক্ষেত্রে- object-এর subject + am/is/are + V₃ + by + subject-এর object নিয়ম অনুসরণ করতে হয়। উক্ত নিয়মানুসারে অপশন (খ) সঠিক উত্তর।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "He said, \"Good morning, can you help me?\" Change the narration :",
+          "options": [
+            "He wished him good morning and asked whether he could help him.",
+            "He wished him good morning and asked for help.",
+            "He told good morning and asked whether he can help him.",
+            "He wished him good morning and requested to help him."
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বাক্যে Good morning/evening প্রভৃতি থাকলে say-এর পরিবর্তে wish বসে। আবার Interrogative sentence-এর ক্ষেত্রে say-এর পরিবর্তে ask বসে। প্রশ্নবোধক বাক্যটিতে যদি কোনো wh-question word; যেমন- what, which, when, who প্রভৃতি না থাকে তাহলে কমা উঠে if/whether বসে। এই নিয়মানুসারে অপশন (ক) সঠিক উত্তর।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "Who wrote the poem 'The Solitary Reaper'?",
+          "options": [
+            "Wordsworth",
+            "Shelley",
+            "Keats",
+            "Shakespeare"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "'The Solitary Reaper' বিখ্যাত রোমান্টিক কবি William Wordsworth-এর রচিত Ballad (লোককাহিনী) ধরনের কবিতা, যা ১৮০৭ সালে প্রকাশিত হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'The Captive Ladie' কাব্যগ্রন্থের রচয়িতা কে?",
+          "options": [
+            "জন কীটস",
+            "মাইকেল মধুসূদন দত্ত",
+            "রবীন্দ্রনাথ ঠাকুর",
+            "শেক্সপিয়ার"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "'The Captive Ladie' (১৮৪৯) কাব্যগ্রন্থের রচয়িতা মাইকেল মধুসূদন দত্ত। এটি তাঁর প্রথম রচিত ও প্রকাশিত কাব্যগ্রন্থ।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'Nobel Prize' in Literature started from the year—",
+          "options": [
+            "1901",
+            "1911",
+            "1913",
+            "1917"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "১৯০১ সালে সুইডিশ নোবেল কমিটি সাহিত্যে নোবেল পুরস্কার প্রদানের প্রচলন শুরু করে। উল্লেখ্য, ১৯০১ সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন Sully Prudhomme (France)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "২, ৩, ৪ এবং ৬ দ্বারা বিভাজ্য কিন্তু ৫ দ্বারা বিভাজ্য নয় কোনটি?",
+          "options": [
+            "১৩৮",
+            "৬৪৪",
+            "১০২২",
+            "১৪২৮"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "২, ৩, ৪ ও ৬ এর ল.সা.গু. ১২ যা দ্বারা প্রথম তিনটি সংখ্যা বিভাজ্য নয় কিন্তু ১৪২৮ সংখ্যাটি ১২ দ্বারা বিভাজ্য হওয়ায় তা ৫ ব্যতিত বাকি সংখ্যাগুলো দ্বারা বিভাজ্য।\n∴ সঠিক উত্তর অপশন (ঘ)। কারণ ৫ দ্বারা বিভাজ্য সংখ্যাটির একক স্থানীয় অঙ্ক ০ অথবা ৫ হবে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "৮% মুনাফায় কত টাকা জমা রাখলে ২ বছরের চক্রবৃদ্ধি মূলধন ৫২০০ টাকা হবে?",
+          "options": [
+            "৪৫৫৮.১৬ টাকা",
+            "৪৪৫৮.১৬ টাকা",
+            "৪০৪০.৭৫ টাকা",
+            "৫০৫০.৬০ টাকা"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "চক্রবৃদ্ধি মূলধন, C = P ( 1 + r )ⁿ\nএখানে, C = ৫২০০, r = 8 % = (8/100) , n = ২, P = ?\nএখন, 5200 = P 1^(+ 8 100 2)\n&rArr; P 1^(+ 2 25 2)\n&rArr; P 27^(25 2)\nবা, 5200 = P × 27²25²\nবা, P = (5200/× 25² 27² বা, P = 5200 × 25 × 25 27 × 27)\n∴ P = ৪৪৫৮.১৬ টাকা।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "১ মিলিমিটার ১ কিলোমিটারের কত অংশ?",
+          "options": [
+            "(1/1000)",
+            "(1/10000)",
+            "(1/1000000)",
+            "(1/100)"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "আমরা জানি, ১ কি.মি. = ১০০০ মি.\nএবং ১ মি. = ১০০০ মি.মি.\n∴ ১ কি.মি. = ১০০০০০০ মি.মি.\nবা, ১ মি.মি. = (1/1000000) কি.মি.",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "পানি ও চিনির একটি ৫০ লিটারের মিশ্রণে চিনির পরিমাণ ৩ শতাংশ। মিশ্রণটি থেকে কতটুকু পানি বাষ্পীভূত করলে চিনির পরিমাণ ৫ শতাংশে বৃদ্ধি পাবে?",
+          "options": [
+            "১০ লিটার",
+            "১৬ লিটার",
+            "১৮ লিটার",
+            "২০ লিটার"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "৫০ লিটার মিশ্রণে চিনির পরিমাণ = 50 × (3/100) লিটার\n= ১.৫ লিটার\n∴ পানির পরিমাণ = (৫০ − ১.৫) লিটার = ৪৮.৫ লিটার\nমনে করি, x লিটার পানি বাষ্পীভূত করতে হবে।\nশর্তমতে, (48.5/− x 1.5) = (95/5)\nবা, (48.5/− x 1.5) = 19\nবা, ৪৮.৫ − x = ২৮.৫\nবা, x = ৪৮.৫ − ২৮.৫\n∴ x = ২০ লিটার",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "যদি ২ জন পুরুষ অথবা ৩ জন মহিলা অথবা ৪ জন বালক একটি কাজ ৫২ দিনে করতে পারে তবে একই কাজ ১ জন পুরুষ, ১ জন মহিলা এবং ১ জন বালক কত দিনে করতে পারবে?",
+          "options": [
+            "৪৮ দিনে",
+            "৩৬ দিনে",
+            "৪৫ দিনে",
+            "৫০ দিনে"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "এখানে, ২ জন পুরুষ = ৩ জন মহিলা = ৪ জন বালক।\nসুতরাং, ১ জন পুরুষ = (4/2) = 2 জন বালক\n১ জন মহিলা = (4/3) জন বালক\nতাহলে, (১ জন পুরুষ + ১ জন মহিলা + ১ জন বালক)\n= 2 + (4/3) + 1 জন বালক\n= (6/+ 4 + 3 3) = (13/3) জন বালক।\nএখন, ৪ জন বালক কাজটি করে ৫২ দিনে\n১ জন বালক কাজটি করে (৫২ × ৪) দিনে\n∴ (13/3) জন বালক কাজটি করে (52/× 4 × 3 13) দিনে = ৪৮ দিনে।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "a ও b দুটি বিজোড় সংখ্যা। নিচের কোন সংখ্যাটি জোড়?",
+          "options": [
+            "ab",
+            "b + 2a + 2",
+            "a + b + 1",
+            "2a + 4b"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "মনে করি, a = 1 এবং b = 1\n(ক) ab = 1 × 1 = 1 (বিজোড়)\n(খ) b + 2a + 2 = 1 + 2 × 1 + 2 = 5 (বিজোড়)\n(গ) a + b + 1 = 1 + 1 + 1 = 3 (বিজোড়)\n(ঘ) 2a + 4b = 2 × 1 + 4 × 1 = 6 (জোড়)",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "বাংলাদেশে মুক্তিযুদ্ধে অবদানের জন্য 'বীর প্রতীক' খেতাবপ্রাপ্ত একমাত্র বিদেশি নাগরিক কে?",
+          "options": [
+            "জর্জ হ্যারিসন",
+            "মাইকেল হ্যারিসন",
+            "গি. রিচার্ড",
+            "ডব্লিউ. এস. ওডারল্যান্ড"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "নেদারল্যান্ডসে জন্মগ্রহণকারী ও অস্ট্রেলিয়ার নাগরিক উইলিয়াম আব্রাহাম সাইমন ওডারল্যান্ড, বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী বীরপ্রতীক খেতাবপ্রাপ্ত একমাত্র বিদেশি নাগরিক। তিনি বাটা জুতা কোম্পানির কর্মকর্তা ছিলেন। তিনি মুক্তিযোদ্ধাদের গেরিলা রণকৌশলের প্রশিক্ষণ দিতেন। ২০১৬ সালে তাকে নিয়ে বাংলাদেশে একটি তথ্যচিত্র নির্মিত হয়েছে 'বীরপ্রতীক ওডারল্যান্ড, দ্য হিরো অব ফ্রিডম' নামে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "কোন দেশে একটি সড়কের নামকরণ করা হয়েছে 'বাংলাদেশ স্ট্রিট'?",
+          "options": [
+            "আইভোরিকোস্ট",
+            "সিয়েরা লিওন",
+            "লাইবেরিয়া",
+            "বেনিন"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "আইভোরিকোস্টে একটি সড়কের নামকরণ করা হয়েছে বাংলাদেশ স্ট্রিট/রোড। উল্লেখ্য, ২০২৩ সালের মার্চ মাসে যুক্তরাষ্ট্রের নিউইয়র্ক নগরীর জ্যাকসন হাইটস এলাকার ৭৩ নম্বর স্ট্রিটের নাম বদলে 'বাংলাদেশ স্ট্রিট' করা হয়েছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "বাংলাদেশের টেরিটোরিয়াল সমুদ্রসীমা কত?",
+          "options": [
+            "২২ নটিক্যাল মাইল",
+            "১২ নটিক্যাল মাইল",
+            "২২০ নটিক্যাল মাইল",
+            "২০০ নটিক্যাল মাইল"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বাংলাদেশের টেরিটোরিয়াল সমুদ্রসীমার দৈর্ঘ্য ১২ নটিক্যাল মাইল বা ২২.২২ কি. মি.। উল্লেখ্য, অর্থনৈতিক সমুদ্রসীমার দৈর্ঘ্য ২০০ নটিক্যাল মাইল এবং মহীসোপানের দৈর্ঘ্য ৩৫০ নটিক্যাল মাইল।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "মাননীয় প্রধানমন্ত্রী শেখ হাসিনা সাম্প্রতিক সময়ে কোন সেক্টরে জাতিসংঘ কর্তৃক অ্যাওয়ার্ড পান?",
+          "options": [
+            "SDG Progress Award",
+            "নারীর ক্ষমতায়ন",
+            "MDG Progress Award",
+            "দারিদ্র্য বিমোচন"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "দারিদ্র্য দূরীকরণ, পৃথিবীর সুরক্ষা ও সবার জন্য শান্তি ও সমৃদ্ধি নিশ্চিত করতে উদ্যোগ গ্রহণের সার্বজনীন আহ্বানে সাড়া দিয়ে বাংলাদেশকে সঠিক পথে এগিয়ে নেওয়ায় মাননীয় প্রধানমন্ত্রী শেখ হাসিনা ২০২১ সালে জাতিসংঘ কর্তৃক SDG Progress Award বা 'এসডিজি অগ্রগতি পুরস্কার' লাভ করেন।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "আয়তনে বাংলাদেশের সর্ববৃহৎ সিটি কর্পোরেশন কোনটি?",
+          "options": [
+            "রাজশাহী",
+            "ঢাকা",
+            "চট্টগ্রাম",
+            "গাজীপুর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "আয়তনে বাংলাদেশের সর্ববৃহৎ সিটি কর্পোরেশন গাজীপুর। উল্লেখ্য, আয়তনে বাংলাদেশের ক্ষুদ্রতম সিটি কর্পোরেশন সিলেট। বর্তমানে দেশে সিটি কর্পোরেশনের সংখ্যা ১২টি। সর্বশেষ ময়মনসিংহ (২০১৮)।",
+          "subject": "math",
+          "topic": "পাটিগণিত",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "বাংলাদেশ ক্রিকেট দল আন্তর্জাতিক একদিনের খেলায় কোন দেশের বিরুদ্ধে প্রথম জয়লাভ করে?",
+          "options": [
+            "ভারত",
+            "জিম্বাবুয়ে",
+            "পাকিস্তান",
+            "কেনিয়া"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলাদেশ ক্রিকেট দল আন্তর্জাতিক একদিনের খেলায় কেনিয়ার বিরুদ্ধে প্রথম জয়লাভ করে ১৯৯৮ সালে। উল্লেখ্য, বাংলাদেশ ক্রিকেট দল ওয়ানডে স্ট্যাটাস লাভ করে ১৫ জুন ১৯৯৭।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'বঙ্গবন্ধু স্যাটেলাইট-১' কোন দেশ থেকে উৎক্ষেপণ করা হয়?",
+          "options": [
+            "রাশিয়া",
+            "ফ্রান্স",
+            "যুক্তরাজ্য",
+            "যুক্তরাষ্ট্র"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'বঙ্গবন্ধু স্যাটেলাইট' ১১ মে ২০১৮ (বাংলাদেশ সময় ১২ মে ২০১৮) যুক্তরাষ্ট্রের ফ্লোরিডার কেপ কেনেডি স্পেস সেন্টার থেকে উৎক্ষেপণ করা হয়। মহাকাশ গবেষণা সংস্থা SpaceX-র ফ্যালকন-৯ রকেটে করে স্যাটেলাইটটি মহাকাশে পাঠানো হয়। উল্লেখ্য, বাংলাদেশ মহাকাশে স্যাটেলাইট প্রেরণকারী ৫৭তম দেশ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "পদ্মা সেতুতে কতটি স্প্যান রয়েছে?",
+          "options": [
+            "৪০টি",
+            "৪১টি",
+            "৪২টি",
+            "৪৩টি"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "নিজস্ব অর্থায়নে নির্মিত বাংলাদেশের বৃহত্তম সেতু পদ্মা সেতুর দৈর্ঘ্য ৬.১৫ কিমি এবং প্রস্থ ১৮.১০ মিটার। এই সেতুর স্প্যান ৪১টি এবং পিলার ৪২টি। সেতুটি উদ্বোধন করা হয় ২৫ জুন ২০২২।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "বাংলাদেশের কোন মসজিদকে ইউনেস্কো 'বিশ্ব ঐতিহ্যবাহী স্থান' ঘোষণা করেছে?",
+          "options": [
+            "কুসুম্বা মসজিদ",
+            "ষাট গম্বুজ মসজিদ",
+            "আতিয়া জামে মসজিদ",
+            "ছোট সোনা মসজিদ"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বাগেরহাটে অবস্থিত ষাট গম্বুজ মসজিদকে ইউনেস্কো ১৯৮৫ সালে 'বিশ্ব ঐতিহ্যবাহী স্থান' (World Heritage Site) হিসেবে ঘোষণা করে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "ওয়ানডে ক্রিকেটের ইতিহাসে কোন বাংলাদেশি বোলার অভিষেক ম্যাচে হ্যাটট্রিক করেন?",
+          "options": [
+            "মাহমুদুল্লাহ রিয়াদ",
+            "তাইজুল ইসলাম",
+            "মাশরাফি বিন মর্তুজা",
+            "সাকিব আল হাসান"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "ওয়ানডে ক্রিকেটের ইতিহাসে বাংলাদেশি বোলার হিসেবে তাইজুল ইসলাম অভিষেক ম্যাচে হ্যাটট্রিক করেন। উল্লেখ্য, বাংলাদেশের প্রথম খেলোয়াড় হিসেবে ওয়ানডে ক্রিকেটে হ্যাটট্রিক করেন শাহাদত হোসেন ও টেস্ট ম্যাচে অলোক কাপালি।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "১৯৬৯ সালে গণঅভ্যুত্থানের সময় কত দফা প্রণয়ন করা হয়েছিল?",
+          "options": [
+            "৭ দফা",
+            "৯ দফা",
+            "১১ দফা",
+            "১৩ দফা"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "১৯৬৬-এর ৬ দফা ও পরবর্তীতে ১১ দফা কর্মসূচির প্রেক্ষাপটে সংঘটিত হয় ১৯৬৯ এর গণঅভ্যুত্থান। ১৯৬৯ সালের ৪ জানুয়ারি সর্বদলীয় ছাত্র সংগ্রাম পরিষদ তাদের ঐতিহাসিক ১১ দফা কর্মসূচি পেশ করেন। গণঅভ্যুত্থানের জোয়ারে স্বৈরাচারী আইয়ুব সরকার আগরতলা মামলার প্রধান অভিযুক্ত বঙ্গবন্ধু শেখ মুজিবুর রহমানসহ সব রাজনৈতিক নেতাকে মুক্তি দিতে বাধ্য হয়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "২৪ অর্থবছরের বাজেটের আকার—",
+          "options": [
+            "৭,৬১,৭৮৫ কোটি টাকা",
+            "৭,৭১,৭৮৫ কোটি টাকা",
+            "৬,৬১,৮৮৫ কোটি টাকা",
+            "৭,৮১,৭৮৫ কোটি টাকা"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "২০২৪-২৫ অর্থবছরের বাজেটের পরিমাণ ৭,৯৭,০০০ কোটি টাকা। উল্লেখ্য, ২০২৪-২৫ অর্থবছরের বাজেটে জিডিপি অনুমিত প্রবৃদ্ধি ৬.৭৫% ও মূল্যস্ফীতি ৬.৫% ধরা হয়েছে।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "OPEC-এর সদর দপ্তর কোথায় অবস্থিত?",
+          "options": [
+            "ভিয়েনা",
+            "জেনেভা",
+            "জেদ্দা",
+            "জুরিখ"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "OPEC (Organization of the Petroleum Exporting Countries) ১৯৬০ সালের ১৪ সেপ্টেম্বর ৫টি সদস্য দেশ নিয়ে গঠিত হয়। এর সদর দপ্তর অস্ট্রিয়ার রাজধানী ভিয়েনায় অবস্থিত। বর্তমানে এর সদস্য সংখ্যা ১২টি দেশ।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "বর্তমানে বিশ্বে তেল উৎপাদনে শীর্ষ দেশ কোনটি?",
+          "options": [
+            "সৌদি আরব",
+            "কাতার",
+            "যুক্তরাষ্ট্র",
+            "রাশিয়া"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বর্তমানে তেল ও গ্যাস উৎপাদনে শীর্ষ দেশ যুক্তরাষ্ট্র। উল্লেখ্য, বিশ্বে তেল রপ্তানিতে শীর্ষ দেশ সৌদি আরব ও তেল রিজার্ভে শীর্ষ দেশ ভেনিজুয়েলা।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "২৫তম শীতকালীন অলিম্পিক কোন শহরে অনুষ্ঠিত হবে?",
+          "options": [
+            "মাদ্রিদ",
+            "মিলান",
+            "প্যারিস",
+            "লস অ্যাঞ্জেলেস"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "২৫তম শীতকালীন অলিম্পিক ২০২৬ সালে ইতালির মিলান শহরে ৬-২২ ফেব্রুয়ারির মধ্যে অনুষ্ঠিত হওয়ার কথা রয়েছে। উল্লেখ্য, ২৪তম শীতকালীন অলিম্পিক ৪-২০ ফেব্রুয়ারি ২০২২ চীনের বেইজিংয়ে অনুষ্ঠিত হয়।",
+          "subject": "gk_and_ict",
+          "topic": "আন্তর্জাতিক বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "নিচের কোন ধাতুটির চৌম্বক প্রবণতা সবচেয়ে বেশি?",
+          "options": [
+            "কোবাল্ট",
+            "শক্ত লোহা",
+            "নিকেল",
+            "নরম লোহা"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "চৌম্বক ক্ষেত্র প্রয়োগের ফলে কোনো পদার্থের চুম্বকত্ব লাভ করার ধর্মকে বলে চৌম্বক প্রবণতা। অন্যান্য ফেরোম্যাগনেটিক পদার্থ যেমন শক্ত লোহা, কোবাল্ট, নিকেল ইত্যাদির চেয়ে নরম লোহা বাইরের চৌম্বক ক্ষেত্র প্রয়োগের ফলে সহজেই চুম্বকে পরিণত হয় এবং ক্ষেত্র সরিয়ে নিলে চুম্বকত্ব হারায়। তাই এর চৌম্বক প্রবণতা বেশি।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "'স্ট্রিট ভাইরাস' কোন রোগের জীবাণুর নাম?",
+          "options": [
+            "র‍্যাবিস",
+            "টিটেনাস",
+            "অ্যানথ্রাক্স",
+            "ডিপথেরিয়া"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "স্ট্রিট ভাইরাস, র‍্যাবিস ভাইরাসের একটি প্রকরণ। এটি জলাতঙ্ক রোগের জন্য দায়ী ভাইরাস।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "কোনটি মৌলিক পদার্থ?",
+          "options": [
+            "চিনি",
+            "নিয়ন",
+            "পানি",
+            "লবণ"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "নিয়ন একটি নিষ্ক্রিয় মৌলিক পদার্থ। চিনি, পানি, লবণ যৌগিক পদার্থ।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "কাগজের প্রধান রাসায়নিক উপাদান—",
+          "options": [
+            "লিগনিন",
+            "কুইনিন",
+            "রেজিন",
+            "হেমিসেলুলোজ"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "সেলুলোজ একটি জৈব যৌগ পদার্থ যা কাগজ তৈরির মূল উপাদান। প্রধানত কাঠ, বাঁশ, ঘাস, ছেঁড়া কাপড় ইত্যাদি থেকে এই সেলুলোজ আঁশ পাওয়া যায়।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "রক্তশূন্যতা হলে চুপসে যায় কোনটি?",
+          "options": [
+            "ধমনী",
+            "শিরা",
+            "উপশিরা",
+            "জালিকা"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "রক্তশূন্যতা হলো রক্তে লোহিত রক্ত কণিকা বা হিমোগ্লোবিনের অভাব। রক্তশূন্যতা হলে শিরা চুপসে যায়।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "প্রাণিদেহের দীর্ঘতম কোষ কোনটি?",
+          "options": [
+            "রক্তকোষ",
+            "পেশীকোষ",
+            "নিউরন",
+            "জননকোষ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "প্রাণিদেহের দীর্ঘতম কোষ হলো নিউরন। কোনো কোনো নিউরন লম্বায় ১ মিটার পর্যন্ত হতে পারে। উল্লেখ্য, ডিম্বাণু মানবদেহের সবচেয়ে বড় কোষ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "বাংলাদেশের ভূ-উপগ্রহ কেন্দ্রের সংখ্যা কয়টি?",
+          "options": [
+            "১টি",
+            "২টি",
+            "৩টি",
+            "৪টি"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "ভূ-উপগ্রহ হলো আন্তর্জাতিক টেলিযোগাযোগ মাধ্যম। ১৯৭৫ সালে রাঙামাটির বেতবুনিয়ায় অবস্থিত সজীব ওয়াজেদ জয় ভূ-উপগ্রহ কেন্দ্রটি হলো দেশের প্রথম ভূ-উপগ্রহ কেন্দ্র। দেশের অন্য ভূ-উপগ্রহ কেন্দ্রগুলো হলো— গাজীপুরের সজীব ওয়াজেদ জয় ভূ-উপগ্রহ কেন্দ্র (স্থাপিত ১৯৮২ সালে), মহাখালী ভূ-উপগ্রহ কেন্দ্র (স্থাপিত ১৯৯৫ সালে) এবং সিলেট ভূ-উপগ্রহ কেন্দ্র (স্থাপিত ১৯৯৭ সালে)।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "কোন মেমোরি অস্থিতিশীল এবং মাত্র একবার লেখা যায়?",
+          "options": [
+            "RAM",
+            "ROM",
+            "PROM",
+            "EPROM"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "PROM-এর পূর্ণরূপ— Programmable Read Only Memory। PROM এ একবার প্রোগ্রাম করা হলে পুনরায় প্রোগ্রামের সুযোগ থাকে না।",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "কম্পিউটারের কোন অংশটি ডাটা প্রসেসিং এর জন্য ব্যবহৃত হয়?",
+          "options": [
+            "ALU",
+            "Control Unit",
+            "Register Array",
+            "Accumulation"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "গাণিতিক ও লজিক্যাল অপারেশন অর্থাৎ ডেটা প্রসেসিং-এর মূল কাজ Arithmatic Logic Unit এ হয়ে থাকে। Control Unit সকল অংশকে নিয়ন্ত্রণ করে। Register ও Accumulator গাণিতিক ফলাফল সাময়িকভাবে জমা রাখে।",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "Intel Pentium একটি—",
+          "options": [
+            "হার্ডডিস্ক",
+            "র‍্যাম",
+            "সিডিরম",
+            "প্রসেসর"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Intel Pentium, Intel কোম্পানির Pentium সিরিজের মাইক্রোপ্রসেসর। ২২ মার্চ ১৯৯৩ এটি প্রথম বাজারে আসে। এটি ৩২ বিটের একটি প্রসেসর।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "LAN কার্ডের অপর নাম কী?",
+          "options": [
+            "Network Interface Card",
+            "Internet Card",
+            "Modem",
+            "Net Connection"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "LAN কার্ডের অপর নাম Network Interface Card। এটি একটি হার্ডওয়্যার কম্পোনেন্ট যার মাধ্যমে কম্পিউটার একটি নেটওয়ার্কের সাথে যুক্ত হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        },
+        {
+          "question": "নিচের কোনটি প্রিন্টারের প্রকারভেদ নয়?",
+          "options": [
+            "Laser",
+            "Dot Matrix",
+            "Ink-jet",
+            "Dual Core"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "প্রিন্টার একটি আউটপুট ডিভাইস। চেইন প্রিন্টার, ড্রাম প্রিন্টার, ডট ম্যাট্রিক্স প্রিন্টার, ডেইজি হুইল প্রিন্টার, লেজার প্রিন্টার, ইনকজেট প্রিন্টার, থার্মাল প্রিন্টার, স্থির বৈদ্যুতিক প্রিন্টার হলো প্রিন্টারের বিভিন্ন প্রকারভেদ। প্রিন্টারের রেজুলেশন পরিমাপ করা হয় DPI (Dots Per Inch) দ্বারা।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/09/NSI-Field-Officer-2023.html"
+        }
+      ]
+    },
+    {
+      "id": "nsi-nsi-assistant-director-2021",
+      "title": "জাতীয় নিরাপত্তা গোয়েন্দা সংস্থা (NSI) এর সহকারী পরিচালক, রিসার্চ অফিসার ও সহকারী প্রোগ্রামার ২০২১",
+      "year": 2021,
+      "kind": "past",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "question": "'Graphic'-এর বাংলা পরিভাষা কী?",
+          "options": [
+            "নকশা",
+            "রৈখিক",
+            "খসড়া",
+            "অঙ্কন"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Graphic-এর বাংলা পরিভাষা রৈখিক। অন্যদিকে diagram— নকশা, চিত্র; draft— খসড়া; drawing— অঙ্কন।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ জ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/graphic-%E0%A6%8F%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE-%E0%A6%95%E0%A7%80-78630"
+        },
+        {
+          "question": "বিপরীতার্থক শব্দের ক্ষেত্রে নিচের কোনটি ভুল?",
+          "options": [
+            "অমৃত — গরল",
+            "তস্কর — সাধু",
+            "কৃশ — স্থূল",
+            "অর্বাচীন — আধুনিক"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "অর্বাচীন-এর সমার্থক শব্দ অপরিপক্ব, আধুনিক, হাল আমলের। প্রশ্নে যেহেতু বিপরীতার্থক শব্দের ক্ষেত্রে কোনটি ভুল চেয়েছে। ∴ সঠিক উত্তর (d)। কারণ অর্বাচীন-এর সঠিক বিপরীত শব্দ প্রাচীন।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%95-%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%AD%E0%A7%81%E0%A6%B2"
+        },
+        {
+          "question": "নিচের কোন বাগধারাটি ব্যতিক্রম?",
+          "options": [
+            "বিড়াল তপস্বী",
+            "বক ধার্মিক",
+            "ভিজে বিড়াল",
+            "ধর্মপুত্র যুধিষ্ঠির"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'ধর্মপুত্র যুধিষ্ঠির' বাগধারার অর্থ ধার্মিক। অন্যদিকে 'বিড়াল তপস্বী', 'বক ধার্মিক' ও 'ভিজে বিড়াল'— এ তিনটি বাগধারার অর্থই কপটচারী বা ভণ্ড লোক।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE"
+        },
+        {
+          "question": "— opportunity comes responsibility.",
+          "options": [
+            "From",
+            "Before",
+            "Without",
+            "With"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'With opportunity comes responsibility'— সুযোগের সাথে দায়িত্বও আসে। এটি Winston Churchill-এর একটি বিখ্যাত উক্তি। Winston Churchill ছিলেন ১৯৪০ সাল থেকে ১৯৪৫ সাল পর্যন্ত ইংল্যান্ডের প্রধানমন্ত্রী।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/opportunity-comes-responsibility-72256"
+        },
+        {
+          "question": "I have enrolled at — European University.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "শব্দের শুরুতে vowel-এর উচ্চারণ যদি 'ইউ'-এর মতো হয় তাহলে ঐ শব্দের আগে a বসে। যেমন— a university, a useful metal, a European, a ewe, a uniform ইত্যাদি।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/i-have-enrolled-at-european-university"
+        },
+        {
+          "question": "What is the noun form of the word 'defer'?",
+          "options": [
+            "Defer",
+            "Deferment",
+            "Defference",
+            "Different"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Defer (মূলতবি রাখা, স্থগিত করা) হলো verb form। এটার noun form হবে deferment (মূলতবি, স্থগিত)।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/what-is-the-noun-form-of-the-word-defer-72945"
+        },
+        {
+          "question": "What is the verb form of the word 'Acquisition'?",
+          "options": [
+            "Acquiesce",
+            "Acquisition",
+            "Acquire",
+            "Aquifer"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Acquisition (অর্জন) হলো noun form, এটির verb form হলো acquire (অর্জন করা, লাভ করা)। অন্যদিকে, acquiesce (সম্মত হওয়া) হলো acquiescence (মৌনম্মতি)-এর verb form।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/what-is-the-verb-form-of-the-word-acquisition-52350"
+        },
+        {
+          "question": "A ladder rests against a wall that is perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the top of the ladder is at a height of 3m. What is the length of the ladder?",
+          "options": [
+            "7m",
+            "35m",
+            "5m",
+            "25m"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "মনে করি, AB = xm হলো মইয়ের দৈর্ঘ্য, AC = ৩m উচ্চতা এবং BC = ৪m হলো মই থেকে দেয়ালের দূরত্ব।\nপিথাগোরাসের উপপাদ্য হতে পাই,\nAB² = BC² + AC²\n⇒ x² = ৪² + ৩²\n⇒ x² = ১৬ + ৯\n⇒ x = √২৫\n∴ x = ৫",
+          "subject": "gk_and_ict",
+          "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/a-ladder-rests-against-a-wall-that-is-perpendicular-to-the-ground-if-the-bottom-"
+        },
+        {
+          "question": "The H.C.F and L.C.M of two numbers are 12 and 288 respectively. If one of the numbers is 96, find the other.",
+          "options": [
+            "34",
+            "36",
+            "38",
+            "40"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "আমরা জানি, একটি সংখ্যা × অপর সংখ্যা = ল.সা.গু. × গ.সা.গু.\n⇒ ৯৬ × অপর সংখ্যা = ২৮৮ × ১২\n⇒ অপর সংখ্যা = ২৮৮ × ১২ ৯৬\n∴ অপর সংখ্যা = ৩৬।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/the-hcf-and-lcm-of-two-numbers-are-12-and-288-respectively-if-one-of-the-numbers-42422"
+        },
+        {
+          "question": "Dead sea is a—",
+          "options": [
+            "Sea",
+            "River",
+            "Lake",
+            "Canal"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বিশ্বের অন্যতম লবণাক্ত হ্রদ হলো Dead Sea। এটি হ্রদের পূর্বে জর্ডান এবং পশ্চিমে ইসরায়েল ও পশ্চিম তীর অবস্থিত। এ হ্রদের প্রধান উপনদী হলো জর্ডান নদী। লেকের পানির লবণাক্ততার পরিমাণ শতকরা ৩৪.২ শতাংশ।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/dead-sea-is-a-12913"
+        },
+        {
+          "question": "Which of the SDG goals speaks about women empowerment?",
+          "options": [
+            "SDG 5",
+            "SDG 3",
+            "SDG 9",
+            "SDG 8"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Sustainable Development Goals-এর ১৭টি অভীষ্টের মধ্যে ৫নং অভীষ্টে লিঙ্গ সমতার কথা বলা হয়েছে। যেখানে লিঙ্গ সমতা অর্জনের সাথে সকল নারীর ক্ষমতায়নের কথা বলা হয়েছে।",
+          "subject": "english",
+          "topic": "English Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html | https://sattacademy.com/mcq/which-of-the-sdg-goals-speaks-about-women-empowerment"
+        },
+        {
+          "question": "'ক্ষুৎপিপাসা' শব্দের সন্ধি বিচ্ছেদ কী?",
+          "options": [
+            "ক্ষুদ্ + পিপাসা",
+            "ক্ষুধ্ + পিপাসা",
+            "ক্ষুত্ + পিপাসা",
+            "ক্ষুৎ + পিপাসা"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "আগে দ্ বা ধ্ এবং পরে ক্, প্, স ধ্বনি থাকলে দ্ বা ধ্ স্থানে ৎ হয়। যেমন— ক্ষুধ্ + পিপাসা = ক্ষুৎপিপাসা, ক্ষুধ্ + কাতর = ক্ষুৎকাতর, হৃদ্ + কম্প = হৃৎকম্প।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'কানে-কলম' কোন সমাসের উদাহরণ?",
+          "options": [
+            "উপপদ তৎপুরুষ",
+            "অলুক দ্বন্দ্ব",
+            "প্রত্যয়ান্ত বহুব্রীহি",
+            "অলুক বহুব্রীহি"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "যে বহুব্রীহি সমাসে পূর্ব বা পরপদের কোনো পরিবর্তন হয় না, তাকে অলুক বহুব্রীহি বলে। যেমন— কানে কলম যার = কানে-কলম, মাথায় পাগড়ি যার = মাথায়পাগড়ি। এরূপ— হাতে-ছড়ি, গায়ে-পড়া, হাতে-বেড়ি, মাথায়-ছাতা, কানে-খাটো, গলায়-গামছা, মুখে-ভাত ইত্যাদি।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'চৌরাস্তা' কোন সমাসের উদাহরণ?",
+          "options": [
+            "দ্বিগু",
+            "সংখ্যাবাচক বহুব্রীহি",
+            "অলুক বহুব্রীহি",
+            "সমানাধিকরণ বহুব্রীহি"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "সমাহার বা মিলন অর্থে সংখ্যাবাচক শব্দের সঙ্গে বিশেষ্য পদের যে সমাস হয়, তাকে দ্বিগু সমাস বলে। যেমন— চৌ (চার) রাস্তার সমাহার = চৌরাস্তা, তিন মাথার সমাহার = তেমাথা। এরূপ— ত্রিকাল, শতাব্দী, পঞ্চবটী, চতুর্ভুজ, চতুরঙ্গ, চৌমাথা, পঞ্চভূত, ত্রিরত্ন, সাতসমুদ্র।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'Every man is for himself'-এর সঠিক বাংলা অনুবাদ কী?",
+          "options": [
+            "ইচ্ছা থাকলে উপায় হয়",
+            "চাচা আপন প্রাণ বাঁচা",
+            "প্রত্যেকে আমরা পরের তরে",
+            "সবার উপরে মানুষ সত্য"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Every Man is for himself-এর সঠিক বাংলা অনুবাদ— চাচা আপন প্রাণ বাঁচা। অন্যদিকে Where there is a will, there is a way— ইচ্ছা থাকলে উপায় হয়। We are for each other— প্রত্যেকে আমরা পরের তরে। Man is the measure of all things— সবার উপরে মানুষ সত্য।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'বিমলা-কুমুদিনী' কোন দুটি উপন্যাসের কেন্দ্রীয় চরিত্র?",
+          "options": [
+            "ঘরে-বাইরে, যোগাযোগ",
+            "চতুরঙ্গ, যোগাযোগ",
+            "ঘরে-বাইরে, শেষের কবিতা",
+            "চোখের বালি, শেষের কবিতা"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "'ঘরে-বাইরে' ও 'যোগাযোগ' উপন্যাসের রচয়িতা রবীন্দ্রনাথ ঠাকুর। ঘরে-বাইরে উপন্যাসের উল্লেখযোগ্য চরিত্র— বিমলা, নিখিলেশ, সন্দীপ। 'যোগাযোগ' উপন্যাসের উল্লেখযোগ্য চরিত্র— কুমুদিনী, মধুসূদন। 'শেষের কবিতা' উপন্যাসের উল্লেখযোগ্য চরিত্র— অমিত, লাবণ্য, শোভনলাল। 'চোখের বালি' উপন্যাসের উল্লেখযোগ্য চরিত্র— মহেন্দ্র, বিনোদিনী, আশা।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "কারক ও বিভক্তি নির্ণয় করুন: 'কাননে কুসুমকলি সকলি ফুটিল'—",
+          "options": [
+            "কর্তায় শূন্য",
+            "কর্মে শূন্য",
+            "করণে দ্বিতীয়া",
+            "অপাদানে দ্বিতীয়া"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "কর্তা যাকে অবলম্বন বা আশ্রয় করে ক্রিয়া সম্পাদন করে, তাকে কর্মকারক বলে। যেমন— কাননে কুসুমকলি সকলি ফুটিল। আমাকে একখানা বই দাও। এ দুই বাক্যে 'কুসুমকলি' ও 'বই' শূন্য বিভক্তি।",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'প্রয়োজনে যাহা দিতে চাই তাই দিই দেবতারে।' কারক ও বিভক্তি নির্ণয় করুন—",
+          "options": [
+            "কর্তায় সপ্তমী",
+            "কর্মে সপ্তমী",
+            "সম্প্রদানে ষষ্ঠী",
+            "অপাদানে ষষ্ঠী"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "[Note : যাকে স্বত্ব ত্যাগ করে দান, অর্চনা, সাহায্য ইত্যাদি করা হয়, তাকে সম্প্রদান কারক বলে। যেমন— প্রয়োজনে যাহা দিতে চাই তাই দিই দেবতারে। দেবতার ধন কে যায় ফিরায়ে লয়ে। এখানে প্রথম বাক্যে 'দেবতারে' সপ্তমী বিভক্তি ও দ্বিতীয় বাক্যে 'দেবতার' ষষ্ঠী বিভক্তি। উল্লেখ্য, প্রশ্নে সপ্তমী বিভক্তির স্থলে ষষ্ঠী ছিল।]",
+          "subject": "bangla",
+          "topic": "বাংলা ব্যাকরণ",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "এককথায় প্রকাশ করুন: অক্ষির অভিমুখে—",
+          "options": [
+            "প্রত্যক্ষ",
+            "পরোক্ষ",
+            "সমক্ষ",
+            "চাক্ষুষ"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "এককথায় প্রকাশ : অক্ষির অভিমুখে— প্রত্যক্ষ। অক্ষির অগোচরে— পরোক্ষ। অক্ষির সমীপে— সমক্ষ। চক্ষুর সম্মুখে সংঘটিত— চাক্ষুষ।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'যে পরিশ্রম করে, সেই সুখ লাভ করে'— কোন ধরনের বাক্য?",
+          "options": [
+            "মিশ্র বাক্য",
+            "সরল বাক্য",
+            "যৌগিক বাক্য",
+            "ব্যাসবাক্য"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "যে বাক্যে একটি প্রধান খণ্ডবাক্যের এক বা একাধিক আশ্রিত বাক্য পরস্পর সাপেক্ষভাবে ব্যবহৃত হয়, তাকে মিশ্র বা জটিল বাক্য বলে। যেমন— যে পরিশ্রম করে, সেই সুখ লাভ করে। যে ভিক্ষা চায়, তাকে দান কর।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "কোনটি মৌলিক শব্দ?",
+          "options": [
+            "বাঁশি",
+            "মা",
+            "তৈল",
+            "জলধি"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "যেসব শব্দ বিশ্লেষণ করা যায় না বা ভেঙে আলাদা করা যায় না, সেগুলোকে মৌলিক শব্দ বলে। যেমন— মা, গোলাপ, নাক, লাল, তিন, হাত, মুখ, বই, ফুল ইত্যাদি। অন্যদিকে বাঁশি, তেল-জ্বতি শব্দ এবং জলধি— যোগরূঢ় শব্দ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "মোহাম্মদ নাসিরউদ্দীন কোন পত্রিকা সম্পাদনা করেছিলেন?",
+          "options": [
+            "মোসলেম ভারত",
+            "প্রগতি",
+            "সওগাত",
+            "সমকাল"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "'সওগাত' (১৯১৮) পত্রিকার সম্পাদক মোহাম্মদ নাসিরউদ্দীন। 'মোসলেম ভারত' (১৯২০) পত্রিকার সম্পাদক মোজাম্মেল হক। 'সমকাল' (১৯৫৭) পত্রিকার সম্পাদক সিকান্দার আবু জাফর। 'প্রগতি' (১৯২৭) পত্রিকার সম্পাদক বুদ্ধদেব বসু ও অজিতকুমার দত্ত।",
+          "subject": "gk_and_ict",
+          "topic": "বাংলাদেশ বিষয়াবলি",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "মহাকাব্যিক উপন্যাস নয় কোনটি?",
+          "options": [
+            "সংশপ্তক",
+            "গায়ত্রী সন্ধ্যা",
+            "আগুন পাখি",
+            "জাহান্নাম হইতে বিদায়"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বিস্তৃত পটভূমির ভিত্তিতে রচিত বিশালকায় উপন্যাসকে এপিক উপন্যাস বা মহাকাব্যিক উপন্যাস বলা হয়। বাংলা সাহিত্যে উল্লেখযোগ্য কয়েকটি মহাকাব্যিক উপন্যাস— সারেঙবৌ (শহীদুল্লা কায়সার), গায়ত্রী সন্ধ্যা (সেলিনা হোসেন), আগুন পাখি (হাসান আজিজুল হক), সত্যাসত্য (অন্নদাশঙ্কর রায়), বিষাদ সিন্ধু (মীর মশাররফ হোসেন), কড়ি দিয়ে কিনলাম (বিমল মিত্র), পদ্মা মেঘনা যমুনা (আবু জাফর শামসুদ্দীন)। অন্যদিকে ছোট কলেবরে রচিত মুক্তিযুদ্ধভিত্তিক উপন্যাস 'জাহান্নাম হইতে বিদায়'-এর রচয়িতা শওকত ওসমান।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'শোকার্ত তরবারী' কাব্যগ্রন্থের রচয়িতা কে?",
+          "options": [
+            "শামসুর রাহমান",
+            "আল মাহমুদ",
+            "হাসান হাফিজুর রহমান",
+            "নিৰ্মলেন্দু গুণ"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "'শোকাতর্ তরবারী' কাব্যগ্রন্থের রচয়িতা হাসান হাফিজুর রহমান। তার রচিত আরও কয়েকটি কাব্যগ্রন্থ— বিমুখ প্রান্তর, আর্ত শব্দাবলী, ভবিতব্যের বাণিজ্যতরী, যখন উদ্যত সঙীন, অন্তিম শরের মতো। তিনি ভাষা আন্দোলনভিত্তিক প্রথম সাহিত্য সংকলন 'একুশে ফেব্রুয়ারি' ও 'বাংলাদেশের স্বাধীনতা যুদ্ধ : দলিলপত্র' সম্পাদনা করেন।",
+          "subject": "bangla",
+          "topic": "বাংলা সাহিত্য",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "বিদেশাগত বাল্য শব্দের মধ্যে ভিন্ন জাতীয় শব্দগুচ্ছ কোনটি?",
+          "options": [
+            "পোশাক-পছন্দ-হিসাব",
+            "আড়ং-রং-মোরগ",
+            "আলাদা-লোকসান-জেলা",
+            "দোকান-শনাক্ত-নিশান"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "প্রদত্ত 'b' অপশনের শব্দগুলো ভিন্ন ভিন্ন ভাষার। আড়ৎ-দেশি, রং-তদ্ভব, মোরগ-ফারসি। অন্যদিকে (a) পোশাক ও পছন্দ-ফারসি, হিসাব-আরবি। (c) আলাদা ও জেলা-আরবি, লোকসান-তদ্ভব। (d) দোকান, শনাক্ত ও নিশান-ফারসি ভাষার শব্দ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'তীক্ষ্ণ' শব্দের যুক্তব্যঞ্জনের সঠিক বিশ্লেষণ কোনটি?",
+          "options": [
+            "ক্ + ষ + ম",
+            "ক্ + ষ + ন",
+            "ক্ + হ + ণ",
+            "ক্ + ষ + ণ"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "তীক্ষ্ণ শব্দের যুক্তবর্ণের সঠিক বিশ্লেষণ ক্ + ষ + ণ। আরও কয়েকটি গুরুত্বপূর্ণ যুক্তবর্ণ হলো— ক্ষ্ম = ক্ + ষ + ম, জ্ঞ = জ্ + ঞ, জ্ঞ = ঞ + জ, ক্ষ্ণ = ষ + ণ, হ্ন = হ্ + ন, হ্ণ = হ্ + ণ, ক্ষ = ক্ + ষ।",
+          "subject": "gk_and_ict",
+          "topic": "সাধারণ বিজ্ঞান",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "— the year 2014 and 2019, I was a student of the University of Dhaka.",
+          "options": [
+            "From",
+            "Except",
+            "Between",
+            "Both"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "দুইয়ের মধ্যে ব্যাপ্তিকাল বুঝাতে between ব্যবহৃত হয়। প্রশ্নে উল্লেখিত 2014 ও 2019 সালের মধ্যবর্তী সময়ে বোঝানো হয়েছে। তাই সঠিক উত্তর অপশন c। তাছাড়া, from 'থেকে' বোঝাতে, except 'ছাড়া' বোঝাতে এবং both দুটো জিনিস বা দুটো sub অথবা obj একযোগে বোঝাতে ব্যবহৃত হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Are you sure that you — the killer before?",
+          "options": [
+            "will have seen",
+            "had seen",
+            "would have seen",
+            "must have seen"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "প্রদত্ত বাক্যটিতে before থাকায় বাক্যটি past perfect হবে। তাছাড়া future perfect-এর ক্ষেত্রে will have ব্যবহৃত হয়। Would have + v₃ ব্যবহৃত হয় অতীতকালের কোনো অসম্ভব কল্পনা বা শর্ত বোঝাতে ।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "What is antonym of 'Segregate'?",
+          "options": [
+            "isolate",
+            "combine",
+            "divide",
+            "sever"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Segregate (নিঃসঙ্গ করা, পৃথক করা)-এর বিপরীত শব্দ combine (একত্রিত করা, সংযুক্ত করা)। অন্যদিকে Isolate অর্থ পৃথক করা, একাকী রাখা, divide অর্থ পৃথক করা, ভাগ করা এবং sever অর্থ-বিভক্ত করা।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "The children were too flabbergasted —",
+          "options": [
+            "so they could not speak",
+            "that they started speaking",
+            "to speak",
+            "to stop speaking"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Sub + be + too + adj + to + v₁ গঠনে বসে একটি বাক্য negative অর্থ দেয়। যেমন— The children were too flabbergasted to speak অর্থাৎ শিশুরা এতটাই বিস্মিত ছিল যে কথা বলতে পারল না।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Good morning I — see the manager, please.",
+          "options": [
+            "am interested to",
+            "wish I can",
+            "like to",
+            "would like to"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "কারো কাছে ভদ্রভাবে কোনো কিছু চাওয়া বা অনুরোধ করা অর্থে would like to ব্যবহৃত হয়। আর would like to + v₁ হয়। যেমন— I would like to see the manager।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "There was somebody walking behind us. I thought we —",
+          "options": [
+            "were following",
+            "were being followed",
+            "were followed",
+            "have been followed by somebody"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "প্রথম বাক্যটির অর্থ 'আমাদের পেছনে কেউ হাঁটছিল'। দ্বিতীয় বাক্যটির দ্বারা বোঝা যাচ্ছে 'আমাদের কেউ follow (অনুসরণ) করছে'। তাই দ্বিতীয় বাক্যটি passive হবে। উল্লেখ্য, প্রথম বাক্যটি যেহেতু past continuous-এ আছে, তাহলে দ্বিতীয় বাক্যটি past continuous-এর passive voice হবে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "You have been working since morning—. (you have) your lunch yet?",
+          "options": [
+            "Do you have",
+            "Have you",
+            "Have you had",
+            "Did you have"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "কোনো বাক্যের মধ্যে just, just now, ever, never, yet, already ইত্যাদি থাকলে বাক্যটি present perfect tense-এ হয়। প্রশ্নে প্রদত্ত বাক্যে yet থাকায় সঠিক উত্তর হবে অপশন (c)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Which of the following has the similar sound of the word 'won'?",
+          "options": [
+            "own",
+            "one",
+            "on",
+            "up"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "দুটো শব্দের উচ্চারণ যদি এক হয় তবে বানান ও অর্থ ভিন্ন হলে ইংরেজিতে এ দুটো শব্দকে Homophones বলা হয়। যেমন— Won/one, to/too, accept/except, affect/effect, son/sun, poor/pour, cell/sell, die/dye, hear/here ইত্যাদি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Choose the correct sentence.",
+          "options": [
+            "She disguised herself lest she be recognized.",
+            "She disguised lest she should be recognized.",
+            "She disguised lest she be recognized.",
+            "She disguised herself lest she can be recognized."
+          ],
+          "correctAnswer": "খ",
+          "explanation": "দুটো বাক্য যদি lest দ্বারা যুক্ত হয়, তাহলে lest-এর পর subject-এর পর should হবে এবং v₁ বসবে। সেই হিসেবে অপশন (b) সঠিক উত্তর।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Choose the correct sentence. (২)",
+          "options": [
+            "No sooner be graduated he got a job.",
+            "No sooner had he graduated than he got a job.",
+            "No sooner had he graduated then he had got a job.",
+            "No sooner he had graduated he got a job."
+          ],
+          "correctAnswer": "খ",
+          "explanation": "No sooner had দ্বারা যুক্ত দুটো বাক্যের প্রথমটি past perfect এবং দ্বিতীয়টি past indefinite হবে। এক্ষেত্রে structure-টি হবে— No sooner had + sub + v₃ + than + sub + v₂ + object।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "What is the synonym of the word 'erudite'?",
+          "options": [
+            "Knowledgeable",
+            "Angry",
+            "Illiterate",
+            "Smart"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Erudite (জ্ঞানী, পণ্ডিত, বিদ্বান)-এর সমার্থক শব্দ knowledgeable (বুদ্ধিমান)। অন্যদিকে angry অর্থ রাগান্বিত, illiterate অর্থ নিরক্ষর, এবং smart অর্থ সুদর্শন।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Choose the correct translation of the sentence: 'You should fight shy of an evil company'",
+          "options": [
+            "তোমার খারাপ সংস্থা থেকে দূরে থাকা উচিত।",
+            "তোমার খারাপ সংস্থার লোকদের সাথে মারামারি করা উচিত।",
+            "তোমার বাজে লোকদের সাথে মারামারি করা উচিত।",
+            "তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত।"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "Fight shy of একটি phrase, যার অর্থ হলো এড়িয়ে চলা। যেমন— You should fight shy of an evil company অর্থ তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত। তাই সঠিক উত্তর হলো অপশন (d)।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Choose the correct Spelling.",
+          "options": [
+            "Onomatopoeia",
+            "Onamatopoea",
+            "Onamotopoeia",
+            "Anomatopoeia"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "Onomatopoeia (ধ্বনিবৃত্তি, অনুকার শব্দ) হলো সঠিক বানান রূপ।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "I am feeling under the weather. What does the underlined phrase mean?",
+          "options": [
+            "Feeling very cold",
+            "Traumatized",
+            "Showering sign of torture",
+            "Feeling slightly ill"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'Feeling under the weather' একটি phrase and idiom। এটির অর্থ হলো অসুস্থতা বোধ করা, feeling not good, feeling slightly ill। সুতরাং সঠিক উত্তর (d)।",
+          "subject": "english",
+          "topic": "Vocabulary",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "I would have made sure Rana was here — were coming.",
+          "options": [
+            "if I have known you",
+            "if I knew you",
+            "if I had known you",
+            "when I had known"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Third conditional-এর নিয়ম অনুযায়ী if যুক্ত sentence টি যদি past perfect হয় তাহলে অপর sentence টির সাথে sub-এর পর would have + v₃ হবে। প্রশ্নে যেহেতু sub-এর পর would have + v₃ আছে, তাই অপশন (c) সঠিক। কারণ এখানে if যুক্ত অংশটি past perfect।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Choose the correct sentence. (৩)",
+          "options": [
+            "The kid likes to watch cartoon and eating chocolates.",
+            "The kid likes watching cartoons and to eat chocolates.",
+            "The kid likes watching cartoons and eating chocolates.",
+            "The kid likes watching cartoons and eating chocolateo."
+          ],
+          "correctAnswer": "গ",
+          "explanation": "Like, hear, prefer, forbid, start, allow, forget, go, love, hate, continue, permit ইত্যাদি verb-এর পর আরও একটি verb আসলে, এক্ষেত্রে gerund এবং infinitive উভয়ই হতে পারে। সে হিসেবে হয় to watch এবং and-এর পর to eat হবে, না হয় দুটোরই ing যুক্ত হবে। অপশনগুলোয় দুটো infinitive নেই। সে হিসেবে ing যুক্ত অপশন (c) সঠিক। উল্লেখ্য, the kid হলো singular, তাই like-এর পর s যুক্ত হবে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "It takes 5 hours to fill a container using machine A. The same container can be filled using machine B in 10 hours. When the container is full, Machine C can fully empty the container in 20 hours. If all three machines start working on the same empty container how long will it take for the container to be completely filled—",
+          "options": [
+            "(1/2) hour",
+            "4 hours",
+            "2 hours",
+            "15 hours"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "A, B, C একত্রে 1 ঘণ্টায় পূর্ণ করে = (1/5) + (1/10) - (1/20) অংশ\n= (4/+ 2 - 1 20) অংশ\n= (6/- 1 20) অংশ\n= (5/2) অংশ\n= (1/4) অংশ।\n∴ সম্পূর্ণ পূর্ণ করে 4 ঘণ্টায়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Two trucks 300 km away are travelling towards each other with a constant speed. Truck A is moving at a average speed 70 km/h while truck B is moving at a average speed of 50 km/h. How long does it take them to meet?",
+          "options": [
+            "5 hours",
+            "3 hours",
+            "2.5 hours",
+            "6 hours"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "দেওয়া আছে, A ট্রাকের বেগ 70 km/hr ও B ট্রাকের বেগ 50 km/hr এবং ট্রাক দুটি 300 km দূরে অবস্থিত।\nমনে করি, t সময়ে ট্রাক দুটি সাক্ষাৎ করবে।\nপ্রশ্নমতে, 70t + 50t = 300\n&rArr; 120t = 300\n∴ t = 2.5",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "If 12 men work on a particular task. It takes them 24 days to complete it. On the other hand 12 women can complete the same task in 12 days. How many days would it take if the 12 men and 12 women complete with each other to finish the same task?",
+          "options": [
+            "5 days",
+            "6 days",
+            "8 days",
+            "16 days"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "১২ জন পুরুষ ১ দিনে করে (১/২৪) অংশ\nএবং ১২ জন মহিলা ১ দিনে করে (১/১২) অংশ।\nতারা একত্রে ১ দিনে করে = (১/২৪) + (১/১২) অংশ\n= (২/+ ১ ২৪) অংশ\n= (৩/২৪) অংশ\n= (১/৮) অংশ।\n∴ সম্পূর্ণ কাজটি করতে সময় লাগবে ৮ দিন।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Ahmed sold a T-shirt for Tk. 810, and gain 8%. How much did he purchase it for?",
+          "options": [
+            "Tk. 750",
+            "Tk. 875",
+            "Tk. 745",
+            "Tk. 756"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "৮% লাভে বিক্রয়মূল্য = Tk. (১০০ + ৮) = Tk. ১০৮\nবিক্রয়মূল্য Tk. ১০৮ হলে ক্রয়মূল্য Tk. ১০০\nবিক্রয়মূল্য Tk. ১ হলে ক্রয়মূল্য Tk. (১০০/১০৮)\nবিক্রয়মূল্য Tk. ৮১০ হলে ক্রয়মূল্য Tk. (১০০/× ৮১০ ১০৮)\n= Tk. ৭৫০",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?",
+          "options": [
+            "30%",
+            "20%",
+            "40%",
+            "50%"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "মনে করি, তালিকা মূল্য ১০০ টাকা\n২০% লাভে বিক্রয়মূল্য = (১০০ + ২০) টাকা = ১২০ টাকা\n২০% ছাড়ে বিক্রয়মূল্য = (১০০ − ২০) টাকা = ৮০ টাকা\nএখন, তালিকা মূল্য = (১২০/৮০) × ১০০ টাকা = ১৫০ টাকা\n∴ শতকরা তালিকা মূল্য বৃদ্ধি = (১৫০ − ১০০) টাকা = ৫০ টাকা",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "If a² − b² = 20; a + b = 5, What is the value of a − b?",
+          "options": [
+            "3",
+            "15",
+            "5",
+            "4"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "দেওয়া আছে, a² − b² = ২০; a + b = ৫\n&there4; a² − b² = ২০\n&rArr; (a + b)(a − b) = ২০\n&rArr; ৫(a − b) = ২০ [&because; a + b = ৫]\n&rArr; a − b = ২০/৫\n&there4; a − b = ৪",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "x + y = 5, x + 4y = 4, what is the value of 4x² + 20xy + 16y²?",
+          "options": [
+            "60",
+            "40",
+            "20",
+            "80"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "দেওয়া আছে, x + y = ৫ এবং x + ৪y = ৪\n&there4; ৪x² + ২০xy + ১৬y² = ৪x² + ১৬xy + ৪xy + ১৬y²\n= ৪x(x + ৪y) + ৪y(x + ৪y)\n= (x + ৪y)(৪x + ৪y)\n= ৪(x + ৪y)(x + y)\n= ৪ × ৪ × ৫\n= ৮০",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "You are looking at a billboard 40m away with an angle of elevation of 30°. At what height is the billboard?",
+          "options": [
+            "20",
+            "30",
+            "40",
+            "50"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "দেওয়া আছে, বিলবোর্ড থেকে ৪০m দূরে ৩০° কোণ উৎপন্ন করে।\nচিত্রে, অতিভুজ, AB = ৪০m, BC ভূমি এবং উচ্চতা ধরি, h\n&there4; AC = h\nপ্রশ্নমতে, Sin ৩০° = লম্ব/অতিভুজ\n&rArr; ১/২ = h/৪০\n&there4; h = ২০",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "What is the probability of getting a sum of six if two dices are thrown at once?",
+          "options": [
+            "5/36",
+            "7/36",
+            "2/36",
+            "1/36"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "দুইবার ছক্কা নিক্ষেপে মোট ঘটনা সংখ্যা = ৬ × ৬ = ৩৬\n&there4; যোগফল ছয় আসার অনুকূল ঘটনা = (১ + ৫), (৫ + ১), (২ + ৪), (৪ + ২), (৩ + ৩)\nসুতরাং নির্ণেয় সম্ভাব্যতা = ৫/৩৬",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "In a room of 36 people, 20 players play chess while 28 players play poker. How many players play both?",
+          "options": [
+            "45",
+            "20",
+            "12",
+            "28"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "আমরা জানি,\nTotal = All Single − Both + None\n&rArr; 36 = 20 + 28 − Both + 0 [∴ None = 0]\n&rArr; 36 = 48 − Both\n∴ Both = 12",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "A fair six-sided dice is rolled. Find the probability of getting an odd number or a number less than 4.",
+          "options": [
+            "(2/3)",
+            "(3/4)",
+            "(5/6)",
+            "(1/6)"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "একটি ছক্কা একবার নিক্ষেপে ঘটনা সংখ্যা = ৬\nবিজোড় বা ৪-এর ছোট সংখ্যা অনুকূল ঘটনা = ① ② ③ 4 ⑤ 6\nঅর্থাৎ ৪টি।\n∴ নির্ণেয় সম্ভাব্যতা = (৪/৬) = (২/৩)",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "How many positive integers less than ten thousand are multiples of both eight and eighteen?",
+          "options": [
+            "70",
+            "72",
+            "138",
+            "139"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "এখানে, ৮ ও ১৮ এর ল.সা.গু. :\n২ | ৮, ১৮\n---|---\n| ৪, ৯\n∴ ৮, ১৮-এর ল.সা.গু. হলো = ২ × ৪ × ৯ = ৭২\nধনাত্মক পূর্ণসংখ্যা নির্ণয়ের জন্য ৭২ দ্বারা ১০০০০ কে ভাগ করলে প্রাপ্ত পূর্ণসংখ্যার ভাগফলই হলো ১০০০০-এর চেয়ে ছোট ধনাত্মক পূর্ণসংখ্যা।\n৭২ ) ১০০০০ ( ১৩৮\n৭২\n---\n২৮০\n২১৬\n---\n৬৪০\n৫৭৬\n---\n৬৪\nসুতরাং ধনাত্মক পূর্ণ সংখ্যার সংখ্যা ১৩৮।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "The ratio of male students to female students in a class is 13 to 19. If there are 224 people in the class, including one teacher, one administrator and thirty evaluations. How many people in the class are male students?",
+          "options": [
+            "78",
+            "80",
+            "91",
+            "114"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "পুরুষ ও মহিলা স্টুডেন্টস = ২২৪ − ১ − ১ − ৩০ = ১৯২ জন\n∴ পুরুষ স্টুডেন্টস = (১৩/( ১৩ + ১৯ )) × ১৯২\n= (১৩/৩২) × ১৯২\n= ৭৮ জন।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "5 years ago the ratio of father's age to son's age was 5 : 1 and 2 years later father's age will be 3 times his son's age. What is ratio of their present age?",
+          "options": [
+            "5:2",
+            "7:3",
+            "10:3",
+            "11:7"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "মনে করি, ৫ বছর পূর্বে পিতার বয়স ৫x বছর এবং পুত্রের বয়স x বছর।\n∴ বর্তমানে পিতার বয়স = (৫x + ৫)\nএবং বর্তমানে পুত্রের বয়স = (x + ৫)\nপ্রশ্নমতে, ৫x + ৫ + ২ = ৩(x + ৫ + ২)\n&rArr; ৫x + ৭ = ৩(x + ৭)\n&rArr; ৫x + ৭ = ৩x + ২১\n&rArr; ৫x − ৩x = ২১ − ৭\n&rArr; ২x = ১৪\n∴ x = ৭\n∴ বর্তমানে পিতা ও পুত্রের বয়সের অনুপাত = (৫x + ৫) : (x + ৫)\n= (৫ × ৭ + ৫) : (৭ + ৫)\n= ৪০ : ১২\n= ১০ : ৩",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "What is the value of a, If 3x² + ax + a + 3 by divisible x + 2?",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "প্রদত্ত রাশি : ৩x² + ax + a + ৩ যা x + ২ দ্বারা বিভাজ্য।\nx + ২ = ০ বা x = −২ দ্বারা সমীকরণটি সিদ্ধ হবে।\n∴ ৩(−২)² + a(−২) + a + ৩ = ০\n&rArr; ১২ − ২a + a + ৩ = ০\n&rArr; ১৫ − a = ০\n∴ a = ১৫",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "A train 220m long is moving at 45 km/h. The train taken by the train to cross tunnel 260 m long is—",
+          "options": [
+            "25 sec",
+            "35 sec",
+            "38 sec",
+            "40 sec"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "দেওয়া আছে, ট্রেনের বেগ = ৪৫ Km/hr\n= ৪৫ × (৫/১৮) m/s\n= (২৫/২) m/s\nমোট দূরত্ব = ২২০ + ২৬০ = ৪৮০ মিটার\nসময় = (দূরত্ব/বেগ)\n= (৪৮০/২৫ ২)\n= (৪৮০/× ২ ২৫)\n= ৩৮.৪ সেকেন্ড &approx; ৩৮ সেকেন্ড (অপশন অনুযায়ী)]",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Who was the first English translator of Bangladesh national anthem?",
+          "options": [
+            "Syed Ahsan Kabir",
+            "Kamrul Hasan",
+            "Syed Ali Ahsan",
+            "Rabindranath Tagore"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "বাংলাদেশের জাতীয় সঙ্গীতের প্রথম ইংরেজি অনুবাদক হলেন সৈয়দ আলী আহসান।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total, he only bought potatoes and tomatoes. If Fred paid $6.52 total, how many potatoes did he buy?",
+          "options": [
+            "4",
+            "8",
+            "5",
+            "9"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "মনে করি, আলুর পরিমাণ x এবং টমেটোর পরিমাণ y।\nপ্রশ্নমতে, ১২ (০.২৪x + ০.৭৬y) = ৬.৫২ (x + y)\n&rArr; ২.৮৮x + ৯.১২y = ৬.৫২x + ৬.৫২y\n&rArr; ৬.৫২x − ২.৮৮x = ৯.১২y − ৬.৫২y\n&rArr; ৩.৬৪x = ২.৬y\n&rArr; x/y = ২.৬/৩.৬৪\n∴ x:y = ৫:৭",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "In which district the 'Tin Bigha Corridor' is located?",
+          "options": [
+            "Nilphamary",
+            "Dinajpur",
+            "Lalmonirhat",
+            "Kurigram"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "তিন বিঘা করিডোর লালমনিরহাট জেলায় অবস্থিত। এর আয়তন ১৭৮ মিটার × ৮৫ মিটার। বেরুবাড়ীকে ভারতের কাছে হস্তান্তরের বিনিময়ে দহগ্রাম-আঙ্গরপোতা ছিটমহলে যাতায়াতের জন্য বাংলাদেশ তিন বিঘা করিডোর লাভ করে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Which Bangladeshi has been awarded the 'Padma Bhushan 2020' by the government of India?",
+          "options": [
+            "Syed Muhammad Ali",
+            "Runa Laila",
+            "Syed Muazzem Ali",
+            "Mestafijur Rahman"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "ভারত সরকার প্রতি বছর ৩ ধরনের পদ সম্মাননা প্রদান করে। এগুলো হলো পদ্মবিভূষণ, পদ্মভূষণ ও পদ্মশ্রী। এর মধ্যে 'পদ্মভূষণ ২০২০' লাভ করেন প্রয়াত বাংলাদেশি কূটনীতিক সৈয়দ মোয়াজ্জেম আলী। উল্লেখ্য, ২০২৪ সালে ভারতের 'পদ্মশ্রী' সম্মাননা লাভ করেন বাংলাদেশের রেজওয়ানা চৌধুরী বন্যা।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "According to WEF's (World Economic forum) Global Gender Gap Report, what is the ranking of Bangladesh in South Asia?",
+          "options": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বিশ্ব অর্থনৈতিক ফোরাম (WEF) প্রকাশিত বৈশ্বিক লিঙ্গ বৈষম্য প্রতিবেদন ২০২৪ অনুযায়ী বাংলাদেশের অবস্থান ৯৯তম এবং দক্ষিণ এশিয়ার দেশগুলোর মধ্যে ১ম (স্কোর : ০.৬৮৯)। উল্লেখ্য, এ তালিকার শীর্ষে আছে আইসল্যান্ড এবং সর্বনিম্নে সুদান।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "What was the theme for the 6th BRICS Youth summit 2020?",
+          "options": [
+            "BRICS : Challengs of the time for young people.",
+            "BRICS Youth Council for Skill Development.",
+            "Youth : Power to enhance",
+            "Youth as bridge for intea-BRICS Exchanges."
+          ],
+          "correctAnswer": "ক",
+          "explanation": "৬ষ্ঠ ব্রিকস (BRICS) যুব শীর্ষ সম্মেলন ২০২০-এর প্রতিপাদ্য ছিল: 'BRICS: Challenges of the time for young people'।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Who is the new Secretary General of BIMSTEC?",
+          "options": [
+            "Saroj Chavanaviraj (Thailand)",
+            "M. Shohidul Islam (Bangladesh)",
+            "Sumith Nakandala (Sri Lanka)",
+            "Tenzin Lekphell (Bhutan)"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "[Note : দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার সাতটি দেশের অর্থনৈতিক সংগঠন BIMSTEC-এর বর্তমান মহাসচিব হলেন ভারতের শ্রী ইন্দ্র মণি পাণ্ডে। ৬ জুন ১৯৯৭ প্রতিষ্ঠিত সংস্থাটির সচিবালয় ঢাকায় অবস্থিত।]",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Who is the writer of the book called 'A Promised Land'?",
+          "options": [
+            "Joe Biden",
+            "Bill Clinton",
+            "Donald Trump",
+            "Barack Obama"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "'A Promised Land' যুক্তরাষ্ট্রের ৪৪তম প্রেসিডেন্ট বারাক ওবামার লেখা আত্মজীবনীমূলক গ্রন্থের দুই খণ্ডের প্রথম খণ্ড, যা ১৭ নভেম্বর ২০২০ প্রথম প্রকাশিত হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "According to the 'Sustainable Development Goals' (SDG) index 2020 Bangladesh has been reached—",
+          "options": [
+            "153th",
+            "104th",
+            "109th",
+            "123th"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "[Note : জাতিসংঘের টেকসই উন্নয়ন প্রতিবেদন ২০২৪ অনুযায়ী বিশ্বে বাংলাদেশের অবস্থান ১০৭তম। এ তালিকায় শীর্ষে ফিনল্যান্ড ও সর্বনিম্ন দেশ দক্ষিণ সুদান।]",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "If the keyboard of a computer pressing F8 key for three times selects?",
+          "options": [
+            "A paragraph",
+            "A sentence",
+            "Entire document",
+            "A word"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "সাধারণত F8-এর মাধ্যমে অপারেটিং সিস্টেম safe mood চালু করা হয়। এছাড়া MS Word-এ দুইবার F8 চাপার ফলে একটি শব্দ এবং তিনবার F8 চাপার ফলে একটি বাক্য সিলেক্ট হয়।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Which was the world first electronic Computer?",
+          "options": [
+            "ENIAC",
+            "EDVAC",
+            "UNIVAC",
+            "IBM"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "বিশ্বের প্রথম পূর্ণাঙ্গ ইলেকট্রনিক কম্পিউটারের নাম ENIAC। ENIAC-এর পূর্ণরূপ Electronic Numerical Integrator and Computer। বিশ্বের সর্বপ্রথম ইলেকট্রনিক কম্পিউটার এবিসি। বাণিজ্যিক ভিত্তিতে তৈরি প্রথম ইলেকট্রনিক কম্পিউটারের নাম UNIVAC। প্রথম তৈরি Personal Computer-এর নাম Altair-8800।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Which word is marked as 'Word of the Year 2020' in Cambridge Dictionary?",
+          "options": [
+            "Lockdown",
+            "Quarantine",
+            "Pandemic",
+            "Sanitizer"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "করোনা মহামারির কারণে লকডাউন, কোয়ারেন্টাইন, প্যান্ডেমিক, স্যানিটাইজার শব্দগুলো অধিক পরিমাণ পরিচিতি পায়। এ শব্দগুলোর অর্থ ও সংজ্ঞা জানার জন্য ইন্টারনেটে ক্যামব্রিজ ডিকশনারিতে সবচেয়ে বেশি সার্চ করা হয়েছে quarantine শব্দটি। আর ডিকশনারির 'Word of the year' নির্বাচিত হয় quarantine শব্দটি।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Which one was the Naval Sector in the Liberation War of Bangladesh?",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "১৯৭১ সালে মুক্তিযুদ্ধকালীন বাংলাদেশকে ১১টি সেক্টরে বিভক্ত করা হয়। তন্মধ্যে নৌবাহিনী ১০ নম্বর সেক্টরের অন্তর্ভুক্ত ছিল। এটি ছিল একটি ব্যতিক্রম সেক্টর। কারণ এতে কোনো নিয়মিত সেক্টর প্রধান ছিল না, ছিল না কোনো নির্দিষ্ট ভৌগোলিক সীমা।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Which project of Bangladesh is related to the concept of 'One city two towns'?",
+          "options": [
+            "Padma Bridge",
+            "Metro Rail",
+            "Kuril flyover",
+            "Karnafuli river tunnel"
+          ],
+          "correctAnswer": "ঘ",
+          "explanation": "বাংলাদেশ তথা দক্ষিণ এশিয়ার প্রথম নদীর নিচ দিয়ে নির্মিত টানেল বঙ্গবন্ধু শেখ মুজিবুর রহমান টানেল বা কর্ণফুলী সুড়ঙ্গ। এটি পতেঙ্গা ও আনোয়ারার মধ্যে সংযোগ স্থাপন করেছে। এটি নির্মাণের ফলে চট্টগ্রাম শহর চীনের সাংহাই-এর মতো 'ওয়ান সিটি টু টাউন' মডেলে গড়ে উঠবে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "'Concurrent two-factor identity verification' is a biometrics identification system that would require.",
+          "options": [
+            "finger print and national identity",
+            "facial identity and finger print",
+            "eye sightedness and blood sample",
+            "facial identity and facial motion"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "Concurrent two-factor identity verification মূলত একটি বায়োমেট্রিক নিরাপত্তা ব্যবস্থা যা সাধারণত ব্যবহারকারীর মুখাবয়ব (facial identity) এবং আঙুলের ছাপ (finger print) উভয়ই যাচাইয়ের প্রয়োজন পড়ে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Recently HPM received award at UN for—",
+          "options": [
+            "SDG",
+            "Climate Change",
+            "MDG",
+            "Women Empowerment"
+          ],
+          "correctAnswer": "ক",
+          "explanation": "জাতিসংঘের Sustainable Development Solutions Networks ২০১৯-২০২০ মেয়াদে SDG-এর বিভিন্ন সূচকে এগিয়ে থাকার জন্য বাংলাদেশের প্রধানমন্ত্রী শেখ হাসিনাকে 'এসডিজি প্রগ্রেস অ্যাওয়ার্ড' প্রদান করে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Which of the following is not a Scandinavian country?",
+          "options": [
+            "Norway",
+            "Sweden",
+            "Netherland",
+            "Denmark"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "স্ক্যান্ডিনেভিয়ান দেশ নয় নেদারল্যান্ডস। স্ক্যান্ডিনেভিয়ান স্বাধীন দেশ পাঁচটি। সেগুলো হলো— নরওয়ে, সুইডেন, ডেনমার্ক, ফিনল্যান্ড ও আইসল্যান্ড।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "Where did Leonardo da Vinci draw his famous fesco 'The Last Supper'?",
+          "options": [
+            "Rome",
+            "Milan",
+            "Venice",
+            "Florence"
+          ],
+          "correctAnswer": "খ",
+          "explanation": "বিশ্ববিখ্যাত ইতালীয় চিত্রকর লিওনার্দো দা ভিঞ্চির আঁকা বিখ্যাত চিত্রকর্ম হলো 'The Last Supper'। এ চিত্রকর্মটি ভিন্সি পঞ্চদশ শতাব্দীর নব্বইয়ের দশকে মিলান শহরে বসে এঁকেছিলেন।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        },
+        {
+          "question": "What is the name of latest Rover sent by NASA to the Mars?",
+          "options": [
+            "Superior",
+            "Opportunity",
+            "Perseverance",
+            "Sprit"
+          ],
+          "correctAnswer": "গ",
+          "explanation": "সম্প্রতি মঙ্গলগ্রহে পাঠানো নাসার রোভার হলো Perseverance। এটি ৩০ জুলাই ২০২০ পৃথিবী থেকে যাত্রা শুরু করে ১৮ ফেব্রুয়ারি ২০২১ মঙ্গলগ্রহে অবতরণ করে।",
+          "subject": "english",
+          "topic": "Grammar",
+          "source": "https://www.w3classroom.com/2026/07/NSI-Assistant-Director-2021.html"
+        }
+      ]
+    }
+  ]
+}
