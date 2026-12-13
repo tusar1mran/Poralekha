@@ -2,7 +2,19 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BarChart3, CheckCircle2, Circle } from "lucide-react";
+import {
+  ArrowRight,
+  BarChart3,
+  Bookmark,
+  CheckCircle2,
+  ChevronDown,
+  Circle,
+  ClipboardCheck,
+  Filter,
+  Flame,
+  Play,
+  Target,
+} from "lucide-react";
 import { useAppShell } from "./AppShell";
 import { useProgress } from "./ProgressProvider";
 import { toBanglaDigits } from "@/lib/format";
@@ -73,6 +85,44 @@ function DashboardContent({
       latestAttempt,
     };
   }, [weekSummaries, progress, studyPlan.total_weeks]);
+
+  const weekDone = (week: number) => {
+    const sections = summaryMap.get(week)?.sections ?? [];
+    const done = sections.filter((s) => progress.topics[`${week}:${s.key}`]?.completed).length;
+    const complete =
+      Boolean(progress.weeks[String(week)]?.completed) || (sections.length > 0 && done === sections.length);
+    return { done, total: sections.length, complete };
+  };
+
+  // The week to continue with: the first one that is not finished yet.
+  const focus = useMemo(() => {
+    const all = studyPlan.study_plan.flatMap((m) => m.weeks.map((w) => ({ ...w, month: m.month })));
+    const current = all.find((w) => !weekDone(w.week).complete) ?? null;
+    if (!current) return null;
+    const sections = summaryMap.get(current.week)?.sections ?? [];
+    const nextSection =
+      sections.find((sec) => !progress.topics[`${current.week}:${sec.key}`]?.completed) ?? sections[0];
+    return { week: current.week, month: current.month, nextSection };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [studyPlan, summaryMap, progress.topics, progress.weeks]);
+
+  // Consecutive days (ending today or yesterday) with typing practice marked complete.
+  const streak = useMemo(() => {
+    const days = new Set(progress.typingLogs.filter((l) => l.completed).map((l) => l.date));
+    const d = new Date();
+    if (!days.has(d.toISOString().slice(0, 10))) d.setDate(d.getDate() - 1);
+    let n = 0;
+    while (days.has(d.toISOString().slice(0, 10))) {
+      n += 1;
+      d.setDate(d.getDate() - 1);
+    }
+    return n;
+  }, [progress.typingLogs]);
+
+  const testCount =
+    progress.modelTestAttempts.length +
+    (progress.bankTestAttempts?.length ?? 0) +
+    (progress.customTestAttempts?.length ?? 0);
 
   const toggleTopic = async (topicKey: string) => {
     const current = Boolean(progress.topics[topicKey]?.completed);
@@ -233,6 +283,62 @@ function DashboardContent({
         </div>
       </section>
 
+      {/* Continue where you left off */}
+      {focus && (
+        <section
+          className="rounded-lg border p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+          style={{ backgroundColor: "var(--accent-soft)", borderColor: "var(--accent)" }}
+        >
+          <div className="min-w-0">
+            <div className="text-xs font-semibold" style={{ color: "var(--accent-text)" }}>
+              আজকের ফোকাস • মাস {toBanglaDigits(focus.month)}
+            </div>
+            <div className="font-bold text-base sm:text-lg mt-0.5">
+              সপ্তাহ {toBanglaDigits(focus.week)}
+              {focus.nextSection ? ` — ${focus.nextSection.title}` : ""}
+            </div>
+            {focus.nextSection && (
+              <p className="text-sm mt-0.5 break-words" style={{ color: "var(--text-secondary)" }}>
+                {focus.nextSection.topic}
+              </p>
+            )}
+          </div>
+          <Link
+            href={`/week/${focus.week}`}
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 px-4 py-2.5 rounded-md text-sm font-semibold text-white"
+            style={{ backgroundColor: "var(--accent)" }}
+          >
+            <Play className="w-4 h-4" />
+            <span>{weekDone(focus.week).done > 0 ? "চালিয়ে যান" : "শুরু করুন"}</span>
+          </Link>
+        </section>
+      )}
+
+      {/* Quick actions */}
+      <section className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        {[
+          { href: "/prepare", icon: Target, label: "পরীক্ষাভিত্তিক প্রস্তুতি", hint: "BCS, প্রাইমারি, ব্যাংকসহ সব" },
+          { href: "/questions?bookmarked=1", icon: Bookmark, label: "বুকমার্ক", hint: `${toBanglaDigits(progress.bookmarks.length)}টি প্রশ্ন সংরক্ষিত` },
+          { href: "/exam", icon: ClipboardCheck, label: "মডেল টেস্ট", hint: `${toBanglaDigits(testCount)}টি পরীক্ষা দিয়েছেন` },
+          { href: "/questions", icon: Filter, label: "প্রশ্নব্যাংক", hint: "ফিল্টার ও সার্চ" },
+        ].map((a) => (
+          <Link
+            key={a.href}
+            href={a.href}
+            className="group rounded-lg border p-3.5 flex items-start gap-3 transition-colors hover:border-[var(--accent)]"
+            style={{ backgroundColor: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
+          >
+            <a.icon className="w-5 h-5 shrink-0 mt-0.5" style={{ color: "var(--accent-text)" }} />
+            <div className="min-w-0">
+              <div className="font-semibold text-sm leading-snug">{a.label}</div>
+              <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>
+                {a.hint}
+              </div>
+            </div>
+          </Link>
+        ))}
+      </section>
+
       {/* Daily Mandatory Habit Strip */}
       <section
         className="rounded-lg border p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4"
@@ -244,6 +350,14 @@ function DashboardContent({
         <div>
           <h2 className="font-bold text-sm sm:text-base">
             দৈনিক বাধ্যতামূলক টাইপিং অনুশীলন ({toBanglaDigits(studyPlan.daily_mandatory_habit.typing_practice_minutes)} মিনিট)
+            {streak > 0 && (
+              <span
+                className="ml-2 inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold align-middle"
+                style={{ backgroundColor: "var(--accent-soft)", color: "var(--accent-text)" }}
+              >
+                <Flame className="w-3.5 h-3.5" /> {toBanglaDigits(streak)} দিনের ধারা
+              </span>
+            )}
           </h2>
           <p className="text-xs sm:text-sm" style={{ color: "var(--text-secondary)" }}>
             টার্গেট: বাংলা বিজয় {studyPlan.daily_mandatory_habit.typing_target.bangla_bijoy_wpm} WPM •
@@ -301,16 +415,24 @@ function DashboardContent({
       {/* 6 Months / 24 Weeks Syllabus */}
       <div className="space-y-9">
         {studyPlan.study_plan.map((monthBlock) => (
-          <section key={monthBlock.month} className="space-y-4">
-            <h2
-              className="text-lg sm:text-xl font-bold pb-2 border-b-2"
-              style={{
-                borderColor: "var(--border-strong)",
-                color: "var(--accent-text)",
-              }}
+          <details
+            key={monthBlock.month}
+            open={!monthBlock.weeks.every((w) => weekDone(w.week).complete)}
+            className="group space-y-4"
+          >
+            <summary
+              className="flex items-center justify-between gap-3 cursor-pointer list-none pb-2 border-b-2"
+              style={{ borderColor: "var(--border-strong)" }}
             >
-              মাস {toBanglaDigits(monthBlock.month)} — {monthBlock.theme}
-            </h2>
+              <h2 className="text-lg sm:text-xl font-bold" style={{ color: "var(--accent-text)" }}>
+                মাস {toBanglaDigits(monthBlock.month)} — {monthBlock.theme}
+              </h2>
+              <span className="flex shrink-0 items-center gap-2 text-xs" style={{ color: "var(--text-muted)" }}>
+                {toBanglaDigits(monthBlock.weeks.filter((w) => weekDone(w.week).complete).length)}/
+                {toBanglaDigits(monthBlock.weeks.length)} সপ্তাহ সম্পন্ন
+                <ChevronDown className="w-4 h-4 transition-transform group-open:rotate-180" />
+              </span>
+            </summary>
 
             <div
               className={
@@ -338,7 +460,9 @@ function DashboardContent({
                       backgroundColor: "var(--bg-surface)",
                       borderColor: isWeekComplete
                         ? "var(--answer-border)"
-                        : "var(--border-subtle)",
+                        : focus?.week === weekItem.week
+                          ? "var(--accent)"
+                          : "var(--border-subtle)",
                     }}
                   >
                     <div className="space-y-3">
@@ -442,9 +566,20 @@ function DashboardContent({
                       className="pt-3 border-t flex flex-wrap items-center justify-between gap-x-2 gap-y-2"
                       style={{ borderColor: "var(--border-subtle)" }}
                     >
-                      <span className="text-xs sm:text-sm" style={{ color: "var(--text-muted)" }}>
-                        অগ্রগতি: {toBanglaDigits(doneTopics)} / {toBanglaDigits(sections.length)} টপিক
-                      </span>
+                      <div className="min-w-[8rem] flex-1 space-y-1">
+                        <span className="text-xs sm:text-sm" style={{ color: "var(--text-muted)" }}>
+                          অগ্রগতি: {toBanglaDigits(doneTopics)} / {toBanglaDigits(sections.length)} টপিক
+                        </span>
+                        <div className="h-1.5 rounded-sm overflow-hidden" style={{ backgroundColor: "var(--bg-surface-alt)" }}>
+                          <div
+                            className="h-full transition-all duration-500"
+                            style={{
+                              width: `${sections.length ? Math.round((doneTopics / sections.length) * 100) : 0}%`,
+                              backgroundColor: isWeekComplete ? "var(--answer-text)" : "var(--accent)",
+                            }}
+                          />
+                        </div>
+                      </div>
                       <Link
                         href={`/week/${weekItem.week}`}
                         className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap px-3.5 py-2 rounded-md text-sm font-semibold text-white"
@@ -458,7 +593,7 @@ function DashboardContent({
                 );
               })}
             </div>
-          </section>
+          </details>
         ))}
       </div>
     </div>

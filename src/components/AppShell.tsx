@@ -18,12 +18,12 @@ import {
   ClipboardCheck,
   CloudUpload,
   Filter,
-  Landmark,
   Loader2,
   LogIn,
   LogOut,
   Settings,
   ShieldCheck,
+  Target,
   X,
 } from "lucide-react";
 import { useAuth } from "./AuthProvider";
@@ -223,12 +223,12 @@ export function AppShell({
         pathname.startsWith("/analysis"),
     },
     {
-      href: "/bank",
-      label: "ব্যাংক",
-      title: "ব্যাংক প্রস্তুতি",
+      href: "/prepare",
+      label: "প্রস্তুতি",
+      title: "পরীক্ষাভিত্তিক প্রস্তুতি",
       primary: true,
-      icon: Landmark,
-      active: pathname.startsWith("/bank"),
+      icon: Target,
+      active: pathname.startsWith("/prepare") || pathname.startsWith("/bank"),
     },
     {
       href: "/questions",

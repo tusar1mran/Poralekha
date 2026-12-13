@@ -77,6 +77,10 @@ function QuestionBankContent({
   }, []);
 
   useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("bookmarked") === "1") setBookmarkedOnly(true);
+  }, []);
+
+  useEffect(() => {
     setMode(progress.settings.showAnswersByDefault ? "guide" : "practice");
   }, [progress.settings.showAnswersByDefault]);
 
