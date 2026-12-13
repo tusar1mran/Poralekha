@@ -72,3 +72,13 @@ export function buildLecturePrompt(
   }
   return output;
 }
+
+/** Format an exam set title with its Bangla year suffix when not already present. */
+export function examSetDisplayTitle(set: { title: string; year: number | null }): string {
+  if (!set.year) return set.title;
+  const bnYear = toBanglaDigits(set.year);
+  if (set.title.includes(bnYear) || set.title.includes(String(set.year))) {
+    return set.title;
+  }
+  return `${set.title} (${bnYear})`;
+}

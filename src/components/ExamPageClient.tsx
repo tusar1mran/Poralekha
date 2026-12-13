@@ -28,7 +28,7 @@ import {
   getCachedExam,
   getCachedExamSets,
 } from "@/lib/exam-client";
-import { toBanglaDigits } from "@/lib/format";
+import { examSetDisplayTitle, toBanglaDigits } from "@/lib/format";
 import type { BankMCQQuestion, BankModelTest, Exam, ExamSet } from "@/lib/types";
 
 const card = { backgroundColor: "var(--bg-surface)", borderColor: "var(--border-subtle)" } as const;
@@ -168,7 +168,7 @@ export function ExamPageClient({ examId }: { examId: string }) {
   };
 
   const removeSet = async (s: ExamSet) => {
-    if (!window.confirm(`"${s.title}" এবং এর সব প্রশ্ন স্থায়ীভাবে মুছে ফেলবেন?`)) return;
+    if (!window.confirm(`"${examSetDisplayTitle(s)}" এবং এর সব প্রশ্ন স্থায়ীভাবে মুছে ফেলবেন?`)) return;
     try {
       await deleteExamSet(s.id);
       showToast("সেট মুছে ফেলা হয়েছে।");
@@ -246,7 +246,7 @@ export function ExamPageClient({ examId }: { examId: string }) {
             style={{ color: "var(--accent-text)" }}
           />
           <div className="min-w-0 flex-1">
-            <div className={`font-semibold leading-snug ${grid && isAdmin ? "pr-8" : ""}`}>{s.title}</div>
+            <div className={`font-semibold leading-snug ${grid && isAdmin ? "pr-8" : ""}`}>{examSetDisplayTitle(s)}</div>
             <div
               className="text-xs mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5"
               style={{ color: "var(--text-muted)" }}
@@ -444,7 +444,7 @@ export function ExamPageClient({ examId }: { examId: string }) {
                     color: on ? "var(--accent-text)" : "var(--text-secondary)",
                   }}
                 >
-                  {s.title} ({toBanglaDigits(s.questionCount)})
+                  {examSetDisplayTitle(s)} ({toBanglaDigits(s.questionCount)})
                 </button>
               );
             })}

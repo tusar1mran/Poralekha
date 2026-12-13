@@ -21,7 +21,7 @@ import {
   getCachedSetQuestions,
   setCachedSetQuestions,
 } from "@/lib/exam-client";
-import { toBanglaDigits } from "@/lib/format";
+import { examSetDisplayTitle, toBanglaDigits } from "@/lib/format";
 import type { BankMCQQuestion, BankModelTest, Exam, ExamSet, MCQQuestion } from "@/lib/types";
 
 type Tab = "read" | "practice" | "exam";
@@ -99,7 +99,7 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
     if (!set || !exam) return null;
     return {
       id: set.id,
-      title: set.title,
+      title: examSetDisplayTitle(set),
       examType: exam.shortName,
       description: exam.name,
       totalMarks: set.totalMarks || questions.length,
@@ -171,7 +171,7 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
         </nav>
         <h1 className="text-xl sm:text-2xl font-bold mt-2 flex items-center gap-2">
           <FileText className="w-6 h-6 shrink-0" style={{ color: "var(--accent)" }} />
-          {set.title}
+          {examSetDisplayTitle(set)}
         </h1>
         <p className="text-sm mt-1" style={{ color: "var(--text-secondary)" }}>
           {toBanglaDigits(questions.length)}টি প্রশ্ন • {toBanglaDigits(set.durationMinutes)} মিনিট
