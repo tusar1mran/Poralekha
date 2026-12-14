@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Poralekha" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#F3EFE6</item>
+        <item name="android:navigationBarColor">#FFFEFB</item>
+    </style>
+</resources>

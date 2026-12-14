@@ -57,6 +57,58 @@ function requireDb(): Firestore {
 // Admin check
 // ---------------------------------------------------------------------------
 
+// "New content available" flag
+//
+// Every admin write below ends by updating content/contentStatus. The Android app reads
+// just that one small document to learn whether the cloud has anything new, instead of
+// re-downloading or scanning collections. `contentVersion` changes on every update, so each
+// device can compare it with the version it last synced.
+
+const CONTENT_STATUS_DOC = "contentStatus";
+let contentChangeSuspended = 0;
+let contentChangeDirty = false;
+
+/** Marks that the cloud content changed. Batched while inside asOneContentChange(). */
+export async function markContentChanged(): Promise<void> {
+  if (contentChangeSuspended > 0) {
+    contentChangeDirty = true;
+    return;
+  }
+  const db = requireDb();
+  const version = Date.now();
+  try {
+    await setDoc(
+      doc(db, COLLECTIONS.content, CONTENT_STATUS_DOC),
+      {
+        newContentAvailable: true,
+        contentVersion: version,
+        updatedAt: new Date(version).toISOString(),
+      },
+      { merge: true }
+    );
+  } catch {
+    throw new Error(
+      "কন্টেন্ট সেভ হয়েছে, কিন্তু 'নতুন কন্টেন্ট আছে' ফ্ল্যাগ আপডেট করা যায়নি। আবার চেষ্টা করুন।"
+    );
+  }
+}
+
+/** Runs several writes (e.g. a whole bundle import) and flags the change only once at the end. */
+async function asOneContentChange<T>(fn: () => Promise<T>): Promise<T> {
+  contentChangeSuspended += 1;
+  let result: T;
+  try {
+    result = await fn();
+  } finally {
+    contentChangeSuspended -= 1;
+  }
+  if (contentChangeSuspended === 0 && contentChangeDirty) {
+    contentChangeDirty = false;
+    await markContentChanged();
+  }
+  return result;
+}
+
 const ADMIN_REPORTS_KEY = "admin:reports";
 const ADMIN_ALL_QUESTIONS_KEY = "admin:allQuestions";
 const CHANGELOG_KEY = "changelog:entries";
@@ -197,6 +249,7 @@ export async function updateQuestion(
   if (!result) throw new Error("প্রশ্নটি পাওয়া যায়নি।");
   invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
   if (question.examSetId) invalidateExamCache({ setId: question.examSetId });
+  await markContentChanged();
   return result;
 }
 
@@ -259,6 +312,7 @@ export async function deleteQuestion(question: EditableQuestion): Promise<void> 
   if (!removed) throw new Error("প্রশ্নটি পাওয়া যায়নি।");
   invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
   if (question.examSetId) invalidateExamCache({ setId: question.examSetId });
+  await markContentChanged();
 }
 
 export async function createWeekQuestion(
@@ -290,6 +344,7 @@ export async function createWeekQuestion(
   });
   if (!ok) throw new Error(`সপ্তাহ ${weekNumber} খুঁজে পাওয়া যায়নি।`);
   invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
+  await markContentChanged();
   return created;
 }
 
@@ -299,6 +354,7 @@ export async function saveWeekDocument(weekNumber: number, data: WeekData): Prom
   await setDoc(weekRef(db, weekNumber), encodeForFirestore(normalized) as Record<string, unknown>);
   invalidateCache(ADMIN_ALL_QUESTIONS_KEY);
   setCached(`week:json:${weekNumber}`, normalized);
+  await markContentChanged();
   return normalized;
 }
 
@@ -447,6 +503,7 @@ export async function saveExam(exam: Exam): Promise<void> {
   const db = requireDb();
   await setDoc(doc(db, COLLECTIONS.exams, exam.id), encodeForFirestore(exam) as Record<string, unknown>);
   invalidateExamCache({ examId: exam.id });
+  await markContentChanged();
 }
 
 export async function saveExamSet(set: ExamSet): Promise<void> {
@@ -462,6 +519,7 @@ export async function saveExamSet(set: ExamSet): Promise<void> {
     await setDoc(examSetQuestionsRef(db, normalized.id), { questions: [] });
   }
   invalidateExamCache({ examId: normalized.examId, setId: normalized.id });
+  await markContentChanged();
 }
 
 export async function deleteExamSet(setId: string): Promise<void> {
@@ -469,6 +527,7 @@ export async function deleteExamSet(setId: string): Promise<void> {
   await deleteDoc(examSetQuestionsRef(db, setId));
   await deleteDoc(examSetRef(db, setId));
   invalidateExamCache({ setId, all: true });
+  await markContentChanged();
 }
 
 const OPTION_KEYS_ALL = ["ক", "খ", "গ", "ঘ"] as const;
@@ -575,6 +634,7 @@ export async function addQuestionsToSet(
   });
   await syncQuestionCount(db, set.id, total);
   invalidateExamCache({ examId: exam.id, setId: set.id });
+  await markContentChanged();
   return { added, skipped, errors, created };
 }
 
@@ -610,6 +670,15 @@ export interface ImportProgress {
 }
 
 export async function importExamBundle(
+  bundle: ExamBundle,
+  existingExams: Exam[],
+  onProgress?: (p: ImportProgress) => void
+): Promise<{ examId: string; sets: number; added: number; skipped: number; errors: string[] }> {
+  // One flag update for the whole import, not one per paper.
+  return asOneContentChange(() => importExamBundleInner(bundle, existingExams, onProgress));
+}
+
+async function importExamBundleInner(
   bundle: ExamBundle,
   existingExams: Exam[],
   onProgress?: (p: ImportProgress) => void
@@ -726,6 +795,7 @@ async function mutateChangelog(edit: (entries: ChangelogEntry[]) => ChangelogEnt
     tx.set(ref, encodeForFirestore({ entries: edit(current) }) as Record<string, unknown>);
   });
   invalidateCache(CHANGELOG_KEY);
+  await markContentChanged();
 }
 
 export async function saveChangelogEntry(entry: ChangelogEntry): Promise<void> {
