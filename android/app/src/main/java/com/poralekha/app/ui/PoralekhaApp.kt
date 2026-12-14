@@ -296,8 +296,8 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                 onRefresh = onPullRefresh,
                 modifier = Modifier
                     .fillMaxSize()
+                    // Scaffold already adds the status-bar inset to innerPadding when there is no topBar.
                     .padding(innerPadding)
-                    .then(if (!isTopLevel) Modifier.statusBarsPadding() else Modifier)
             ) {
                 NavHost(navController = navController, startDestination = "dashboard") {
                     composable("dashboard") {
