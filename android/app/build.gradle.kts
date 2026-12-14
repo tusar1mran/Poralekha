@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -5,6 +7,16 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
     id("com.google.devtools.ksp")
 }
+
+// The Firebase/Google API key is NOT stored in the repo. Provide it as FIREBASE_API_KEY in
+// android/local.properties (gitignored) or as an environment variable (CI).
+val localProps = Properties().apply {
+    val f = rootProject.file("local.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+val firebaseApiKey: String = System.getenv("FIREBASE_API_KEY")
+    ?: localProps.getProperty("FIREBASE_API_KEY")
+    ?: error("FIREBASE_API_KEY is missing. Add FIREBASE_API_KEY=... to android/local.properties or set the env var.")
 
 android {
     namespace = "com.poralekha.app"
@@ -21,7 +33,7 @@ android {
 
         buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"366978870850-un32cqoipnpsmpbecohlaue6j2v2pr8a.apps.googleusercontent.com\"")
         buildConfigField("String", "FIREBASE_PROJECT_ID", "\"poralekha-ea161\"")
-        buildConfigField("String", "FIREBASE_API_KEY", "\"AIzaSyCx-ZqEfX5uKAt83Zwvcm58pkCmP_PXlU8\"")
+        buildConfigField("String", "FIREBASE_API_KEY", "\"$firebaseApiKey\"")
     }
 
     buildTypes {

@@ -11,3 +11,6 @@
 local.properties
 *.jks
 *.keystore
+
+# Firebase config (contains API key); download from Firebase Console, never commit
+app/google-services.json
