@@ -43,6 +43,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
@@ -75,7 +76,11 @@ import com.poralekha.app.util.formatClock
 import com.poralekha.app.util.formatScore
 import com.poralekha.app.util.nowIsoTimestamp
 import com.poralekha.app.util.toBanglaDigits
+import com.poralekha.app.util.PrepareInsights
+import com.poralekha.app.util.computeInsights
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.launch
 
 @Composable
@@ -184,11 +189,19 @@ fun PrepareHubScreen(
 fun ExamDetailScreen(
     exam: Exam?,
     sets: List<ExamSet>,
+    repository: PoralekhaRepository,
     onOpenSet: (String) -> Unit,
     onBack: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val pastSets = remember(sets) { sets.filter { it.kind == "past" } }
+    // Tips are computed from the past-paper questions cached on the device.
+    val pastIds = remember(pastSets) { pastSets.map { it.id } }
+    val insights by produceState<PrepareInsights?>(initialValue = null, pastIds) {
+        value = withContext(Dispatchers.Default) {
+            computeInsights(repository.loadExamQuestions(pastIds), pastSets)
+        }
+    }
     val modelSets = remember(sets) { sets.filter { it.kind != "past" } }
 
     Column(modifier = Modifier.fillMaxSize().background(c.bgPage)) {
@@ -221,6 +234,11 @@ fun ExamDetailScreen(
             contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
+            insights?.takeIf { it.total > 0 }?.let { ins ->
+                item(key = "prepare-tips") {
+                    PrepareTipsCard(examName = exam?.name ?: "", negativeMark = exam?.negativeMark ?: 0.5, insights = ins)
+                }
+            }
             if (pastSets.isNotEmpty()) {
                 item {
                     Text(

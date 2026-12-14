@@ -319,6 +319,16 @@ class PoralekhaRepository(
             }
             .flowOn(Dispatchers.Default)
 
+    /** All cached questions of the given papers, each tagged with its paper id. Used for the preparation tips. */
+    suspend fun loadExamQuestions(setIds: List<String>): List<MCQQuestion> = withContext(Dispatchers.IO) {
+        setIds.flatMap { id ->
+            val entity = dao.getExamSetQuestions(id) ?: return@flatMap emptyList()
+            runCatching { json.decodeFromString<ExamSetQuestionsWrapper>(entity.json).questions }
+                .getOrDefault(emptyList())
+                .map { it.copy(examSetId = it.examSetId ?: id) }
+        }
+    }
+
     val totalQuestionCount: Flow<Int> = dao.observeTotalQuestionCount()
 
     val authSession: Flow<AuthSession?> = dao.observeDocument(DOC_AUTH_SESSION)

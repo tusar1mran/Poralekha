@@ -6,6 +6,7 @@ import { ArrowLeft, FileText, Loader2, Shuffle } from "lucide-react";
 import { useAppShell } from "./AppShell";
 import { useProgress } from "./ProgressProvider";
 import { BankModelTestRunner } from "./BankModelTestRunner";
+import { PrepareTips } from "./PrepareTips";
 import { QuestionCard } from "./QuestionCard";
 import { Skeleton } from "./PageSkeleton";
 import {
@@ -195,6 +196,8 @@ export function PrepareOrgClient({ examId }: { examId: string }) {
           {loading && ` • লোড হচ্ছে (${toBanglaDigits(loaded)}/${toBanglaDigits(sets.length)})`}
         </p>
       </div>
+
+      <PrepareTips exam={exam} sets={sets} questions={questions} loading={loading} />
 
       <section className="rounded-lg border p-4 sm:p-5 space-y-3" style={card}>
         <h2 className="font-bold">বিষয় অনুযায়ী প্রস্তুতি</h2>

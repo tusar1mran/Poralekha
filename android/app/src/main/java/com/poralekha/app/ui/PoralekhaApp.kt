@@ -368,6 +368,7 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                         ExamDetailScreen(
                             exam = exam,
                             sets = sets,
+                            repository = repository,
                             onOpenSet = { setId -> navController.navigate("examSet/$setId") },
                             onBack = { navController.popBackStack() }
                         )
