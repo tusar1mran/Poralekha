@@ -34,6 +34,7 @@ class FirestoreRestClient {
     private val apiKey = BuildConfig.FIREBASE_API_KEY
 
     private val client = OkHttpClient.Builder()
+        .addInterceptor(AndroidApiKeyHeaders.interceptor)
         .connectTimeout(20, TimeUnit.SECONDS)
         .readTimeout(30, TimeUnit.SECONDS)
         .build()

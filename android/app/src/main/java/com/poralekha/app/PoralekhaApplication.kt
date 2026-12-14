@@ -2,6 +2,7 @@ package com.poralekha.app
 
 import android.app.Application
 import com.poralekha.app.data.local.PoralekhaDatabase
+import com.poralekha.app.data.remote.AndroidApiKeyHeaders
 import com.poralekha.app.data.remote.FirebaseAuthClient
 import com.poralekha.app.data.remote.FirestoreRestClient
 import com.poralekha.app.data.repository.PoralekhaRepository
@@ -25,6 +26,7 @@ class PoralekhaApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        AndroidApiKeyHeaders.init(this)
         database = PoralekhaDatabase.getInstance(this)
         networkMonitor = NetworkMonitor(this)
         repository = PoralekhaRepository(

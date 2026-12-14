@@ -41,6 +41,7 @@ class FirebaseAuthClient {
     private val json = Json { ignoreUnknownKeys = true; isLenient = true }
 
     private val client = OkHttpClient.Builder()
+        .addInterceptor(AndroidApiKeyHeaders.interceptor)
         .connectTimeout(20, TimeUnit.SECONDS)
         .readTimeout(25, TimeUnit.SECONDS)
         .build()
