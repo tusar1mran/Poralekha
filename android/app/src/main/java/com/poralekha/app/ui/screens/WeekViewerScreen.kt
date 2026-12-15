@@ -17,12 +17,14 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.RadioButtonUnchecked
 import androidx.compose.material.icons.outlined.Timer
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.FilterChip
@@ -32,6 +34,7 @@ import androidx.compose.material3.ScrollableTabRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -346,6 +349,10 @@ private fun WeeklyModelTestTab(
     var submitted by remember(weekData.week) { mutableStateOf(false) }
     var remainingSeconds by remember(weekData.week) { mutableIntStateOf((test.durationMinutes.coerceAtLeast(5)) * 60) }
     val answers = remember(weekData.week) { mutableStateMapOf<String, String>() }
+    var confirmSubmit by remember(weekData.week) { mutableStateOf(false) }
+    val listState = rememberLazyListState()
+    // The result card is the first list item; jump to it when the test is submitted.
+    LaunchedEffect(submitted) { if (submitted) listState.scrollToItem(0) }
 
     fun submitNow() {
         if (submitted) return
@@ -408,6 +415,29 @@ private fun WeeklyModelTestTab(
         return
     }
 
+    if (confirmSubmit) {
+        val unanswered = test.questions.size - answers.size
+        AlertDialog(
+            onDismissRequest = { confirmSubmit = false },
+            title = { Text("পরীক্ষা জমা দেবেন?") },
+            text = {
+                Text(
+                    if (unanswered > 0) {
+                        "${toBanglaDigits(unanswered)}টি প্রশ্নের উত্তর দেওয়া হয়নি। জমা দিলে আর বদলানো যাবে না।"
+                    } else {
+                        "সব প্রশ্নের উত্তর দেওয়া হয়েছে। জমা দিলে আর বদলানো যাবে না।"
+                    }
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = { confirmSubmit = false; submitNow() }) { Text("জমা দিন") }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirmSubmit = false }) { Text("ফিরে যান") }
+            }
+        )
+    }
+
     Column(modifier = Modifier.fillMaxSize()) {
         // Sticky timer bar
         Surface(color = c.accentSoft, border = BorderStroke(1.dp, c.borderSubtle)) {
@@ -434,7 +464,7 @@ private fun WeeklyModelTestTab(
                 )
                 if (!submitted) {
                     Button(
-                        onClick = { submitNow() },
+                        onClick = { confirmSubmit = true },
                         colors = ButtonDefaults.buttonColors(containerColor = c.accent),
                         contentPadding = PaddingValues(horizontal = 14.dp, vertical = 6.dp)
                     ) {
@@ -453,6 +483,7 @@ private fun WeeklyModelTestTab(
         }
 
         LazyColumn(
+            state = listState,
             modifier = Modifier.fillMaxSize(),
             contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
@@ -470,6 +501,14 @@ private fun WeeklyModelTestTab(
                             color = c.textPrimary,
                             fontWeight = FontWeight.Bold,
                             fontSize = 18.sp
+                        )
+                        Spacer(Modifier.height(4.dp))
+                        val answeredCount = answers.size
+                        val wrongCount = (answeredCount - correct).coerceAtLeast(0)
+                        Text(
+                            text = "সঠিক: ${toBanglaDigits(correct)} • ভুল: ${toBanglaDigits(wrongCount)} • বাদ: ${toBanglaDigits((total - answeredCount).coerceAtLeast(0))}",
+                            color = c.textSecondary,
+                            fontSize = 13.5.sp
                         )
                     }
                 }

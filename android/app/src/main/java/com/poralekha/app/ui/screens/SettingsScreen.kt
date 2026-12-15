@@ -35,9 +35,13 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -364,9 +368,10 @@ fun SettingsScreen(
         if (changelog.isNotEmpty()) {
             item {
                 PaperCard(padding = 16.dp) {
+                    var changelogExpanded by remember { mutableStateOf(false) }
                     Text("সাম্প্রতিক আপডেট", color = c.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
                     Spacer(Modifier.height(8.dp))
-                    changelog.take(5).forEach { entry ->
+                    changelog.sortedByDescending { it.date }.take(if (changelogExpanded) 5 else 1).forEach { entry ->
                         Column(modifier = Modifier.padding(vertical = 6.dp)) {
                             Text(
                                 text = "${entry.title} (${toBanglaDigits(entry.date)})",
@@ -377,6 +382,11 @@ fun SettingsScreen(
                             entry.items.forEach { line ->
                                 Text("• $line", color = c.textSecondary, fontSize = 12.5.sp)
                             }
+                        }
+                    }
+                    if (changelog.size > 1) {
+                        TextButton(onClick = { changelogExpanded = !changelogExpanded }) {
+                            Text(if (changelogExpanded) "কম দেখান" else "আগের আপডেটগুলো দেখুন", fontSize = 12.5.sp)
                         }
                     }
                 }

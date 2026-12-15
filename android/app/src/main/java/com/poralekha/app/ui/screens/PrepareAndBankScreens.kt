@@ -18,14 +18,18 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.ChevronRight
+import androidx.compose.material.icons.outlined.ExpandLess
+import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.RadioButtonUnchecked
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Timer
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Checkbox
@@ -37,6 +41,7 @@ import androidx.compose.material3.ScrollableTabRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -51,6 +56,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.poralekha.app.data.model.BankModelTest
@@ -190,15 +196,16 @@ fun ExamDetailScreen(
     exam: Exam?,
     sets: List<ExamSet>,
     repository: PoralekhaRepository,
+    showTips: Boolean,
     onOpenSet: (String) -> Unit,
     onBack: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val pastSets = remember(sets) { sets.filter { it.kind == "past" } }
-    // Tips are computed from the past-paper questions cached on the device.
+    // Tips are computed from the past-paper questions cached on the device (প্রস্তুতি only).
     val pastIds = remember(pastSets) { pastSets.map { it.id } }
-    val insights by produceState<PrepareInsights?>(initialValue = null, pastIds) {
-        value = withContext(Dispatchers.Default) {
+    val insights by produceState<PrepareInsights?>(initialValue = null, pastIds, showTips) {
+        value = if (!showTips) null else withContext(Dispatchers.Default) {
             computeInsights(repository.loadExamQuestions(pastIds), pastSets)
         }
     }
@@ -310,10 +317,15 @@ fun ExamSetScreen(
 ) {
     val c = LocalPoralekhaColors.current
     val scope = rememberCoroutineScope()
-    var mode by remember { mutableStateOf("study") } // study | test
-    var guideMode by remember(progress.settings.showAnswersByDefault) {
-        mutableStateOf(progress.settings.showAnswersByDefault)
+    // read (answers shown) | practice (answers hidden) | exam (timed test)
+    var mode by remember(progress.settings.showAnswersByDefault) {
+        mutableStateOf(if (progress.settings.showAnswersByDefault) "read" else "practice")
     }
+    val guideMode = mode == "read"
+
+    // Practice mode: option picked per question id, used for the live correct/wrong tally.
+    val practiceAnswers = remember(setId) { mutableStateMapOf<String, String>() }
+    var summaryVisible by remember { mutableStateOf(true) }
 
     var fetching by remember(setId) { mutableStateOf(questions.isEmpty()) }
 
@@ -341,7 +353,8 @@ fun ExamSetScreen(
                         color = c.textPrimary,
                         fontWeight = FontWeight.Bold,
                         fontSize = 15.sp,
-                        maxLines = 1
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                     Text(
                         text = "${toBanglaDigits(questions.size)}টি প্রশ্ন",
@@ -349,31 +362,42 @@ fun ExamSetScreen(
                         fontSize = 11.5.sp
                     )
                 }
-                if (mode == "study") {
-                    FilterChip(
-                        selected = guideMode,
-                        onClick = { guideMode = !guideMode },
-                        label = { Text(if (guideMode) "গাইড" else "প্র্যাকটিস", fontSize = 11.sp) }
-                    )
-                }
             }
         }
 
-        // Study / Timed Test switcher
+        // Read / Practice / Exam switcher (same three tabs as the web exam set page)
         Row(
             horizontalArrangement = Arrangement.spacedBy(8.dp),
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         ) {
             FilterChip(
-                selected = mode == "study",
-                onClick = { mode = "study" },
-                label = { Text("প্রশ্ন পড়ুন") }
+                selected = mode == "read",
+                onClick = { mode = "read" },
+                label = { Text("পড়ুন (উত্তরসহ)", fontSize = 12.sp) }
             )
             FilterChip(
-                selected = mode == "test",
-                onClick = { mode = "test" },
-                label = { Text("পরীক্ষা দিন (টাইমার)") }
+                selected = mode == "practice",
+                onClick = { mode = "practice" },
+                label = { Text("প্র্যাকটিস", fontSize = 12.sp) }
             )
+            FilterChip(
+                selected = mode == "exam",
+                onClick = { mode = "exam" },
+                label = { Text("পরীক্ষা দিন", fontSize = 12.sp) }
+            )
+            if (mode == "practice") {
+                // Collapse / expand the correct-wrong summary bar
+                IconButton(
+                    onClick = { summaryVisible = !summaryVisible },
+                    modifier = Modifier.size(40.dp).align(Alignment.CenterVertically)
+                ) {
+                    Icon(
+                        imageVector = if (summaryVisible) Icons.Outlined.ExpandLess else Icons.Outlined.ExpandMore,
+                        contentDescription = if (summaryVisible) "সারাংশ লুকান" else "সারাংশ দেখান",
+                        tint = c.textSecondary
+                    )
+                }
+            }
         }
 
         if (questions.isEmpty()) {
@@ -387,7 +411,16 @@ fun ExamSetScreen(
             return
         }
 
-        if (mode == "study") {
+        if (mode == "practice" && summaryVisible) {
+            PracticeSummaryBar(
+                total = questions.size,
+                answered = questions.count { practiceAnswers.containsKey(it.id) },
+                correct = questions.count { practiceAnswers[it.id] == it.correctAnswer },
+                onReset = { practiceAnswers.clear() }
+            )
+        }
+
+        if (mode != "exam") {
             LazyColumn(
                 modifier = Modifier.fillMaxSize(),
                 contentPadding = PaddingValues(16.dp),
@@ -395,7 +428,7 @@ fun ExamSetScreen(
             ) {
                 itemsIndexed(
                     items = questions,
-                    key = { idx, q -> "${q.id}_$idx" },
+                    key = { idx, q -> "${mode}_${q.id}_$idx" },
                     contentType = { _, _ -> "question_card" }
                 ) { idx, q ->
                     QuestionCard(
@@ -404,7 +437,9 @@ fun ExamSetScreen(
                         guideMode = guideMode,
                         optionColumns = progress.settings.optionColumns,
                         isBookmarked = q.id in progress.bookmarks,
-                        onToggleBookmark = { scope.launch { repository.toggleBookmark(q.id) } }
+                        onToggleBookmark = { scope.launch { repository.toggleBookmark(q.id) } },
+                        selectedOptionState = if (mode == "practice") practiceAnswers[q.id] else null,
+                        onOptionSelected = if (mode == "practice") { key -> practiceAnswers[q.id] = key } else null
                     )
                 }
             }
@@ -417,6 +452,46 @@ fun ExamSetScreen(
                 progress = progress,
                 repository = repository
             )
+        }
+    }
+}
+
+/** Live tally for practice mode: how many answered, how many right and how many wrong. */
+@Composable
+private fun PracticeSummaryBar(total: Int, answered: Int, correct: Int, onReset: () -> Unit) {
+    val c = LocalPoralekhaColors.current
+    val wrong = answered - correct
+    Surface(color = c.accentSoft, border = BorderStroke(1.dp, c.borderSubtle)) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = "উত্তর দিয়েছেন: ${toBanglaDigits(answered)}/${toBanglaDigits(total)}",
+                    color = c.textPrimary,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 13.sp
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                    Text(
+                        text = "সঠিক: ${toBanglaDigits(correct)}",
+                        color = c.answerText,
+                        fontWeight = FontWeight.SemiBold,
+                        fontSize = 13.sp
+                    )
+                    Text(
+                        text = "ভুল: ${toBanglaDigits(wrong)}",
+                        color = c.highlightText,
+                        fontWeight = FontWeight.SemiBold,
+                        fontSize = 13.sp
+                    )
+                }
+            }
+            if (answered > 0) {
+                TextButton(onClick = onReset) { Text("রিসেট", fontSize = 12.sp) }
+            }
         }
     }
 }
@@ -435,6 +510,10 @@ private fun TimedPaperRunner(
     var remaining by remember(title) { mutableIntStateOf(durationMinutes * 60) }
     var submitted by remember(title) { mutableStateOf(false) }
     val answers = remember(title) { mutableStateMapOf<String, String>() }
+    var confirmSubmit by remember(title) { mutableStateOf(false) }
+    val listState = rememberLazyListState()
+    // Jump to the result card when the paper is submitted (it is the first list item).
+    LaunchedEffect(submitted) { if (submitted) listState.scrollToItem(0) }
 
     fun finish() {
         if (submitted) return
@@ -471,6 +550,29 @@ private fun TimedPaperRunner(
         }
     }
 
+    if (confirmSubmit) {
+        val unanswered = questions.size - answers.size
+        AlertDialog(
+            onDismissRequest = { confirmSubmit = false },
+            title = { Text("পরীক্ষা জমা দেবেন?") },
+            text = {
+                Text(
+                    if (unanswered > 0) {
+                        "${toBanglaDigits(unanswered)}টি প্রশ্নের উত্তর দেওয়া হয়নি। জমা দিলে আর বদলানো যাবে না।"
+                    } else {
+                        "সব প্রশ্নের উত্তর দেওয়া হয়েছে। জমা দিলে আর বদলানো যাবে না।"
+                    }
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = { confirmSubmit = false; finish() }) { Text("জমা দিন") }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirmSubmit = false }) { Text("ফিরে যান") }
+            }
+        )
+    }
+
     Column(modifier = Modifier.fillMaxSize()) {
         Surface(color = c.accentSoft, border = BorderStroke(1.dp, c.borderSubtle)) {
             Row(
@@ -481,11 +583,11 @@ private fun TimedPaperRunner(
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Outlined.Timer, contentDescription = null, tint = c.accentText, modifier = Modifier.size(18.dp))
                     Spacer(Modifier.width(6.dp))
-                    Text(if (submitted) "সমাপ্ত" else formatClock(remaining), color = c.accentText, fontWeight = FontWeight.Bold)
+                    Text(if (submitted) "\u09B8\u09AE\u09BE\u09AA\u09CD\u09A4" else formatClock(remaining), color = if (!submitted && remaining <= 300) c.highlightText else c.accentText, fontWeight = FontWeight.Bold)
                 }
                 Text("উত্তর: ${toBanglaDigits(answers.size)}/${toBanglaDigits(questions.size)}", color = c.textSecondary, fontSize = 13.sp)
                 if (!submitted) {
-                    Button(onClick = { finish() }, colors = ButtonDefaults.buttonColors(containerColor = c.accent)) {
+                    Button(onClick = { confirmSubmit = true }, colors = ButtonDefaults.buttonColors(containerColor = c.accent)) {
                         Text("সাবমিট", fontSize = 12.sp)
                     }
                 }
@@ -493,6 +595,7 @@ private fun TimedPaperRunner(
         }
 
         LazyColumn(
+            state = listState,
             modifier = Modifier.fillMaxSize(),
             contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
@@ -587,10 +690,11 @@ fun BankHubScreen(
                         color = c.textPrimary,
                         fontWeight = FontWeight.Bold,
                         fontSize = 16.sp,
-                        maxLines = 1
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                     if (activeModelTest == null && !overview?.subtitle.isNullOrBlank()) {
-                        Text(overview!!.subtitle, color = c.textMuted, fontSize = 11.5.sp, maxLines = 1)
+                        Text(overview!!.subtitle, color = c.textMuted, fontSize = 11.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 }
             }

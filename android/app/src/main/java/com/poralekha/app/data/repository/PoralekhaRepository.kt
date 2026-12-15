@@ -36,6 +36,7 @@ import com.poralekha.app.data.remote.AuthSession
 import com.poralekha.app.data.remote.FirebaseAuthClient
 import com.poralekha.app.data.remote.FirestoreRestClient
 import com.poralekha.app.data.sync.NetworkMonitor
+import com.poralekha.app.util.ContentSanitizer
 import com.poralekha.app.util.hasMeaningfulProgress
 import com.poralekha.app.util.mergeProgressData
 import com.poralekha.app.util.nowIsoTimestamp
@@ -247,21 +248,21 @@ class PoralekhaRepository(
     // --- Observed Offline-First Flows (Single Source of Truth = Room) ---
 
     val studyPlan: Flow<StudyPlan?> = dao.observeDocument(DOC_STUDY_PLAN)
-        .map { entity -> entity?.let { runCatching { json.decodeFromString<StudyPlan>(it.json) }.getOrNull() } }
+        .map { entity -> entity?.let { runCatching { json.decodeFromString<StudyPlan>(ContentSanitizer.clean(it.json)) }.getOrNull() } }
         .flowOn(Dispatchers.Default)
 
     val topicAnalysis: Flow<TopicAnalysisData?> = dao.observeDocument(DOC_TOPIC_ANALYSIS)
-        .map { entity -> entity?.let { runCatching { json.decodeFromString<TopicAnalysisData>(it.json) }.getOrNull() } }
+        .map { entity -> entity?.let { runCatching { json.decodeFromString<TopicAnalysisData>(ContentSanitizer.clean(it.json)) }.getOrNull() } }
         .flowOn(Dispatchers.Default)
 
     val bankOverview: Flow<BankOverviewData?> = dao.observeDocument(DOC_BANK_OVERVIEW)
-        .map { entity -> entity?.let { runCatching { json.decodeFromString<BankOverviewData>(it.json) }.getOrNull() } }
+        .map { entity -> entity?.let { runCatching { json.decodeFromString<BankOverviewData>(ContentSanitizer.clean(it.json)) }.getOrNull() } }
         .flowOn(Dispatchers.Default)
 
     val bankModelTests: Flow<List<BankModelTest>> = dao.observeDocument(DOC_BANK_MODEL_TESTS)
         .map { entity ->
             entity?.let {
-                runCatching { json.decodeFromString<BankModelTestsWrapper>(it.json).modelTests }.getOrNull()
+                runCatching { json.decodeFromString<BankModelTestsWrapper>(ContentSanitizer.clean(it.json)).modelTests }.getOrNull()
             } ?: emptyList()
         }
         .flowOn(Dispatchers.Default)
@@ -269,7 +270,7 @@ class PoralekhaRepository(
     val changelog: Flow<List<ChangelogEntry>> = dao.observeDocument(DOC_CHANGELOG)
         .map { entity ->
             entity?.let {
-                runCatching { json.decodeFromString<ChangelogWrapper>(it.json).entries }.getOrNull()
+                runCatching { json.decodeFromString<ChangelogWrapper>(ContentSanitizer.clean(it.json)).entries }.getOrNull()
             } ?: emptyList()
         }
         .flowOn(Dispatchers.Default)
@@ -277,23 +278,23 @@ class PoralekhaRepository(
     val weeks: Flow<List<WeekData>> = dao.observeAllWeeks()
         .conflate()
         .map { list ->
-            list.mapNotNull { runCatching { json.decodeFromString<WeekData>(it.json) }.getOrNull() }
+            list.mapNotNull { runCatching { json.decodeFromString<WeekData>(ContentSanitizer.clean(it.json)) }.getOrNull() }
         }
         .flowOn(Dispatchers.Default)
 
     fun observeWeek(weekNumber: Int): Flow<WeekData?> = dao.observeWeek(weekNumber)
-        .map { entity -> entity?.let { runCatching { json.decodeFromString<WeekData>(it.json) }.getOrNull() } }
+        .map { entity -> entity?.let { runCatching { json.decodeFromString<WeekData>(ContentSanitizer.clean(it.json)) }.getOrNull() } }
         .flowOn(Dispatchers.Default)
 
     val bankModules: Flow<List<BankModule>> = dao.observeBankModules()
         .conflate()
         .map { list ->
-            list.mapNotNull { runCatching { json.decodeFromString<BankModule>(it.json) }.getOrNull() }
+            list.mapNotNull { runCatching { json.decodeFromString<BankModule>(ContentSanitizer.clean(it.json)) }.getOrNull() }
         }
         .flowOn(Dispatchers.Default)
 
     fun observeBankModule(slug: String): Flow<BankModule?> = dao.observeBankModule(slug)
-        .map { entity -> entity?.let { runCatching { json.decodeFromString<BankModule>(it.json) }.getOrNull() } }
+        .map { entity -> entity?.let { runCatching { json.decodeFromString<BankModule>(ContentSanitizer.clean(it.json)) }.getOrNull() } }
         .flowOn(Dispatchers.Default)
 
     val exams: Flow<List<Exam>> = dao.observeExams()
@@ -357,7 +358,7 @@ class PoralekhaRepository(
             val weeksList = dao.getAllWeeks()
             for (we in weeksList) {
                 runCatching {
-                    val w = json.decodeFromString<WeekData>(we.json)
+                    val w = json.decodeFromString<WeekData>(ContentSanitizer.clean(we.json))
                     indexWeekQuestions(w)
                 }
             }
@@ -365,14 +366,14 @@ class PoralekhaRepository(
             val modsList = dao.getAllBankModules()
             for (me in modsList) {
                 runCatching {
-                    val m = json.decodeFromString<BankModule>(me.json)
+                    val m = json.decodeFromString<BankModule>(ContentSanitizer.clean(me.json))
                     indexBankModuleQuestions(m)
                 }
             }
 
             dao.getDocument(DOC_BANK_MODEL_TESTS)?.let { doc ->
                 runCatching {
-                    val tests = json.decodeFromString<BankModelTestsWrapper>(doc.json).modelTests
+                    val tests = json.decodeFromString<BankModelTestsWrapper>(ContentSanitizer.clean(doc.json)).modelTests
                     indexBankModelTests(tests)
                 }
             }

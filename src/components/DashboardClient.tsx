@@ -186,7 +186,7 @@ function DashboardContent({
         <div className="space-y-2 border-b pb-4" style={{ borderColor: "var(--border-subtle)" }}>
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="text-xs sm:text-sm font-semibold" style={{ color: "var(--accent-text)" }}>
-              বাংলাদেশ সরকারি চাকরি প্রস্তুতি (১১–২০তম গ্রেড) • ৬ মাস / ২৪ সপ্তাহ
+              বাংলাদেশ সরকারি চাকরি প্রস্তুতি • ৬ মাস / ২৪ সপ্তাহ
             </div>
             <Link
               href="/analysis"

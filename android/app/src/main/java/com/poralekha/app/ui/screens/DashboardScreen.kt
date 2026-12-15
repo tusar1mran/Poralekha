@@ -36,6 +36,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateMapOf
@@ -81,6 +82,7 @@ fun DashboardScreen(
     onOpenBank: () -> Unit,
     onOpenBookmarks: () -> Unit,
     onOpenExam: () -> Unit,
+    onOpenResults: () -> Unit,
     onSyncNow: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
@@ -208,7 +210,10 @@ fun DashboardScreen(
                 ) {
                     StatMiniTile("মোট প্রশ্ন", toBanglaDigits(stats.totalMcqs), Modifier.weight(1f))
                     StatMiniTile("বুকমার্ক", toBanglaDigits(progress.bookmarks.size), Modifier.weight(1f))
-                    StatMiniTile("মডেল টেস্ট", toBanglaDigits(stats.totalTests), Modifier.weight(1f))
+                    StatMiniTile("মডেল টেস্ট", toBanglaDigits(stats.totalTests), Modifier.weight(1f).clip(RoundedCornerShape(8.dp)).clickable(onClick = onOpenResults))
+                }
+                TextButton(onClick = onOpenResults, modifier = Modifier.fillMaxWidth()) {
+                    Text("পরীক্ষার ফলাফল ও ইতিহাস দেখুন", fontSize = 12.5.sp)
                 }
             }
         }

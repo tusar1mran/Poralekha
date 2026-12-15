@@ -700,7 +700,7 @@ function WeekViewerContent({
       <div className="hidden print-only space-y-8">
         <div className="border-b-2 pb-4">
           <div className="text-xs font-semibold">
-            বাংলাদেশ সরকারি চাকরি প্রস্তুতি (১১–২০তম গ্রেড) • মাস {toBanglaDigits(weekData.month)}
+            বাংলাদেশ সরকারি চাকরি প্রস্তুতি • মাস {toBanglaDigits(weekData.month)}
           </div>
           <h1 className="text-2xl font-bold mt-1">{weekData.title}</h1>
           <div className="text-sm mt-1">থিম: {weekData.theme}</div>

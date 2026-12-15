@@ -50,11 +50,19 @@ fun QuestionCard(
     optionColumns: Int = 1,
     isBookmarked: Boolean = false,
     onToggleBookmark: () -> Unit = {},
+    // When onOptionSelected is given the selection is owned by the caller (so it survives
+    // LazyColumn recycling and can be counted); otherwise the card keeps it locally.
+    selectedOptionState: String? = null,
+    onOptionSelected: ((String) -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     val c = LocalPoralekhaColors.current
     val scale = LocalReadingScale.current
-    var selectedOption by remember(question.id) { mutableStateOf<String?>(null) }
+    var localSelected by remember(question.id) { mutableStateOf<String?>(null) }
+    val selectedOption = if (onOptionSelected != null) selectedOptionState else localSelected
+    val selectOption: (String) -> Unit = { key ->
+        if (onOptionSelected != null) onOptionSelected(key) else localSelected = key
+    }
     var revealAnswer by remember(question.id, guideMode) { mutableStateOf(guideMode) }
 
     val showAnswer = guideMode || revealAnswer || selectedOption != null
@@ -138,7 +146,7 @@ fun QuestionCard(
                                 isCorrect = key == question.correctAnswer,
                                 isSelected = selectedOption == key,
                                 showResult = showAnswer,
-                                onClick = { selectedOption = key },
+                                onClick = { selectOption(key) },
                                 modifier = Modifier.weight(1f)
                             )
                         }
@@ -154,7 +162,7 @@ fun QuestionCard(
                         isCorrect = key == question.correctAnswer,
                         isSelected = selectedOption == key,
                         showResult = showAnswer,
-                        onClick = { selectedOption = key },
+                        onClick = { selectOption(key) },
                         modifier = Modifier.fillMaxWidth()
                     )
                 }

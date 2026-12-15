@@ -78,6 +78,7 @@ import com.poralekha.app.ui.screens.CustomExamScreen
 import com.poralekha.app.ui.screens.DashboardScreen
 import com.poralekha.app.ui.screens.ExamDetailScreen
 import com.poralekha.app.ui.screens.ExamSetScreen
+import com.poralekha.app.ui.screens.TestHistoryScreen
 import com.poralekha.app.ui.screens.PrepareHubScreen
 import com.poralekha.app.ui.screens.QuestionBankScreen
 import com.poralekha.app.ui.screens.SettingsScreen
@@ -102,7 +103,7 @@ private data class BottomTab(
 )
 
 private val BOTTOM_TABS = listOf(
-    BottomTab("dashboard", "ড্যাশবোর্ড", Icons.Outlined.AutoStories, listOf("dashboard", "week", "analysis")),
+    BottomTab("dashboard", "ড্যাশবোর্ড", Icons.Outlined.AutoStories, listOf("dashboard", "week", "analysis", "results")),
     BottomTab("prepare", "প্রস্তুতি", Icons.Outlined.TrackChanges, listOf("prepare", "bank", "examDetail", "examSet")),
     BottomTab("questions?bookmarked=false", "প্রশ্নব্যাংক", Icons.Outlined.FilterList, listOf("questions")),
     BottomTab("exam", "পরীক্ষা", Icons.Outlined.AssignmentTurnedIn, listOf("exam")),
@@ -247,7 +248,18 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         BOTTOM_TABS.forEach { tab ->
-                            val active = tab.matchPrefixes.any { currentRoute.startsWith(it) }
+                            // Compare the route's first segment exactly: a plain startsWith("exam")
+                            // also matched "examDetail/…" and "examSet/…", lighting up the
+                            // পরীক্ষা tab together with প্রস্তুতি.
+                            var routeBase = currentRoute.substringBefore('/').substringBefore('?')
+                            // examDetail/examSet are shared: opened from the question bank they
+                            // belong to the প্রশ্নব্যাংক tab, otherwise to প্রস্তুতি.
+                            if ((routeBase == "examDetail" || routeBase == "examSet") &&
+                                navBackStack?.arguments?.getString("from") == "questions"
+                            ) {
+                                routeBase = "questions"
+                            }
+                            val active = routeBase in tab.matchPrefixes
                             Column(
                                 horizontalAlignment = Alignment.CenterHorizontally,
                                 modifier = Modifier
@@ -315,6 +327,7 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                             onOpenBank = { navController.navigate("bank") },
                             onOpenBookmarks = { navController.navigate("questions?bookmarked=true") },
                             onOpenExam = { navController.navigate("exam") },
+                            onOpenResults = { navController.navigate("results") },
                             onSyncNow = triggerSync
                         )
                     }
@@ -353,30 +366,39 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                             isOnline = isOnline,
                             syncState = syncState,
                             onOpenBank = { navController.navigate("bank") },
-                            onOpenExam = { id -> navController.navigate("examDetail/$id") },
+                            onOpenExam = { id -> navController.navigate("examDetail/$id?from=prepare") },
                             onSyncNow = triggerSync
                         )
                     }
 
                     composable(
-                        route = "examDetail/{examId}",
-                        arguments = listOf(navArgument("examId") { type = NavType.StringType })
+                        route = "examDetail/{examId}?from={from}",
+                        arguments = listOf(
+                            navArgument("examId") { type = NavType.StringType },
+                            navArgument("from") { type = NavType.StringType; defaultValue = "prepare" }
+                        )
                     ) { entry ->
                         val examId = entry.arguments?.getString("examId") ?: ""
+                        val from = entry.arguments?.getString("from") ?: "prepare"
                         val exam = exams.find { it.id == examId }
                         val sets = allExamSets.filter { it.examId == examId }
                         ExamDetailScreen(
                             exam = exam,
                             sets = sets,
                             repository = repository,
-                            onOpenSet = { setId -> navController.navigate("examSet/$setId") },
+                            // Preparation tips belong to the প্রস্তুতি flow only, not the question bank.
+                            showTips = from != "questions",
+                            onOpenSet = { setId -> navController.navigate("examSet/$setId?from=$from") },
                             onBack = { navController.popBackStack() }
                         )
                     }
 
                     composable(
-                        route = "examSet/{setId}",
-                        arguments = listOf(navArgument("setId") { type = NavType.StringType })
+                        route = "examSet/{setId}?from={from}",
+                        arguments = listOf(
+                            navArgument("setId") { type = NavType.StringType },
+                            navArgument("from") { type = NavType.StringType; defaultValue = "prepare" }
+                        )
                     ) { entry ->
                         val setId = entry.arguments?.getString("setId") ?: ""
                         val set = allExamSets.find { it.id == setId }
@@ -431,8 +453,15 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                             progress = progress,
                             initialBookmarkedOnly = bookmarked,
                             repository = repository,
-                            onOpenExam = { id -> navController.navigate("examDetail/$id") },
+                            onOpenExam = { id -> navController.navigate("examDetail/$id?from=questions") },
                             onSyncNow = triggerSync
+                        )
+                    }
+
+                    composable("results") {
+                        TestHistoryScreen(
+                            progress = progress,
+                            onBack = { navController.popBackStack() }
                         )
                     }
 
