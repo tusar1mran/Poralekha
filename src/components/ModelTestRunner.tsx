@@ -1,11 +1,19 @@
 "use client";
 
+import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { Award, Clock, Play, RotateCcw, CheckCircle2, XCircle } from "lucide-react";
 import { useAppShell } from "./AppShell";
 import { useAuth } from "./AuthProvider";
 import { useProgress } from "./ProgressProvider";
 import { QuestionCard } from "./QuestionCard";
+import {
+  ConfirmDialog,
+  QuestionJumpGrid,
+  confirmLeaveExam,
+  examQuestionDomId,
+  useExamLeaveGuard,
+} from "./ExamGuards";
 import { getSubjectLabel, toBanglaDigits } from "@/lib/format";
 import type { MCQQuestion, ModelTest, ModelTestAttempt, OptionKey } from "@/lib/types";
 
@@ -38,6 +46,11 @@ export function ModelTestRunner({
   const [examSubmitted, setExamSubmitted] = useState(false);
   const [answers, setAnswers] = useState<Record<string, OptionKey>>({});
   const [secondsLeft, setSecondsLeft] = useState(modelTest.durationMinutes * 60);
+  const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const [jumpOpen, setJumpOpen] = useState(false);
+
+  const examRunning = examStarted && !examSubmitted;
+  useExamLeaveGuard(examRunning);
 
   const questions = modelTest.questions ?? [];
   const weekAttempts = attempts.filter((a) => a.week === week);
@@ -64,6 +77,9 @@ export function ModelTestRunner({
   }, [secondsLeft, examStarted, examSubmitted]);
 
   const startExam = () => {
+    if (examRunning && !confirmLeaveExam()) return;
+    setConfirmSubmit(false);
+    setJumpOpen(false);
     setAnswers({});
     setExamSubmitted(false);
     setSecondsLeft((modelTest.durationMinutes || 20) * 60);
@@ -73,9 +89,15 @@ export function ModelTestRunner({
 
   const submitExam = async () => {
     let score = 0;
+    let wrong = 0;
+    const mistakeIds: string[] = [];
     for (const q of questions) {
-      if (answers[q.id] === q.correctAnswer) {
+      const chosen = answers[q.id];
+      if (chosen === q.correctAnswer) {
         score += 1;
+      } else {
+        if (chosen) wrong += 1;
+        mistakeIds.push(q.id);
       }
     }
     const total = questions.length;
@@ -88,8 +110,14 @@ export function ModelTestRunner({
       percentage,
       takenAt: new Date().toISOString(),
       answers,
+      wrong,
+      unanswered: total - score - wrong,
+      mistakeIds,
     };
+    setConfirmSubmit(false);
+    setJumpOpen(false);
     setExamSubmitted(true);
+    window.scrollTo({ top: 0, behavior: "smooth" });
     try {
       await dispatchProgress({ action: "saveModelTestAttempt", attempt });
       onAttemptSaved(attempt);
@@ -97,6 +125,9 @@ export function ModelTestRunner({
       // ignore
     }
   };
+
+  const correctCount = questions.filter((q) => answers[q.id] === q.correctAnswer).length;
+  const wrongCount = questions.filter((q) => answers[q.id] && answers[q.id] !== q.correctAnswer).length;
 
   const mins = Math.floor(secondsLeft / 60);
   const secs = secondsLeft % 60;
@@ -147,6 +178,7 @@ export function ModelTestRunner({
           <button
             type="button"
             onClick={() => {
+              if (examRunning && !confirmLeaveExam()) return;
               setViewMode("study");
               setExamStarted(false);
             }}
@@ -203,7 +235,7 @@ export function ModelTestRunner({
         <div className="space-y-4">
           {/* Timer & Score Bar */}
           <div
-            className="sticky top-[calc(var(--header-h,4.5rem)+0.5rem)] z-20 rounded-md border px-4 py-3 flex items-center justify-between shadow-sm"
+            className="sticky top-[calc(var(--header-h,4.5rem)+0.5rem)] z-20 rounded-md border px-4 py-3 flex flex-wrap items-center justify-between gap-2 shadow-sm"
             style={{
               backgroundColor: "var(--bg-elevated)",
               borderColor: "var(--border-strong)",
@@ -220,10 +252,18 @@ export function ModelTestRunner({
               উত্তর দিয়েছেন: {toBanglaDigits(Object.keys(answers).length)} /{" "}
               {toBanglaDigits(questions.length)}
             </div>
+            {!examSubmitted && (
+              <QuestionJumpGrid
+                total={questions.length}
+                isAnswered={(i) => Boolean(answers[questions[i].id])}
+                open={jumpOpen}
+                onToggle={() => setJumpOpen((v) => !v)}
+              />
+            )}
             {!examSubmitted ? (
               <button
                 type="button"
-                onClick={submitExam}
+                onClick={() => setConfirmSubmit(true)}
                 className="px-4 py-1.5 rounded-md text-sm font-semibold text-white cursor-pointer"
                 style={{ backgroundColor: "var(--accent)" }}
               >
@@ -265,16 +305,8 @@ export function ModelTestRunner({
                   / {toBanglaDigits(questions.length)}
                 </div>
                 <div className="text-sm opacity-90">
-                  সঠিক উত্তর:{" "}
-                  {toBanglaDigits(
-                    questions.filter((q) => answers[q.id] === q.correctAnswer).length
-                  )}
-                  টি • ভুল/উত্তরহীন:{" "}
-                  {toBanglaDigits(
-                    questions.length -
-                      questions.filter((q) => answers[q.id] === q.correctAnswer).length
-                  )}
-                  টি (
+                  সঠিক {toBanglaDigits(correctCount)}টি • ভুল {toBanglaDigits(wrongCount)}টি • বাদ{" "}
+                  {toBanglaDigits(questions.length - correctCount - wrongCount)}টি (
                   {user
                     ? "ফলাফল আপনার Firebase অ্যাকাউন্টে সংরক্ষিত হয়েছে"
                     : "রেজাল্ট লোকাল স্টোরেজে সংরক্ষিত হয়েছে — লগইন করলে ক্লাউডে সেভ থাকবে"}
@@ -284,12 +316,23 @@ export function ModelTestRunner({
             </div>
           )}
 
+          {examSubmitted && (
+            <Link
+              href="/results"
+              className="inline-block text-sm font-semibold hover:underline"
+              style={{ color: "var(--accent-text)" }}
+            >
+              সব ফলাফল দেখুন
+            </Link>
+          )}
+
           {questions.map((q, idx) => {
             const chosen = answers[q.id];
             return (
               <div
                 key={q.id}
-                className="rounded-lg border p-4 sm:p-5 space-y-3"
+                id={examQuestionDomId(idx)}
+                className="rounded-lg border p-4 sm:p-5 space-y-3 scroll-mt-40"
                 style={{
                   backgroundColor: "var(--bg-surface)",
                   borderColor: "var(--border-subtle)",
@@ -372,6 +415,18 @@ export function ModelTestRunner({
           })}
         </div>
       )}
+      <ConfirmDialog
+        open={confirmSubmit}
+        title="পরীক্ষা জমা দেবেন?"
+        message={
+          questions.length - Object.keys(answers).length > 0
+            ? `${toBanglaDigits(questions.length - Object.keys(answers).length)}টি প্রশ্নের উত্তর দেননি। জমা দিলে আর বদলানো যাবে না।`
+            : "সব প্রশ্নের উত্তর দিয়েছেন। জমা দিলে আর বদলানো যাবে না।"
+        }
+        confirmLabel="হ্যাঁ, জমা দিন"
+        onConfirm={() => void submitExam()}
+        onCancel={() => setConfirmSubmit(false)}
+      />
     </div>
   );
 }

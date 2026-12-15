@@ -15,7 +15,14 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material.icons.outlined.GridView
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.TextButton
+import com.poralekha.app.ui.components.ExamLeaveDialog
+import com.poralekha.app.ui.components.QuestionJumpDialog
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -71,7 +78,8 @@ import kotlinx.coroutines.launch
 fun CustomExamScreen(
     progress: ProgressData,
     repository: PoralekhaRepository,
-    onSyncNow: () -> Unit
+    onSyncNow: () -> Unit,
+    onOpenResults: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val scope = rememberCoroutineScope()
@@ -93,6 +101,13 @@ fun CustomExamScreen(
     var elapsedSeconds by remember { mutableIntStateOf(0) }
     var lastAttempt by remember { mutableStateOf<CustomTestAttempt?>(null) }
     var ready by remember { mutableStateOf(false) }
+    var confirmSubmit by remember { mutableStateOf(false) }
+    var showJump by remember { mutableStateOf(false) }
+    var pendingLeave by remember { mutableStateOf<(() -> Unit)?>(null) }
+    val runListState = rememberLazyListState()
+    // Back during a running exam asks first; leaving drops the exam and returns to setup.
+    BackHandler(enabled = phase == "running") { pendingLeave = { phase = "setup" } }
+    ExamLeaveDialog(pending = pendingLeave, onDismiss = { pendingLeave = null })
 
     LaunchedEffect(Unit) {
         repository.ensureQuestionIndexBuilt()
@@ -175,7 +190,8 @@ fun CustomExamScreen(
             takenAt = nowIsoTimestamp(),
             durationSeconds = elapsedSeconds,
             timeLimitSeconds = if (timed) (qs.size * 48).coerceAtLeast(60) else null,
-            breakdown = breakdown
+            breakdown = breakdown,
+            mistakeIds = qs.filter { answers[it.id] != it.correctAnswer }.map { it.id }
         )
         lastAttempt = attempt
         phase = "result"
@@ -404,13 +420,43 @@ fun CustomExamScreen(
                             )
                         }
                         Text("উত্তর: ${toBanglaDigits(answers.size)}/${toBanglaDigits(activeQuestions.size)}", color = c.textSecondary, fontSize = 13.sp)
-                        Button(onClick = { submitExam() }, colors = ButtonDefaults.buttonColors(containerColor = c.accent)) {
-                            Text("সাবমিট", fontSize = 12.5.sp)
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            IconButton(onClick = { showJump = true }, modifier = Modifier.size(36.dp)) {
+                                Icon(Icons.Outlined.GridView, contentDescription = "প্রশ্ন তালিকা", tint = c.accentText)
+                            }
+                            Button(onClick = { confirmSubmit = true }, colors = ButtonDefaults.buttonColors(containerColor = c.accent)) {
+                                Text("সাবমিট", fontSize = 12.5.sp)
+                            }
                         }
                     }
                 }
 
+                if (confirmSubmit) {
+                    val unanswered = activeQuestions.size - answers.size
+                    AlertDialog(
+                        onDismissRequest = { confirmSubmit = false },
+                        title = { Text("পরীক্ষা জমা দেবেন?") },
+                        text = {
+                            Text(
+                                if (unanswered > 0) "${toBanglaDigits(unanswered)}টি প্রশ্নের উত্তর দেওয়া হয়নি। জমা দিলে আর বদলানো যাবে না।"
+                                else "সব প্রশ্নের উত্তর দেওয়া হয়েছে। জমা দিলে আর বদলানো যাবে না।"
+                            )
+                        },
+                        confirmButton = { TextButton(onClick = { confirmSubmit = false; submitExam() }) { Text("জমা দিন") } },
+                        dismissButton = { TextButton(onClick = { confirmSubmit = false }) { Text("ফিরে যান") } }
+                    )
+                }
+                if (showJump) {
+                    QuestionJumpDialog(
+                        total = activeQuestions.size,
+                        isAnswered = { answers.containsKey(activeQuestions[it].id) },
+                        onJump = { idx -> scope.launch { runListState.animateScrollToItem(idx) } },
+                        onDismiss = { showJump = false }
+                    )
+                }
+
                 LazyColumn(
+                    state = runListState,
                     modifier = Modifier.fillMaxSize(),
                     contentPadding = PaddingValues(16.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp)
@@ -472,7 +518,8 @@ fun CustomExamScreen(
                                     )
                                 }
                             }
-                            Spacer(Modifier.height(12.dp))
+                            TextButton(onClick = onOpenResults) { Text("সব ফলাফল দেখুন", fontSize = 12.5.sp) }
+                            Spacer(Modifier.height(4.dp))
                             Button(
                                 onClick = { phase = "setup" },
                                 colors = ButtonDefaults.buttonColors(containerColor = c.accent),

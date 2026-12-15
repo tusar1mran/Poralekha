@@ -43,6 +43,7 @@ export function QuestionCard<
   onEdit,
   onDelete,
   showSubjectBadge = false,
+  onAnswered,
 }: {
   question: T;
   index: number;
@@ -52,6 +53,8 @@ export function QuestionCard<
   onEdit?: (question: T) => void;
   onDelete?: (question: T) => void;
   showSubjectBadge?: boolean;
+  /** Practice mode: called each time an option is picked. */
+  onAnswered?: (questionId: string, chosen: OptionKey) => void;
 }) {
   const { settings, showToast } = useAppShell();
   const { user, isAdmin, openAuthModal } = useAuth();
@@ -70,6 +73,7 @@ export function QuestionCard<
     if (mode !== "practice") return;
     setSelected(opt);
     setRevealed(true);
+    onAnswered?.(question.id, opt);
   };
 
   const showAnswerBox = mode === "guide" || revealed;

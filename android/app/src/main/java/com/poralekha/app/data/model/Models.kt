@@ -384,7 +384,11 @@ data class ModelTestAttempt(
     val score: Int = 0,
     val total: Int = 0,
     val percentage: Int = 0,
-    val takenAt: String = ""
+    val takenAt: String = "",
+    val wrong: Int = 0,
+    val unanswered: Int = 0,
+    /** Ids of questions answered wrongly or left blank, so they can be reviewed later. */
+    val mistakeIds: List<String> = emptyList()
 )
 
 @Serializable
@@ -399,7 +403,8 @@ data class BankModelTestAttempt(
     val finalScore: Double = 0.0,
     val total: Int = 0,
     val percentage: Int = 0,
-    val takenAt: String = ""
+    val takenAt: String = "",
+    val mistakeIds: List<String> = emptyList()
 )
 
 @Serializable
@@ -424,7 +429,8 @@ data class CustomTestAttempt(
     val takenAt: String = "",
     val durationSeconds: Int = 0,
     val timeLimitSeconds: Int? = null,
-    val breakdown: List<CustomTestSubjectResult> = emptyList()
+    val breakdown: List<CustomTestSubjectResult> = emptyList(),
+    val mistakeIds: List<String> = emptyList()
 )
 
 @Serializable

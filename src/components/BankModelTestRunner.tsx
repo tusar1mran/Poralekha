@@ -1,11 +1,19 @@
 "use client";
 
+import Link from "next/link";
 import React, { useEffect, useMemo, useState } from "react";
 import { Award, CheckCircle2, Clock, Play, RotateCcw, XCircle } from "lucide-react";
 import { useAppShell } from "./AppShell";
 import { useAuth } from "./AuthProvider";
 import { useProgress } from "./ProgressProvider";
 import { QuestionCard } from "./QuestionCard";
+import {
+  ConfirmDialog,
+  QuestionJumpGrid,
+  confirmLeaveExam,
+  examQuestionDomId,
+  useExamLeaveGuard,
+} from "./ExamGuards";
 import { getSubjectLabel, toBanglaDigits } from "@/lib/format";
 import type {
   BankMCQQuestion,
@@ -30,6 +38,7 @@ export function BankModelTestRunner({
   onAttemptSaved,
   onEditQuestion,
   onDeleteQuestion,
+  onRunningChange,
 }: {
   modelTest: BankModelTest;
   bookmarks: string[];
@@ -39,6 +48,8 @@ export function BankModelTestRunner({
   /** Admin-only controls; QuestionCard hides them for everyone else. */
   onEditQuestion?: (q: BankMCQQuestion) => void;
   onDeleteQuestion?: (q: BankMCQQuestion) => void;
+  /** Called when a live exam starts or ends, so the parent can guard its own navigation. */
+  onRunningChange?: (running: boolean) => void;
 }) {
   const { settings } = useAppShell();
   const { user } = useAuth();
@@ -49,6 +60,16 @@ export function BankModelTestRunner({
   const [applyNegativeMark, setApplyNegativeMark] = useState(true);
   const [answers, setAnswers] = useState<Record<string, OptionKey>>({});
   const [secondsLeft, setSecondsLeft] = useState((modelTest.durationMinutes || 25) * 60);
+  const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const [jumpOpen, setJumpOpen] = useState(false);
+
+  const examRunning = examStarted && !examSubmitted;
+  useExamLeaveGuard(examRunning);
+  useEffect(() => {
+    onRunningChange?.(examRunning);
+    return () => onRunningChange?.(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [examRunning]);
 
   const questions = modelTest.questions ?? [];
   const testAttempts = attempts.filter((a) => a.testId === modelTest.id);
@@ -84,6 +105,9 @@ export function BankModelTestRunner({
   }, [secondsLeft, examStarted, examSubmitted]);
 
   const startExam = () => {
+    if (examRunning && !confirmLeaveExam()) return;
+    setConfirmSubmit(false);
+    setJumpOpen(false);
     setAnswers({});
     setExamSubmitted(false);
     setSecondsLeft((modelTest.durationMinutes || 25) * 60);
@@ -95,14 +119,17 @@ export function BankModelTestRunner({
     let correct = 0;
     let wrong = 0;
     let unanswered = 0;
+    const mistakeIds: string[] = [];
     for (const q of questions) {
       const chosen = answers[q.id];
       if (!chosen) {
         unanswered += 1;
+        mistakeIds.push(q.id);
       } else if (chosen === q.correctAnswer) {
         correct += 1;
       } else {
         wrong += 1;
+        mistakeIds.push(q.id);
       }
     }
     const total = questions.length;
@@ -122,9 +149,13 @@ export function BankModelTestRunner({
       percentage,
       takenAt: new Date().toISOString(),
       answers,
+      mistakeIds,
     };
 
+    setConfirmSubmit(false);
+    setJumpOpen(false);
     setExamSubmitted(true);
+    window.scrollTo({ top: 0, behavior: "smooth" });
     try {
       await dispatchProgress({ action: "saveBankTestAttempt", attempt });
       onAttemptSaved(attempt);
@@ -229,6 +260,7 @@ export function BankModelTestRunner({
           <button
             type="button"
             onClick={() => {
+              if (examRunning && !confirmLeaveExam()) return;
               setViewMode("study");
               setExamStarted(false);
             }}
@@ -302,10 +334,18 @@ export function BankModelTestRunner({
               উত্তর দিয়েছেন: {toBanglaDigits(Object.keys(answers).length)} /{" "}
               {toBanglaDigits(questions.length)}
             </div>
+            {!examSubmitted && (
+              <QuestionJumpGrid
+                total={questions.length}
+                isAnswered={(i) => Boolean(answers[questions[i].id])}
+                open={jumpOpen}
+                onToggle={() => setJumpOpen((v) => !v)}
+              />
+            )}
             {!examSubmitted ? (
               <button
                 type="button"
-                onClick={submitExam}
+                onClick={() => setConfirmSubmit(true)}
                 className="px-4 py-1.5 rounded-md text-sm font-semibold text-white cursor-pointer"
                 style={{ backgroundColor: "var(--accent)" }}
               >
@@ -382,12 +422,23 @@ export function BankModelTestRunner({
             </div>
           )}
 
+          {examSubmitted && (
+            <Link
+              href="/results"
+              className="inline-block text-sm font-semibold hover:underline"
+              style={{ color: "var(--accent-text)" }}
+            >
+              সব ফলাফল দেখুন
+            </Link>
+          )}
+
           {questions.map((q, idx) => {
             const chosen = answers[q.id];
             return (
               <div
                 key={q.id}
-                className="rounded-lg border p-4 sm:p-5 space-y-3"
+                id={examQuestionDomId(idx)}
+                className="rounded-lg border p-4 sm:p-5 space-y-3 scroll-mt-40"
                 style={{
                   backgroundColor: "var(--bg-surface)",
                   borderColor: "var(--border-subtle)",
@@ -472,6 +523,18 @@ export function BankModelTestRunner({
           })}
         </div>
       )}
+      <ConfirmDialog
+        open={confirmSubmit}
+        title="পরীক্ষা জমা দেবেন?"
+        message={
+          questions.length - Object.keys(answers).length > 0
+            ? `${toBanglaDigits(questions.length - Object.keys(answers).length)}টি প্রশ্নের উত্তর দেননি। জমা দিলে আর বদলানো যাবে না।`
+            : "সব প্রশ্নের উত্তর দিয়েছেন। জমা দিলে আর বদলানো যাবে না।"
+        }
+        confirmLabel="হ্যাঁ, জমা দিন"
+        onConfirm={() => void submitExam()}
+        onCancel={() => setConfirmSubmit(false)}
+      />
     </div>
   );
 }

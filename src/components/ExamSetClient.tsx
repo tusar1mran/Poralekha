@@ -2,13 +2,14 @@
 
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ChevronRight, FileText, Plus, Upload } from "lucide-react";
+import { ChevronDown, ChevronRight, ChevronUp, FileText, ListChecks, Plus, RotateCcw, Save, Upload } from "lucide-react";
 import { useAppShell } from "./AppShell";
 import { useAuth } from "./AuthProvider";
 import { useProgress } from "./ProgressProvider";
 import { BankModelTestRunner } from "./BankModelTestRunner";
 import { ExamImportModal } from "./ExamImportModal";
 import { QuestionCard } from "./QuestionCard";
+import { confirmLeaveExam } from "./ExamGuards";
 import { QuestionEditorModal } from "./QuestionEditorModal";
 import { Skeleton } from "./PageSkeleton";
 import { deleteQuestion } from "@/lib/content-admin";
@@ -22,7 +23,15 @@ import {
   setCachedSetQuestions,
 } from "@/lib/exam-client";
 import { examSetDisplayTitle, toBanglaDigits } from "@/lib/format";
-import type { BankMCQQuestion, BankModelTest, Exam, ExamSet, MCQQuestion } from "@/lib/types";
+import type {
+  BankMCQQuestion,
+  BankModelTest,
+  BankModelTestAttempt,
+  Exam,
+  ExamSet,
+  MCQQuestion,
+  OptionKey,
+} from "@/lib/types";
 
 type Tab = "read" | "practice" | "exam";
 
@@ -46,6 +55,11 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
     return "loading";
   });
   const [tab, setTab] = useState<Tab>("read");
+  const [examRunning, setExamRunning] = useState(false);
+  const [practiceAnswers, setPracticeAnswers] = useState<Record<string, OptionKey>>({});
+  const [practiceRun, setPracticeRun] = useState(0);
+  const [practiceSaved, setPracticeSaved] = useState(false);
+  const [tallyOpen, setTallyOpen] = useState(true);
   const [visible, setVisible] = useState(30);
 
   const [editorOpen, setEditorOpen] = useState(false);
@@ -108,6 +122,69 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
       questions: questions as unknown as BankMCQQuestion[],
     };
   }, [set, exam, questions]);
+
+  const practiceStats = useMemo(() => {
+    const byId = new Map(questions.map((q) => [q.id, q]));
+    let correct = 0;
+    let wrong = 0;
+    const mistakeIds: string[] = [];
+    for (const [id, chosen] of Object.entries(practiceAnswers)) {
+      const q = byId.get(id);
+      if (!q) continue;
+      if (chosen === q.correctAnswer) correct += 1;
+      else {
+        wrong += 1;
+        mistakeIds.push(id);
+      }
+    }
+    return { answered: correct + wrong, correct, wrong, mistakeIds };
+  }, [practiceAnswers, questions]);
+
+  // Option picks live inside each card, so start the tally fresh whenever the practice tab opens.
+  useEffect(() => {
+    if (tab === "practice") {
+      setPracticeAnswers({});
+      setPracticeSaved(false);
+      setPracticeRun((n) => n + 1);
+    }
+  }, [tab]);
+
+  const recordPractice = (id: string, chosen: OptionKey) => {
+    setPracticeSaved(false);
+    setPracticeAnswers((prev) => ({ ...prev, [id]: chosen }));
+  };
+
+  const resetPractice = () => {
+    setPracticeAnswers({});
+    setPracticeSaved(false);
+    setPracticeRun((n) => n + 1);
+  };
+
+  const savePractice = async () => {
+    if (!set || practiceStats.answered === 0) return;
+    const attempt: BankModelTestAttempt = {
+      id: `practice-${set.id}-${Date.now()}`,
+      testId: `practice-${set.id}`,
+      title: `${examSetDisplayTitle(set)} (প্র্যাকটিস)`,
+      correct: practiceStats.correct,
+      wrong: practiceStats.wrong,
+      unanswered: 0,
+      negativeMark: 0,
+      finalScore: practiceStats.correct,
+      total: practiceStats.answered,
+      percentage: Math.round((practiceStats.correct / practiceStats.answered) * 100),
+      takenAt: new Date().toISOString(),
+      answers: practiceAnswers,
+      mistakeIds: practiceStats.mistakeIds,
+    };
+    try {
+      await dispatchProgress({ action: "saveBankTestAttempt", attempt });
+      setPracticeSaved(true);
+      showToast("প্র্যাকটিসের ফলাফল সংরক্ষিত হয়েছে।");
+    } catch {
+      showToast("ফলাফল সংরক্ষণ করা যায়নি।");
+    }
+  };
 
   const toggleBookmark = (id: string) =>
     void dispatchProgress({ action: "toggleBookmark", questionId: id }).catch(() => undefined);
@@ -185,7 +262,10 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
             <button
               key={t.key}
               type="button"
-              onClick={() => setTab(t.key)}
+              onClick={() => {
+                if (tab === "exam" && t.key !== "exam" && examRunning && !confirmLeaveExam()) return;
+                setTab(t.key);
+              }}
               className="px-3 py-1.5 rounded-md text-xs sm:text-sm font-semibold cursor-pointer"
               style={{
                 backgroundColor: tab === t.key ? "var(--accent)" : "transparent",
@@ -232,13 +312,14 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
         <div className="space-y-4">
           {questions.slice(0, visible).map((q, idx) => (
             <QuestionCard
-              key={`${tab}-${q.id}`}
+              key={`${tab}-${practiceRun}-${q.id}`}
               question={q}
               index={idx}
               mode={tab === "read" ? "guide" : "practice"}
               showSubjectBadge
               isBookmarked={progress.bookmarks.includes(q.id)}
               onToggleBookmark={toggleBookmark}
+              onAnswered={tab === "practice" ? recordPractice : undefined}
               onEdit={(item) => {
                 setEditorMode("edit");
                 setEditing(item);
@@ -260,6 +341,50 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
         </div>
       )}
 
+      {tab === "practice" && practiceStats.answered > 0 && (
+        <div
+          className="fixed bottom-20 sm:bottom-4 left-1/2 -translate-x-1/2 z-30 w-[calc(100%-1.5rem)] max-w-xl rounded-lg border shadow-lg"
+          style={{ backgroundColor: "var(--bg-elevated)", borderColor: "var(--border-strong)" }}
+        >
+          <button
+            type="button"
+            onClick={() => setTallyOpen((v) => !v)}
+            aria-expanded={tallyOpen}
+            className="w-full flex items-center justify-between gap-2 px-4 py-2.5 text-sm font-semibold cursor-pointer"
+          >
+            <span className="inline-flex items-center gap-2">
+              <ListChecks className="w-4 h-4" style={{ color: "var(--accent-text)" }} />
+              উত্তর {toBanglaDigits(practiceStats.answered)}/{toBanglaDigits(questions.length)} • সঠিক{" "}
+              {toBanglaDigits(practiceStats.correct)} • ভুল {toBanglaDigits(practiceStats.wrong)}
+            </span>
+            {tallyOpen ? <ChevronDown className="w-4 h-4" /> : <ChevronUp className="w-4 h-4" />}
+          </button>
+          {tallyOpen && (
+            <div className="flex flex-wrap items-center gap-2 px-4 pb-3">
+              <button
+                type="button"
+                onClick={() => void savePractice()}
+                disabled={practiceSaved}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs sm:text-sm font-semibold text-white cursor-pointer disabled:opacity-60 disabled:cursor-default"
+                style={{ backgroundColor: "var(--accent)" }}
+              >
+                <Save className="w-3.5 h-3.5" />
+                {practiceSaved ? "সংরক্ষিত" : "ফলাফল সংরক্ষণ"}
+              </button>
+              <button
+                type="button"
+                onClick={resetPractice}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border text-xs sm:text-sm font-medium cursor-pointer"
+                style={{ backgroundColor: "var(--bg-surface)", borderColor: "var(--border-subtle)" }}
+              >
+                <RotateCcw className="w-3.5 h-3.5" />
+                নতুন করে শুরু
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
       {tab === "exam" && questions.length > 0 && (
         <BankModelTestRunner
           modelTest={modelTest}
@@ -267,6 +392,7 @@ export function ExamSetClient({ examId, setId }: { examId: string; setId: string
           attempts={progress.bankTestAttempts ?? []}
           onToggleBookmark={toggleBookmark}
           onAttemptSaved={() => showToast("মডেল টেস্টের রেজাল্ট সেভ হয়েছে!")}
+          onRunningChange={setExamRunning}
         />
       )}
 

@@ -12,11 +12,14 @@ import {
   ClipboardCheck,
   Filter,
   Flame,
+  History,
+  ListChecks,
   Play,
   Target,
 } from "lucide-react";
 import { useAppShell } from "./AppShell";
 import { useProgress } from "./ProgressProvider";
+import { BCS_SYLLABUS_TOPIC_IDS, countBcsSyllabusDone } from "@/lib/bcs-syllabus";
 import { toBanglaDigits } from "@/lib/format";
 import type { ProgressData, StudyPlan, WeekSummary } from "@/lib/types";
 
@@ -315,12 +318,19 @@ function DashboardContent({
       )}
 
       {/* Quick actions */}
-      <section className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <section className="grid grid-cols-2 lg:grid-cols-3 gap-3">
         {[
           { href: "/prepare", icon: Target, label: "পরীক্ষাভিত্তিক প্রস্তুতি", hint: "BCS, প্রাইমারি, ব্যাংকসহ সব" },
           { href: "/questions?bookmarked=1", icon: Bookmark, label: "বুকমার্ক", hint: `${toBanglaDigits(progress.bookmarks.length)}টি প্রশ্ন সংরক্ষিত` },
+          { href: "/results", icon: History, label: "পরীক্ষার ফলাফল", hint: testCount > 0 ? "ইতিহাস, ভুল প্রশ্ন ও গড় স্কোর" : "পরীক্ষা দিলে এখানে জমা হবে" },
           { href: "/exam", icon: ClipboardCheck, label: "মডেল টেস্ট", hint: `${toBanglaDigits(testCount)}টি পরীক্ষা দিয়েছেন` },
           { href: "/questions", icon: Filter, label: "প্রশ্নব্যাংক", hint: "ফিল্টার ও সার্চ" },
+          {
+            href: "/syllabus",
+            icon: ListChecks,
+            label: "বিসিএস সিলেবাস ট্র্যাকার",
+            hint: `${toBanglaDigits(countBcsSyllabusDone(progress.bankChecklist))}/${toBanglaDigits(BCS_SYLLABUS_TOPIC_IDS.length)} টপিক সম্পন্ন`,
+          },
         ].map((a) => (
           <Link
             key={a.href}

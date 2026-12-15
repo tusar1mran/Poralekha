@@ -87,6 +87,14 @@ export type ProgressPatchAction =
       action: "toggleAnalysisTopic";
       topicId: string;
       completed: boolean;
+    }
+  | {
+      action: "deleteTestAttempt";
+      kind: "week" | "bank" | "custom";
+      id: string;
+    }
+  | {
+      action: "clearTestAttempts";
     };
 
 export function normalizeProgress(data?: Partial<ProgressData> | null): ProgressData {
@@ -242,6 +250,20 @@ export function applyProgressPatch(
           ...progress.customTestAttempts.filter((a) => a.id !== patch.attempt.id).slice(0, 49),
         ],
       };
+    }
+
+    case "deleteTestAttempt": {
+      if (patch.kind === "week") {
+        return { ...progress, modelTestAttempts: progress.modelTestAttempts.filter((a) => a.id !== patch.id) };
+      }
+      if (patch.kind === "bank") {
+        return { ...progress, bankTestAttempts: progress.bankTestAttempts.filter((a) => a.id !== patch.id) };
+      }
+      return { ...progress, customTestAttempts: progress.customTestAttempts.filter((a) => a.id !== patch.id) };
+    }
+
+    case "clearTestAttempts": {
+      return { ...progress, modelTestAttempts: [], bankTestAttempts: [], customTestAttempts: [] };
     }
 
     case "toggleAnalysisTopic": {

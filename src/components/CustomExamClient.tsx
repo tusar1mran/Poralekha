@@ -287,6 +287,9 @@ function CustomExamContent({
       durationSeconds: elapsedSeconds,
       timeLimitSeconds: session.timeLimitSeconds,
       breakdown: score.breakdown,
+      mistakeIds: examQuestions
+        .filter((q) => session.answers[q.id] !== q.correctAnswer)
+        .map((q) => q.id),
     };
     setResult({ attempt, questions: examQuestions, answers: session.answers });
     setPhase("result");

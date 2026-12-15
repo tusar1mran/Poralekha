@@ -15,7 +15,12 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.material.icons.outlined.GridView
+import androidx.compose.runtime.DisposableEffect
+import com.poralekha.app.ui.components.ExamLeaveDialog
+import com.poralekha.app.ui.components.QuestionJumpDialog
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -74,10 +79,18 @@ fun WeekViewerScreen(
     weekData: WeekData?,
     progress: ProgressData,
     repository: PoralekhaRepository,
+    onOpenResults: () -> Unit,
     onBack: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val scope = rememberCoroutineScope()
+
+    // While the weekly model test runs, leaving the screen or switching tab asks first.
+    var testRunning by remember(weekNumber) { mutableStateOf(false) }
+    var pendingLeave by remember { mutableStateOf<(() -> Unit)?>(null) }
+    fun guarded(action: () -> Unit) { if (testRunning) pendingLeave = action else action() }
+    BackHandler(enabled = testRunning) { pendingLeave = onBack }
+    ExamLeaveDialog(pending = pendingLeave, onDismiss = { pendingLeave = null })
 
     var selectedTab by remember(weekNumber) { mutableIntStateOf(0) }
     var guideMode by remember(progress.settings.showAnswersByDefault) {
@@ -91,7 +104,7 @@ fun WeekViewerScreen(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp)
             ) {
-                IconButton(onClick = onBack) {
+                IconButton(onClick = { guarded(onBack) }) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "ফিরে যান", tint = c.textPrimary)
                 }
                 Column(modifier = Modifier.weight(1f)) {
@@ -155,7 +168,7 @@ fun WeekViewerScreen(
                         progress.topics["${weekData.week}:${weekData.sections[idx].key}"]?.completed == true
                     Tab(
                         selected = selectedTab == idx,
-                        onClick = { selectedTab = idx },
+                        onClick = { guarded { selectedTab = idx } },
                         text = {
                             Text(
                                 text = if (isSecDone) "✓ $title" else title,
@@ -329,7 +342,9 @@ fun WeekViewerScreen(
             WeeklyModelTestTab(
                 weekData = weekData,
                 progress = progress,
-                repository = repository
+                repository = repository,
+                onRunningChange = { testRunning = it },
+                onOpenResults = onOpenResults
             )
         }
     }
@@ -339,11 +354,14 @@ fun WeekViewerScreen(
 private fun WeeklyModelTestTab(
     weekData: WeekData,
     progress: ProgressData,
-    repository: PoralekhaRepository
+    repository: PoralekhaRepository,
+    onRunningChange: (Boolean) -> Unit,
+    onOpenResults: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val scope = rememberCoroutineScope()
     val test = weekData.modelTest
+    var showJump by remember(weekData.week) { mutableStateOf(false) }
 
     var started by remember(weekData.week) { mutableStateOf(false) }
     var submitted by remember(weekData.week) { mutableStateOf(false) }
@@ -353,6 +371,8 @@ private fun WeeklyModelTestTab(
     val listState = rememberLazyListState()
     // The result card is the first list item; jump to it when the test is submitted.
     LaunchedEffect(submitted) { if (submitted) listState.scrollToItem(0) }
+    LaunchedEffect(started, submitted) { onRunningChange(started && !submitted) }
+    DisposableEffect(Unit) { onDispose { onRunningChange(false) } }
 
     fun submitNow() {
         if (submitted) return
@@ -368,7 +388,10 @@ private fun WeeklyModelTestTab(
                     score = correct,
                     total = total,
                     percentage = pct,
-                    takenAt = nowIsoTimestamp()
+                    takenAt = nowIsoTimestamp(),
+                    wrong = (answers.size - correct).coerceAtLeast(0),
+                    unanswered = (total - answers.size).coerceAtLeast(0),
+                    mistakeIds = test.questions.filter { answers[it.id] != it.correctAnswer }.map { it.id }
                 )
             )
         }
@@ -438,6 +461,15 @@ private fun WeeklyModelTestTab(
         )
     }
 
+    if (showJump) {
+        QuestionJumpDialog(
+            total = test.questions.size,
+            isAnswered = { answers.containsKey(test.questions[it].id) },
+            onJump = { idx -> scope.launch { listState.animateScrollToItem(idx) } },
+            onDismiss = { showJump = false }
+        )
+    }
+
     Column(modifier = Modifier.fillMaxSize()) {
         // Sticky timer bar
         Surface(color = c.accentSoft, border = BorderStroke(1.dp, c.borderSubtle)) {
@@ -463,12 +495,17 @@ private fun WeeklyModelTestTab(
                     fontWeight = FontWeight.SemiBold
                 )
                 if (!submitted) {
-                    Button(
-                        onClick = { confirmSubmit = true },
-                        colors = ButtonDefaults.buttonColors(containerColor = c.accent),
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 6.dp)
-                    ) {
-                        Text("সাবমিট", fontSize = 12.5.sp)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(onClick = { showJump = true }, modifier = Modifier.size(36.dp)) {
+                            Icon(Icons.Outlined.GridView, contentDescription = "প্রশ্ন তালিকা", tint = c.accentText)
+                        }
+                        Button(
+                            onClick = { confirmSubmit = true },
+                            colors = ButtonDefaults.buttonColors(containerColor = c.accent),
+                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 6.dp)
+                        ) {
+                            Text("সাবমিট", fontSize = 12.5.sp)
+                        }
                     }
                 } else {
                     Button(
@@ -510,6 +547,7 @@ private fun WeeklyModelTestTab(
                             color = c.textSecondary,
                             fontSize = 13.5.sp
                         )
+                        TextButton(onClick = onOpenResults) { Text("সব ফলাফল দেখুন", fontSize = 12.5.sp) }
                     }
                 }
             }

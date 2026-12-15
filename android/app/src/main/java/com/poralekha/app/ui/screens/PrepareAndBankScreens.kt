@@ -1,5 +1,6 @@
 package com.poralekha.app.ui.screens
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -25,6 +26,7 @@ import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.ChevronRight
 import androidx.compose.material.icons.outlined.ExpandLess
+import androidx.compose.material.icons.outlined.GridView
 import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.RadioButtonUnchecked
 import androidx.compose.material.icons.outlined.Search
@@ -43,6 +45,7 @@ import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -72,7 +75,9 @@ import com.poralekha.app.data.repository.SyncState
 import com.poralekha.app.ui.components.CardListSkeleton
 import com.poralekha.app.ui.components.EmptyCacheState
 import com.poralekha.app.ui.components.LectureBlockView
+import com.poralekha.app.ui.components.ExamLeaveDialog
 import com.poralekha.app.ui.components.PaperCard
+import com.poralekha.app.ui.components.QuestionJumpDialog
 import com.poralekha.app.ui.components.PillBadge
 import com.poralekha.app.ui.components.QuestionCard
 import com.poralekha.app.ui.components.QuestionListSkeleton
@@ -313,10 +318,18 @@ fun ExamSetScreen(
     questions: List<MCQQuestion>,
     progress: ProgressData,
     repository: PoralekhaRepository,
+    onOpenResults: () -> Unit,
     onBack: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val scope = rememberCoroutineScope()
+    // A timed paper is running: leaving the screen or the exam tab needs a confirmation.
+    var examRunning by remember(setId) { mutableStateOf(false) }
+    var pendingLeave by remember { mutableStateOf<(() -> Unit)?>(null) }
+    fun guarded(action: () -> Unit) { if (examRunning) pendingLeave = action else action() }
+    BackHandler(enabled = examRunning) { pendingLeave = onBack }
+    ExamLeaveDialog(pending = pendingLeave, onDismiss = { pendingLeave = null })
+    var practiceSaved by remember(setId) { mutableStateOf(false) }
     // read (answers shown) | practice (answers hidden) | exam (timed test)
     var mode by remember(progress.settings.showAnswersByDefault) {
         mutableStateOf(if (progress.settings.showAnswersByDefault) "read" else "practice")
@@ -344,7 +357,7 @@ fun ExamSetScreen(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp)
             ) {
-                IconButton(onClick = onBack) {
+                IconButton(onClick = { guarded(onBack) }) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "ফিরে যান", tint = c.textPrimary)
                 }
                 Column(modifier = Modifier.weight(1f)) {
@@ -372,12 +385,12 @@ fun ExamSetScreen(
         ) {
             FilterChip(
                 selected = mode == "read",
-                onClick = { mode = "read" },
+                onClick = { guarded { mode = "read" } },
                 label = { Text("পড়ুন (উত্তরসহ)", fontSize = 12.sp) }
             )
             FilterChip(
                 selected = mode == "practice",
-                onClick = { mode = "practice" },
+                onClick = { guarded { mode = "practice" } },
                 label = { Text("প্র্যাকটিস", fontSize = 12.sp) }
             )
             FilterChip(
@@ -416,7 +429,34 @@ fun ExamSetScreen(
                 total = questions.size,
                 answered = questions.count { practiceAnswers.containsKey(it.id) },
                 correct = questions.count { practiceAnswers[it.id] == it.correctAnswer },
-                onReset = { practiceAnswers.clear() }
+                saved = practiceSaved,
+                onSave = {
+                    val answeredQs = questions.count { practiceAnswers.containsKey(it.id) }
+                    val correctQs = questions.count { practiceAnswers[it.id] == it.correctAnswer }
+                    val wrongQs = answeredQs - correctQs
+                    val mistakes = questions.filter { practiceAnswers[it.id] != null && practiceAnswers[it.id] != it.correctAnswer }.map { it.id }
+                    val label = examSet?.let { examSetDisplayTitle(it) } ?: "প্রশ্নপত্র"
+                    practiceSaved = true
+                    scope.launch {
+                        repository.saveBankTestAttempt(
+                            BankModelTestAttempt(
+                                id = "practice-${System.currentTimeMillis()}",
+                                testId = setId,
+                                title = label,
+                                correct = correctQs,
+                                wrong = wrongQs,
+                                unanswered = questions.size - answeredQs,
+                                negativeMark = 0.0,
+                                finalScore = correctQs.toDouble(),
+                                total = questions.size,
+                                percentage = if (questions.isNotEmpty()) correctQs * 100 / questions.size else 0,
+                                takenAt = nowIsoTimestamp(),
+                                mistakeIds = mistakes
+                            )
+                        )
+                    }
+                },
+                onReset = { practiceAnswers.clear(); practiceSaved = false }
             )
         }
 
@@ -450,7 +490,9 @@ fun ExamSetScreen(
                 durationMinutes = examSet?.durationMinutes?.coerceAtLeast(5) ?: 60,
                 negativeMark = examSet?.negativeMark ?: 0.5,
                 progress = progress,
-                repository = repository
+                repository = repository,
+                onRunningChange = { examRunning = it },
+                onOpenResults = onOpenResults
             )
         }
     }
@@ -458,7 +500,14 @@ fun ExamSetScreen(
 
 /** Live tally for practice mode: how many answered, how many right and how many wrong. */
 @Composable
-private fun PracticeSummaryBar(total: Int, answered: Int, correct: Int, onReset: () -> Unit) {
+private fun PracticeSummaryBar(
+    total: Int,
+    answered: Int,
+    correct: Int,
+    saved: Boolean,
+    onSave: () -> Unit,
+    onReset: () -> Unit
+) {
     val c = LocalPoralekhaColors.current
     val wrong = answered - correct
     Surface(color = c.accentSoft, border = BorderStroke(1.dp, c.borderSubtle)) {
@@ -490,6 +539,9 @@ private fun PracticeSummaryBar(total: Int, answered: Int, correct: Int, onReset:
                 }
             }
             if (answered > 0) {
+                TextButton(onClick = onSave, enabled = !saved) {
+                    Text(if (saved) "সংরক্ষিত" else "ফলাফল সংরক্ষণ", fontSize = 12.sp)
+                }
                 TextButton(onClick = onReset) { Text("রিসেট", fontSize = 12.sp) }
             }
         }
@@ -503,10 +555,13 @@ private fun TimedPaperRunner(
     durationMinutes: Int,
     negativeMark: Double,
     progress: ProgressData,
-    repository: PoralekhaRepository
+    repository: PoralekhaRepository,
+    onRunningChange: (Boolean) -> Unit,
+    onOpenResults: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val scope = rememberCoroutineScope()
+    var showJump by remember(title) { mutableStateOf(false) }
     var remaining by remember(title) { mutableIntStateOf(durationMinutes * 60) }
     var submitted by remember(title) { mutableStateOf(false) }
     val answers = remember(title) { mutableStateMapOf<String, String>() }
@@ -514,6 +569,8 @@ private fun TimedPaperRunner(
     val listState = rememberLazyListState()
     // Jump to the result card when the paper is submitted (it is the first list item).
     LaunchedEffect(submitted) { if (submitted) listState.scrollToItem(0) }
+    LaunchedEffect(submitted) { onRunningChange(!submitted) }
+    DisposableEffect(Unit) { onDispose { onRunningChange(false) } }
 
     fun finish() {
         if (submitted) return
@@ -536,7 +593,8 @@ private fun TimedPaperRunner(
                     finalScore = finalScore,
                     total = questions.size,
                     percentage = pct,
-                    takenAt = nowIsoTimestamp()
+                    takenAt = nowIsoTimestamp(),
+                    mistakeIds = questions.filter { answers[it.id] != it.correctAnswer }.map { it.id }
                 )
             )
         }
@@ -573,6 +631,15 @@ private fun TimedPaperRunner(
         )
     }
 
+    if (showJump) {
+        QuestionJumpDialog(
+            total = questions.size,
+            isAnswered = { answers.containsKey(questions[it].id) },
+            onJump = { idx -> scope.launch { listState.animateScrollToItem(idx) } },
+            onDismiss = { showJump = false }
+        )
+    }
+
     Column(modifier = Modifier.fillMaxSize()) {
         Surface(color = c.accentSoft, border = BorderStroke(1.dp, c.borderSubtle)) {
             Row(
@@ -587,8 +654,13 @@ private fun TimedPaperRunner(
                 }
                 Text("উত্তর: ${toBanglaDigits(answers.size)}/${toBanglaDigits(questions.size)}", color = c.textSecondary, fontSize = 13.sp)
                 if (!submitted) {
-                    Button(onClick = { confirmSubmit = true }, colors = ButtonDefaults.buttonColors(containerColor = c.accent)) {
-                        Text("সাবমিট", fontSize = 12.sp)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(onClick = { showJump = true }, modifier = Modifier.size(36.dp)) {
+                            Icon(Icons.Outlined.GridView, contentDescription = "প্রশ্ন তালিকা", tint = c.accentText)
+                        }
+                        Button(onClick = { confirmSubmit = true }, colors = ButtonDefaults.buttonColors(containerColor = c.accent)) {
+                            Text("সাবমিট", fontSize = 12.sp)
+                        }
                     }
                 }
             }
@@ -619,6 +691,7 @@ private fun TimedPaperRunner(
                             color = c.textSecondary,
                             fontSize = 13.sp
                         )
+                        TextButton(onClick = onOpenResults) { Text("সব ফলাফল দেখুন", fontSize = 12.5.sp) }
                     }
                 }
             }
@@ -665,13 +738,22 @@ fun BankHubScreen(
     progress: ProgressData,
     repository: PoralekhaRepository,
     onOpenModule: (String) -> Unit,
+    onOpenResults: () -> Unit,
     onBack: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
     val scope = rememberCoroutineScope()
+    var testRunning by remember { mutableStateOf(false) }
+    var pendingLeave by remember { mutableStateOf<(() -> Unit)?>(null) }
     var tab by remember { mutableIntStateOf(0) }
     var glossaryQuery by remember { mutableStateOf("") }
     var activeModelTest by remember { mutableStateOf<BankModelTest?>(null) }
+
+    fun closeTestOrLeave() { if (activeModelTest != null) activeModelTest = null else onBack() }
+    BackHandler(enabled = activeModelTest != null) {
+        if (testRunning) pendingLeave = { activeModelTest = null } else activeModelTest = null
+    }
+    ExamLeaveDialog(pending = pendingLeave, onDismiss = { pendingLeave = null })
 
     Column(modifier = Modifier.fillMaxSize().background(c.bgPage)) {
         Surface(color = c.bgSurface, border = BorderStroke(1.dp, c.borderSubtle)) {
@@ -680,7 +762,7 @@ fun BankHubScreen(
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp)
             ) {
                 IconButton(onClick = {
-                    if (activeModelTest != null) activeModelTest = null else onBack()
+                    if (testRunning && activeModelTest != null) pendingLeave = { closeTestOrLeave() } else closeTestOrLeave()
                 }) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "ফিরে যান", tint = c.textPrimary)
                 }
@@ -689,8 +771,8 @@ fun BankHubScreen(
                         text = activeModelTest?.title ?: overview?.title ?: "ব্যাংক জব প্রস্তুতি",
                         color = c.textPrimary,
                         fontWeight = FontWeight.Bold,
-                        fontSize = 16.sp,
-                        maxLines = 1,
+                        fontSize = 15.5.sp,
+                        maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
                     if (activeModelTest == null && !overview?.subtitle.isNullOrBlank()) {
@@ -708,7 +790,9 @@ fun BankHubScreen(
                 durationMinutes = t.durationMinutes,
                 negativeMark = t.negativeMark,
                 progress = progress,
-                repository = repository
+                repository = repository,
+                onRunningChange = { testRunning = it },
+                onOpenResults = onOpenResults
             )
             return
         }

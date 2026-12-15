@@ -170,6 +170,19 @@ export function ChangelogClient() {
     }
   };
 
+  // Seed entries that are not in the live changelog yet (matched by id).
+  const missingSeed = entries ? INITIAL_CHANGELOG.filter((s) => !entries.some((e) => e.id === s.id)) : [];
+
+  const addMissing = async () => {
+    try {
+      await addChangelogEntries(missingSeed);
+      showToast(`${missingSeed.length}টি আপডেট যোগ হয়েছে।`);
+      await load(true);
+    } catch {
+      showToast("যোগ করা যায়নি।");
+    }
+  };
+
   return (
     <div className="mx-auto space-y-6" style={{ maxWidth: "var(--reading-max-width, 58rem)" }}>
       <div>
@@ -199,6 +212,25 @@ export function ChangelogClient() {
           )}
         </div>
       </div>
+
+      {isAdmin && entries && entries.length > 0 && missingSeed.length > 0 && (
+        <div
+          className="rounded-lg border p-4 flex flex-wrap items-center justify-between gap-3"
+          style={card}
+        >
+          <p className="text-sm" style={{ color: "var(--text-secondary)" }}>
+            কোডে {missingSeed.length}টি নতুন আপডেট আছে যা এখনো লাইভ চেঞ্জলগে যোগ হয়নি।
+          </p>
+          <button
+            type="button"
+            onClick={addMissing}
+            className="px-3.5 py-2 rounded-md text-sm font-semibold text-white cursor-pointer"
+            style={{ backgroundColor: "var(--accent)" }}
+          >
+            নতুন আপডেটগুলো যোগ করুন
+          </button>
+        </div>
+      )}
 
       {isAdmin && draft && (
         <form onSubmit={submit} className="rounded-lg border p-4 sm:p-5 space-y-3" style={card}>

@@ -1084,4 +1084,34 @@ class PoralekhaRepository(
             p.copy(customTestAttempts = next)
         }
     }
+
+    /** Cached questions for the given ids (used to review the mistakes of a past test). */
+    suspend fun questionsByIds(ids: List<String>): List<MCQQuestion> = withContext(Dispatchers.IO) {
+        if (ids.isEmpty()) return@withContext emptyList()
+        val byId = ids.distinct().chunked(400)
+            .flatMap { chunk -> dao.queryBookmarkedQuestions(chunk, "", 0, "", chunk.size) }
+            .associateBy { it.id }
+        ids.mapNotNull { byId[it]?.toMcq() }
+    }
+
+    /** kind: "week" | "bank" (paper, bank model test, practice) | "custom". */
+    suspend fun deleteTestAttempt(kind: String, id: String) {
+        updateProgress { p ->
+            when (kind) {
+                "week" -> p.copy(modelTestAttempts = p.modelTestAttempts.filterNot { it.id == id })
+                "bank" -> p.copy(bankTestAttempts = p.bankTestAttempts.filterNot { it.id == id })
+                else -> p.copy(customTestAttempts = p.customTestAttempts.filterNot { it.id == id })
+            }
+        }
+    }
+
+    suspend fun clearTestAttempts() {
+        updateProgress { p ->
+            p.copy(
+                modelTestAttempts = emptyList(),
+                bankTestAttempts = emptyList(),
+                customTestAttempts = emptyList()
+            )
+        }
+    }
 }

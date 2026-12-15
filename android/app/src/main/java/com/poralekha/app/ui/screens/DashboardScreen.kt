@@ -83,6 +83,7 @@ fun DashboardScreen(
     onOpenBookmarks: () -> Unit,
     onOpenExam: () -> Unit,
     onOpenResults: () -> Unit,
+    onOpenSyllabus: () -> Unit,
     onSyncNow: () -> Unit
 ) {
     val c = LocalPoralekhaColors.current
@@ -210,7 +211,7 @@ fun DashboardScreen(
                 ) {
                     StatMiniTile("মোট প্রশ্ন", toBanglaDigits(stats.totalMcqs), Modifier.weight(1f))
                     StatMiniTile("বুকমার্ক", toBanglaDigits(progress.bookmarks.size), Modifier.weight(1f))
-                    StatMiniTile("মডেল টেস্ট", toBanglaDigits(stats.totalTests), Modifier.weight(1f).clip(RoundedCornerShape(8.dp)).clickable(onClick = onOpenResults))
+                    StatMiniTile("মডেল টেস্ট", toBanglaDigits(stats.totalTests), Modifier.weight(1f).clip(RoundedCornerShape(8.dp)).clickable(onClick = onOpenResults), tappable = true)
                 }
                 TextButton(onClick = onOpenResults, modifier = Modifier.fillMaxWidth()) {
                     Text("পরীক্ষার ফলাফল ও ইতিহাস দেখুন", fontSize = 12.5.sp)
@@ -292,7 +293,7 @@ fun DashboardScreen(
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                     QuickActionCard(
                         title = "বুকমার্ক প্রশ্ন",
-                        subtitle = "${toBanglaDigits(progress.bookmarks.size)}টি সংরক্ষিত",
+                        subtitle = if (progress.bookmarks.isEmpty()) "এখনো কিছু নেই" else "${toBanglaDigits(progress.bookmarks.size)}টি সংরক্ষিত",
                         icon = Icons.Outlined.Bookmark,
                         onClick = onOpenBookmarks,
                         modifier = Modifier.weight(1f)
@@ -306,6 +307,19 @@ fun DashboardScreen(
                     )
                 }
             }
+        }
+
+        // BCS syllabus tracker
+        item {
+            val syllabusTotal = com.poralekha.app.data.BcsSyllabus.allTopicIds.size
+            val syllabusDone = bcsSyllabusDone(progress)
+            QuickActionCard(
+                title = "বিসিএস সিলেবাস ট্র্যাকার",
+                subtitle = "${toBanglaDigits(syllabusDone)}/${toBanglaDigits(syllabusTotal)} টপিক সম্পন্ন • ২০০ নম্বরের সিলেবাস",
+                icon = Icons.Outlined.CheckCircle,
+                onClick = onOpenSyllabus,
+                modifier = Modifier.fillMaxWidth()
+            )
         }
 
         // 4. Daily Typing Habit Card
@@ -547,7 +561,7 @@ private data class DashboardStats(
 )
 
 @Composable
-private fun StatMiniTile(label: String, value: String, modifier: Modifier = Modifier) {
+private fun StatMiniTile(label: String, value: String, modifier: Modifier = Modifier, tappable: Boolean = false) {
     val c = LocalPoralekhaColors.current
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -562,11 +576,16 @@ private fun StatMiniTile(label: String, value: String, modifier: Modifier = Modi
             fontWeight = FontWeight.Bold,
             fontSize = 15.sp
         )
-        Text(
-            text = label,
-            color = c.textMuted,
-            fontSize = 11.sp
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = label,
+                color = c.textMuted,
+                fontSize = 11.sp
+            )
+            if (tappable) {
+                Icon(Icons.Outlined.ChevronRight, contentDescription = null, tint = c.textMuted, modifier = Modifier.size(14.dp))
+            }
+        }
     }
 }
 

@@ -220,7 +220,9 @@ export function AppShell({
       active:
         pathname === "/" ||
         pathname.startsWith("/week") ||
-        pathname.startsWith("/analysis"),
+        pathname.startsWith("/analysis") ||
+        pathname.startsWith("/syllabus") ||
+        pathname.startsWith("/results"),
     },
     {
       href: "/prepare",

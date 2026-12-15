@@ -1,6 +1,7 @@
 "use client";
 
 import { Award, CheckCircle2, RotateCcw, SlidersHorizontal, XCircle } from "lucide-react";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { formatClock, type ExamQuestion } from "@/lib/custom-exam";
 import { getSubjectLabel, toBanglaDigits } from "@/lib/format";
@@ -103,6 +104,10 @@ export function CustomExamResult({
             <div className="text-xs">উত্তরহীন</div>
           </div>
         </div>
+
+        <Link href="/results" className="inline-block text-sm font-semibold underline">
+          সব ফলাফল দেখুন
+        </Link>
 
         <p className="text-xs opacity-90">
           {savedToCloud

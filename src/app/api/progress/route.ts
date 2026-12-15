@@ -16,6 +16,8 @@ const VALID_ACTIONS = new Set([
   "saveBankTestAttempt",
   "saveCustomTestAttempt",
   "toggleAnalysisTopic",
+  "deleteTestAttempt",
+  "clearTestAttempts",
 ]);
 
 export async function GET() {

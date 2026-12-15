@@ -165,6 +165,12 @@ export interface ModelTestAttempt {
   percentage: number;
   takenAt: string;
   answers?: Record<string, OptionKey>;
+  /** Wrong answers (answered, not correct). Missing on older attempts. */
+  wrong?: number;
+  /** Questions left unanswered. Missing on older attempts. */
+  unanswered?: number;
+  /** Ids of questions answered wrongly or skipped, for the mistake review. */
+  mistakeIds?: string[];
 }
 
 export interface TypingLogEntry {
@@ -365,6 +371,8 @@ export interface BankModelTestAttempt {
   percentage: number;
   takenAt: string;
   answers?: Record<string, OptionKey>;
+  /** Ids of questions answered wrongly or skipped, for the mistake review. */
+  mistakeIds?: string[];
 }
 
 export interface CustomTestSubjectResult {
@@ -390,6 +398,8 @@ export interface CustomTestAttempt {
   /** Time allowed in seconds; null when the exam had no timer. */
   timeLimitSeconds: number | null;
   breakdown: CustomTestSubjectResult[];
+  /** Ids of questions answered wrongly or skipped, for the mistake review. */
+  mistakeIds?: string[];
 }
 
 export interface WeekSummary {

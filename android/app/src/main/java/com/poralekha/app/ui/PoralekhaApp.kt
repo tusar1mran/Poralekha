@@ -78,6 +78,7 @@ import com.poralekha.app.ui.screens.CustomExamScreen
 import com.poralekha.app.ui.screens.DashboardScreen
 import com.poralekha.app.ui.screens.ExamDetailScreen
 import com.poralekha.app.ui.screens.ExamSetScreen
+import com.poralekha.app.ui.screens.BcsSyllabusScreen
 import com.poralekha.app.ui.screens.TestHistoryScreen
 import com.poralekha.app.ui.screens.PrepareHubScreen
 import com.poralekha.app.ui.screens.QuestionBankScreen
@@ -103,7 +104,7 @@ private data class BottomTab(
 )
 
 private val BOTTOM_TABS = listOf(
-    BottomTab("dashboard", "ড্যাশবোর্ড", Icons.Outlined.AutoStories, listOf("dashboard", "week", "analysis", "results")),
+    BottomTab("dashboard", "ড্যাশবোর্ড", Icons.Outlined.AutoStories, listOf("dashboard", "week", "analysis", "results", "syllabus")),
     BottomTab("prepare", "প্রস্তুতি", Icons.Outlined.TrackChanges, listOf("prepare", "bank", "examDetail", "examSet")),
     BottomTab("questions?bookmarked=false", "প্রশ্নব্যাংক", Icons.Outlined.FilterList, listOf("questions")),
     BottomTab("exam", "পরীক্ষা", Icons.Outlined.AssignmentTurnedIn, listOf("exam")),
@@ -328,6 +329,7 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                             onOpenBookmarks = { navController.navigate("questions?bookmarked=true") },
                             onOpenExam = { navController.navigate("exam") },
                             onOpenResults = { navController.navigate("results") },
+                            onOpenSyllabus = { navController.navigate("syllabus") },
                             onSyncNow = triggerSync
                         )
                     }
@@ -343,6 +345,7 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                             weekData = weekData,
                             progress = progress,
                             repository = repository,
+                            onOpenResults = { navController.navigate("results") },
                             onBack = { navController.popBackStack() }
                         )
                     }
@@ -409,6 +412,7 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                             questions = qs,
                             progress = progress,
                             repository = repository,
+                            onOpenResults = { navController.navigate("results") },
                             onBack = { navController.popBackStack() }
                         )
                     }
@@ -421,6 +425,7 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                             progress = progress,
                             repository = repository,
                             onOpenModule = { slug -> navController.navigate("bankModule/$slug") },
+                            onOpenResults = { navController.navigate("results") },
                             onBack = { navController.popBackStack() }
                         )
                     }
@@ -458,9 +463,18 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                         )
                     }
 
+                    composable("syllabus") {
+                        BcsSyllabusScreen(
+                            progress = progress,
+                            repository = repository,
+                            onBack = { navController.popBackStack() }
+                        )
+                    }
+
                     composable("results") {
                         TestHistoryScreen(
                             progress = progress,
+                            repository = repository,
                             onBack = { navController.popBackStack() }
                         )
                     }
@@ -469,7 +483,8 @@ fun PoralekhaApp(repository: PoralekhaRepository) {
                         CustomExamScreen(
                             progress = progress,
                             repository = repository,
-                            onSyncNow = triggerSync
+                            onSyncNow = triggerSync,
+                            onOpenResults = { navController.navigate("results") }
                         )
                     }
 
